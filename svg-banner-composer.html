@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>学習場面バナー SVG合成プレビュー | JHSmath</title>
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --card: #ffffff;
+      --text: #1e293b;
+      --muted: #64748b;
+      --border: #e2e8f0;
+      --primary: #2563eb;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Hiragino Sans", "Noto Sans JP", sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.5;
+    }
+    header {
+      background: #ffffff;
+      border-bottom: 1px solid var(--border);
+      padding: 1rem;
+    }
+    .container {
+      max-width: 1000px;
+      margin: 0 auto;
+    }
+    h1 {
+      margin: 0;
+      font-size: 1.3rem;
+    }
+    main {
+      padding: 1.5rem 1rem 3rem;
+      display: grid;
+      gap: 1.5rem;
+    }
+    .panel {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1.25rem;
+    }
+    .preview-area {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 1rem;
+      background: #f1f5f9;
+      border-radius: 8px;
+      padding: 1.5rem 1rem;
+      overflow-x: auto;
+    }
+    .preview-area svg {
+      max-width: 100%;
+      height: auto;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+      border-radius: 16px;
+    }
+    .form-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 1rem;
+    }
+    label {
+      display: flex;
+      flex-direction: column;
+      gap: 0.35rem;
+      font-size: 0.88rem;
+      font-weight: 600;
+      color: #334155;
+    }
+    select, input[type="text"] {
+      padding: 0.5rem 0.7rem;
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      font-size: 0.95rem;
+      font-family: inherit;
+      background: #ffffff;
+    }
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      margin-top: 1rem;
+    }
+    .btn {
+      padding: 0.5rem 1rem;
+      border-radius: 6px;
+      border: 1px solid var(--primary);
+      background: var(--primary);
+      color: #ffffff;
+      font-size: 0.9rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .btn-outline {
+      background: #ffffff;
+      color: var(--primary);
+    }
+    .scene-list {
+      display: grid;
+      gap: 1rem;
+    }
+    .scene-item {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 0.4rem;
+    }
+    .scene-item svg {
+      max-width: 100%;
+      height: auto;
+    }
+    .scene-caption {
+      font-size: 0.85rem;
+      color: var(--muted);
+    }
+    .toast {
+      position: fixed;
+      bottom: 1.25rem;
+      right: 1.25rem;
+      background: #0f172a;
+      color: #ffffff;
+      padding: 0.5rem 1rem;
+      border-radius: 6px;
+      font-size: 0.85rem;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.2s;
+    }
+    .toast.show { opacity: 1; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <h1>学習場面バナー SVG合成プレビュー（ベース5種 × アイコン85種 × 日本語テキスト）</h1>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="panel">
+      <div class="preview-area" id="previewArea">読み込み中...</div>
+
+      <div class="form-grid" style="margin-top: 1.25rem;">
+        <label>
+          1. 学習場面（横長ベースSVG）
+          <select id="sceneSelect"></select>
+        </label>
+        <label>
+          2. 重ねるアイコン（85件）
+          <select id="iconSelect"></select>
+        </label>
+        <label>
+          3. 上段ラベル（学年・単元）
+          <input type="text" id="unitInput" value="中3・6章 円">
+        </label>
+        <label>
+          4. メインタイトル（問題・テーマ名）
+          <input type="text" id="titleInput" value="円周角の定理を動かして確かめよう">
+        </label>
+        <label>
+          5. 下段サブテキスト（操作ヒント等）
+          <input type="text" id="subInput" value="円周上の点をドラッグして角度の変化を観察する">
+        </label>
+      </div>
+
+      <div class="actions">
+        <button type="button" class="btn" id="copySvgBtn">合成後のSVGコードをコピー</button>
+        <button type="button" class="btn btn-outline" id="copyJsonBtn">問題データ用JSONスニペットをコピー</button>
+      </div>
+    </section>
+
+    <section class="panel">
+      <h2 style="margin: 0 0 1rem 0; font-size: 1.1rem;">全5場面の合成サンプル一覧（選択中アイコンを適用）</h2>
+      <div class="scene-list" id="allScenesList"></div>
+    </section>
+  </main>
+
+  <div id="toast" class="toast">コピーしました</div>
+
+  <script>
+    const ICON_FILES = [
+      'svg-icons-grade1.json',
+      'svg-icons-grade2.json',
+      'svg-icons-grade3.json'
+    ];
+    const SCENE_FILE = 'svg-scene-banners.json';
+
+    let scenes = [];
+    let icons = [];
+
+    const sceneSelect = document.getElementById('sceneSelect');
+    const iconSelect = document.getElementById('iconSelect');
+    const unitInput = document.getElementById('unitInput');
+    const titleInput = document.getElementById('titleInput');
+    const subInput = document.getElementById('subInput');
+    const previewArea = document.getElementById('previewArea');
+    const allScenesList = document.getElementById('allScenesList');
+    const toastEl = document.getElementById('toast');
+
+    function showToast(msg) {
+      toastEl.textContent = msg;
+      toastEl.classList.add('show');
+      setTimeout(() => toastEl.classList.remove('show'), 1600);
+    }
+
+    function escapeXml(str) {
+      return String(str)
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;')
+        .replace(/'/g, '&apos;');
+    }
+
+    function extractInnerSvg(svgString) {
+      const parser = new DOMParser();
+      const doc = parser.parseFromString(svgString, 'image/svg+xml');
+      const svgEl = doc.querySelector('svg');
+      return svgEl ? svgEl.innerHTML : '';
+    }
+
+    function composeBannerSvg(scene, icon, unitText, titleText, subText) {
+      const baseInner = extractInnerSvg(scene.svg);
+      const iconInner = extractInnerSvg(icon.svg);
+      const { x, y, scale } = scene.icon_slot;
+      const t = scene.text_slot;
+
+      const fontSize = titleText.length > 18 ? 20 : 24;
+
+      return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 180" width="600" height="180">
+  ${baseInner}
+  <g transform="translate(${x}, ${y}) scale(${scale})">
+    ${iconInner}
+  </g>
+  <text x="${t.unit_x}" y="${t.unit_y}" font-family="'Hiragino Sans', 'Noto Sans JP', sans-serif" font-size="14" font-weight="700" fill="#475569">${escapeXml(unitText)}（${escapeXml(scene.badge_label)}）</text>
+  <text x="${t.title_x}" y="${t.title_y}" font-family="'Hiragino Sans', 'Noto Sans JP', sans-serif" font-size="${fontSize}" font-weight="700" fill="#0f172a">${escapeXml(titleText)}</text>
+  <text x="${t.sub_x}" y="${t.sub_y}" font-family="'Hiragino Sans', 'Noto Sans JP', sans-serif" font-size="14" font-weight="500" fill="#334155">${escapeXml(subText)}</text>
+</svg>`;
+    }
+
+    function render() {
+      const scene = scenes.find(s => s.id === sceneSelect.value) || scenes[0];
+      const icon = icons.find(i => i.id === iconSelect.value) || icons[0];
+      if (!scene || !icon) return;
+
+      const composed = composeBannerSvg(
+        scene,
+        icon,
+        unitInput.value,
+        titleInput.value,
+        subInput.value
+      );
+      previewArea.innerHTML = composed;
+
+      allScenesList.innerHTML = scenes.map(sc => {
+        const svgHtml = composeBannerSvg(
+          sc,
+          icon,
+          `中${icon.grade}・${icon.unit}`,
+          `${icon.keyword}（${sc.scene_name}）`,
+          icon.motif
+        );
+        return `
+          <div class="scene-item">
+            ${svgHtml}
+            <div class="scene-caption">ID: <code>${sc.id}</code> ＋ <code>${icon.id}</code></div>
+          </div>
+        `;
+      }).join('');
+    }
+
+    async function init() {
+      try {
+        const [sceneRes, ...iconRes] = await Promise.all([
+          fetch(SCENE_FILE).then(r => r.json()),
+          ...ICON_FILES.map(f => fetch(f).then(r => r.json()))
+        ]);
+        scenes = sceneRes;
+        icons = iconRes.flat();
+
+        sceneSelect.innerHTML = scenes.map(s =>
+          `<option value="${s.id}">${s.scene_name}（${s.badge_label}）</option>`
+        ).join('');
+        sceneSelect.value = 'scene-manipulate';
+
+        iconSelect.innerHTML = icons.map(i =>
+          `<option value="${i.id}">[${i.id}] 中${i.grade} ${i.keyword}</option>`
+        ).join('');
+        if (icons.some(i => i.id === 'svg-3-19')) {
+          iconSelect.value = 'svg-3-19';
+        }
+
+        render();
+      } catch (err) {
+        previewArea.textContent = `読み込みエラー: ${err.message}`;
+      }
+    }
+
+    [sceneSelect, iconSelect].forEach(el => el.addEventListener('change', () => {
+      if (el === iconSelect) {
+        const icon = icons.find(i => i.id === iconSelect.value);
+        if (icon) {
+          unitInput.value = `中${icon.grade}・${icon.unit}`;
+          titleInput.value = `${icon.keyword}を確かめよう`;
+          subInput.value = icon.motif;
+        }
+      }
+      render();
+    }));
+
+    [unitInput, titleInput, subInput].forEach(el => el.addEventListener('input', render));
+
+    document.getElementById('copySvgBtn').addEventListener('click', () => {
+      navigator.clipboard.writeText(previewArea.innerHTML.trim()).then(() => {
+        showToast('合成後のSVGコードをコピーしました');
+      });
+    });
+
+    document.getElementById('copyJsonBtn').addEventListener('click', () => {
+      const snippet = JSON.stringify({
+        scene_id: sceneSelect.value,
+        icon_id: iconSelect.value,
+        unit_label: unitInput.value,
+        title: titleInput.value,
+        sub_text: subInput.value
+      }, null, 2);
+      navigator.clipboard.writeText(snippet).then(() => {
+        showToast('JSONスニペットをコピーしました');
+      });
+    });
+
+    init();
+  </script>
+</body>
+</html>
