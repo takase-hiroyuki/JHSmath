@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>中学校数学 SVGアイコン一覧 | JHSmath</title>
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --card-bg: #ffffff;
+      --text: #1e293b;
+      --muted: #64748b;
+      --border: #e2e8f0;
+      --primary: #2563eb;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Hiragino Sans", "Noto Sans JP", sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.5;
+    }
+    header {
+      background: #ffffff;
+      border-bottom: 1px solid var(--border);
+      padding: 1.25rem 1rem;
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+    h1 {
+      margin: 0 0 0.75rem 0;
+      font-size: 1.35rem;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+    .badge-count {
+      font-size: 0.85rem;
+      background: #eff6ff;
+      color: var(--primary);
+      padding: 0.15rem 0.6rem;
+      border-radius: 999px;
+      font-weight: 600;
+    }
+    .controls {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      align-items: center;
+    }
+    .tabs {
+      display: flex;
+      gap: 0.35rem;
+    }
+    .tab-btn {
+      border: 1px solid var(--border);
+      background: #ffffff;
+      color: var(--text);
+      padding: 0.4rem 0.85rem;
+      border-radius: 6px;
+      cursor: pointer;
+      font-size: 0.9rem;
+      font-weight: 500;
+    }
+    .tab-btn.active {
+      background: var(--primary);
+      color: #ffffff;
+      border-color: var(--primary);
+    }
+    .search-input {
+      flex: 1;
+      min-width: 220px;
+      padding: 0.45rem 0.75rem;
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      font-size: 0.95rem;
+    }
+    main {
+      padding: 1.5rem 1rem 3rem;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+      gap: 1rem;
+    }
+    .card {
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 1rem;
+      display: flex;
+      gap: 1rem;
+      align-items: flex-start;
+      box-shadow: 0 1px 2px rgba(0, 0, 0, 0.03);
+    }
+    .svg-box {
+      flex-shrink: 0;
+      width: 64px;
+      height: 64px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .svg-box svg {
+      width: 64px;
+      height: 64px;
+      display: block;
+    }
+    .info {
+      flex: 1;
+      min-width: 0;
+    }
+    .meta-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.5rem;
+      margin-bottom: 0.25rem;
+    }
+    .id-tag {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 0.8rem;
+      background: #f1f5f9;
+      color: #334155;
+      padding: 0.1rem 0.45rem;
+      border-radius: 4px;
+      cursor: pointer;
+      border: 1px solid #cbd5e1;
+    }
+    .id-tag:hover {
+      background: #e2e8f0;
+    }
+    .grade-unit {
+      font-size: 0.75rem;
+      color: var(--muted);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+    .keyword {
+      margin: 0.15rem 0 0.35rem;
+      font-size: 1rem;
+      font-weight: 700;
+      color: #0f172a;
+    }
+    .motif {
+      margin: 0;
+      font-size: 0.82rem;
+      color: #475569;
+    }
+    .status-msg {
+      text-align: center;
+      padding: 3rem 1rem;
+      color: var(--muted);
+    }
+    .toast {
+      position: fixed;
+      bottom: 1.25rem;
+      right: 1.25rem;
+      background: #0f172a;
+      color: #ffffff;
+      padding: 0.5rem 1rem;
+      border-radius: 6px;
+      font-size: 0.85rem;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.2s;
+    }
+    .toast.show {
+      opacity: 1;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <h1>
+        中学校数学 SVGアイコン一覧
+        <span class="badge-count" id="countBadge">読込中...</span>
+      </h1>
+      <div class="controls">
+        <div class="tabs" id="gradeTabs">
+          <button class="tab-btn active" data-grade="all">すべて</button>
+          <button class="tab-btn" data-grade="1">1年</button>
+          <button class="tab-btn" data-grade="2">2年</button>
+          <button class="tab-btn" data-grade="3">3年</button>
+        </div>
+        <input type="search" id="searchInput" class="search-input" placeholder="キーワード・ID・単元・特徴で絞り込み...">
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <div id="grid" class="grid"></div>
+    <div id="statusMsg" class="status-msg" style="display: none;"></div>
+  </main>
+
+  <div id="toast" class="toast">IDをコピーしました</div>
+
+  <script>
+    const FILES = [
+      'svg-icons-grade1.json',
+      'svg-icons-grade2.json',
+      'svg-icons-grade3.json'
+    ];
+
+    let allIcons = [];
+    let currentGrade = 'all';
+    let currentQuery = '';
+
+    const gridEl = document.getElementById('grid');
+    const statusEl = document.getElementById('statusMsg');
+    const countBadgeEl = document.getElementById('countBadge');
+    const searchInputEl = document.getElementById('searchInput');
+    const toastEl = document.getElementById('toast');
+
+    function showToast(text) {
+      toastEl.textContent = text;
+      toastEl.classList.add('show');
+      setTimeout(() => toastEl.classList.remove('show'), 1500);
+    }
+
+    function render() {
+      const q = currentQuery.trim().toLowerCase();
+      const filtered = allIcons.filter(item => {
+        const matchGrade = currentGrade === 'all' || String(item.grade) === currentGrade;
+        if (!matchGrade) return false;
+        if (!q) return true;
+        return (
+          item.id.toLowerCase().includes(q) ||
+          item.keyword.toLowerCase().includes(q) ||
+          item.unit.toLowerCase().includes(q) ||
+          item.motif.toLowerCase().includes(q)
+        );
+      });
+
+      countBadgeEl.textContent = `${filtered.length} / ${allIcons.length} 件`;
+
+      if (filtered.length === 0) {
+        gridEl.innerHTML = '';
+        statusEl.style.display = 'block';
+        statusEl.textContent = '該当するSVGアイコンが見つかりませんでした。';
+        return;
+      }
+
+      statusEl.style.display = 'none';
+      gridEl.innerHTML = filtered.map(item => `
+        <article class="card">
+          <div class="svg-box" aria-label="${item.keyword}">${item.svg}</div>
+          <div class="info">
+            <div class="meta-top">
+              <button type="button" class="id-tag" data-id="${item.id}" title="クリックでIDをコピー">${item.id}</button>
+              <span class="grade-unit">中${item.grade}・${item.unit}</span>
+            </div>
+            <h2 class="keyword">${item.keyword}</h2>
+            <p class="motif">${item.motif}</p>
+          </div>
+        </article>
+      `).join('');
+    }
+
+    async function init() {
+      try {
+        const results = await Promise.all(
+          FILES.map(file => fetch(file).then(res => {
+            if (!res.ok) throw new Error(`${file} の読み込みに失敗しました (${res.status})`);
+            return res.json();
+          }))
+        );
+        allIcons = results.flat();
+        render();
+      } catch (err) {
+        countBadgeEl.textContent = 'エラー';
+        statusEl.style.display = 'block';
+        statusEl.textContent = `データの読み込みに失敗しました: ${err.message}`;
+      }
+    }
+
+    document.getElementById('gradeTabs').addEventListener('click', e => {
+      const btn = e.target.closest('.tab-btn');
+      if (!btn) return;
+      document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      currentGrade = btn.dataset.grade;
+      render();
+    });
+
+    searchInputEl.addEventListener('input', e => {
+      currentQuery = e.target.value;
+      render();
+    });
+
+    gridEl.addEventListener('click', e => {
+      const idBtn = e.target.closest('.id-tag');
+      if (!idBtn) return;
+      const id = idBtn.dataset.id;
+      navigator.clipboard.writeText(id).then(() => {
+        showToast(`「${id}」をコピーしました`);
+      });
+    });
+
+    init();
+  </script>
+</body>
+</html>
