@@ -6,11 +6,11 @@
   <title>学習場面バナー SVG合成プレビュー | JHSmath</title>
   <style>
     :root {
-      --bg: #f8fafc;
+      --bg: #f1f5f9;
       --card: #ffffff;
-      --text: #1e293b;
-      --muted: #64748b;
-      --border: #e2e8f0;
+      --text: #0f172a;
+      --muted: #475569;
+      --border: #cbd5e1;
       --primary: #2563eb;
     }
     * { box-sizing: border-box; }
@@ -32,7 +32,7 @@
     }
     h1 {
       margin: 0;
-      font-size: 1.3rem;
+      font-size: 1.25rem;
     }
     main {
       padding: 1.5rem 1rem 3rem;
@@ -44,13 +44,14 @@
       border: 1px solid var(--border);
       border-radius: 12px;
       padding: 1.25rem;
+      box-shadow: 0 1px 3px rgba(0, 0, 0, 0.04);
     }
     .preview-area {
       display: flex;
       flex-direction: column;
       align-items: center;
       gap: 1rem;
-      background: #f1f5f9;
+      background: #e2e8f0;
       border-radius: 8px;
       padding: 1.5rem 1rem;
       overflow-x: auto;
@@ -58,7 +59,7 @@
     .preview-area svg {
       max-width: 100%;
       height: auto;
-      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+      box-shadow: 0 6px 16px rgba(15, 23, 42, 0.1);
       border-radius: 16px;
     }
     .form-grid {
@@ -71,7 +72,7 @@
       flex-direction: column;
       gap: 0.35rem;
       font-size: 0.88rem;
-      font-weight: 600;
+      font-weight: 700;
       color: #334155;
     }
     select, input[type="text"] {
@@ -104,7 +105,7 @@
     }
     .scene-list {
       display: grid;
-      gap: 1rem;
+      gap: 1.25rem;
     }
     .scene-item {
       display: flex;
@@ -115,6 +116,8 @@
     .scene-item svg {
       max-width: 100%;
       height: auto;
+      box-shadow: 0 2px 8px rgba(15, 23, 42, 0.06);
+      border-radius: 16px;
     }
     .scene-caption {
       font-size: 0.85rem;
@@ -232,16 +235,32 @@
       const { x, y, scale } = scene.icon_slot;
       const t = scene.text_slot;
 
-      const fontSize = titleText.length > 18 ? 20 : 24;
+      const badgeWidth = scene.badge_label.length * 14 + 20;
+      const badgeCenterX = t.badge_x + badgeWidth / 2;
+      const badgeTextY = t.badge_y + 17;
+
+      const maxTitleWidth = 296;
+      let titleSize = 22;
+      if (titleText.length > 13) {
+        titleSize = Math.max(15, Math.floor(maxTitleWidth / titleText.length));
+      }
+
+      const maxSubWidth = 296;
+      let subSize = 13;
+      if (subText.length > 22) {
+        subSize = Math.max(11, Math.floor(maxSubWidth / subText.length));
+      }
 
       return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 180" width="600" height="180">
   ${baseInner}
   <g transform="translate(${x}, ${y}) scale(${scale})">
     ${iconInner}
   </g>
-  <text x="${t.unit_x}" y="${t.unit_y}" font-family="'Hiragino Sans', 'Noto Sans JP', sans-serif" font-size="14" font-weight="700" fill="#475569">${escapeXml(unitText)}（${escapeXml(scene.badge_label)}）</text>
-  <text x="${t.title_x}" y="${t.title_y}" font-family="'Hiragino Sans', 'Noto Sans JP', sans-serif" font-size="${fontSize}" font-weight="700" fill="#0f172a">${escapeXml(titleText)}</text>
-  <text x="${t.sub_x}" y="${t.sub_y}" font-family="'Hiragino Sans', 'Noto Sans JP', sans-serif" font-size="14" font-weight="500" fill="#334155">${escapeXml(subText)}</text>
+  <text x="${badgeCenterX}" y="${badgeTextY}" text-anchor="middle" font-family="'Hiragino Sans', 'Noto Sans JP', sans-serif" font-size="13" font-weight="700" fill="#ffffff">${escapeXml(scene.badge_label)}</text>
+  <text x="${t.unit_x}" y="${t.unit_y}" font-family="'Hiragino Sans', 'Noto Sans JP', sans-serif" font-size="13" font-weight="700" fill="#475569">${escapeXml(unitText)}</text>
+  <text x="${t.title_x}" y="${t.title_y}" font-family="'Hiragino Sans', 'Noto Sans JP', sans-serif" font-size="${titleSize}" font-weight="700" fill="#0f172a">${escapeXml(titleText)}</text>
+  <line x1="152" y1="108" x2="448" y2="108" stroke="#e2e8f0" stroke-width="1.5"/>
+  <text x="${t.sub_x}" y="${t.sub_y}" font-family="'Hiragino Sans', 'Noto Sans JP', sans-serif" font-size="${subSize}" font-weight="500" fill="#334155">${escapeXml(subText)}</text>
 </svg>`;
     }
 
@@ -264,13 +283,13 @@
           sc,
           icon,
           `中${icon.grade}・${icon.unit}`,
-          `${icon.keyword}（${sc.scene_name}）`,
+          icon.keyword,
           icon.motif
         );
         return `
           <div class="scene-item">
             ${svgHtml}
-            <div class="scene-caption">ID: <code>${sc.id}</code> ＋ <code>${icon.id}</code></div>
+            <div class="scene-caption">ID: <code>${sc.id}</code> ＋ <code>${icon.id}</code>（${sc.scene_name}）</div>
           </div>
         `;
       }).join('');
@@ -279,7 +298,7 @@
     async function init() {
       try {
         const [sceneRes, ...iconRes] = await Promise.all([
-          fetch(SCENE_FILE).then(r => r.json()),
+          fetch(`${SCENE_FILE}?t=${Date.now()}`).then(r => r.json()),
           ...ICON_FILES.map(f => fetch(f).then(r => r.json()))
         ]);
         scenes = sceneRes;
@@ -308,7 +327,7 @@
         const icon = icons.find(i => i.id === iconSelect.value);
         if (icon) {
           unitInput.value = `中${icon.grade}・${icon.unit}`;
-          titleInput.value = `${icon.keyword}を確かめよう`;
+          titleInput.value = icon.keyword;
           subInput.value = icon.motif;
         }
       }
