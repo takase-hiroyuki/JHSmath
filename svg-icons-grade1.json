@@ -4,6 +4,7 @@
     "grade": 1,
     "unit": "0章 算数から数学へ",
     "keyword": "素因数分解",
+    "hours": 3,
     "motif": "数を素数の積に枝分かれさせて分解する図",
     "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' width='48' height='48'><rect width='64' height='64' rx='12' fill='#eff6ff'/><circle cx='32' cy='14' r='6' fill='#2563eb'/><line x1='28' y1='19' x2='20' y2='30' stroke='#64748b' stroke-width='2' stroke-linecap='round'/><line x1='36' y1='19' x2='44' y2='30' stroke='#64748b' stroke-width='2' stroke-linecap='round'/><circle cx='18' cy='34' r='5' fill='#ef4444'/><circle cx='46' cy='34' r='5' fill='#93c5fd'/><line x1='43' y1='38' x2='36' y2='48' stroke='#64748b' stroke-width='2' stroke-linecap='round'/><line x1='49' y1='38' x2='54' y2='48' stroke='#64748b' stroke-width='2' stroke-linecap='round'/><circle cx='34' cy='51' r='4.5' fill='#ef4444'/><circle cx='55' cy='51' r='4.5' fill='#ef4444'/></svg>"
   },
@@ -12,6 +13,7 @@
     "grade": 1,
     "unit": "0章 算数から数学へ",
     "keyword": "累乗と指数",
+    "hours": 1,
     "motif": "同じ数の掛け算を右上の小さな数字で表す図",
     "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' width='48' height='48'><rect width='64' height='64' rx='12' fill='#eff6ff'/><rect x='16' y='24' width='22' height='24' rx='4' fill='none' stroke='#2563eb' stroke-width='2.5'/><rect x='41' y='14' width='12' height='14' rx='3' fill='#ef4444'/></svg>"
   },
@@ -20,6 +22,7 @@
     "grade": 1,
     "unit": "1章 正負の数",
     "keyword": "正の数・負の数",
+    "hours": 3,
     "motif": "温度計の0度を基準にしたプラスとマイナスの目盛り",
     "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' width='48' height='48'><rect width='64' height='64' rx='12' fill='#eff6ff'/><rect x='26' y='10' width='12' height='44' rx='6' fill='none' stroke='#64748b' stroke-width='2'/><line x1='22' y1='32' x2='42' y2='32' stroke='#64748b' stroke-width='2'/><line x1='32' y1='32' x2='32' y2='16' stroke='#ef4444' stroke-width='4' stroke-linecap='round'/><line x1='32' y1='32' x2='32' y2='48' stroke='#2563eb' stroke-width='4' stroke-linecap='round'/></svg>"
   },
@@ -28,6 +31,7 @@
     "grade": 1,
     "unit": "1章 正負の数",
     "keyword": "数直線・原点",
+    "hours": 1,
     "motif": "0を中心に左右へ伸びる矢印付き数直線",
     "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' width='48' height='48'><rect width='64' height='64' rx='12' fill='#eff6ff'/><line x1='10' y1='32' x2='54' y2='32' stroke='#64748b' stroke-width='2' stroke-linecap='round'/><polyline points='14,28 10,32 14,36' fill='none' stroke='#2563eb' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/><polyline points='50,28 54,32 50,36' fill='none' stroke='#ef4444' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/><line x1='21' y1='29' x2='21' y2='35' stroke='#64748b' stroke-width='1.5'/><line x1='43' y1='29' x2='43' y2='35' stroke='#64748b' stroke-width='1.5'/><circle cx='32' cy='32' r='4' fill='#ef4444'/></svg>"
   },
@@ -36,6 +40,7 @@
     "grade": 1,
     "unit": "1章 正負の数",
     "keyword": "絶対値",
+    "hours": 1,
     "motif": "数直線上の原点0からの左右等しい距離の弧",
     "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' width='48' height='48'><rect width='64' height='64' rx='12' fill='#eff6ff'/><line x1='8' y1='42' x2='56' y2='42' stroke='#64748b' stroke-width='1.5' stroke-linecap='round'/><path d='M 16 38 Q 24 22, 32 38' fill='none' stroke='#ef4444' stroke-width='2.5' stroke-linecap='round'/><path d='M 32 38 Q 40 22, 48 38' fill='none' stroke='#ef4444' stroke-width='2.5' stroke-linecap='round'/><circle cx='16' cy='42' r='3' fill='#2563eb'/><circle cx='32' cy='42' r='2.5' fill='#64748b'/><circle cx='48' cy='42' r='3' fill='#2563eb'/></svg>"
   },
@@ -44,6 +49,7 @@
     "grade": 1,
     "unit": "1章 正負の数",
     "keyword": "正負の数の加法・減法",
+    "hours": 8,
     "motif": "数直線上を右と左へ移動する矢印",
     "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' width='48' height='48'><rect width='64' height='64' rx='12' fill='#eff6ff'/><line x1='10' y1='44' x2='54' y2='44' stroke='#64748b' stroke-width='1.8' stroke-linecap='round'/><path d='M 18 36 L 46 36' fill='none' stroke='#ef4444' stroke-width='2.5' stroke-linecap='round'/><polyline points='42,32 46,36 42,40' fill='none' stroke='#ef4444' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'/><path d='M 46 24 L 26 24' fill='none' stroke='#2563eb' stroke-width='2.5' stroke-linecap='round'/><polyline points='30,20 26,24 30,28' fill='none' stroke='#2563eb' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'/></svg>"
   },
@@ -52,6 +58,7 @@
     "grade": 1,
     "unit": "1章 正負の数",
     "keyword": "逆数",
+    "hours": 7,
     "motif": "分数の分子と分母が上下に入れ替わる矢印",
     "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' width='48' height='48'><rect width='64' height='64' rx='12' fill='#eff6ff'/><rect x='16' y='16' width='12' height='10' rx='2' fill='#2563eb'/><line x1='14' y1='32' x2='30' y2='32' stroke='#64748b' stroke-width='2'/><rect x='16' y='38' width='12' height='10' rx='2' fill='#ef4444'/><path d='M 36 21 C 46 21, 46 43, 36 43' fill='none' stroke='#64748b' stroke-width='2' stroke-linecap='round'/><polyline points='39,40 36,43 39,46' fill='none' stroke='#64748b' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/><polyline points='39,18 36,21 39,24' fill='none' stroke='#64748b' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/></svg>"
   },
@@ -60,6 +67,7 @@
     "grade": 1,
     "unit": "1章 正負の数",
     "keyword": "分配法則",
+    "hours": 5,
     "motif": "かっこの外の数から中の2つの項へ伸びる矢印",
     "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' width='48' height='48'><rect width='64' height='64' rx='12' fill='#eff6ff'/><circle cx='16' cy='36' r='5' fill='#ef4444'/><path d='M 27 26 Q 23 36, 27 46' fill='none' stroke='#64748b' stroke-width='2' stroke-linecap='round'/><path d='M 51 26 Q 55 36, 51 46' fill='none' stroke='#64748b' stroke-width='2' stroke-linecap='round'/><rect x='30' y='31' width='7' height='10' rx='2' fill='#2563eb'/><rect x='41' y='31' width='7' height='10' rx='2' fill='#2563eb'/><path d='M 17 29 Q 25 16, 33 28' fill='none' stroke='#ef4444' stroke-width='2' stroke-linecap='round'/><path d='M 17 29 Q 31 10, 44 28' fill='none' stroke='#ef4444' stroke-width='2' stroke-linecap='round'/></svg>"
   },
@@ -68,6 +76,7 @@
     "grade": 1,
     "unit": "2章 文字と式",
     "keyword": "文字を使った式",
+    "hours": 7,
     "motif": "正方形を横につなげた棒の本数のモデル図",
     "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' width='48' height='48'><rect width='64' height='64' rx='12' fill='#eff6ff'/><rect x='12' y='22' width='14' height='20' fill='none' stroke='#2563eb' stroke-width='2.5'/><rect x='26' y='22' width='14' height='20' fill='none' stroke='#2563eb' stroke-width='2.5'/><rect x='40' y='22' width='14' height='20' fill='none' stroke='#ef4444' stroke-width='2.5' stroke-dasharray='3,2'/></svg>"
   },
@@ -76,6 +85,7 @@
     "grade": 1,
     "unit": "2章 文字と式",
     "keyword": "代入と式の値",
+    "hours": 2,
     "motif": "文字の箱に数字のブロックを入れる図",
     "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' width='48' height='48'><rect width='64' height='64' rx='12' fill='#eff6ff'/><polyline points='20,34 20,50 44,50 44,34' fill='none' stroke='#2563eb' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'/><rect x='25' y='14' width='14' height='14' rx='3' fill='#ef4444'/><line x1='32' y1='30' x2='32' y2='42' stroke='#64748b' stroke-width='2' stroke-linecap='round'/><polyline points='28,38 32,42 36,38' fill='none' stroke='#64748b' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/></svg>"
   },
@@ -84,6 +94,7 @@
     "grade": 1,
     "unit": "2章 文字と式",
     "keyword": "項と係数",
+    "hours": 6,
     "motif": "多項式を項ごとに区切り数字部分を強調した図",
     "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' width='48' height='48'><rect width='64' height='64' rx='12' fill='#eff6ff'/><rect x='10' y='22' width='20' height='20' rx='4' fill='none' stroke='#2563eb' stroke-width='2'/><rect x='13' y='26' width='6' height='12' rx='1.5' fill='#ef4444'/><rect x='21' y='26' width='6' height='12' rx='1.5' fill='#93c5fd'/><rect x='34' y='22' width='20' height='20' rx='4' fill='none' stroke='#2563eb' stroke-width='2'/><rect x='37' y='26' width='6' height='12' rx='1.5' fill='#ef4444'/><rect x='45' y='26' width='6' height='12' rx='1.5' fill='#93c5fd'/></svg>"
   },
@@ -92,6 +103,7 @@
     "grade": 1,
     "unit": "2章 文字と式",
     "keyword": "等式・不等式",
+    "hours": 3,
     "motif": "釣り合う天秤と傾く天秤の比較",
     "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' width='48' height='48'><rect width='64' height='64' rx='12' fill='#eff6ff'/><polygon points='32,36 26,50 38,50' fill='#64748b'/><line x1='14' y1='26' x2='50' y2='38' stroke='#2563eb' stroke-width='2.5' stroke-linecap='round'/><circle cx='16' cy='21' r='4' fill='#93c5fd'/><circle cx='48' cy='31' r='6' fill='#ef4444'/></svg>"
   },
@@ -100,6 +112,7 @@
     "grade": 1,
     "unit": "3章 方程式",
     "keyword": "方程式と等式の性質",
+    "hours": 4,
     "motif": "左右の皿に同じ重りを乗せ降ろしする天秤",
     "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' width='48' height='48'><rect width='64' height='64' rx='12' fill='#eff6ff'/><polygon points='32,34 26,50 38,50' fill='#64748b'/><line x1='12' y1='32' x2='52' y2='32' stroke='#2563eb' stroke-width='2.5' stroke-linecap='round'/><rect x='13' y='22' width='10' height='8' rx='2' fill='#2563eb'/><rect x='41' y='22' width='10' height='8' rx='2' fill='#2563eb'/><circle cx='18' cy='16' r='3.5' fill='#ef4444'/><circle cx='46' cy='16' r='3.5' fill='#ef4444'/></svg>"
   },
@@ -108,6 +121,7 @@
     "grade": 1,
     "unit": "3章 方程式",
     "keyword": "移項",
+    "hours": 7,
     "motif": "イコールを飛び越えて符号が反転する項の矢印",
     "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' width='48' height='48'><rect width='64' height='64' rx='12' fill='#eff6ff'/><line x1='29' y1='34' x2='35' y2='34' stroke='#64748b' stroke-width='2.5' stroke-linecap='round'/><line x1='29' y1='40' x2='35' y2='40' stroke='#64748b' stroke-width='2.5' stroke-linecap='round'/><rect x='12' y='32' width='10' height='10' rx='2' fill='#2563eb'/><rect x='42' y='32' width='10' height='10' rx='2' fill='#ef4444'/><path d='M 17 29 Q 32 12, 47 29' fill='none' stroke='#ef4444' stroke-width='2.5' stroke-linecap='round'/><polyline points='43,28 47,29 47,25' fill='none' stroke='#ef4444' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'/></svg>"
   },
@@ -116,6 +130,7 @@
     "grade": 1,
     "unit": "3章 方程式",
     "keyword": "比例式",
+    "hours": 3,
     "motif": "内側の項と外側の項を線で結ぶ関係図",
     "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' width='48' height='48'><rect width='64' height='64' rx='12' fill='#eff6ff'/><circle cx='14' cy='32' r='4' fill='#2563eb'/><circle cx='26' cy='32' r='4' fill='#ef4444'/><circle cx='38' cy='32' r='4' fill='#ef4444'/><circle cx='50' cy='32' r='4' fill='#2563eb'/><path d='M 26 26 Q 32 18, 38 26' fill='none' stroke='#ef4444' stroke-width='2'/><path d='M 14 38 Q 32 52, 50 38' fill='none' stroke='#2563eb' stroke-width='2'/></svg>"
   },
@@ -124,6 +139,7 @@
     "grade": 1,
     "unit": "4章 比例と反比例",
     "keyword": "関数と変域",
+    "hours": 5,
     "motif": "入力xが変換装置を通って出力yになる図と数直線範囲",
     "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' width='48' height='48'><rect width='64' height='64' rx='12' fill='#faf5ff'/><rect x='22' y='20' width='20' height='24' rx='4' fill='rgba(147,51,234,0.15)' stroke='#9333ea' stroke-width='2.5'/><line x1='10' y1='32' x2='22' y2='32' stroke='#2563eb' stroke-width='2.5'/><line x1='42' y1='32' x2='54' y2='32' stroke='#9333ea' stroke-width='2.5'/><polyline points='50,28 54,32 50,36' fill='none' stroke='#9333ea' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'/></svg>"
   },
@@ -132,6 +148,7 @@
     "grade": 1,
     "unit": "4章 比例と反比例",
     "keyword": "座標軸・座標",
+    "hours": 2,
     "motif": "直交するx軸・y軸と点P(x,y)への点線",
     "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' width='48' height='48'><rect width='64' height='64' rx='12' fill='#faf5ff'/><line x1='10' y1='38' x2='54' y2='38' stroke='#64748b' stroke-width='1.5'/><line x1='24' y1='10' x2='24' y2='54' stroke='#64748b' stroke-width='1.5'/><polyline points='24,20 44,20 44,38' fill='none' stroke='#9333ea' stroke-width='1.8' stroke-dasharray='3,3'/><circle cx='44' cy='20' r='4' fill='#2563eb'/></svg>"
   },
@@ -140,6 +157,7 @@
     "grade": 1,
     "unit": "4章 比例と反比例",
     "keyword": "比例のグラフ",
+    "hours": 7,
     "motif": "原点を通る右上がりの直線",
     "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' width='48' height='48'><rect width='64' height='64' rx='12' fill='#faf5ff'/><line x1='10' y1='32' x2='54' y2='32' stroke='#64748b' stroke-width='1.5'/><line x1='32' y1='10' x2='32' y2='54' stroke='#64748b' stroke-width='1.5'/><line x1='14' y1='50' x2='50' y2='14' stroke='#9333ea' stroke-width='2.8' stroke-linecap='round'/><circle cx='32' cy='32' r='3' fill='#2563eb'/></svg>"
   },
@@ -148,6 +166,7 @@
     "grade": 1,
     "unit": "4章 比例と反比例",
     "keyword": "反比例のグラフ（双曲線）",
+    "hours": 8,
     "motif": "第1象限と第3象限にある2つのなめらかな曲線",
     "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' width='48' height='48'><rect width='64' height='64' rx='12' fill='#faf5ff'/><line x1='10' y1='32' x2='54' y2='32' stroke='#64748b' stroke-width='1.5'/><line x1='32' y1='10' x2='32' y2='54' stroke='#64748b' stroke-width='1.5'/><path d='M 36 12 Q 37 27, 52 28' fill='none' stroke='#9333ea' stroke-width='2.5' stroke-linecap='round'/><path d='M 28 52 Q 27 37, 12 36' fill='none' stroke='#9333ea' stroke-width='2.5' stroke-linecap='round'/></svg>"
   },
@@ -156,6 +175,7 @@
     "grade": 1,
     "unit": "5章 平面図形",
     "keyword": "直線・線分・半直線",
+    "hours": 1,
     "motif": "両端の点の有無による3種類の線の比較",
     "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' width='48' height='48'><rect width='64' height='64' rx='12' fill='#f0fdf4'/><line x1='12' y1='18' x2='52' y2='18' stroke='#16a34a' stroke-width='2'/><line x1='18' y1='32' x2='52' y2='32' stroke='#16a34a' stroke-width='2'/><circle cx='18' cy='32' r='3' fill='#ea580c'/><line x1='18' y1='46' x2='46' y2='46' stroke='#16a34a' stroke-width='2.5'/><circle cx='18' cy='46' r='3' fill='#ea580c'/><circle cx='46' cy='46' r='3' fill='#ea580c'/></svg>"
   },
@@ -164,6 +184,7 @@
     "grade": 1,
     "unit": "5章 平面図形",
     "keyword": "平行移動",
+    "hours": 2,
     "motif": "同じ向きと長さの平行な矢印でスライドする三角形",
     "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' width='48' height='48'><rect width='64' height='64' rx='12' fill='#f0fdf4'/><polygon points='14,22 14,44 28,38' fill='rgba(22,163,74,0.15)' stroke='#86efac' stroke-width='2' stroke-linejoin='round'/><polygon points='36,22 36,44 50,38' fill='rgba(22,163,74,0.2)' stroke='#16a34a' stroke-width='2.5' stroke-linejoin='round'/><line x1='16' y1='22' x2='34' y2='22' stroke='#ea580c' stroke-width='2' stroke-dasharray='2,2'/><line x1='16' y1='44' x2='34' y2='44' stroke='#ea580c' stroke-width='2' stroke-dasharray='2,2'/></svg>"
   },
@@ -172,6 +193,7 @@
     "grade": 1,
     "unit": "5章 平面図形",
     "keyword": "回転移動",
+    "hours": 1,
     "motif": "中心点Oのまわりに一定の角度だけ回る三角形",
     "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' width='48' height='48'><rect width='64' height='64' rx='12' fill='#f0fdf4'/><circle cx='20' cy='44' r='3' fill='#ea580c'/><polygon points='20,44 16,20 28,22' fill='none' stroke='#86efac' stroke-width='2' stroke-linejoin='round'/><polygon points='20,44 44,36 42,48' fill='rgba(22,163,74,0.2)' stroke='#16a34a' stroke-width='2.5' stroke-linejoin='round'/><path d='M 24 22 A 22 22 0 0 1 42 36' fill='none' stroke='#ea580c' stroke-width='2' stroke-dasharray='3,2'/></svg>"
   },
@@ -180,6 +202,7 @@
     "grade": 1,
     "unit": "5章 平面図形",
     "keyword": "対称移動",
+    "hours": 2,
     "motif": "対称の軸を折り目として反転する三角形",
     "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' width='48' height='48'><rect width='64' height='64' rx='12' fill='#f0fdf4'/><line x1='32' y1='10' x2='32' y2='54' stroke='#ea580c' stroke-width='2' stroke-dasharray='3,3'/><polygon points='24,20 12,34 24,44' fill='rgba(22,163,74,0.15)' stroke='#86efac' stroke-width='2' stroke-linejoin='round'/><polygon points='40,20 52,34 40,44' fill='rgba(22,163,74,0.2)' stroke='#16a34a' stroke-width='2.5' stroke-linejoin='round'/></svg>"
   },
@@ -188,6 +211,7 @@
     "grade": 1,
     "unit": "5章 平面図形",
     "keyword": "垂直二等分線の作図",
+    "hours": 2,
     "motif": "線分の両端を中心とする2つの交わる円弧と垂線",
     "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' width='48' height='48'><rect width='64' height='64' rx='12' fill='#f0fdf4'/><line x1='14' y1='32' x2='50' y2='32' stroke='#64748b' stroke-width='2'/><path d='M 26 14 A 20 20 0 0 1 26 50' fill='none' stroke='#86efac' stroke-width='1.8'/><path d='M 38 14 A 20 20 0 0 0 38 50' fill='none' stroke='#86efac' stroke-width='1.8'/><line x1='32' y1='10' x2='32' y2='54' stroke='#16a34a' stroke-width='2.5'/><polyline points='32,27 37,27 37,32' fill='none' stroke='#ea580c' stroke-width='1.5'/></svg>"
   },
@@ -196,6 +220,7 @@
     "grade": 1,
     "unit": "5章 平面図形",
     "keyword": "角の二等分線の作図",
+    "hours": 2,
     "motif": "角の頂点と2辺上の点からのコンパス弧と二等分線",
     "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' width='48' height='48'><rect width='64' height='64' rx='12' fill='#f0fdf4'/><polyline points='50,16 14,32 50,48' fill='none' stroke='#64748b' stroke-width='2' stroke-linejoin='round'/><path d='M 28 24 A 16 16 0 0 1 28 40' fill='none' stroke='#86efac' stroke-width='1.8'/><line x1='14' y1='32' x2='52' y2='32' stroke='#16a34a' stroke-width='2.5'/><circle cx='40' cy='32' r='2.5' fill='#ea580c'/></svg>"
   },
@@ -204,6 +229,7 @@
     "grade": 1,
     "unit": "5章 平面図形",
     "keyword": "垂線の作図",
+    "hours": 2,
     "motif": "直線外の点Pから直線へ下ろしたコンパス弧と直角記号",
     "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' width='48' height='48'><rect width='64' height='64' rx='12' fill='#f0fdf4'/><line x1='10' y1='42' x2='54' y2='42' stroke='#64748b' stroke-width='2'/><circle cx='32' cy='16' r='3' fill='#ea580c'/><path d='M 18 38 A 24 24 0 0 0 46 38' fill='none' stroke='#86efac' stroke-width='1.8'/><line x1='32' y1='16' x2='32' y2='52' stroke='#16a34a' stroke-width='2.5'/><polyline points='32,37 37,37 37,42' fill='none' stroke='#ea580c' stroke-width='1.5'/></svg>"
   },
@@ -212,6 +238,7 @@
     "grade": 1,
     "unit": "5章 平面図形",
     "keyword": "弧と弦",
+    "hours": 1,
     "motif": "円周の一部（弧）と2点を結ぶ線分（弦）",
     "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' width='48' height='48'><rect width='64' height='64' rx='12' fill='#f0fdf4'/><circle cx='32' cy='32' r='20' fill='none' stroke='#86efac' stroke-width='2'/><path d='M 16 20 A 20 20 0 0 1 48 20' fill='none' stroke='#ea580c' stroke-width='3' stroke-linecap='round'/><line x1='16' y1='20' x2='48' y2='20' stroke='#16a34a' stroke-width='2.5'/></svg>"
   },
@@ -220,6 +247,7 @@
     "grade": 1,
     "unit": "5章 平面図形",
     "keyword": "円の接線と接点",
+    "hours": 2,
     "motif": "円と1点で触れる直線および中心から接点への垂直半径",
     "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' width='48' height='48'><rect width='64' height='64' rx='12' fill='#f0fdf4'/><circle cx='32' cy='28' r='16' fill='none' stroke='#16a34a' stroke-width='2.5'/><line x1='10' y1='44' x2='54' y2='44' stroke='#ea580c' stroke-width='2.5'/><line x1='32' y1='28' x2='32' y2='44' stroke='#64748b' stroke-width='1.8' stroke-dasharray='2,2'/><polyline points='32,39 37,39 37,44' fill='none' stroke='#64748b' stroke-width='1.5'/><circle cx='32' cy='44' r='3' fill='#ea580c'/></svg>"
   },
@@ -228,6 +256,7 @@
     "grade": 1,
     "unit": "5章 平面図形",
     "keyword": "おうぎ形と中心角",
+    "hours": 2,
     "motif": "2つの半径と弧で囲まれた図形と中心角の印",
     "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' width='48' height='48'><rect width='64' height='64' rx='12' fill='#f0fdf4'/><path d='M 20 48 L 20 14 A 34 34 0 0 1 50 32 Z' fill='rgba(22,163,74,0.18)' stroke='#16a34a' stroke-width='2.5' stroke-linejoin='round'/><path d='M 20 38 A 10 10 0 0 1 29 43' fill='none' stroke='#ea580c' stroke-width='2'/></svg>"
   },
@@ -236,6 +265,7 @@
     "grade": 1,
     "unit": "6章 空間図形",
     "keyword": "角柱・円柱・角錐・円錐",
+    "hours": 4,
     "motif": "柱体と錐体の見取図の対比",
     "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' width='48' height='48'><rect width='64' height='64' rx='12' fill='#f0fdf4'/><ellipse cx='20' cy='20' rx='8' ry='3' fill='none' stroke='#16a34a' stroke-width='2'/><path d='M 12 20 L 12 46 A 8 3 0 0 0 28 46 L 28 20' fill='rgba(22,163,74,0.12)' stroke='#16a34a' stroke-width='2'/><polygon points='46,16 36,46 54,46' fill='rgba(234,88,12,0.15)' stroke='#ea580c' stroke-width='2' stroke-linejoin='round'/></svg>"
   },
@@ -244,6 +274,7 @@
     "grade": 1,
     "unit": "6章 空間図形",
     "keyword": "正多面体",
+    "hours": 1,
     "motif": "正八面体のワイヤーフレーム",
     "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' width='48' height='48'><rect width='64' height='64' rx='12' fill='#f0fdf4'/><polygon points='32,10 50,32 32,54 14,32' fill='rgba(22,163,74,0.15)' stroke='#16a34a' stroke-width='2.5' stroke-linejoin='round'/><polyline points='14,32 32,36 50,32' fill='none' stroke='#16a34a' stroke-width='2'/><line x1='32' y1='10' x2='32' y2='54' stroke='#ea580c' stroke-width='1.8'/></svg>"
   },
@@ -252,6 +283,7 @@
     "grade": 1,
     "unit": "6章 空間図形",
     "keyword": "直線と平面の位置関係・ねじれの位置",
+    "hours": 3,
     "motif": "立方体の辺における平行・交わる・ねじれの2辺",
     "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' width='48' height='48'><rect width='64' height='64' rx='12' fill='#f0fdf4'/><rect x='14' y='24' width='24' height='24' fill='none' stroke='#86efac' stroke-width='1.8'/><polyline points='14,24 24,14 48,14 48,38 38,48' fill='none' stroke='#86efac' stroke-width='1.8'/><line x1='38' y1='24' x2='48' y2='14' stroke='#86efac' stroke-width='1.8'/><line x1='14' y1='48' x2='38' y2='48' stroke='#16a34a' stroke-width='3' stroke-linecap='round'/><line x1='48' y1='14' x2='48' y2='38' stroke='#ea580c' stroke-width='3' stroke-linecap='round'/></svg>"
   },
@@ -260,6 +292,7 @@
     "grade": 1,
     "unit": "6章 空間図形",
     "keyword": "回転体と母線",
+    "hours": 2,
     "motif": "軸を中心に回転する直角三角形と円錐の母線",
     "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' width='48' height='48'><rect width='64' height='64' rx='12' fill='#f0fdf4'/><line x1='32' y1='10' x2='32' y2='54' stroke='#64748b' stroke-width='1.8' stroke-dasharray='3,2'/><polygon points='32,16 32,46 48,46' fill='rgba(22,163,74,0.2)' stroke='#16a34a' stroke-width='2' stroke-linejoin='round'/><line x1='32' y1='16' x2='48' y2='46' stroke='#ea580c' stroke-width='2.8'/><path d='M 20 46 A 12 4 0 0 0 44 46' fill='none' stroke='#64748b' stroke-width='1.8'/></svg>"
   },
@@ -268,6 +301,7 @@
     "grade": 1,
     "unit": "6章 空間図形",
     "keyword": "立体の展開図",
+    "hours": 6,
     "motif": "円錐の側面（おうぎ形）と底面（円）を開いた図",
     "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' width='48' height='48'><rect width='64' height='64' rx='12' fill='#f0fdf4'/><path d='M 32 12 L 16 34 A 26 26 0 0 0 48 34 Z' fill='rgba(22,163,74,0.18)' stroke='#16a34a' stroke-width='2' stroke-linejoin='round'/><circle cx='32' cy='47' r='7' fill='rgba(234,88,12,0.18)' stroke='#ea580c' stroke-width='2'/></svg>"
   },
@@ -276,6 +310,7 @@
     "grade": 1,
     "unit": "6章 空間図形",
     "keyword": "投影図",
+    "hours": 2,
     "motif": "立面図（正面）と平面図（真上）を上下に並べた図",
     "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' width='48' height='48'><rect width='64' height='64' rx='12' fill='#f0fdf4'/><polygon points='32,10 20,28 44,28' fill='rgba(22,163,74,0.18)' stroke='#16a34a' stroke-width='2' stroke-linejoin='round'/><line x1='12' y1='33' x2='52' y2='33' stroke='#64748b' stroke-width='1.5'/><circle cx='32' cy='46' r='10' fill='rgba(22,163,74,0.18)' stroke='#16a34a' stroke-width='2'/><circle cx='32' cy='46' r='2' fill='#ea580c'/></svg>"
   },
@@ -284,6 +319,7 @@
     "grade": 1,
     "unit": "7章 データの分析と活用",
     "keyword": "ヒストグラムと度数折れ線",
+    "hours": 6,
     "motif": "柱状グラフとその上端の中点を結ぶ折れ線",
     "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' width='48' height='48'><rect width='64' height='64' rx='12' fill='#fff7ed'/><rect x='14' y='36' width='9' height='14' fill='#fdba74' stroke='#ea580c' stroke-width='1.5'/><rect x='23' y='20' width='9' height='30' fill='#fdba74' stroke='#ea580c' stroke-width='1.5'/><rect x='32' y='26' width='9' height='24' fill='#fdba74' stroke='#ea580c' stroke-width='1.5'/><rect x='41' y='40' width='9' height='10' fill='#fdba74' stroke='#ea580c' stroke-width='1.5'/><polyline points='18.5,36 27.5,20 36.5,26 45.5,40' fill='none' stroke='#0284c7' stroke-width='2.5' stroke-linejoin='round'/></svg>"
   },
@@ -292,6 +328,7 @@
     "grade": 1,
     "unit": "7章 データの分析と活用",
     "keyword": "代表値（平均値・中央値・最頻値）と範囲",
+    "hours": 5,
     "motif": "分布の山における代表値の位置と全体の幅",
     "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' width='48' height='48'><rect width='64' height='64' rx='12' fill='#fff7ed'/><path d='M 12 44 Q 24 14, 34 30 T 52 44' fill='rgba(234,88,12,0.15)' stroke='#ea580c' stroke-width='2.5'/><line x1='26' y1='18' x2='26' y2='44' stroke='#0284c7' stroke-width='2' stroke-dasharray='2,2'/><line x1='12' y1='50' x2='52' y2='50' stroke='#64748b' stroke-width='2'/><line x1='12' y1='47' x2='12' y2='53' stroke='#64748b' stroke-width='2'/><line x1='52' y1='47' x2='52' y2='53' stroke='#64748b' stroke-width='2'/></svg>"
   }
