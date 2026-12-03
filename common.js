@@ -9,8 +9,10 @@
   ];
 
   // =========================================
-  // 共通ユーティリティ
+  // 共通ヘルパー
   // =========================================
+  const $ = id => document.getElementById(id);
+
   function escapeXml(str) {
     return String(str == null ? '' : str)
       .replace(/&/g, '&amp;')
@@ -21,14 +23,13 @@
   }
 
   function extractInnerSvg(svgString) {
-    const parser = new DOMParser();
-    const doc = parser.parseFromString(svgString, 'image/svg+xml');
+    const doc = new DOMParser().parseFromString(svgString, 'image/svg+xml');
     const svgEl = doc.querySelector('svg');
     return svgEl ? svgEl.innerHTML : '';
   }
 
   function showToast(text) {
-    let toastEl = document.getElementById('toast');
+    let toastEl = $('toast');
     if (!toastEl) {
       toastEl = document.createElement('div');
       toastEl.id = 'toast';
@@ -41,6 +42,44 @@
     toastEl._timer = setTimeout(() => toastEl.classList.remove('show'), 1600);
   }
 
+  function bindIdCopy(container) {
+    container.addEventListener('click', e => {
+      const btn = e.target.closest('.id-tag');
+      if (!btn) return;
+      e.stopPropagation();
+      const id = btn.dataset.id;
+      navigator.clipboard.writeText(id).then(() => showToast(`「${id}」をコピーしました`));
+    });
+  }
+
+  function renderSceneButtons(container, scenes, activeId, btnClass) {
+    container.innerHTML = scenes.map(sc => {
+      const isActive = sc.id === activeId;
+      const style = isActive
+        ? `background-color:${sc.accent_color};border-color:${sc.accent_color};`
+        : `border-color:${sc.accent_color};color:${sc.accent_color};`;
+      return `<button type="button" class="${btnClass} ${isActive ? 'active' : ''}" data-scene="${escapeXml(sc.id)}" style="${style}">${escapeXml(sc.badge_label)}</button>`;
+    }).join('');
+  }
+
+  function filterIcons(icons, { grade = 'all', query = '', fuse = null } = {}) {
+    const q = query.trim();
+    let list = (q && fuse) ? fuse.search(q).map(r => r.item) : icons;
+    if (grade !== 'all') {
+      list = list.filter(i => String(i.grade) === String(grade));
+    }
+    if (q && !fuse) {
+      const lq = q.toLowerCase();
+      list = list.filter(i =>
+        i.id.toLowerCase().includes(lq) ||
+        i.keyword.toLowerCase().includes(lq) ||
+        i.unit.toLowerCase().includes(lq) ||
+        i.motif.toLowerCase().includes(lq)
+      );
+    }
+    return list;
+  }
+
   function composeBannerSvg(scene, icon, unitText, titleText, subText) {
     const baseInner = extractInnerSvg(scene.svg);
     const iconInner = extractInnerSvg(icon.svg);
@@ -50,24 +89,12 @@
     const badgeWidth = scene.badge_label.length * 14 + 20;
     const badgeCenterX = t.badge_x + badgeWidth / 2;
     const badgeTextY = t.badge_y + 17;
-
-    const maxTitleWidth = 296;
-    let titleSize = 21;
-    if (titleText.length > 13) {
-      titleSize = Math.max(15, Math.floor(maxTitleWidth / titleText.length));
-    }
-
-    const maxSubWidth = 296;
-    let subSize = 13;
-    if (subText.length > 22) {
-      subSize = Math.max(11, Math.floor(maxSubWidth / subText.length));
-    }
+    const titleSize = titleText.length > 13 ? Math.max(15, Math.floor(296 / titleText.length)) : 21;
+    const subSize = subText.length > 22 ? Math.max(11, Math.floor(296 / subText.length)) : 13;
 
     return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 180" width="600" height="180">
   ${baseInner}
-  <g transform="translate(${x}, ${y}) scale(${scale})">
-    ${iconInner}
-  </g>
+  <g transform="translate(${x}, ${y}) scale(${scale})">${iconInner}</g>
   <text x="${badgeCenterX}" y="${badgeTextY}" text-anchor="middle" font-family="'Hiragino Sans', 'Noto Sans JP', sans-serif" font-size="13" font-weight="700" fill="#ffffff">${escapeXml(scene.badge_label)}</text>
   <text x="${t.unit_x}" y="${t.unit_y}" font-family="'Hiragino Sans', 'Noto Sans JP', sans-serif" font-size="13" font-weight="700" fill="#475569">${escapeXml(unitText)}</text>
   <text x="${t.title_x}" y="${t.title_y}" font-family="'Hiragino Sans', 'Noto Sans JP', sans-serif" font-size="${titleSize}" font-weight="700" fill="#0f172a">${escapeXml(titleText)}</text>
@@ -79,198 +106,133 @@
   async function loadMasterData(bustSceneCache = false) {
     const sceneUrl = bustSceneCache ? `${SCENE_FILE}?t=${Date.now()}` : SCENE_FILE;
     const [scenes, ...iconArrays] = await Promise.all([
-      fetch(sceneUrl).then(r => {
-        if (!r.ok) throw new Error(`${SCENE_FILE} の読み込みに失敗 (${r.status})`);
-        return r.json();
-      }),
-      ...ICON_FILES.map(f =>
-        fetch(f).then(r => {
-          if (!r.ok) throw new Error(`${f} の読み込みに失敗 (${r.status})`);
-          return r.json();
-        })
-      )
+      fetch(sceneUrl).then(r => { if (!r.ok) throw new Error(`${SCENE_FILE} (${r.status})`); return r.json(); }),
+      ...ICON_FILES.map(f => fetch(f).then(r => { if (!r.ok) throw new Error(`${f} (${r.status})`); return r.json(); }))
     ]);
     return { scenes, allIcons: iconArrays.flat() };
   }
 
   // =========================================
-  // 1. index.html 初期化
+  // 1. index.html
   // =========================================
   async function initIndexPage() {
-    let scenes = [];
-    let allIcons = [];
-    let fuse = null;
-    let activeSceneId = 'scene-manipulate';
-    let activeGrade = 'all';
+    let scenes = [], allIcons = [], fuse = null;
+    let activeSceneId = 'scene-manipulate', activeGrade = 'all';
 
-    const sceneTabsEl = document.getElementById('sceneTabs');
-    const activeBannerBoxEl = document.getElementById('activeBannerBox');
-    const searchInputEl = document.getElementById('searchInput');
-    const clearBtnEl = document.getElementById('clearBtn');
-    const gradeTabsEl = document.getElementById('gradeTabs');
-    const countLabelEl = document.getElementById('countLabel');
-    const cardsGridEl = document.getElementById('cardsGrid');
+    const sceneTabsEl = $('sceneTabs'), bannerEl = $('activeBannerBox');
+    const searchEl = $('searchInput'), gradeTabsEl = $('gradeTabs');
+    const countEl = $('countLabel'), gridEl = $('cardsGrid');
 
-    function renderSceneTabs() {
-      sceneTabsEl.innerHTML = scenes.map(sc => {
-        const isActive = sc.id === activeSceneId;
-        const style = isActive
-          ? `background-color: ${sc.accent_color}; border-color: ${sc.accent_color};`
-          : `border-color: ${sc.accent_color}; color: ${sc.accent_color};`;
-        return `<button type="button" class="scene-btn ${isActive ? 'active' : ''}" data-scene="${sc.id}" style="${style}">${escapeXml(sc.badge_label)}</button>`;
-      }).join('');
-    }
+    function render() {
+      const scene = scenes.find(s => s.id === activeSceneId) || scenes[0];
+      const filtered = filterIcons(allIcons, { grade: activeGrade, query: searchEl.value, fuse });
+      const totalHours = filtered.reduce((sum, i) => sum + (Number(i.hours) || 0), 0);
 
-    function getFilteredIcons() {
-      const query = searchInputEl.value.trim();
-      let list = allIcons;
-      if (query && fuse) {
-        list = fuse.search(query).map(res => res.item);
-      }
-      if (activeGrade !== 'all') {
-        list = list.filter(item => String(item.grade) === activeGrade);
-      }
-      return list;
-    }
+      renderSceneButtons(sceneTabsEl, scenes, activeSceneId, 'scene-btn');
+      countEl.textContent = `表示中: ${filtered.length}件 / 全${allIcons.length}単元` + (totalHours > 0 ? `（計${totalHours}時間）` : '');
 
-    function renderCards() {
-      const currentScene = scenes.find(s => s.id === activeSceneId) || scenes[0];
-      const filtered = getFilteredIcons();
-      const totalHours = filtered.reduce((sum, item) => sum + (Number(item.hours) || 0), 0);
-
-      countLabelEl.textContent = totalHours > 0
-        ? `表示中: ${filtered.length}件 / 全${allIcons.length}単元（計${totalHours}時間）`
-        : `表示中: ${filtered.length}件 / 全${allIcons.length}単元`;
-
-      const sampleIcon = filtered[0] || allIcons[0];
-      if (currentScene && sampleIcon) {
-        activeBannerBoxEl.innerHTML = composeBannerSvg(
-          currentScene,
-          sampleIcon,
-          '現在の学習モード',
-          currentScene.scene_name,
-          `下の単元カードを選ぶと「${currentScene.badge_label}」モードで開きます`
+      const sample = filtered[0] || allIcons[0];
+      if (scene && sample) {
+        bannerEl.innerHTML = composeBannerSvg(
+          scene, sample, '現在の学習モード', scene.scene_name,
+          `下の単元カードを選ぶと「${scene.badge_label}」モードで開きます`
         );
       }
 
       if (filtered.length === 0) {
-        cardsGridEl.innerHTML = `<div class="empty-msg">該当する単元が見つかりませんでした。別のキーワードや学年をお試しください。</div>`;
+        gridEl.innerHTML = `<div class="empty-msg">該当する単元が見つかりませんでした。別のキーワードや学年をお試しください。</div>`;
         return;
       }
 
-      cardsGridEl.innerHTML = filtered.map(item => {
-        const href = `./drill.html?id=${encodeURIComponent(item.id)}&scene=${encodeURIComponent(currentScene.id)}&hour=1`;
-        const hoursBadge = item.hours != null
-          ? `<span class="hours-pill">${escapeXml(item.hours)}時間</span>`
-          : '';
+      gridEl.innerHTML = filtered.map(item => {
+        const href = `./drill.html?id=${encodeURIComponent(item.id)}&scene=${encodeURIComponent(scene.id)}&hour=1`;
+        const hoursBadge = item.hours != null ? `<span class="hours-pill">${escapeXml(item.hours)}時間</span>` : '';
         return `
-          <a class="unit-card" href="${href}" style="border-color: ${currentScene.accent_color}55;">
+          <a class="unit-card" href="${href}" style="border-color:${scene.accent_color}55;">
             <div class="card-icon">${item.svg}</div>
             <div class="card-body">
               <div class="card-meta">
-                <span class="scene-pill" style="background-color: ${currentScene.accent_color};">${escapeXml(currentScene.badge_label)}</span>
+                <span class="scene-pill" style="background-color:${scene.accent_color};">${escapeXml(scene.badge_label)}</span>
                 <span class="unit-tag">中${escapeXml(item.grade)}・${escapeXml(item.unit)}</span>
                 ${hoursBadge}
               </div>
               <h2 class="card-title">${escapeXml(item.keyword)}</h2>
               <p class="card-motif">${escapeXml(item.motif)}</p>
             </div>
-          </a>
-        `;
+          </a>`;
       }).join('');
     }
 
     try {
-      const data = await loadMasterData(false);
-      scenes = data.scenes;
-      allIcons = data.allIcons;
-
+      ({ scenes, allIcons } = await loadMasterData(false));
       if (typeof Fuse !== 'undefined') {
         fuse = new Fuse(allIcons, {
-          keys: [
-            { name: 'keyword', weight: 0.5 },
-            { name: 'unit', weight: 0.3 },
-            { name: 'motif', weight: 0.2 }
-          ],
+          keys: [{ name: 'keyword', weight: 0.5 }, { name: 'unit', weight: 0.3 }, { name: 'motif', weight: 0.2 }],
           threshold: 0.35
         });
       }
 
-      [1, 2, 3].forEach(g => {
+      ['all', 1, 2, 3].forEach(g => {
         const btn = gradeTabsEl.querySelector(`[data-grade="${g}"]`);
-        const items = allIcons.filter(i => Number(i.grade) === g);
+        const items = g === 'all' ? allIcons : allIcons.filter(i => Number(i.grade) === g);
         const hrs = items.reduce((s, i) => s + (Number(i.hours) || 0), 0);
-        if (btn) {
-          btn.textContent = hrs > 0 ? `中${g} (${items.length}件・${hrs}h)` : `中${g} (${items.length})`;
-        }
+        const label = g === 'all' ? 'すべて' : `中${g}`;
+        if (btn) btn.textContent = hrs > 0 ? `${label} (${items.length}件・${hrs}h)` : `${label} (${items.length})`;
       });
-      const allBtn = gradeTabsEl.querySelector('[data-grade="all"]');
-      const allHrs = allIcons.reduce((s, i) => s + (Number(i.hours) || 0), 0);
-      if (allBtn) {
-        allBtn.textContent = allHrs > 0 ? `すべて (${allIcons.length}件・${allHrs}h)` : `すべて (${allIcons.length})`;
-      }
 
-      renderSceneTabs();
-      renderCards();
+      render();
     } catch (err) {
-      activeBannerBoxEl.textContent = `データの読み込みに失敗しました: ${err.message}`;
+      bannerEl.textContent = `データの読み込みに失敗しました: ${err.message}`;
     }
 
     sceneTabsEl.addEventListener('click', e => {
       const btn = e.target.closest('.scene-btn');
-      if (!btn) return;
-      activeSceneId = btn.dataset.scene;
-      renderSceneTabs();
-      renderCards();
+      if (btn) { activeSceneId = btn.dataset.scene; render(); }
     });
-
     gradeTabsEl.addEventListener('click', e => {
       const btn = e.target.closest('.grade-btn');
       if (!btn) return;
       activeGrade = btn.dataset.grade;
       gradeTabsEl.querySelectorAll('.grade-btn').forEach(b => b.classList.remove('active'));
       btn.classList.add('active');
-      renderCards();
+      render();
     });
-
-    searchInputEl.addEventListener('input', renderCards);
-
-    clearBtnEl.addEventListener('click', () => {
-      searchInputEl.value = '';
+    searchEl.addEventListener('input', render);
+    $('clearBtn').addEventListener('click', () => {
+      searchEl.value = '';
       activeGrade = 'all';
-      gradeTabsEl.querySelectorAll('.grade-btn').forEach(b => {
-        b.classList.toggle('active', b.dataset.grade === 'all');
-      });
-      renderCards();
+      gradeTabsEl.querySelectorAll('.grade-btn').forEach(b => b.classList.toggle('active', b.dataset.grade === 'all'));
+      render();
     });
   }
 
   // =========================================
-  // 2. drill.html 初期化（時限切り替え対応）
+  // 2. drill.html（時限切り替え対応）
   // =========================================
   async function initDrillPage() {
     const params = new URLSearchParams(window.location.search);
     const unitId = params.get('id') || 'svg-3-19';
     let currentSceneId = params.get('scene') || 'scene-manipulate';
     let currentHour = Math.max(1, parseInt(params.get('hour') || '1', 10));
+    let scenes = [], currentIcon = null, drillData = null;
 
-    let scenes = [];
-    let currentIcon = null;
-    let drillData = null;
+    const sceneSwitcherEl = $('sceneSwitcher'), hourBarEl = $('hourBar');
+    const bannerEl = $('bannerWrap'), statusEl = $('dataStatus');
+    const titleEl = $('sectionTitle'), problemEl = $('problemText');
+    const jxgEl = $('jxgBoard'), threeEl = $('threeBoard'), captionEl = $('stageCaption');
+    const hintEl = $('hintBox'), answerEl = $('answerBox');
 
-    const sceneSwitcherEl = document.getElementById('sceneSwitcher');
-    const hourBarEl = document.getElementById('hourBar');
-    const bannerWrapEl = document.getElementById('bannerWrap');
-    const dataStatusEl = document.getElementById('dataStatus');
-    const sectionTitleEl = document.getElementById('sectionTitle');
-    const problemTextEl = document.getElementById('problemText');
-    const jxgBoardEl = document.getElementById('jxgBoard');
-    const threeBoardEl = document.getElementById('threeBoard');
-    const stageCaptionEl = document.getElementById('stageCaption');
-    const hintBoxEl = document.getElementById('hintBox');
-    const answerBoxEl = document.getElementById('answerBox');
+    const getTotalHours = () =>
+      Number(drillData?.total_hours) ||
+      (Array.isArray(drillData?.lessons) && drillData.lessons.length) ||
+      Number(currentIcon?.hours) || 1;
 
-    function updateUrlParams() {
+    const getActiveLesson = () =>
+      Array.isArray(drillData?.lessons)
+        ? (drillData.lessons.find(l => Number(l.hour) === currentHour) || drillData.lessons[0])
+        : null;
+
+    function syncUrl() {
       const url = new URL(window.location);
       url.searchParams.set('id', unitId);
       url.searchParams.set('scene', currentSceneId);
@@ -278,115 +240,32 @@
       window.history.replaceState({}, '', url);
     }
 
-    function renderMath(targetEl) {
-      if (typeof renderMathInElement === 'function') {
-        renderMathInElement(targetEl, {
-          delimiters: [
-            { left: '$$', right: '$$', display: true },
-            { left: '$', right: '$', display: false }
-          ],
-          throwOnError: false
-        });
-      }
-    }
-
-    function getTotalHours() {
-      if (drillData?.total_hours) return Number(drillData.total_hours);
-      if (Array.isArray(drillData?.lessons) && drillData.lessons.length > 0) {
-        return drillData.lessons.length;
-      }
-      if (currentIcon?.hours) return Number(currentIcon.hours);
-      return 1;
-    }
-
-    function getActiveLesson() {
-      if (!Array.isArray(drillData?.lessons) || drillData.lessons.length === 0) return null;
-      return drillData.lessons.find(l => Number(l.hour) === currentHour) || drillData.lessons[0];
-    }
-
-    function renderSceneSwitcher() {
-      sceneSwitcherEl.innerHTML = scenes.map(sc => {
-        const isActive = sc.id === currentSceneId;
-        const style = isActive
-          ? `background-color: ${sc.accent_color}; border-color: ${sc.accent_color};`
-          : `border-color: ${sc.accent_color}; color: ${sc.accent_color};`;
-        return `<button type="button" class="scene-chip ${isActive ? 'active' : ''}" data-scene="${sc.id}" style="${style}">${escapeXml(sc.badge_label)}</button>`;
-      }).join('');
-    }
-
-    function renderHourBar() {
-      const total = getTotalHours();
-      if (currentHour > total) currentHour = 1;
-
-      if (total <= 1) {
-        hourBarEl.classList.add('hidden');
-        return;
-      }
-      hourBarEl.classList.remove('hidden');
-
-      let buttonsHtml = `<span class="hour-bar-label">時限選択（全${total}時間配当）：</span>`;
-      for (let h = 1; h <= total; h++) {
-        const lesson = Array.isArray(drillData?.lessons)
-          ? drillData.lessons.find(l => Number(l.hour) === h)
-          : null;
-        const label = lesson?.topic ? `第${h}時：${lesson.topic}` : `第${h}時`;
-        buttonsHtml += `<button type="button" class="hour-btn ${h === currentHour ? 'active' : ''}" data-hour="${h}">${escapeXml(label)}</button>`;
-      }
-      hourBarEl.innerHTML = buttonsHtml;
-    }
-
-    function renderBanner() {
-      const scene = scenes.find(s => s.id === currentSceneId) || scenes[0];
-      if (!scene || !currentIcon) return;
-
-      const total = getTotalHours();
-      const lesson = getActiveLesson();
-      const unitLabel = total > 1
-        ? `中${currentIcon.grade}・${currentIcon.unit}（第${currentHour}時 / 全${total}時間）`
-        : `中${currentIcon.grade}・${currentIcon.unit}`;
-      const titleText = lesson?.topic || drillData?.title || currentIcon.keyword;
-      const subText = drillData?.subtitle || currentIcon.motif;
-
-      bannerWrapEl.innerHTML = composeBannerSvg(scene, currentIcon, unitLabel, titleText, subText);
-    }
-
-    function initSampleJxgBoard() {
-      jxgBoardEl.classList.remove('hidden');
-      threeBoardEl.classList.add('hidden');
-      jxgBoardEl.innerHTML = '';
-
+    function initSampleJxg() {
+      jxgEl.classList.remove('hidden');
+      threeEl.classList.add('hidden');
+      jxgEl.innerHTML = '';
       if (typeof JXG === 'undefined') return;
-      const board = JXG.JSXGraph.initBoard('jxgBoard', {
-        boundingbox: [-5, 5, 5, -5],
-        axis: false,
-        showCopyright: false,
-        showNavigation: false
-      });
 
+      const board = JXG.JSXGraph.initBoard('jxgBoard', { boundingbox: [-5, 5, 5, -5], axis: false, showCopyright: false, showNavigation: false });
       const O = board.create('point', [0, 0], { name: 'O', fixed: true, size: 3, color: '#0f172a' });
       const circle = board.create('circle', [O, 3.6], { strokeColor: '#16a34a', strokeWidth: 2.5, fixed: true });
       const A = board.create('glider', [-2.5, -2.6, circle], { name: 'A', size: 4, color: '#ea580c' });
       const B = board.create('glider', [2.5, -2.6, circle], { name: 'B', size: 4, color: '#ea580c' });
       const P = board.create('glider', [0.5, 3.5, circle], { name: 'P', size: 5, color: '#7c3aed' });
-
-      board.create('segment', [O, A], { strokeColor: '#ea580c', strokeWidth: 2 });
-      board.create('segment', [O, B], { strokeColor: '#ea580c', strokeWidth: 2 });
-      board.create('segment', [P, A], { strokeColor: '#16a34a', strokeWidth: 2 });
-      board.create('segment', [P, B], { strokeColor: '#16a34a', strokeWidth: 2 });
-
+      [[O, A, '#ea580c'], [O, B, '#ea580c'], [P, A, '#16a34a'], [P, B, '#16a34a']].forEach(([p1, p2, c]) =>
+        board.create('segment', [p1, p2], { strokeColor: c, strokeWidth: 2 })
+      );
       board.create('angle', [B, O, A], { radius: 0.8, name: '2a', color: '#ea580c' });
       board.create('angle', [B, P, A], { radius: 0.9, name: 'a', color: '#16a34a' });
-
-      stageCaptionEl.textContent = '点 P・A・B をドラッグして動かせます（JSXGraph ローカル動作確認用サンプル）';
+      captionEl.textContent = '点 P・A・B をドラッグして動かせます（JSXGraph サンプル）';
     }
 
-    function initSampleThreeBoard() {
-      jxgBoardEl.classList.add('hidden');
-      threeBoardEl.classList.remove('hidden');
-
+    function initSampleThree() {
+      jxgEl.classList.add('hidden');
+      threeEl.classList.remove('hidden');
       if (typeof THREE === 'undefined') return;
-      const w = threeBoardEl.clientWidth || 520;
-      const h = threeBoardEl.clientHeight || 360;
+
+      const w = threeEl.clientWidth || 520, h = threeEl.clientHeight || 360;
       const scene = new THREE.Scene();
       const camera = new THREE.PerspectiveCamera(45, w / h, 0.1, 100);
       camera.position.set(3.2, 2.6, 4.2);
@@ -394,26 +273,16 @@
 
       const renderer = new THREE.WebGLRenderer({ antialias: true });
       renderer.setSize(w, h);
-      threeBoardEl.innerHTML = '';
-      threeBoardEl.appendChild(renderer.domElement);
+      threeEl.innerHTML = '';
+      threeEl.appendChild(renderer.domElement);
 
       const geo = new THREE.OctahedronGeometry(1.6);
-      const mat = new THREE.MeshNormalMaterial({ flatShading: true });
-      const mesh = new THREE.Mesh(geo, mat);
+      const mesh = new THREE.Mesh(geo, new THREE.MeshNormalMaterial({ flatShading: true }));
+      mesh.add(new THREE.LineSegments(new THREE.EdgesGeometry(geo), new THREE.LineBasicMaterial({ color: 0xffffff })));
       scene.add(mesh);
 
-      const wire = new THREE.LineSegments(
-        new THREE.EdgesGeometry(geo),
-        new THREE.LineBasicMaterial({ color: 0xffffff })
-      );
-      mesh.add(wire);
-
-      let dragging = false;
-      let prev = { x: 0, y: 0 };
-      threeBoardEl.addEventListener('pointerdown', e => {
-        dragging = true;
-        prev = { x: e.clientX, y: e.clientY };
-      });
+      let dragging = false, prev = { x: 0, y: 0 };
+      threeEl.onpointerdown = e => { dragging = true; prev = { x: e.clientX, y: e.clientY }; };
       window.addEventListener('pointerup', () => { dragging = false; });
       window.addEventListener('pointermove', e => {
         if (!dragging) return;
@@ -422,181 +291,109 @@
         prev = { x: e.clientX, y: e.clientY };
         renderer.render(scene, camera);
       });
-
       renderer.render(scene, camera);
-      stageCaptionEl.textContent = 'マウスや指でドラッグして立体を回転できます（Three.js ローカル動作確認用サンプル）';
+      captionEl.textContent = 'ドラッグして立体を回転できます（Three.js サンプル）';
     }
 
-    function applyContent() {
+    function render() {
       const total = getTotalHours();
+      if (currentHour > total) currentHour = 1;
+      const scene = scenes.find(s => s.id === currentSceneId) || scenes[0];
       const lesson = getActiveLesson();
-      const sceneContent = lesson?.scenes?.[currentSceneId]
-        || (lesson?.scenes ? Object.values(lesson.scenes)[0] : null)
-        || drillData;
+      const content = lesson?.scenes?.[currentSceneId] || (lesson?.scenes ? Object.values(lesson.scenes)[0] : null) || drillData;
+
+      renderSceneButtons(sceneSwitcherEl, scenes, currentSceneId, 'scene-chip');
+
+      if (total > 1) {
+        hourBarEl.classList.remove('hidden');
+        hourBarEl.innerHTML = `<span class="hour-bar-label">時限選択（全${total}時間配当）：</span>` +
+          Array.from({ length: total }, (_, idx) => {
+            const h = idx + 1;
+            const l = Array.isArray(drillData?.lessons) ? drillData.lessons.find(x => Number(x.hour) === h) : null;
+            return `<button type="button" class="hour-btn ${h === currentHour ? 'active' : ''}" data-hour="${h}">${escapeXml(l?.topic ? `第${h}時：${l.topic}` : `第${h}時`)}</button>`;
+          }).join('');
+      } else {
+        hourBarEl.classList.add('hidden');
+      }
+
+      const unitLabel = total > 1
+        ? `中${currentIcon.grade}・${currentIcon.unit}（第${currentHour}時 / 全${total}時間）`
+        : `中${currentIcon.grade}・${currentIcon.unit}`;
+      bannerEl.innerHTML = composeBannerSvg(scene, currentIcon, unitLabel, lesson?.topic || drillData?.title || currentIcon.keyword, drillData?.subtitle || currentIcon.motif);
 
       document.title = `${currentIcon.keyword}（第${currentHour}時） | JHSmath`;
-      sectionTitleEl.textContent = total > 1
+      titleEl.textContent = total > 1
         ? `${currentIcon.keyword} ― 第${currentHour}時 / 全${total}時間（中${currentIcon.grade}・${currentIcon.unit}）`
         : `${currentIcon.keyword}（中${currentIcon.grade}・${currentIcon.unit}）`;
 
-      hintBoxEl.classList.remove('open');
-      answerBoxEl.classList.remove('open');
+      hintEl.classList.remove('open');
+      answerEl.classList.remove('open');
 
       if (drillData) {
-        dataStatusEl.textContent = `個別教材データ読み込み済み: ./drills/${unitId}.json（第${currentHour}時・${currentSceneId}）`;
-        problemTextEl.innerHTML = sceneContent.problem_html || '<p>この場面の課題データは準備中です。</p>';
-        hintBoxEl.innerHTML = sceneContent.hint_html || '<p>ヒントは準備中です。</p>';
-        answerBoxEl.innerHTML = sceneContent.answer_html || '<p>解説は準備中です。</p>';
+        statusEl.textContent = `個別教材データ読み込み済み: ./drills/${unitId}.json（第${currentHour}時・${currentSceneId}）`;
+        problemEl.innerHTML = content.problem_html || '<p>この場面の課題データは準備中です。</p>';
+        hintEl.innerHTML = content.hint_html || '<p>ヒントは準備中です。</p>';
+        answerEl.innerHTML = content.answer_html || '<p>解説は準備中です。</p>';
       } else {
-        dataStatusEl.textContent = `ひな形プレビュー表示中（個別JSON ./drills/${unitId}.json を配置すると自動で切り替わります）`;
-        problemTextEl.innerHTML = `
-          <p>単元「<strong>${escapeXml(currentIcon.keyword)}</strong>」（全${total}時間配当のうち <strong>第${currentHour}時</strong>）の学習画面ひな形です。</p>
-          <p>数式表示テスト（KaTeX）: $\\angle APB = \\dfrac{1}{2} \\angle AOB$ 、 $y = ax^2$ 、 $x = \\dfrac{-b \\pm \\sqrt{b^2 - 4ac}}{2a}$</p>
-        `;
-        hintBoxEl.innerHTML = `<p><strong>第${currentHour}時のヒント:</strong> 画面上の点や図形をドラッグして、変化しない性質や関係式を見つけましょう。</p>`;
-        answerBoxEl.innerHTML = `<p><strong>第${currentHour}時のまとめ:</strong> <code>./drills/${escapeXml(unitId)}.json</code> に <code>lessons</code> 配列を定義すると、時限ごと・学習場面ごとに異なるノートや問題を表示できます。</p>`;
+        statusEl.textContent = `ひな形プレビュー表示中（個別JSON ./drills/${unitId}.json を配置すると自動で切り替わります）`;
+        problemEl.innerHTML = `<p>単元「<strong>${escapeXml(currentIcon.keyword)}</strong>」（全${total}時間配当のうち <strong>第${currentHour}時</strong>）の学習画面ひな形です。</p><p>数式表示テスト: $\\angle APB = \\dfrac{1}{2} \\angle AOB$ 、 $y = ax^2$</p>`;
+        hintEl.innerHTML = `<p><strong>第${currentHour}時のヒント:</strong> 画面上の点や図形をドラッグして、変化しない性質を見つけましょう。</p>`;
+        answerEl.innerHTML = `<p><strong>第${currentHour}時のまとめ:</strong> <code>./drills/${escapeXml(unitId)}.json</code> に <code>lessons</code> 配列を定義すると、時限・場面ごとのノートと問題が表示されます。</p>`;
       }
 
-      const stageType = sceneContent?.stage_type || drillData?.stage_type;
-      if (stageType === 'three') {
-        initSampleThreeBoard();
-      } else {
-        initSampleJxgBoard();
+      (content?.stage_type || drillData?.stage_type) === 'three' ? initSampleThree() : initSampleJxg();
+      if (typeof renderMathInElement === 'function') {
+        renderMathInElement(document.body, {
+          delimiters: [{ left: '$$', right: '$$', display: true }, { left: '$', right: '$', display: false }],
+          throwOnError: false
+        });
       }
-
-      renderMath(document.body);
     }
 
     try {
       const data = await loadMasterData(false);
       scenes = data.scenes;
       currentIcon = data.allIcons.find(i => i.id === unitId) || data.allIcons[0];
-
       try {
         const res = await fetch(`./drills/${encodeURIComponent(unitId)}.json`);
-        if (res.ok) {
-          drillData = await res.json();
-        }
-      } catch (_) {
-        drillData = null;
-      }
-
-      renderSceneSwitcher();
-      renderHourBar();
-      renderBanner();
-      applyContent();
+        if (res.ok) drillData = await res.json();
+      } catch (_) { /* フォールバック表示 */ }
+      render();
     } catch (err) {
-      bannerWrapEl.textContent = `読み込みエラー: ${err.message}`;
+      bannerEl.textContent = `読み込みエラー: ${err.message}`;
     }
 
     sceneSwitcherEl.addEventListener('click', e => {
       const btn = e.target.closest('.scene-chip');
-      if (!btn) return;
-      currentSceneId = btn.dataset.scene;
-      updateUrlParams();
-      renderSceneSwitcher();
-      renderBanner();
-      applyContent();
+      if (btn) { currentSceneId = btn.dataset.scene; syncUrl(); render(); }
     });
-
     hourBarEl.addEventListener('click', e => {
       const btn = e.target.closest('.hour-btn');
-      if (!btn) return;
-      currentHour = Number(btn.dataset.hour);
-      updateUrlParams();
-      renderHourBar();
-      renderBanner();
-      applyContent();
+      if (btn) { currentHour = Number(btn.dataset.hour); syncUrl(); render(); }
     });
-
-    document.getElementById('toggleHintBtn').addEventListener('click', () => {
-      hintBoxEl.classList.toggle('open');
-    });
-
-    document.getElementById('toggleAnswerBtn').addEventListener('click', () => {
-      answerBoxEl.classList.toggle('open');
-    });
+    $('toggleHintBtn').addEventListener('click', () => hintEl.classList.toggle('open'));
+    $('toggleAnswerBtn').addEventListener('click', () => answerEl.classList.toggle('open'));
   }
 
   // =========================================
-  // 3. svg-gallery.html 初期化
+  // 3. svg-gallery.html
   // =========================================
   async function initGalleryPage() {
-    let allIcons = [];
-    let filteredIcons = [];
-    let currentGrade = 'all';
-    let currentQuery = '';
-    let selectedIndex = 0;
-
-    const viewerPanelEl = document.getElementById('viewerPanel');
-    const viewerCenterEl = document.getElementById('viewerCenter');
-    const prevBtnEl = document.getElementById('prevBtn');
-    const nextBtnEl = document.getElementById('nextBtn');
-    const gridEl = document.getElementById('grid');
-    const statusEl = document.getElementById('statusMsg');
-    const countBadgeEl = document.getElementById('countBadge');
-    const searchInputEl = document.getElementById('searchInput');
-
-    function renderViewer() {
-      if (filteredIcons.length === 0) {
-        viewerPanelEl.style.display = 'none';
-        return;
-      }
-      viewerPanelEl.style.display = 'flex';
-      if (selectedIndex < 0) selectedIndex = 0;
-      if (selectedIndex >= filteredIcons.length) selectedIndex = filteredIcons.length - 1;
-
-      const item = filteredIcons[selectedIndex];
-      prevBtnEl.disabled = filteredIcons.length <= 1;
-      nextBtnEl.disabled = filteredIcons.length <= 1;
-
-      const hoursTag = item.hours != null
-        ? `<span class="hours-badge">配当: ${escapeXml(item.hours)}時間</span>`
-        : '';
-
-      viewerCenterEl.innerHTML = `
-        <div class="viewer-svg-box" aria-label="${escapeXml(item.keyword)}">${item.svg}</div>
-        <div class="viewer-detail">
-          <div class="viewer-meta">
-            <span class="viewer-index">${selectedIndex + 1} / ${filteredIcons.length}</span>
-            <button type="button" class="id-tag" data-id="${escapeXml(item.id)}" title="クリックでIDをコピー">${escapeXml(item.id)}</button>
-            <span class="grade-unit">中${escapeXml(item.grade)}・${escapeXml(item.unit)}</span>
-            ${hoursTag}
-          </div>
-          <h2 class="viewer-title">${escapeXml(item.keyword)}</h2>
-          <p class="viewer-motif">${escapeXml(item.motif)}</p>
-        </div>
-      `;
-    }
+    let allIcons = [], filtered = [], currentGrade = 'all', selectedIndex = 0;
+    const viewerPanelEl = $('viewerPanel'), viewerCenterEl = $('viewerCenter');
+    const prevBtn = $('prevBtn'), nextBtn = $('nextBtn'), gridEl = $('grid');
+    const statusEl = $('statusMsg'), countBadgeEl = $('countBadge'), searchEl = $('searchInput');
 
     function render(resetIndex = false) {
-      const q = currentQuery.trim().toLowerCase();
-      filteredIcons = allIcons.filter(item => {
-        const matchGrade = currentGrade === 'all' || String(item.grade) === currentGrade;
-        if (!matchGrade) return false;
-        if (!q) return true;
-        return (
-          item.id.toLowerCase().includes(q) ||
-          item.keyword.toLowerCase().includes(q) ||
-          item.unit.toLowerCase().includes(q) ||
-          item.motif.toLowerCase().includes(q)
-        );
-      });
+      filtered = filterIcons(allIcons, { grade: currentGrade, query: searchEl.value });
+      if (resetIndex) selectedIndex = 0;
+      else selectedIndex = Math.max(0, Math.min(selectedIndex, filtered.length - 1));
 
-      if (resetIndex) {
-        selectedIndex = 0;
-      } else if (selectedIndex >= filteredIcons.length) {
-        selectedIndex = Math.max(0, filteredIcons.length - 1);
-      }
+      const totalHours = filtered.reduce((s, i) => s + (Number(i.hours) || 0), 0);
+      countBadgeEl.textContent = `${filtered.length} / ${allIcons.length} 件` + (totalHours > 0 ? `（計 ${totalHours} 時間）` : '');
 
-      const totalHours = filteredIcons.reduce((sum, item) => sum + (Number(item.hours) || 0), 0);
-      countBadgeEl.textContent = totalHours > 0
-        ? `${filteredIcons.length} / ${allIcons.length} 件（計 ${totalHours} 時間）`
-        : `${filteredIcons.length} / ${allIcons.length} 件`;
-
-      renderViewer();
-
-      if (filteredIcons.length === 0) {
+      if (filtered.length === 0) {
+        viewerPanelEl.style.display = 'none';
         gridEl.innerHTML = '';
         statusEl.style.display = 'block';
         statusEl.textContent = '該当するSVGアイコンが見つかりませんでした。';
@@ -604,41 +401,47 @@
       }
 
       statusEl.style.display = 'none';
-      gridEl.innerHTML = filteredIcons.map((item, idx) => {
-        const hoursTag = item.hours != null
-          ? `<span class="hours-badge">${escapeXml(item.hours)}時間</span>`
-          : '';
-        return `
-          <article class="card ${idx === selectedIndex ? 'selected' : ''}" data-index="${idx}">
-            <div class="svg-box" aria-label="${escapeXml(item.keyword)}">${item.svg}</div>
-            <div class="info">
-              <div class="meta-top">
-                <button type="button" class="id-tag" data-id="${escapeXml(item.id)}" title="クリックでIDをコピー">${escapeXml(item.id)}</button>
-                <span class="grade-unit">中${escapeXml(item.grade)}・${escapeXml(item.unit)}</span>
-                ${hoursTag}
-              </div>
-              <h2 class="keyword">${escapeXml(item.keyword)}</h2>
-              <p class="motif">${escapeXml(item.motif)}</p>
+      viewerPanelEl.style.display = 'flex';
+      prevBtn.disabled = filtered.length <= 1;
+      nextBtn.disabled = filtered.length <= 1;
+
+      const cur = filtered[selectedIndex];
+      viewerCenterEl.innerHTML = `
+        <div class="viewer-svg-box" aria-label="${escapeXml(cur.keyword)}">${cur.svg}</div>
+        <div class="viewer-detail">
+          <div class="viewer-meta">
+            <span class="viewer-index">${selectedIndex + 1} / ${filtered.length}</span>
+            <button type="button" class="id-tag" data-id="${escapeXml(cur.id)}">${escapeXml(cur.id)}</button>
+            <span class="grade-unit">中${escapeXml(cur.grade)}・${escapeXml(cur.unit)}</span>
+            ${cur.hours != null ? `<span class="hours-badge">配当: ${escapeXml(cur.hours)}時間</span>` : ''}
+          </div>
+          <h2 class="viewer-title">${escapeXml(cur.keyword)}</h2>
+          <p class="viewer-motif">${escapeXml(cur.motif)}</p>
+        </div>`;
+
+      gridEl.innerHTML = filtered.map((item, idx) => `
+        <article class="card ${idx === selectedIndex ? 'selected' : ''}" data-index="${idx}">
+          <div class="svg-box" aria-label="${escapeXml(item.keyword)}">${item.svg}</div>
+          <div class="info">
+            <div class="meta-top">
+              <button type="button" class="id-tag" data-id="${escapeXml(item.id)}">${escapeXml(item.id)}</button>
+              <span class="grade-unit">中${escapeXml(item.grade)}・${escapeXml(item.unit)}</span>
+              ${item.hours != null ? `<span class="hours-badge">${escapeXml(item.hours)}時間</span>` : ''}
             </div>
-          </article>
-        `;
-      }).join('');
+            <h2 class="keyword">${escapeXml(item.keyword)}</h2>
+            <p class="motif">${escapeXml(item.motif)}</p>
+          </div>
+        </article>`).join('');
     }
 
-    function stepSelection(delta) {
-      if (filteredIcons.length <= 1) return;
-      selectedIndex = (selectedIndex + delta + filteredIcons.length) % filteredIcons.length;
+    const step = delta => {
+      if (filtered.length <= 1) return;
+      selectedIndex = (selectedIndex + delta + filtered.length) % filtered.length;
       render(false);
-    }
+    };
 
     try {
-      const results = await Promise.all(
-        ICON_FILES.map(file => fetch(file).then(res => {
-          if (!res.ok) throw new Error(`${file} の読み込みに失敗しました (${res.status})`);
-          return res.json();
-        }))
-      );
-      allIcons = results.flat();
+      ({ allIcons } = await loadMasterData(false));
       render(true);
     } catch (err) {
       viewerPanelEl.style.display = 'none';
@@ -647,16 +450,15 @@
       statusEl.textContent = `データの読み込みに失敗しました: ${err.message}`;
     }
 
-    prevBtnEl.addEventListener('click', () => stepSelection(-1));
-    nextBtnEl.addEventListener('click', () => stepSelection(1));
-
+    bindIdCopy(document.querySelector('main'));
+    prevBtn.addEventListener('click', () => step(-1));
+    nextBtn.addEventListener('click', () => step(1));
     document.addEventListener('keydown', e => {
-      if (document.activeElement === searchInputEl) return;
-      if (e.key === 'ArrowLeft') stepSelection(-1);
-      if (e.key === 'ArrowRight') stepSelection(1);
+      if (document.activeElement === searchEl) return;
+      if (e.key === 'ArrowLeft') step(-1);
+      if (e.key === 'ArrowRight') step(1);
     });
-
-    document.getElementById('gradeTabs').addEventListener('click', e => {
+    $('gradeTabs').addEventListener('click', e => {
       const btn = e.target.closest('.tab-btn');
       if (!btn) return;
       document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
@@ -664,136 +466,73 @@
       currentGrade = btn.dataset.grade;
       render(true);
     });
-
-    searchInputEl.addEventListener('input', e => {
-      currentQuery = e.target.value;
-      render(true);
-    });
-
-    document.querySelector('main').addEventListener('click', e => {
-      const idBtn = e.target.closest('.id-tag');
-      if (idBtn) {
-        const id = idBtn.dataset.id;
-        navigator.clipboard.writeText(id).then(() => {
-          showToast(`「${id}」をコピーしました`);
-        });
-        return;
-      }
+    searchEl.addEventListener('input', () => render(true));
+    gridEl.addEventListener('click', e => {
       const card = e.target.closest('.card');
-      if (card) {
-        selectedIndex = Number(card.dataset.index);
-        render(false);
-      }
+      if (card) { selectedIndex = Number(card.dataset.index); render(false); }
     });
   }
 
   // =========================================
-  // 4. svg-banner-composer.html 初期化
+  // 4. svg-banner-composer.html
   // =========================================
   async function initComposerPage() {
-    let scenes = [];
-    let icons = [];
-
-    const sceneSelect = document.getElementById('sceneSelect');
-    const iconSelect = document.getElementById('iconSelect');
-    const unitInput = document.getElementById('unitInput');
-    const titleInput = document.getElementById('titleInput');
-    const subInput = document.getElementById('subInput');
-    const previewArea = document.getElementById('previewArea');
-    const allScenesList = document.getElementById('allScenesList');
+    let scenes = [], icons = [];
+    const sceneSel = $('sceneSelect'), iconSel = $('iconSelect');
+    const unitIn = $('unitInput'), titleIn = $('titleInput'), subIn = $('subInput');
+    const previewEl = $('previewArea'), listEl = $('allScenesList');
 
     function render() {
-      const scene = scenes.find(s => s.id === sceneSelect.value) || scenes[0];
-      const icon = icons.find(i => i.id === iconSelect.value) || icons[0];
+      const scene = scenes.find(s => s.id === sceneSel.value) || scenes[0];
+      const icon = icons.find(i => i.id === iconSel.value) || icons[0];
       if (!scene || !icon) return;
 
-      previewArea.innerHTML = composeBannerSvg(
-        scene,
-        icon,
-        unitInput.value,
-        titleInput.value,
-        subInput.value
-      );
-
-      allScenesList.innerHTML = scenes.map(sc => {
-        const svgHtml = composeBannerSvg(
-          sc,
-          icon,
-          `中${icon.grade}・${icon.unit}`,
-          icon.keyword,
-          icon.motif
-        );
-        return `
-          <div class="scene-item">
-            ${svgHtml}
-            <div class="scene-caption">ID: <code>${escapeXml(sc.id)}</code> ＋ <code>${escapeXml(icon.id)}</code>（${escapeXml(sc.scene_name)}）</div>
-          </div>
-        `;
-      }).join('');
+      previewEl.innerHTML = composeBannerSvg(scene, icon, unitIn.value, titleIn.value, subIn.value);
+      listEl.innerHTML = scenes.map(sc => `
+        <div class="scene-item">
+          ${composeBannerSvg(sc, icon, `中${icon.grade}・${icon.unit}`, icon.keyword, icon.motif)}
+          <div class="scene-caption">ID: <code>${escapeXml(sc.id)}</code> ＋ <code>${escapeXml(icon.id)}</code>（${escapeXml(sc.scene_name)}）</div>
+        </div>`).join('');
     }
 
     try {
       const data = await loadMasterData(true);
       scenes = data.scenes;
       icons = data.allIcons;
-
-      sceneSelect.innerHTML = scenes.map(s =>
-        `<option value="${escapeXml(s.id)}">${escapeXml(s.scene_name)}（${escapeXml(s.badge_label)}）</option>`
-      ).join('');
-      sceneSelect.value = 'scene-manipulate';
-
-      iconSelect.innerHTML = icons.map(i =>
-        `<option value="${escapeXml(i.id)}">[${escapeXml(i.id)}] 中${escapeXml(i.grade)} ${escapeXml(i.keyword)}</option>`
-      ).join('');
-      if (icons.some(i => i.id === 'svg-3-19')) {
-        iconSelect.value = 'svg-3-19';
-      }
-
+      sceneSel.innerHTML = scenes.map(s => `<option value="${escapeXml(s.id)}">${escapeXml(s.scene_name)}（${escapeXml(s.badge_label)}）</option>`).join('');
+      sceneSel.value = 'scene-manipulate';
+      iconSel.innerHTML = icons.map(i => `<option value="${escapeXml(i.id)}">[${escapeXml(i.id)}] 中${escapeXml(i.grade)} ${escapeXml(i.keyword)}</option>`).join('');
+      if (icons.some(i => i.id === 'svg-3-19')) iconSel.value = 'svg-3-19';
       render();
     } catch (err) {
-      previewArea.textContent = `読み込みエラー: ${err.message}`;
+      previewEl.textContent = `読み込みエラー: ${err.message}`;
     }
 
-    [sceneSelect, iconSelect].forEach(el => el.addEventListener('change', () => {
-      if (el === iconSelect) {
-        const icon = icons.find(i => i.id === iconSelect.value);
-        if (icon) {
-          unitInput.value = `中${icon.grade}・${icon.unit}`;
-          titleInput.value = icon.keyword;
-          subInput.value = icon.motif;
-        }
+    iconSel.addEventListener('change', () => {
+      const icon = icons.find(i => i.id === iconSel.value);
+      if (icon) {
+        unitIn.value = `中${icon.grade}・${icon.unit}`;
+        titleIn.value = icon.keyword;
+        subIn.value = icon.motif;
       }
       render();
-    }));
-
-    [unitInput, titleInput, subInput].forEach(el => el.addEventListener('input', render));
-
-    document.getElementById('copySvgBtn').addEventListener('click', () => {
-      navigator.clipboard.writeText(previewArea.innerHTML.trim()).then(() => {
-        showToast('合成後のSVGコードをコピーしました');
-      });
     });
+    sceneSel.addEventListener('change', render);
+    [unitIn, titleIn, subIn].forEach(el => el.addEventListener('input', render));
 
-    document.getElementById('copyJsonBtn').addEventListener('click', () => {
-      const snippet = JSON.stringify({
-        scene_id: sceneSelect.value,
-        icon_id: iconSelect.value,
-        unit_label: unitInput.value,
-        title: titleInput.value,
-        sub_text: subInput.value
-      }, null, 2);
-      navigator.clipboard.writeText(snippet).then(() => {
-        showToast('JSONスニペットをコピーしました');
-      });
-    });
+    $('copySvgBtn').addEventListener('click', () =>
+      navigator.clipboard.writeText(previewEl.innerHTML.trim()).then(() => showToast('合成後のSVGコードをコピーしました'))
+    );
+    $('copyJsonBtn').addEventListener('click', () =>
+      navigator.clipboard.writeText(JSON.stringify({
+        scene_id: sceneSel.value, icon_id: iconSel.value,
+        unit_label: unitIn.value, title: titleIn.value, sub_text: subIn.value
+      }, null, 2)).then(() => showToast('JSONスニペットをコピーしました'))
+    );
   }
 
-  // ページ種別に応じた自動起動
   document.addEventListener('DOMContentLoaded', () => {
-    const page = document.body.dataset.page;
-    if (page === 'index') initIndexPage();
-    else if (page === 'drill') initDrillPage();
-    else if (page === 'gallery') initGalleryPage();
-    else if (page === 'composer') initComposerPage();
+    const handlers = { index: initIndexPage, drill: initDrillPage, gallery: initGalleryPage, composer: initComposerPage };
+    handlers[document.body.dataset.page]?.();
   });
 })();
