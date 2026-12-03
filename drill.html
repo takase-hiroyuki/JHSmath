@@ -1,0 +1,485 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>単元学習 | JHSmath</title>
+  <link rel="stylesheet" href="./vendor/katex/katex.min.css">
+  <link rel="stylesheet" href="./vendor/jsxgraph/jsxgraph.css">
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --surface: #ffffff;
+      --text: #0f172a;
+      --muted: #475569;
+      --border: #cbd5e1;
+      --primary: #1d4ed8;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Hiragino Sans", "Yu Gothic", "Noto Sans JP", sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    header {
+      background: var(--surface);
+      border-bottom: 1px solid var(--border);
+      padding: 0.85rem 1rem;
+    }
+    .container {
+      max-width: 960px;
+      margin: 0 auto;
+    }
+    .nav-bar {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 0.75rem;
+    }
+    .back-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+      padding: 0.45rem 0.9rem;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: #f1f5f9;
+      color: var(--text);
+      text-decoration: none;
+      font-size: 0.9rem;
+      font-weight: 700;
+    }
+    .back-link:hover {
+      background: #e2e8f0;
+    }
+    .scene-switcher {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.4rem;
+    }
+    .scene-chip {
+      padding: 0.35rem 0.75rem;
+      border-radius: 999px;
+      border: 2px solid var(--border);
+      background: var(--surface);
+      font-size: 0.82rem;
+      font-weight: 700;
+      cursor: pointer;
+    }
+    .scene-chip.active {
+      color: #ffffff;
+      border-color: transparent;
+    }
+
+    main {
+      padding: 1.25rem 1rem 3rem;
+      display: grid;
+      gap: 1.25rem;
+    }
+    .banner-wrap {
+      display: flex;
+      justify-content: center;
+      background: #e2e8f0;
+      border-radius: 16px;
+      padding: 0.85rem;
+    }
+    .banner-wrap svg {
+      width: 100%;
+      max-width: 600px;
+      height: auto;
+      border-radius: 16px;
+      box-shadow: 0 4px 12px rgba(15, 23, 42, 0.08);
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 1.25rem;
+      box-shadow: 0 1px 3px rgba(15, 23, 42, 0.04);
+    }
+    .card h2 {
+      margin: 0 0 0.75rem;
+      font-size: 1.1rem;
+      border-left: 4px solid var(--primary);
+      padding-left: 0.6rem;
+    }
+    .status-note {
+      font-size: 0.84rem;
+      color: var(--muted);
+      background: #f1f5f9;
+      border-radius: 8px;
+      padding: 0.6rem 0.85rem;
+      margin-bottom: 1rem;
+    }
+    .problem-text {
+      font-size: 1.05rem;
+      margin-bottom: 1rem;
+    }
+
+    .stage-wrap {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 0.75rem;
+    }
+    .jxgbox {
+      width: 100%;
+      max-width: 520px;
+      height: 360px;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      background: #ffffff;
+    }
+    .three-box {
+      width: 100%;
+      max-width: 520px;
+      height: 360px;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      background: #0f172a;
+      overflow: hidden;
+      cursor: grab;
+    }
+    .three-box:active {
+      cursor: grabbing;
+    }
+    .stage-caption {
+      font-size: 0.88rem;
+      color: var(--muted);
+    }
+
+    .answer-area {
+      display: grid;
+      gap: 0.75rem;
+    }
+    .btn-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.6rem;
+    }
+    .btn {
+      padding: 0.55rem 1.1rem;
+      border-radius: 8px;
+      border: 1px solid var(--primary);
+      background: var(--primary);
+      color: #ffffff;
+      font-size: 0.92rem;
+      font-weight: 700;
+      cursor: pointer;
+    }
+    .btn-outline {
+      background: #ffffff;
+      color: var(--primary);
+    }
+    .detail-box {
+      display: none;
+      background: #f8fafc;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 0.9rem 1rem;
+    }
+    .detail-box.open {
+      display: block;
+    }
+    .hidden {
+      display: none !important;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav-bar">
+      <a href="./index.html" class="back-link">← 単元一覧へ戻る</a>
+      <div class="scene-switcher" id="sceneSwitcher" aria-label="学習場面の切り替え"></div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="banner-wrap" id="bannerWrap">読み込み中...</section>
+
+    <section class="card">
+      <div class="status-note" id="dataStatus">データ状態を確認中...</div>
+      <h2 id="sectionTitle">テーマ・課題</h2>
+      <div class="problem-text" id="problemText"></div>
+
+      <div class="stage-wrap">
+        <div id="jxgBoard" class="jxgbox"></div>
+        <div id="threeBoard" class="three-box hidden"></div>
+        <div class="stage-caption" id="stageCaption"></div>
+      </div>
+    </section>
+
+    <section class="card answer-area">
+      <h2>ヒント・考え方・まとめ</h2>
+      <div class="btn-row">
+        <button type="button" class="btn btn-outline" id="toggleHintBtn">ヒントを表示</button>
+        <button type="button" class="btn" id="toggleAnswerBtn">答え・解説を表示</button>
+      </div>
+      <div class="detail-box" id="hintBox"></div>
+      <div class="detail-box" id="answerBox"></div>
+    </section>
+  </main>
+
+  <script src="./vendor/katex/katex.min.js"></script>
+  <script src="./vendor/katex/auto-render.min.js"></script>
+  <script src="./vendor/jsxgraph/jsxgraphcore.js"></script>
+  <script src="./vendor/three/three.min.js"></script>
+
+  <script>
+    const SCENE_FILE = './svg-scene-banners.json';
+    const ICON_FILES = [
+      './svg-icons-grade1.json',
+      './svg-icons-grade2.json',
+      './svg-icons-grade3.json'
+    ];
+
+    const params = new URLSearchParams(window.location.search);
+    const unitId = params.get('id') || 'svg-3-19';
+    let currentSceneId = params.get('scene') || 'scene-manipulate';
+
+    let scenes = [];
+    let currentIcon = null;
+    let drillData = null;
+
+    const sceneSwitcherEl = document.getElementById('sceneSwitcher');
+    const bannerWrapEl = document.getElementById('bannerWrap');
+    const dataStatusEl = document.getElementById('dataStatus');
+    const sectionTitleEl = document.getElementById('sectionTitle');
+    const problemTextEl = document.getElementById('problemText');
+    const jxgBoardEl = document.getElementById('jxgBoard');
+    const threeBoardEl = document.getElementById('threeBoard');
+    const stageCaptionEl = document.getElementById('stageCaption');
+    const hintBoxEl = document.getElementById('hintBox');
+    const answerBoxEl = document.getElementById('answerBox');
+
+    function escapeXml(str) {
+      return String(str)
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;')
+        .replace(/'/g, '&apos;');
+    }
+
+    function extractInnerSvg(svgString) {
+      const parser = new DOMParser();
+      const doc = parser.parseFromString(svgString, 'image/svg+xml');
+      const svgEl = doc.querySelector('svg');
+      return svgEl ? svgEl.innerHTML : '';
+    }
+
+    function renderMath(targetEl) {
+      if (typeof renderMathInElement === 'function') {
+        renderMathInElement(targetEl, {
+          delimiters: [
+            { left: '$$', right: '$$', display: true },
+            { left: '$', right: '$', display: false }
+          ],
+          throwOnError: false
+        });
+      }
+    }
+
+    function renderBanner() {
+      const scene = scenes.find(s => s.id === currentSceneId) || scenes[0];
+      if (!scene || !currentIcon) return;
+
+      const baseInner = extractInnerSvg(scene.svg);
+      const iconInner = extractInnerSvg(currentIcon.svg);
+      const { x, y, scale } = scene.icon_slot;
+      const t = scene.text_slot;
+
+      const badgeWidth = scene.badge_label.length * 14 + 20;
+      const badgeCenterX = t.badge_x + badgeWidth / 2;
+      const badgeTextY = t.badge_y + 17;
+
+      const unitLabel = `中${currentIcon.grade}・${currentIcon.unit}`;
+      const titleText = drillData?.title || currentIcon.keyword;
+      const subText = drillData?.subtitle || currentIcon.motif;
+
+      const maxTitleWidth = 296;
+      let titleSize = 21;
+      if (titleText.length > 13) {
+        titleSize = Math.max(15, Math.floor(maxTitleWidth / titleText.length));
+      }
+
+      bannerWrapEl.innerHTML = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 180" width="600" height="180">
+  ${baseInner}
+  <g transform="translate(${x}, ${y}) scale(${scale})">
+    ${iconInner}
+  </g>
+  <text x="${badgeCenterX}" y="${badgeTextY}" text-anchor="middle" font-family="'Hiragino Sans', 'Noto Sans JP', sans-serif" font-size="13" font-weight="700" fill="#ffffff">${escapeXml(scene.badge_label)}</text>
+  <text x="${t.unit_x}" y="${t.unit_y}" font-family="'Hiragino Sans', 'Noto Sans JP', sans-serif" font-size="13" font-weight="700" fill="#475569">${escapeXml(unitLabel)}</text>
+  <text x="${t.title_x}" y="${t.title_y}" font-family="'Hiragino Sans', 'Noto Sans JP', sans-serif" font-size="${titleSize}" font-weight="700" fill="#0f172a">${escapeXml(titleText)}</text>
+  <line x1="152" y1="108" x2="448" y2="108" stroke="#e2e8f0" stroke-width="1.5"/>
+  <text x="${t.sub_x}" y="${t.sub_y}" font-family="'Hiragino Sans', 'Noto Sans JP', sans-serif" font-size="13" font-weight="500" fill="#334155">${escapeXml(subText)}</text>
+</svg>`;
+    }
+
+    function renderSceneSwitcher() {
+      sceneSwitcherEl.innerHTML = scenes.map(sc => {
+        const isActive = sc.id === currentSceneId;
+        const style = isActive
+          ? `background-color: ${sc.accent_color}; border-color: ${sc.accent_color};`
+          : `border-color: ${sc.accent_color}; color: ${sc.accent_color};`;
+        return `<button type="button" class="scene-chip ${isActive ? 'active' : ''}" data-scene="${sc.id}" style="${style}">${escapeXml(sc.badge_label)}</button>`;
+      }).join('');
+    }
+
+    function initSampleJxgBoard() {
+      jxgBoardEl.classList.remove('hidden');
+      threeBoardEl.classList.add('hidden');
+
+      const board = JXG.JSXGraph.initBoard('jxgBoard', {
+        boundingbox: [-5, 5, 5, -5],
+        axis: false,
+        showCopyright: false,
+        showNavigation: false
+      });
+
+      const O = board.create('point', [0, 0], { name: 'O', fixed: true, size: 3, color: '#0f172a' });
+      const circle = board.create('circle', [O, 3.6], { strokeColor: '#16a34a', strokeWidth: 2.5, fixed: true });
+      const A = board.create('glider', [-2.5, -2.6, circle], { name: 'A', size: 4, color: '#ea580c' });
+      const B = board.create('glider', [2.5, -2.6, circle], { name: 'B', size: 4, color: '#ea580c' });
+      const P = board.create('glider', [0.5, 3.5, circle], { name: 'P', size: 5, color: '#7c3aed' });
+
+      board.create('segment', [O, A], { strokeColor: '#ea580c', strokeWidth: 2 });
+      board.create('segment', [O, B], { strokeColor: '#ea580c', strokeWidth: 2 });
+      board.create('segment', [P, A], { strokeColor: '#16a34a', strokeWidth: 2 });
+      board.create('segment', [P, B], { strokeColor: '#16a34a', strokeWidth: 2 });
+
+      board.create('angle', [B, O, A], { radius: 0.8, name: '2a', color: '#ea580c' });
+      board.create('angle', [B, P, A], { radius: 0.9, name: 'a', color: '#16a34a' });
+
+      stageCaptionEl.textContent = '点 P・A・B をドラッグして動かせます（JSXGraph ローカル動作確認用サンプル）';
+    }
+
+    function initSampleThreeBoard() {
+      jxgBoardEl.classList.add('hidden');
+      threeBoardEl.classList.remove('hidden');
+
+      const w = threeBoardEl.clientWidth || 520;
+      const h = threeBoardEl.clientHeight || 360;
+      const scene = new THREE.Scene();
+      const camera = new THREE.PerspectiveCamera(45, w / h, 0.1, 100);
+      camera.position.set(3.2, 2.6, 4.2);
+      camera.lookAt(0, 0, 0);
+
+      const renderer = new THREE.WebGLRenderer({ antialias: true });
+      renderer.setSize(w, h);
+      threeBoardEl.innerHTML = '';
+      threeBoardEl.appendChild(renderer.domElement);
+
+      const geo = new THREE.OctahedronGeometry(1.6);
+      const mat = new THREE.MeshNormalMaterial({ flatShading: true });
+      const mesh = new THREE.Mesh(geo, mat);
+      scene.add(mesh);
+
+      const wire = new THREE.LineSegments(
+        new THREE.EdgesGeometry(geo),
+        new THREE.LineBasicMaterial({ color: 0xffffff })
+      );
+      mesh.add(wire);
+
+      let dragging = false;
+      let prev = { x: 0, y: 0 };
+      threeBoardEl.addEventListener('pointerdown', e => {
+        dragging = true;
+        prev = { x: e.clientX, y: e.clientY };
+      });
+      window.addEventListener('pointerup', () => { dragging = false; });
+      window.addEventListener('pointermove', e => {
+        if (!dragging) return;
+        mesh.rotation.y += (e.clientX - prev.x) * 0.01;
+        mesh.rotation.x += (e.clientY - prev.y) * 0.01;
+        prev = { x: e.clientX, y: e.clientY };
+        renderer.render(scene, camera);
+      });
+
+      renderer.render(scene, camera);
+      stageCaptionEl.textContent = 'マウスや指でドラッグして立体を回転できます（Three.js ローカル動作確認用サンプル）';
+    }
+
+    function applyContent() {
+      document.title = `${currentIcon.keyword} | JHSmath`;
+      sectionTitleEl.textContent = `${currentIcon.keyword}（中${currentIcon.grade}・${currentIcon.unit}）`;
+
+      if (drillData) {
+        dataStatusEl.textContent = `個別教材データ読み込み済み: ./drills/${unitId}.json`;
+        problemTextEl.innerHTML = drillData.problem_html || '';
+        hintBoxEl.innerHTML = drillData.hint_html || 'ヒントは準備中です。';
+        answerBoxEl.innerHTML = drillData.answer_html || '解説は準備中です。';
+      } else {
+        dataStatusEl.textContent = `ひな形プレビュー表示中（個別JSON ./drills/${unitId}.json を配置すると自動で切り替わります）`;
+        problemTextEl.innerHTML = `
+          <p>単元「<strong>${escapeXml(currentIcon.keyword)}</strong>」の学習画面ひな形です。</p>
+          <p>数式表示テスト（KaTeX）: $\\angle APB = \\dfrac{1}{2} \\angle AOB$ 、 $y = ax^2$ 、 $x = \\dfrac{-b \\pm \\sqrt{b^2 - 4ac}}{2a}$</p>
+        `;
+        hintBoxEl.innerHTML = `<p><strong>ヒント:</strong> 画面上の点や図形をドラッグして、変化しない性質や関係式を見つけましょう。</p>`;
+        answerBoxEl.innerHTML = `<p><strong>まとめ:</strong> <code>./drills/${escapeXml(unitId)}.json</code> を作成すると、この領域に単元固有の問題・ヒント・解説が読み込まれます。</p>`;
+      }
+
+      if (drillData?.stage_type === 'three') {
+        initSampleThreeBoard();
+      } else {
+        initSampleJxgBoard();
+      }
+
+      renderMath(document.body);
+    }
+
+    async function init() {
+      try {
+        const [sceneData, ...iconArrays] = await Promise.all([
+          fetch(SCENE_FILE).then(r => r.json()),
+          ...ICON_FILES.map(f => fetch(f).then(r => r.json()))
+        ]);
+
+        scenes = sceneData;
+        const allIcons = iconArrays.flat();
+        currentIcon = allIcons.find(i => i.id === unitId) || allIcons[0];
+
+        try {
+          const res = await fetch(`./drills/${encodeURIComponent(unitId)}.json`);
+          if (res.ok) {
+            drillData = await res.json();
+          }
+        } catch (_) {
+          drillData = null;
+        }
+
+        renderSceneSwitcher();
+        renderBanner();
+        applyContent();
+      } catch (err) {
+        bannerWrapEl.textContent = `読み込みエラー: ${err.message}`;
+      }
+    }
+
+    sceneSwitcherEl.addEventListener('click', e => {
+      const btn = e.target.closest('.scene-chip');
+      if (!btn) return;
+      currentSceneId = btn.dataset.scene;
+      const url = new URL(window.location);
+      url.searchParams.set('scene', currentSceneId);
+      window.history.replaceState({}, '', url);
+      renderSceneSwitcher();
+      renderBanner();
+    });
+
+    document.getElementById('toggleHintBtn').addEventListener('click', () => {
+      hintBoxEl.classList.toggle('open');
+    });
+
+    document.getElementById('toggleAnswerBtn').addEventListener('click', () => {
+      answerBoxEl.classList.toggle('open');
+    });
+
+    init();
+  </script>
+</body>
+</html>
