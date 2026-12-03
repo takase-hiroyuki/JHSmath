@@ -219,6 +219,16 @@
       font-weight: 700;
       color: var(--muted);
     }
+    .hours-pill {
+      display: inline-block;
+      padding: 0.08rem 0.45rem;
+      border-radius: 4px;
+      font-size: 0.72rem;
+      font-weight: 700;
+      background: #eff6ff;
+      color: #1d4ed8;
+      border: 1px solid #bfdbfe;
+    }
     .card-title {
       margin: 0 0 0.2rem;
       font-size: 1.02rem;
@@ -383,8 +393,11 @@
     function renderCards() {
       const currentScene = scenes.find(s => s.id === activeSceneId) || scenes[0];
       const filtered = getFilteredIcons();
+      const totalHours = filtered.reduce((sum, item) => sum + (Number(item.hours) || 0), 0);
 
-      countLabelEl.textContent = `表示中: ${filtered.length}件 / 全${allIcons.length}単元`;
+      countLabelEl.textContent = totalHours > 0
+        ? `表示中: ${filtered.length}件 / 全${allIcons.length}単元（計${totalHours}時間）`
+        : `表示中: ${filtered.length}件 / 全${allIcons.length}単元`;
 
       if (filtered.length > 0) {
         renderActiveBanner(currentScene, filtered[0]);
@@ -399,6 +412,9 @@
 
       cardsGridEl.innerHTML = filtered.map(item => {
         const href = `./drill.html?id=${encodeURIComponent(item.id)}&scene=${encodeURIComponent(currentScene.id)}`;
+        const hoursBadge = item.hours != null
+          ? `<span class="hours-pill">${escapeXml(item.hours)}時間</span>`
+          : '';
         return `
           <a class="unit-card" href="${href}" style="border-color: ${currentScene.accent_color}55;">
             <div class="card-icon">${item.svg}</div>
@@ -406,6 +422,7 @@
               <div class="card-meta">
                 <span class="scene-pill" style="background-color: ${currentScene.accent_color};">${escapeXml(currentScene.badge_label)}</span>
                 <span class="unit-tag">中${escapeXml(item.grade)}・${escapeXml(item.unit)}</span>
+                ${hoursBadge}
               </div>
               <h2 class="card-title">${escapeXml(item.keyword)}</h2>
               <p class="card-motif">${escapeXml(item.motif)}</p>
@@ -436,14 +453,20 @@
           });
         }
 
-        // 学年別件数をボタンに反映
+        // 学年別件数・時数をボタンに反映
         [1, 2, 3].forEach(g => {
           const btn = gradeTabsEl.querySelector(`[data-grade="${g}"]`);
-          const cnt = allIcons.filter(i => Number(i.grade) === g).length;
-          if (btn) btn.textContent = `中${g} (${cnt})`;
+          const items = allIcons.filter(i => Number(i.grade) === g);
+          const hrs = items.reduce((s, i) => s + (Number(i.hours) || 0), 0);
+          if (btn) {
+            btn.textContent = hrs > 0 ? `中${g} (${items.length}件・${hrs}h)` : `中${g} (${items.length})`;
+          }
         });
         const allBtn = gradeTabsEl.querySelector('[data-grade="all"]');
-        if (allBtn) allBtn.textContent = `すべて (${allIcons.length})`;
+        const allHrs = allIcons.reduce((s, i) => s + (Number(i.hours) || 0), 0);
+        if (allBtn) {
+          allBtn.textContent = allHrs > 0 ? `すべて (${allIcons.length}件・${allHrs}h)` : `すべて (${allIcons.length})`;
+        }
 
         renderSceneTabs();
         renderCards();
