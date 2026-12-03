@@ -9,20 +9,20 @@
       "hour": 1,
       "topic": "カメラの位置を調べよう（円周角の発見）",
       "scenes": {
+        "scene-explore": {
+          "problem_html": "<p><strong>【課題の把握・予想】</strong><br>教室の黒板の両端 $A, B$ がカメラの画角（一定の見込む角）にぴったり収まる撮影位置を探します。黒板から離れた中央の席と、端の席では、どこに立てば同じ角度で黒板全体が映るか予想しましょう。</p>",
+          "hint_html": "<p>弦 $AB$（黒板の幅）に対して、角度が一定になる点の集まりがどんな図形を描くかイメージしてみましょう。</p>",
+          "answer_html": "<p><strong>調べるポイント：</strong>2点 $A, B$ を一定の角度で見込む点 $P$ は、$A, B$ を通る1つの円周上に並びます。次の「動かして確かめる」で実際の角度を測ってみましょう。</p>"
+        },
         "scene-manipulate": {
-          "problem_html": "<p>黒板の両端 $A, B$ が一定の角度で見えるカメラの位置 $P$ を探しましょう。点 $P$ を円周上でドラッグして、$\\angle APB$ と中心角 $\\angle AOB$ の大きさの関係を観察してください。</p>",
+          "problem_html": "<p><strong>【図形操作・性質の発見】</strong><br>点 $P$ を円周上でドラッグして動かし、円周角 $\\angle APB$ と中心角 $\\angle AOB$ の大きさの変化を観察しましょう。また、点 $A, B$ を動かして弧の長さを変えたときも調べてください。</p>",
           "hint_html": "<p>点 $P$ を弧 $AB$ の反対側の円周上で動かしても、$\\angle APB$ の大きさは変わりません。また、中心角 $\\angle AOB$ のちょうど半分になっています。</p>",
-          "answer_html": "<p><strong>発見のまとめ：</strong>1つの円で、同じ弧に対する円周角の大きさは一定であり、その弧に対する中心角の大きさの半分（$\\angle APB = \\dfrac{1}{2}\\angle AOB$）になります。</p>"
+          "answer_html": "<p><strong>発見した性質：</strong>1つの円で、同じ弧に対する円周角の大きさは一定であり、その弧に対する中心角の大きさの半分（$\\angle APB = \\dfrac{1}{2}\\angle AOB$）になります。</p>"
         },
-        "scene-note": {
-          "problem_html": "<p><strong>【第1時のノートまとめ】</strong><br>・<strong>円周角</strong>：円周上の3点 $A, P, B$ を結んでできる $\\angle APB$ を、弧 $AB$ に対する円周角という。<br>・1つの弧に対する円周角は無数にあるが、その大きさはすべて等しい。</p>",
-          "hint_html": "<p>中心角 $\\angle AOB$ は円の中心 $O$ を頂点とする角、円周角 $\\angle APB$ は円周上の点 $P$ を頂点とする角です。</p>",
-          "answer_html": "<p><strong>板書ポイント：</strong>同じ弧に対する円周角は、中心角の $\\dfrac{1}{2}$ である。</p>"
-        },
-        "scene-practice": {
-          "problem_html": "<p>問1：同じ弧 $AB$ に対する中心角 $\\angle AOB = 110^\\circ$ のとき、円周角 $\\angle APB$ の大きさを求めなさい。</p>",
-          "hint_html": "<p>円周角は中心角の半分です。</p>",
-          "answer_html": "<p>答え：$\\angle APB = 110^\\circ \\div 2 = 55^\\circ$</p>"
+        "scene-explain": {
+          "problem_html": "<p><strong>【ペアで画面を見せて説明】</strong><br>操作したiPadの画面を隣の人に示しながら、次の2点を自分の言葉で説明しましょう。<br>① 点 $P$ を円周上で動かしたとき、$\\angle APB$ はどうなるか。<br>② 円周角 $\\angle APB$ と中心角 $\\angle AOB$ にはどんな数量関係があるか。</p>",
+          "hint_html": "<p>「同じ弧 $AB$ に対する〜」「中心角の半分（$\\dfrac{1}{2}$）」という言葉を使って説明すると正確に伝わります。</p>",
+          "answer_html": "<p><strong>説明例：</strong>「点 $P$ を弧 $AB$ の反対側の円周上でどこに動かしても、円周角 $\\angle APB$ の大きさは変わらず一定です。また、いつでも中心角 $\\angle AOB$ の半分の大きさになります。」</p>"
         }
       }
     },
@@ -31,19 +31,19 @@
       "topic": "円周角の定理の証明",
       "scenes": {
         "scene-manipulate": {
-          "problem_html": "<p>円周角の定理 $\\angle APB = \\dfrac{1}{2}\\angle AOB$ がいつでも成り立つことを証明します。点 $P$ を動かして、円の中心 $O$ が $\\angle APB$ の「辺上にある場合」「内部にある場合」「外部にある場合」の3通りの位置関係を確認しましょう。</p>",
-          "hint_html": "<p>直線 $PO$ を引いて直径をつくると、$OA = OP = OB$（円の半径）なので二等辺三角形ができます。</p>",
-          "answer_html": "<p><strong>証明の鍵：</strong>二等辺三角形の底角が等しいことと、三角形の外角はそれと隣り合わない2つの内角の和に等しいことを使います。</p>"
+          "problem_html": "<p><strong>【場合分けの確認】</strong><br>円周角の定理 $\\angle APB = \\dfrac{1}{2}\\angle AOB$ がいつでも成り立つことを証明するため、点 $P$ をドラッグして、円の中心 $O$ と $\\angle APB$ の位置関係が次の3通りになる場面を作りましょう。<br>① 中心 $O$ が $\\angle APB$ の辺上にある場合<br>② 中心 $O$ が $\\angle APB$ の内部にある場合<br>③ 中心 $O$ が $\\angle APB$ の外部にある場合</p>",
+          "hint_html": "<p>点 $P$ と中心 $O$ を通る直線（直径）をイメージすると、3つの位置関係の違いがはっきり見えます。</p>",
+          "answer_html": "<p><strong>確認のまとめ：</strong>①の場合を基本として証明すれば、②と③は直径 $PQ$ を補助線として引くことで、①の性質の「和」や「差」として同じように証明できます。</p>"
         },
         "scene-note": {
           "problem_html": "<p><strong>【第2時のノートまとめ：円周角の定理】</strong><br>1つの弧に対する円周角の大きさは、その弧に対する中心角の大きさの半分である。<br>$$\\angle APB = \\frac{1}{2}\\angle AOB$$</p>",
-          "hint_html": "<p>中心 $O$ が $\\angle APB$ の内部にあるときは、直径を引いて2つの場合に分けて足し合わせます。</p>",
-          "answer_html": "<p><strong>板書ポイント：</strong><br>① 中心 $O$ が辺 $PB$ 上にあるとき<br>② 中心 $O$ が $\\angle APB$ の内部にあるとき<br>③ 中心 $O$ が $\\angle APB$ の外部にあるとき<br>の3つに分けて証明する。</p>"
+          "hint_html": "<p>証明の根拠となる既習事項：「円の半径はすべて等しい（二等辺三角形の底角は等しい）」「三角形の外角はそれと隣り合わない2つの内角の和に等しい」。</p>",
+          "answer_html": "<p><strong>板書ポイント（① 中心 $O$ が辺 $PB$ 上にあるときの証明）：</strong><br>$OA = OP$（半径）より $\\triangle OAP$ は二等辺三角形なので $\\angle OAP = \\angle OPA$。<br>$\\triangle OAP$ の外角の性質より $\\angle AOB = \\angle OAP + \\angle OPA = 2\\angle APB$。<br>よって $\\angle APB = \\dfrac{1}{2}\\angle AOB$。</p>"
         },
-        "scene-practice": {
-          "problem_html": "<p>問2：中心 $O$ が辺 $PB$ 上にあるとき、$\\triangle OAP$ が二等辺三角形であることを使って $\\angle AOB = 2\\angle APB$ を説明しなさい。</p>",
-          "hint_html": "<p>$OA = OP$（半径）より $\\angle OAP = \\angle OPA$ です。$\\angle AOB$ は $\\triangle OAP$ の外角にあたります。</p>",
-          "answer_html": "<p>答え：$OA = OP$ より $\\angle OAP = \\angle OPA$。三角形の外角の性質より $\\angle AOB = \\angle OAP + \\angle OPA = 2\\angle APB$。</p>"
+        "scene-explain": {
+          "problem_html": "<p><strong>【証明の筋道をペアで説明】</strong><br>中心 $O$ が $\\angle APB$ の「内部にある場合（②）」について、画面の図を指し示しながら、なぜ $\\angle APB = \\dfrac{1}{2}\\angle AOB$ が成り立つのかをペアで説明し合いましょう。</p>",
+          "hint_html": "<p>点 $P$ と中心 $O$ を通る直径 $PQ$ を引くと、元の角が2つの円周角の和に分かれます。</p>",
+          "answer_html": "<p><strong>説明例：</strong>「直径 $PQ$ を引くと、①の場合と同じ形が左右に2つできます。左側の円周角は左側の中心角の半分、右側の円周角も右側の中心角の半分なので、それらを足した $\\angle APB$ も全体の中心角 $\\angle AOB$ の半分になります。」</p>"
         }
       }
     },
@@ -52,14 +52,14 @@
       "topic": "円周角の定理を使った求角問題",
       "scenes": {
         "scene-note": {
-          "problem_html": "<p><strong>【第3時のノートまとめ】</strong><br>・同じ弧に対する円周角の大きさはすべて等しい。<br>・求める角と同じ弧を見ている別の円周角や中心角を探すのが基本手順。</p>",
-          "hint_html": "<p>図形の中で「どの弧に対する円周角か」を色分けしてなぞると見つけやすくなります。</p>",
-          "answer_html": "<p><strong>板書ポイント：</strong>同じ弧の円周角どうしは等しい（蝶ネクタイ型の図形に注目）。</p>"
+          "problem_html": "<p><strong>【第3時のノートまとめ：同じ弧の円周角】</strong><br>・1つの円で、同じ弧に対する円周角の大きさはすべて等しい。<br>・求める角と同じ弧を見ている別の円周角や中心角を探すのが求角の基本手順。</p>",
+          "hint_html": "<p>図形の中で「どの弧に対する円周角か」を弧の両端に印をつけて確認すると見つけやすくなります。</p>",
+          "answer_html": "<p><strong>板書ポイント：</strong>同じ弧の円周角どうしは等しい（蝶ネクタイ型の図形に注目する）。</p>"
         },
         "scene-practice": {
-          "problem_html": "<p>問3：円周上の4点 $A, B, C, D$ について、同じ弧 $BC$ に対する円周角 $\\angle BAC = 38^\\circ$ のとき、$\\angle BDC$ の大きさを求めなさい。また、中心角 $\\angle BOC$ の大きさも求めなさい。</p>",
-          "hint_html": "<p>どちらも弧 $BC$ に対する円周角と中心角です。</p>",
-          "answer_html": "<p>答え：$\\angle BDC = 38^\\circ$、$\\angle BOC = 38^\\circ \\times 2 = 76^\\circ$</p>"
+          "problem_html": "<p><strong>【演習問題】</strong><br>問1：円周上の4点 $A, B, C, D$ について、同じ弧 $BC$ に対する円周角 $\\angle BAC = 38^\\circ$ のとき、$\\angle BDC$ の大きさと中心角 $\\angle BOC$ の大きさをそれぞれ求めなさい。</p>",
+          "hint_html": "<p>$\\angle BAC$ と $\\angle BDC$ はどちらも弧 $BC$ に対する円周角です。中心角 $\\angle BOC$ は円周角の2倍になります。</p>",
+          "answer_html": "<p><strong>答え：</strong>$\\angle BDC = 38^\\circ$、$\\angle BOC = 38^\\circ \\times 2 = 76^\\circ$</p>"
         }
       }
     },
@@ -67,15 +67,20 @@
       "hour": 4,
       "topic": "円周角と弧の長さの関係",
       "scenes": {
+        "scene-manipulate": {
+          "problem_html": "<p><strong>【弧の長さと円周角の関係を観察】</strong><br>点 $A, B$ をドラッグして弧 $AB$ の長さを2倍、半分と変えたとき、円周角 $\\angle APB$ の大きさがどのように変化するか観察しましょう。</p>",
+          "hint_html": "<p>中心角の大きさが弧の長さに比例することと、円周角が中心角の半分であることを組み合わせて考えます。</p>",
+          "answer_html": "<p><strong>観察のまとめ：</strong>弧の長さが2倍、3倍になると、それに対する円周角の大きさも2倍、3倍になります。</p>"
+        },
         "scene-note": {
-          "problem_html": "<p><strong>【第4時のノートまとめ：円周角と弧】</strong><br>1つの円で、<br>1. 等しい円周角に対する弧の長さは等しい。<br>2. 等しい弧に対する円周角の大きさは等しい。<br>（弧の長さが2倍、3倍になると、円周角も2倍、3倍になる）</p>",
-          "hint_html": "<p>合同な円どうしでも同じ性質が成り立ちます。</p>",
+          "problem_html": "<p><strong>【第4時のノートまとめ：円周角と弧】</strong><br>1つの円で、<br>1. 等しい円周角に対する弧の長さは等しい。<br>2. 等しい弧に対する円周角の大きさは等しい。<br>（合同な円どうしでも同じ性質が成り立つ）</p>",
+          "hint_html": "<p>円周を等分する問題では、1目盛り分の弧に対する円周角を基準にすると簡単に計算できます。</p>",
           "answer_html": "<p><strong>板書ポイント：</strong>円周角の大きさは、その弧の長さに比例する。</p>"
         },
         "scene-practice": {
-          "problem_html": "<p>問4：円周を $6$ 等分する点 $A, B, C, D, E, F$ をとるとき、弧 $AB$ 1つ分に対する円周角 $\\angle ACB$ の大きさを求めなさい。</p>",
-          "hint_html": "<p>円周全体（$360^\\circ$ の中心角）の $\\dfrac{1}{6}$ に対する中心角をまず求めます。</p>",
-          "answer_html": "<p>答え：中心角は $360^\\circ \\div 6 = 60^\\circ$ なので、円周角 $\\angle ACB = 60^\\circ \\div 2 = 30^\\circ$</p>"
+          "problem_html": "<p><strong>【演習問題】</strong><br>問2：円周を $6$ 等分する点 $A, B, C, D, E, F$ を順にとるとき、弧 $AB$ 1つ分に対する円周角 $\\angle ACB$ の大きさを求めなさい。また、弧 $AD$（3つ分）に対する円周角 $\\angle ABD$ の大きさも求めなさい。</p>",
+          "hint_html": "<p>円周全体（中心角 $360^\\circ$）の $\\dfrac{1}{6}$ に対する中心角をまず求め、その半分が円周角になります。</p>",
+          "answer_html": "<p><strong>答え：</strong><br>・弧 $AB$ 1つ分：中心角が $360^\\circ \\div 6 = 60^\\circ$ なので、$\\angle ACB = 60^\\circ \\div 2 = 30^\\circ$<br>・弧 $AD$ 3つ分：弧が3倍なので、$\\angle ABD = 30^\\circ \\times 3 = 90^\\circ$（半円の弧に対する円周角）</p>"
         }
       }
     },
@@ -86,12 +91,17 @@
         "scene-note": {
           "problem_html": "<p><strong>【第5時のノートまとめ：求角の着眼点】</strong><br>1. 同じ弧に対する円周角（等しい角）を移す。<br>2. 中心を通る線があれば、中心角（2倍・半分）や二等辺三角形（半径が等しい）を使う。<br>3. 三角形の内角・外角の性質と組み合わせる。</p>",
           "hint_html": "<p>補助線を1本引いて同じ弧の円周角をつくると解ける問題が多くあります。</p>",
-          "answer_html": "<p><strong>板書ポイント：</strong>「同じ弧を見つける」「中心角とセットで見る」の2点を常に意識する。</p>"
+          "answer_html": "<p><strong>板書ポイント：</strong>「どの弧を見ているか」を常に意識して図形を読み取る。</p>"
         },
         "scene-practice": {
-          "problem_html": "<p>問5：中心角が $130^\\circ$ の優弧（大きい方の弧）に対する円周角の大きさを求めなさい。</p>",
-          "hint_html": "<p>優弧に対する中心角は $360^\\circ - 130^\\circ = 230^\\circ$ です。</p>",
-          "answer_html": "<p>答え：$230^\\circ \\div 2 = 115^\\circ$</p>"
+          "problem_html": "<p><strong>【演習問題】</strong><br>問3：中心角が $130^\\circ$ の劣弧（小さい方の弧）の反対側にある、優弧（大きい方の弧）に対する円周角の大きさを求めなさい。</p>",
+          "hint_html": "<p>優弧に対する中心角は、$360^\\circ$ から小さい方の中心角 $130^\\circ$ をひいて求めます。</p>",
+          "answer_html": "<p><strong>答え：</strong>優弧に対する中心角は $360^\\circ - 130^\\circ = 230^\\circ$ なので、円周角は $230^\\circ \\div 2 = 115^\\circ$</p>"
+        },
+        "scene-explain": {
+          "problem_html": "<p><strong>【解き方の根拠をペアで説明】</strong><br>問3で答えが $65^\\circ$（$130^\\circ \\div 2$）ではなく $115^\\circ$ になる理由を、「どの弧に対する中心角と円周角か」に着目してペアで説明しましょう。</p>",
+          "hint_html": "<p>$130^\\circ$ の中心角が見ている弧と、求めたい円周角が見ている弧が「反対側（優弧）」であることに注目します。</p>",
+          "answer_html": "<p><strong>説明例：</strong>「円周角の定理は『同じ弧に対する』中心角と円周角で成り立ちます。求めたい円周角は大きい方の弧（優弧）に対する角なので、同じ優弧に対する中心角 $360^\\circ - 130^\\circ = 230^\\circ$ の半分を計算して $115^\\circ$ になります。」</p>"
         }
       }
     }
