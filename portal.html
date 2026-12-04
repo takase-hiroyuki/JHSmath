@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>画面・機能案内ポータル | JHSmath</title>
+  <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="./common.css" />
+</head>
+<body data-page="portal">
+  <header>
+    <div class="container">
+      <div class="header-top">
+        <div>
+          <h1>
+            JHSmath 画面・機能案内
+            <span class="badge-count">全5画面</span>
+          </h1>
+          <p class="subtitle">生徒向けの学習画面と、授業提示・教材作成用ツールの一覧です</p>
+        </div>
+        <div class="btn-row">
+          <a class="btn" href="./index.html">トップページ（単元一覧）へ</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="panel">
+      <div class="rubric-card-header">
+        <h2 class="rubric-card-title">1. 生徒・授業で使う画面</h2>
+        <span class="unit-tag">端末への履歴・個人データの保存なし</span>
+      </div>
+      <div class="rubrics-list">
+        <article class="rubric-step-row">
+          <div class="rubric-step-main" style="flex-direction: column; gap: 0.25rem;">
+            <div style="display: flex; align-items: center; gap: 0.5rem; flex-wrap: wrap;">
+              <span class="step-badge">トップページ</span>
+              <span class="id-tag">index.html</span>
+              <strong>単元選択・検索ハブ</strong>
+            </div>
+            <p class="card-motif">学習場面（触る・ノート・練習など）と学年・キーワードで全85単元を絞り込み、各単元の学習画面へ移動する入り口です。</p>
+          </div>
+          <a class="btn" href="./index.html">開く →</a>
+        </article>
+
+        <article class="rubric-step-row">
+          <div class="rubric-step-main" style="flex-direction: column; gap: 0.25rem;">
+            <div style="display: flex; align-items: center; gap: 0.5rem; flex-wrap: wrap;">
+              <span class="step-badge s2">学習本編</span>
+              <span class="id-tag">drill.html</span>
+              <strong>個別単元の操作・ノート・演習画面</strong>
+            </div>
+            <p class="card-motif">URLパラメータ（例：<code>?id=svg-3-19&amp;scene=scene-manipulate&amp;hour=1</code>）に応じて、図形操作ステージ・ノート見本・問題を表示します。</p>
+          </div>
+          <a class="btn btn-outline" href="./drill.html?id=svg-3-19&amp;scene=scene-manipulate&amp;hour=1">サンプル（円周角）を開く →</a>
+        </article>
+
+        <article class="rubric-step-row">
+          <div class="rubric-step-main" style="flex-direction: column; gap: 0.25rem;">
+            <div style="display: flex; align-items: center; gap: 0.5rem; flex-wrap: wrap;">
+              <span class="step-badge s3">目標確認・提示</span>
+              <span class="id-tag">rubrics.html</span>
+              <strong>全85単元の学習目標（ルーブリック）一覧</strong>
+            </div>
+            <p class="card-motif">全単元の4段階目標の確認、1単元の拡大提示（「大きく表示」）、A4配布用印刷、各ステップに対応する学習画面への直接移動ができます。</p>
+          </div>
+          <a class="btn btn-outline" href="./rubrics.html">開く →</a>
+        </article>
+      </div>
+    </section>
+
+    <section class="panel">
+      <div class="rubric-card-header">
+        <h2 class="rubric-card-title">2. 教員・教材作成用ツール</h2>
+        <span class="unit-tag">SVGアイコン・バナー確認</span>
+      </div>
+      <div class="rubrics-list">
+        <article class="rubric-step-row">
+          <div class="rubric-step-main" style="flex-direction: column; gap: 0.25rem;">
+            <div style="display: flex; align-items: center; gap: 0.5rem; flex-wrap: wrap;">
+              <span class="step-badge s4">素材一覧</span>
+              <span class="id-tag">svg-gallery.html</span>
+              <strong>85単元 SVG アイコン一覧・プレビュー</strong>
+            </div>
+            <p class="card-motif">全85単元の正方形アイコン（1:1）とキーワード・モチーフ・配当時間の一覧閲覧、および単元ID（<code>svg-X-XX</code>）のワンクリックコピーができます。</p>
+          </div>
+          <a class="back-link" href="./svg-gallery.html">開く →</a>
+        </article>
+
+        <article class="rubric-step-row">
+          <div class="rubric-step-main" style="flex-direction: column; gap: 0.25rem;">
+            <div style="display: flex; align-items: center; gap: 0.5rem; flex-wrap: wrap;">
+              <span class="step-badge s4">バナー合成</span>
+              <span class="id-tag">svg-banner-composer.html</span>
+              <strong>場面×単元バナー合成・プレビューツール</strong>
+            </div>
+            <p class="card-motif">学習場面（背景テンプレート）と単元アイコンを組み合わせたヘッダーバナー（600×180）のプレビューと、SVG / JSON スニペットのコピーができます。</p>
+          </div>
+          <a class="back-link" href="./svg-banner-composer.html">開く →</a>
+        </article>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
