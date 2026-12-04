@@ -6,7 +6,25 @@
     "keyword": "素因数分解",
     "hours": 3,
     "motif": "数を素数の積に枝分かれさせて分解する図",
-    "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' width='48' height='48'><rect width='64' height='64' rx='12' fill='#eff6ff'/><circle cx='32' cy='14' r='6' fill='#2563eb'/><line x1='28' y1='19' x2='20' y2='30' stroke='#64748b' stroke-width='2' stroke-linecap='round'/><line x1='36' y1='19' x2='44' y2='30' stroke='#64748b' stroke-width='2' stroke-linecap='round'/><circle cx='18' cy='34' r='5' fill='#ef4444'/><circle cx='46' cy='34' r='5' fill='#93c5fd'/><line x1='43' y1='38' x2='36' y2='48' stroke='#64748b' stroke-width='2' stroke-linecap='round'/><line x1='49' y1='38' x2='54' y2='48' stroke='#64748b' stroke-width='2' stroke-linecap='round'/><circle cx='34' cy='51' r='4.5' fill='#ef4444'/><circle cx='55' cy='51' r='4.5' fill='#ef4444'/></svg>"
+    "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' width='48' height='48'><rect width='64' height='64' rx='12' fill='#eff6ff'/><circle cx='32' cy='14' r='6' fill='#2563eb'/><line x1='28' y1='19' x2='20' y2='30' stroke='#64748b' stroke-width='2' stroke-linecap='round'/><line x1='36' y1='19' x2='44' y2='30' stroke='#64748b' stroke-width='2' stroke-linecap='round'/><circle cx='18' cy='34' r='5' fill='#ef4444'/><circle cx='46' cy='34' r='5' fill='#93c5fd'/><line x1='43' y1='38' x2='36' y2='48' stroke='#64748b' stroke-width='2' stroke-linecap='round'/><line x1='49' y1='38' x2='54' y2='48' stroke='#64748b' stroke-width='2' stroke-linecap='round'/><circle cx='34' cy='51' r='4.5' fill='#ef4444'/><circle cx='55' cy='51' r='4.5' fill='#ef4444'/></svg>",
+    "rubric": [
+      {
+        "step": 1,
+        "goal": "素数の意味とわり算の筆算を、ていねいにノートに写せる。"
+      },
+      {
+        "step": 2,
+        "goal": "ノートを見ながら、小さな数を素数のかけ算に分解できる。"
+      },
+      {
+        "step": 3,
+        "goal": "ヒントを見ずに、いろいろな数を1人で素因数分解できる。"
+      },
+      {
+        "step": 4,
+        "goal": "素因数分解の式から、約数や倍数の見つけ方を説明できる。"
+      }
+    ]
   },
   {
     "id": "svg-1-02",
@@ -15,7 +33,25 @@
     "keyword": "累乗と指数",
     "hours": 1,
     "motif": "同じ数の掛け算を右上の小さな数字で表す図",
-    "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' width='48' height='48'><rect width='64' height='64' rx='12' fill='#eff6ff'/><rect x='16' y='24' width='22' height='24' rx='4' fill='none' stroke='#2563eb' stroke-width='2.5'/><rect x='41' y='14' width='12' height='14' rx='3' fill='#ef4444'/></svg>"
+    "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' width='48' height='48'><rect width='64' height='64' rx='12' fill='#eff6ff'/><rect x='16' y='24' width='22' height='24' rx='4' fill='none' stroke='#2563eb' stroke-width='2.5'/><rect x='41' y='14' width='12' height='14' rx='3' fill='#ef4444'/></svg>",
+    "rubric": [
+      {
+        "step": 1,
+        "goal": "累乗と指数の書き方の例を、ていねいにノートに写せる。"
+      },
+      {
+        "step": 2,
+        "goal": "ノートを見ながら、同じ数のかけ算を累乗の形で表せる。"
+      },
+      {
+        "step": 3,
+        "goal": "ヒントを見ずに、累乗の計算を1人で正しく求められる。"
+      },
+      {
+        "step": 4,
+        "goal": "指数の意味を、同じ数のかけ算の式を使って説明できる。"
+      }
+    ]
   },
   {
     "id": "svg-1-03",
@@ -24,7 +60,25 @@
     "keyword": "正の数・負の数",
     "hours": 3,
     "motif": "温度計の0度を基準にしたプラスとマイナスの目盛り",
-    "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' width='48' height='48'><rect width='64' height='64' rx='12' fill='#eff6ff'/><rect x='26' y='10' width='12' height='44' rx='6' fill='none' stroke='#64748b' stroke-width='2'/><line x1='22' y1='32' x2='42' y2='32' stroke='#64748b' stroke-width='2'/><line x1='32' y1='32' x2='32' y2='16' stroke='#ef4444' stroke-width='4' stroke-linecap='round'/><line x1='32' y1='32' x2='32' y2='48' stroke='#2563eb' stroke-width='4' stroke-linecap='round'/></svg>"
+    "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' width='48' height='48'><rect width='64' height='64' rx='12' fill='#eff6ff'/><rect x='26' y='10' width='12' height='44' rx='6' fill='none' stroke='#64748b' stroke-width='2'/><line x1='22' y1='32' x2='42' y2='32' stroke='#64748b' stroke-width='2'/><line x1='32' y1='32' x2='32' y2='16' stroke='#ef4444' stroke-width='4' stroke-linecap='round'/><line x1='32' y1='32' x2='32' y2='48' stroke='#2563eb' stroke-width='4' stroke-linecap='round'/></svg>",
+    "rubric": [
+      {
+        "step": 1,
+        "goal": "＋・－の符号と正の数・負の数の例を、ていねいにノートに写せる。"
+      },
+      {
+        "step": 2,
+        "goal": "ノートを見ながら、反対の性質をもつ量を正負の数で表せる。"
+      },
+      {
+        "step": 3,
+        "goal": "ヒントを見ずに、基準とのちがいを1人で正負の数で表せる。"
+      },
+      {
+        "step": 4,
+        "goal": "身のまわりの例をあげて、負の数の意味を友だちに説明できる。"
+      }
+    ]
   },
   {
     "id": "svg-1-04",
@@ -33,7 +87,25 @@
     "keyword": "数直線・原点",
     "hours": 1,
     "motif": "0を中心に左右へ伸びる矢印付き数直線",
-    "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' width='48' height='48'><rect width='64' height='64' rx='12' fill='#eff6ff'/><line x1='10' y1='32' x2='54' y2='32' stroke='#64748b' stroke-width='2' stroke-linecap='round'/><polyline points='14,28 10,32 14,36' fill='none' stroke='#2563eb' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/><polyline points='50,28 54,32 50,36' fill='none' stroke='#ef4444' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/><line x1='21' y1='29' x2='21' y2='35' stroke='#64748b' stroke-width='1.5'/><line x1='43' y1='29' x2='43' y2='35' stroke='#64748b' stroke-width='1.5'/><circle cx='32' cy='32' r='4' fill='#ef4444'/></svg>"
+    "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' width='48' height='48'><rect width='64' height='64' rx='12' fill='#eff6ff'/><line x1='10' y1='32' x2='54' y2='32' stroke='#64748b' stroke-width='2' stroke-linecap='round'/><polyline points='14,28 10,32 14,36' fill='none' stroke='#2563eb' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/><polyline points='50,28 54,32 50,36' fill='none' stroke='#ef4444' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/><line x1='21' y1='29' x2='21' y2='35' stroke='#64748b' stroke-width='1.5'/><line x1='43' y1='29' x2='43' y2='35' stroke='#64748b' stroke-width='1.5'/><circle cx='32' cy='32' r='4' fill='#ef4444'/></svg>",
+    "rubric": [
+      {
+        "step": 1,
+        "goal": "原点と正の方向・負の方向をかいた数直線を、ノートに写せる。"
+      },
+      {
+        "step": 2,
+        "goal": "ノートを見ながら、正の数や負の数を数直線上に点で表せる。"
+      },
+      {
+        "step": 3,
+        "goal": "ヒントを見ずに、数直線を使って数の大小を不等号で表せる。"
+      },
+      {
+        "step": 4,
+        "goal": "数直線上の位置をもとに、数の大小の決め方を説明できる。"
+      }
+    ]
   },
   {
     "id": "svg-1-05",
@@ -42,7 +114,25 @@
     "keyword": "絶対値",
     "hours": 1,
     "motif": "数直線上の原点0からの左右等しい距離の弧",
-    "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' width='48' height='48'><rect width='64' height='64' rx='12' fill='#eff6ff'/><line x1='8' y1='42' x2='56' y2='42' stroke='#64748b' stroke-width='1.5' stroke-linecap='round'/><path d='M 16 38 Q 24 22, 32 38' fill='none' stroke='#ef4444' stroke-width='2.5' stroke-linecap='round'/><path d='M 32 38 Q 40 22, 48 38' fill='none' stroke='#ef4444' stroke-width='2.5' stroke-linecap='round'/><circle cx='16' cy='42' r='3' fill='#2563eb'/><circle cx='32' cy='42' r='2.5' fill='#64748b'/><circle cx='48' cy='42' r='3' fill='#2563eb'/></svg>"
+    "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' width='48' height='48'><rect width='64' height='64' rx='12' fill='#eff6ff'/><line x1='8' y1='42' x2='56' y2='42' stroke='#64748b' stroke-width='1.5' stroke-linecap='round'/><path d='M 16 38 Q 24 22, 32 38' fill='none' stroke='#ef4444' stroke-width='2.5' stroke-linecap='round'/><path d='M 32 38 Q 40 22, 48 38' fill='none' stroke='#ef4444' stroke-width='2.5' stroke-linecap='round'/><circle cx='16' cy='42' r='3' fill='#2563eb'/><circle cx='32' cy='42' r='2.5' fill='#64748b'/><circle cx='48' cy='42' r='3' fill='#2563eb'/></svg>",
+    "rubric": [
+      {
+        "step": 1,
+        "goal": "絶対値の意味と数直線上の距離の図を、ていねいにノートに写せる。"
+      },
+      {
+        "step": 2,
+        "goal": "ノートを見ながら、正の数や負の数の絶対値を求められる。"
+      },
+      {
+        "step": 3,
+        "goal": "ヒントを見ずに、絶対値をもとに負の数の大小を1人で比べられる。"
+      },
+      {
+        "step": 4,
+        "goal": "絶対値が等しい2つの数の関係を、数直線を使って説明できる。"
+      }
+    ]
   },
   {
     "id": "svg-1-06",
@@ -51,7 +141,25 @@
     "keyword": "正負の数の加法・減法",
     "hours": 8,
     "motif": "数直線上を右と左へ移動する矢印",
-    "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' width='48' height='48'><rect width='64' height='64' rx='12' fill='#eff6ff'/><line x1='10' y1='44' x2='54' y2='44' stroke='#64748b' stroke-width='1.8' stroke-linecap='round'/><path d='M 18 36 L 46 36' fill='none' stroke='#ef4444' stroke-width='2.5' stroke-linecap='round'/><polyline points='42,32 46,36 42,40' fill='none' stroke='#ef4444' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'/><path d='M 46 24 L 26 24' fill='none' stroke='#2563eb' stroke-width='2.5' stroke-linecap='round'/><polyline points='30,20 26,24 30,28' fill='none' stroke='#2563eb' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'/></svg>"
+    "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' width='48' height='48'><rect width='64' height='64' rx='12' fill='#eff6ff'/><line x1='10' y1='44' x2='54' y2='44' stroke='#64748b' stroke-width='1.8' stroke-linecap='round'/><path d='M 18 36 L 46 36' fill='none' stroke='#ef4444' stroke-width='2.5' stroke-linecap='round'/><polyline points='42,32 46,36 42,40' fill='none' stroke='#ef4444' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'/><path d='M 46 24 L 26 24' fill='none' stroke='#2563eb' stroke-width='2.5' stroke-linecap='round'/><polyline points='30,20 26,24 30,28' fill='none' stroke='#2563eb' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'/></svg>",
+    "rubric": [
+      {
+        "step": 1,
+        "goal": "同符号・異符号のたし算とひき算のルールを、ノートに写せる。"
+      },
+      {
+        "step": 2,
+        "goal": "ノートを見ながら、符号に気をつけてたし算・ひき算ができる。"
+      },
+      {
+        "step": 3,
+        "goal": "ヒントを見ずに、正負の数の加法・減法を1人で計算できる。"
+      },
+      {
+        "step": 4,
+        "goal": "ひき算をたし算になおして計算する理由を、数直線で説明できる。"
+      }
+    ]
   },
   {
     "id": "svg-1-07",
@@ -60,7 +168,25 @@
     "keyword": "逆数",
     "hours": 7,
     "motif": "分数の分子と分母が上下に入れ替わる矢印",
-    "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' width='48' height='48'><rect width='64' height='64' rx='12' fill='#eff6ff'/><rect x='16' y='16' width='12' height='10' rx='2' fill='#2563eb'/><line x1='14' y1='32' x2='30' y2='32' stroke='#64748b' stroke-width='2'/><rect x='16' y='38' width='12' height='10' rx='2' fill='#ef4444'/><path d='M 36 21 C 46 21, 46 43, 36 43' fill='none' stroke='#64748b' stroke-width='2' stroke-linecap='round'/><polyline points='39,40 36,43 39,46' fill='none' stroke='#64748b' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/><polyline points='39,18 36,21 39,24' fill='none' stroke='#64748b' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/></svg>"
+    "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' width='48' height='48'><rect width='64' height='64' rx='12' fill='#eff6ff'/><rect x='16' y='16' width='12' height='10' rx='2' fill='#2563eb'/><line x1='14' y1='32' x2='30' y2='32' stroke='#64748b' stroke-width='2'/><rect x='16' y='38' width='12' height='10' rx='2' fill='#ef4444'/><path d='M 36 21 C 46 21, 46 43, 36 43' fill='none' stroke='#64748b' stroke-width='2' stroke-linecap='round'/><polyline points='39,40 36,43 39,46' fill='none' stroke='#64748b' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/><polyline points='39,18 36,21 39,24' fill='none' stroke='#64748b' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/></svg>",
+    "rubric": [
+      {
+        "step": 1,
+        "goal": "逆数の意味とわり算をかけ算になおす式を、ノートに写せる。"
+      },
+      {
+        "step": 2,
+        "goal": "ノートを見ながら、分数や整数の逆数を正しく求められる。"
+      },
+      {
+        "step": 3,
+        "goal": "ヒントを見ずに、逆数を使って正負の数のわり算を1人で計算できる。"
+      },
+      {
+        "step": 4,
+        "goal": "負の数どうしのかけ算・わり算の符号の決め方を説明できる。"
+      }
+    ]
   },
   {
     "id": "svg-1-08",
@@ -69,7 +195,25 @@
     "keyword": "分配法則",
     "hours": 5,
     "motif": "かっこの外の数から中の2つの項へ伸びる矢印",
-    "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' width='48' height='48'><rect width='64' height='64' rx='12' fill='#eff6ff'/><circle cx='16' cy='36' r='5' fill='#ef4444'/><path d='M 27 26 Q 23 36, 27 46' fill='none' stroke='#64748b' stroke-width='2' stroke-linecap='round'/><path d='M 51 26 Q 55 36, 51 46' fill='none' stroke='#64748b' stroke-width='2' stroke-linecap='round'/><rect x='30' y='31' width='7' height='10' rx='2' fill='#2563eb'/><rect x='41' y='31' width='7' height='10' rx='2' fill='#2563eb'/><path d='M 17 29 Q 25 16, 33 28' fill='none' stroke='#ef4444' stroke-width='2' stroke-linecap='round'/><path d='M 17 29 Q 31 10, 44 28' fill='none' stroke='#ef4444' stroke-width='2' stroke-linecap='round'/></svg>"
+    "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' width='48' height='48'><rect width='64' height='64' rx='12' fill='#eff6ff'/><circle cx='16' cy='36' r='5' fill='#ef4444'/><path d='M 27 26 Q 23 36, 27 46' fill='none' stroke='#64748b' stroke-width='2' stroke-linecap='round'/><path d='M 51 26 Q 55 36, 51 46' fill='none' stroke='#64748b' stroke-width='2' stroke-linecap='round'/><rect x='30' y='31' width='7' height='10' rx='2' fill='#2563eb'/><rect x='41' y='31' width='7' height='10' rx='2' fill='#2563eb'/><path d='M 17 29 Q 25 16, 33 28' fill='none' stroke='#ef4444' stroke-width='2' stroke-linecap='round'/><path d='M 17 29 Q 31 10, 44 28' fill='none' stroke='#ef4444' stroke-width='2' stroke-linecap='round'/></svg>",
+    "rubric": [
+      {
+        "step": 1,
+        "goal": "計算の順序と分配法則の式・矢印の図を、ていねいにノートに写せる。"
+      },
+      {
+        "step": 2,
+        "goal": "ノートを見ながら、累乗や()のある四則計算を順番どおり解ける。"
+      },
+      {
+        "step": 3,
+        "goal": "ヒントを見ずに、分配法則を使って1人でくふうして計算できる。"
+      },
+      {
+        "step": 4,
+        "goal": "分配法則を使うと計算が楽になる理由を、式で説明できる。"
+      }
+    ]
   },
   {
     "id": "svg-1-09",
@@ -78,7 +222,25 @@
     "keyword": "文字を使った式",
     "hours": 7,
     "motif": "正方形を横につなげた棒の本数のモデル図",
-    "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' width='48' height='48'><rect width='64' height='64' rx='12' fill='#eff6ff'/><rect x='12' y='22' width='14' height='20' fill='none' stroke='#2563eb' stroke-width='2.5'/><rect x='26' y='22' width='14' height='20' fill='none' stroke='#2563eb' stroke-width='2.5'/><rect x='40' y='22' width='14' height='20' fill='none' stroke='#ef4444' stroke-width='2.5' stroke-dasharray='3,2'/></svg>"
+    "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' width='48' height='48'><rect width='64' height='64' rx='12' fill='#eff6ff'/><rect x='12' y='22' width='14' height='20' fill='none' stroke='#2563eb' stroke-width='2.5'/><rect x='26' y='22' width='14' height='20' fill='none' stroke='#2563eb' stroke-width='2.5'/><rect x='40' y='22' width='14' height='20' fill='none' stroke='#ef4444' stroke-width='2.5' stroke-dasharray='3,2'/></svg>",
+    "rubric": [
+      {
+        "step": 1,
+        "goal": "×・÷を省く文字式のルールと例を、ていねいにノートに写せる。"
+      },
+      {
+        "step": 2,
+        "goal": "ノートを見ながら、数量を文字式のきまりにしたがって表せる。"
+      },
+      {
+        "step": 3,
+        "goal": "ヒントを見ずに、速さや割合などの数量を1人で文字式に表せる。"
+      },
+      {
+        "step": 4,
+        "goal": "文字式がどんな数量を表しているかを、具体的に説明できる。"
+      }
+    ]
   },
   {
     "id": "svg-1-10",
@@ -87,7 +249,25 @@
     "keyword": "代入と式の値",
     "hours": 2,
     "motif": "文字の箱に数字のブロックを入れる図",
-    "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' width='48' height='48'><rect width='64' height='64' rx='12' fill='#eff6ff'/><polyline points='20,34 20,50 44,50 44,34' fill='none' stroke='#2563eb' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'/><rect x='25' y='14' width='14' height='14' rx='3' fill='#ef4444'/><line x1='32' y1='30' x2='32' y2='42' stroke='#64748b' stroke-width='2' stroke-linecap='round'/><polyline points='28,38 32,42 36,38' fill='none' stroke='#64748b' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/></svg>"
+    "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' width='48' height='48'><rect width='64' height='64' rx='12' fill='#eff6ff'/><polyline points='20,34 20,50 44,50 44,34' fill='none' stroke='#2563eb' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'/><rect x='25' y='14' width='14' height='14' rx='3' fill='#ef4444'/><line x1='32' y1='30' x2='32' y2='42' stroke='#64748b' stroke-width='2' stroke-linecap='round'/><polyline points='28,38 32,42 36,38' fill='none' stroke='#64748b' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/></svg>",
+    "rubric": [
+      {
+        "step": 1,
+        "goal": "文字に数を代入して式の値を求める手順を、ノートに写せる。"
+      },
+      {
+        "step": 2,
+        "goal": "ノートを見ながら、正の数を文字に代入して式の値を求められる。"
+      },
+      {
+        "step": 3,
+        "goal": "ヒントを見ずに、負の数を()をつけて代入し1人で計算できる。"
+      },
+      {
+        "step": 4,
+        "goal": "負の数を代入するときに()が必要な理由を、友だちに説明できる。"
+      }
+    ]
   },
   {
     "id": "svg-1-11",
@@ -96,7 +276,25 @@
     "keyword": "項と係数",
     "hours": 6,
     "motif": "多項式を項ごとに区切り数字部分を強調した図",
-    "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' width='48' height='48'><rect width='64' height='64' rx='12' fill='#eff6ff'/><rect x='10' y='22' width='20' height='20' rx='4' fill='none' stroke='#2563eb' stroke-width='2'/><rect x='13' y='26' width='6' height='12' rx='1.5' fill='#ef4444'/><rect x='21' y='26' width='6' height='12' rx='1.5' fill='#93c5fd'/><rect x='34' y='22' width='20' height='20' rx='4' fill='none' stroke='#2563eb' stroke-width='2'/><rect x='37' y='26' width='6' height='12' rx='1.5' fill='#ef4444'/><rect x='45' y='26' width='6' height='12' rx='1.5' fill='#93c5fd'/></svg>"
+    "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' width='48' height='48'><rect width='64' height='64' rx='12' fill='#eff6ff'/><rect x='10' y='22' width='20' height='20' rx='4' fill='none' stroke='#2563eb' stroke-width='2'/><rect x='13' y='26' width='6' height='12' rx='1.5' fill='#ef4444'/><rect x='21' y='26' width='6' height='12' rx='1.5' fill='#93c5fd'/><rect x='34' y='22' width='20' height='20' rx='4' fill='none' stroke='#2563eb' stroke-width='2'/><rect x='37' y='26' width='6' height='12' rx='1.5' fill='#ef4444'/><rect x='45' y='26' width='6' height='12' rx='1.5' fill='#93c5fd'/></svg>",
+    "rubric": [
+      {
+        "step": 1,
+        "goal": "項と係数の意味、同じ文字の項をまとめる例を、ノートに写せる。"
+      },
+      {
+        "step": 2,
+        "goal": "ノートを見ながら、同じ文字の項どうしを1つにまとめられる。"
+      },
+      {
+        "step": 3,
+        "goal": "ヒントを見ずに、1次式のたし算・ひき算を1人で計算できる。"
+      },
+      {
+        "step": 4,
+        "goal": "1次式のひき算で()をはずすときの符号の変わり方を説明できる。"
+      }
+    ]
   },
   {
     "id": "svg-1-12",
@@ -105,7 +303,25 @@
     "keyword": "等式・不等式",
     "hours": 3,
     "motif": "釣り合う天秤と傾く天秤の比較",
-    "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' width='48' height='48'><rect width='64' height='64' rx='12' fill='#eff6ff'/><polygon points='32,36 26,50 38,50' fill='#64748b'/><line x1='14' y1='26' x2='50' y2='38' stroke='#2563eb' stroke-width='2.5' stroke-linecap='round'/><circle cx='16' cy='21' r='4' fill='#93c5fd'/><circle cx='48' cy='31' r='6' fill='#ef4444'/></svg>"
+    "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' width='48' height='48'><rect width='64' height='64' rx='12' fill='#eff6ff'/><polygon points='32,36 26,50 38,50' fill='#64748b'/><line x1='14' y1='26' x2='50' y2='38' stroke='#2563eb' stroke-width='2.5' stroke-linecap='round'/><circle cx='16' cy='21' r='4' fill='#93c5fd'/><circle cx='48' cy='31' r='6' fill='#ef4444'/></svg>",
+    "rubric": [
+      {
+        "step": 1,
+        "goal": "等式・不等式と左辺・右辺、≧・≦の意味を、ノートに写せる。"
+      },
+      {
+        "step": 2,
+        "goal": "ノートを見ながら、数量の等しい関係や大小を式に表せる。"
+      },
+      {
+        "step": 3,
+        "goal": "ヒントを見ずに、文章の条件を1人で等式や不等式に表せる。"
+      },
+      {
+        "step": 4,
+        "goal": "等式や不等式が表す数量の関係を、言葉で友だちに説明できる。"
+      }
+    ]
   },
   {
     "id": "svg-1-13",
@@ -114,7 +330,25 @@
     "keyword": "方程式と等式の性質",
     "hours": 4,
     "motif": "左右の皿に同じ重りを乗せ降ろしする天秤",
-    "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' width='48' height='48'><rect width='64' height='64' rx='12' fill='#eff6ff'/><polygon points='32,34 26,50 38,50' fill='#64748b'/><line x1='12' y1='32' x2='52' y2='32' stroke='#2563eb' stroke-width='2.5' stroke-linecap='round'/><rect x='13' y='22' width='10' height='8' rx='2' fill='#2563eb'/><rect x='41' y='22' width='10' height='8' rx='2' fill='#2563eb'/><circle cx='18' cy='16' r='3.5' fill='#ef4444'/><circle cx='46' cy='16' r='3.5' fill='#ef4444'/></svg>"
+    "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' width='48' height='48'><rect width='64' height='64' rx='12' fill='#eff6ff'/><polygon points='32,34 26,50 38,50' fill='#64748b'/><line x1='12' y1='32' x2='52' y2='32' stroke='#2563eb' stroke-width='2.5' stroke-linecap='round'/><rect x='13' y='22' width='10' height='8' rx='2' fill='#2563eb'/><rect x='41' y='22' width='10' height='8' rx='2' fill='#2563eb'/><circle cx='18' cy='16' r='3.5' fill='#ef4444'/><circle cx='46' cy='16' r='3.5' fill='#ef4444'/></svg>",
+    "rubric": [
+      {
+        "step": 1,
+        "goal": "方程式の解の意味と等式の4つの性質を、ノートに写せる。"
+      },
+      {
+        "step": 2,
+        "goal": "ノートを見ながら、両辺に同じ数をたしたりひいたりして解ける。"
+      },
+      {
+        "step": 3,
+        "goal": "ヒントを見ずに、等式の性質を使って簡単な方程式を1人で解ける。"
+      },
+      {
+        "step": 4,
+        "goal": "方程式を解く手順を、てんびんのつり合いにたとえて説明できる。"
+      }
+    ]
   },
   {
     "id": "svg-1-14",
@@ -123,7 +357,25 @@
     "keyword": "移項",
     "hours": 7,
     "motif": "イコールを飛び越えて符号が反転する項の矢印",
-    "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' width='48' height='48'><rect width='64' height='64' rx='12' fill='#eff6ff'/><line x1='29' y1='34' x2='35' y2='34' stroke='#64748b' stroke-width='2.5' stroke-linecap='round'/><line x1='29' y1='40' x2='35' y2='40' stroke='#64748b' stroke-width='2.5' stroke-linecap='round'/><rect x='12' y='32' width='10' height='10' rx='2' fill='#2563eb'/><rect x='42' y='32' width='10' height='10' rx='2' fill='#ef4444'/><path d='M 17 29 Q 32 12, 47 29' fill='none' stroke='#ef4444' stroke-width='2.5' stroke-linecap='round'/><polyline points='43,28 47,29 47,25' fill='none' stroke='#ef4444' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'/></svg>"
+    "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' width='48' height='48'><rect width='64' height='64' rx='12' fill='#eff6ff'/><line x1='29' y1='34' x2='35' y2='34' stroke='#64748b' stroke-width='2.5' stroke-linecap='round'/><line x1='29' y1='40' x2='35' y2='40' stroke='#64748b' stroke-width='2.5' stroke-linecap='round'/><rect x='12' y='32' width='10' height='10' rx='2' fill='#2563eb'/><rect x='42' y='32' width='10' height='10' rx='2' fill='#ef4444'/><path d='M 17 29 Q 32 12, 47 29' fill='none' stroke='#ef4444' stroke-width='2.5' stroke-linecap='round'/><polyline points='43,28 47,29 47,25' fill='none' stroke='#ef4444' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'/></svg>",
+    "rubric": [
+      {
+        "step": 1,
+        "goal": "移項の矢印と符号が変わるルール、解き方の手順を、ノートに写せる。"
+      },
+      {
+        "step": 2,
+        "goal": "ノートを見ながら、文字の項と数の項を移項して方程式を解ける。"
+      },
+      {
+        "step": 3,
+        "goal": "ヒントを見ずに、()や小数・分数をふくむ方程式を1人で解ける。"
+      },
+      {
+        "step": 4,
+        "goal": "項を反対の辺へ移項すると符号が変わる理由を、式で説明できる。"
+      }
+    ]
   },
   {
     "id": "svg-1-15",
@@ -132,7 +384,25 @@
     "keyword": "比例式",
     "hours": 3,
     "motif": "内側の項と外側の項を線で結ぶ関係図",
-    "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' width='48' height='48'><rect width='64' height='64' rx='12' fill='#eff6ff'/><circle cx='14' cy='32' r='4' fill='#2563eb'/><circle cx='26' cy='32' r='4' fill='#ef4444'/><circle cx='38' cy='32' r='4' fill='#ef4444'/><circle cx='50' cy='32' r='4' fill='#2563eb'/><path d='M 26 26 Q 32 18, 38 26' fill='none' stroke='#ef4444' stroke-width='2'/><path d='M 14 38 Q 32 52, 50 38' fill='none' stroke='#2563eb' stroke-width='2'/></svg>"
+    "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' width='48' height='48'><rect width='64' height='64' rx='12' fill='#eff6ff'/><circle cx='14' cy='32' r='4' fill='#2563eb'/><circle cx='26' cy='32' r='4' fill='#ef4444'/><circle cx='38' cy='32' r='4' fill='#ef4444'/><circle cx='50' cy='32' r='4' fill='#2563eb'/><path d='M 26 26 Q 32 18, 38 26' fill='none' stroke='#ef4444' stroke-width='2'/><path d='M 14 38 Q 32 52, 50 38' fill='none' stroke='#2563eb' stroke-width='2'/></svg>",
+    "rubric": [
+      {
+        "step": 1,
+        "goal": "比例式の性質（外側の積＝内側の積）の式を、ノートに写せる。"
+      },
+      {
+        "step": 2,
+        "goal": "ノートを見ながら、比例式を方程式になおして文字の値を求められる。"
+      },
+      {
+        "step": 3,
+        "goal": "ヒントを見ずに、比例式をつくって文章題を1人で解決できる。"
+      },
+      {
+        "step": 4,
+        "goal": "比例式 $a:b=c:d$ から $ad=bc$ が成り立つ理由を説明できる。"
+      }
+    ]
   },
   {
     "id": "svg-1-16",
@@ -141,7 +411,25 @@
     "keyword": "関数と変域",
     "hours": 5,
     "motif": "入力xが変換装置を通って出力yになる図と数直線範囲",
-    "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' width='48' height='48'><rect width='64' height='64' rx='12' fill='#faf5ff'/><rect x='22' y='20' width='20' height='24' rx='4' fill='rgba(147,51,234,0.15)' stroke='#9333ea' stroke-width='2.5'/><line x1='10' y1='32' x2='22' y2='32' stroke='#2563eb' stroke-width='2.5'/><line x1='42' y1='32' x2='54' y2='32' stroke='#9333ea' stroke-width='2.5'/><polyline points='50,28 54,32 50,36' fill='none' stroke='#9333ea' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'/></svg>"
+    "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' width='48' height='48'><rect width='64' height='64' rx='12' fill='#faf5ff'/><rect x='22' y='20' width='20' height='24' rx='4' fill='rgba(147,51,234,0.15)' stroke='#9333ea' stroke-width='2.5'/><line x1='10' y1='32' x2='22' y2='32' stroke='#2563eb' stroke-width='2.5'/><line x1='42' y1='32' x2='54' y2='32' stroke='#9333ea' stroke-width='2.5'/><polyline points='50,28 54,32 50,36' fill='none' stroke='#9333ea' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'/></svg>",
+    "rubric": [
+      {
+        "step": 1,
+        "goal": "関数の意味と、変域を不等号や数直線で表す図を、ノートに写せる。"
+      },
+      {
+        "step": 2,
+        "goal": "ノートを見ながら、ともなって変わる2つの量が関数か判断できる。"
+      },
+      {
+        "step": 3,
+        "goal": "ヒントを見ずに、変域を不等号と数直線で1人で正しく表せる。"
+      },
+      {
+        "step": 4,
+        "goal": "変域の端にふくまれる場合とふくまれない場合のちがいを説明できる。"
+      }
+    ]
   },
   {
     "id": "svg-1-17",
@@ -150,7 +438,25 @@
     "keyword": "座標軸・座標",
     "hours": 2,
     "motif": "直交するx軸・y軸と点P(x,y)への点線",
-    "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' width='48' height='48'><rect width='64' height='64' rx='12' fill='#faf5ff'/><line x1='10' y1='38' x2='54' y2='38' stroke='#64748b' stroke-width='1.5'/><line x1='24' y1='10' x2='24' y2='54' stroke='#64748b' stroke-width='1.5'/><polyline points='24,20 44,20 44,38' fill='none' stroke='#9333ea' stroke-width='1.8' stroke-dasharray='3,3'/><circle cx='44' cy='20' r='4' fill='#2563eb'/></svg>"
+    "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' width='48' height='48'><rect width='64' height='64' rx='12' fill='#faf5ff'/><line x1='10' y1='38' x2='54' y2='38' stroke='#64748b' stroke-width='1.5'/><line x1='24' y1='10' x2='24' y2='54' stroke='#64748b' stroke-width='1.5'/><polyline points='24,20 44,20 44,38' fill='none' stroke='#9333ea' stroke-width='1.8' stroke-dasharray='3,3'/><circle cx='44' cy='20' r='4' fill='#2563eb'/></svg>",
+    "rubric": [
+      {
+        "step": 1,
+        "goal": "x軸・y軸・原点と、点の座標の読み方を、ていねいにノートに写せる。"
+      },
+      {
+        "step": 2,
+        "goal": "ノートを見ながら、グラフ上の点の座標を $(x, y)$ で読みとれる。"
+      },
+      {
+        "step": 3,
+        "goal": "ヒントを見ずに、与えられた座標の点を1人で平面上にかき入れられる。"
+      },
+      {
+        "step": 4,
+        "goal": "x軸上やy軸上にある点の座標の特徴を、友だちに説明できる。"
+      }
+    ]
   },
   {
     "id": "svg-1-18",
@@ -159,7 +465,25 @@
     "keyword": "比例のグラフ",
     "hours": 7,
     "motif": "原点を通る右上がりの直線",
-    "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' width='48' height='48'><rect width='64' height='64' rx='12' fill='#faf5ff'/><line x1='10' y1='32' x2='54' y2='32' stroke='#64748b' stroke-width='1.5'/><line x1='32' y1='10' x2='32' y2='54' stroke='#64748b' stroke-width='1.5'/><line x1='14' y1='50' x2='50' y2='14' stroke='#9333ea' stroke-width='2.8' stroke-linecap='round'/><circle cx='32' cy='32' r='3' fill='#2563eb'/></svg>"
+    "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' width='48' height='48'><rect width='64' height='64' rx='12' fill='#faf5ff'/><line x1='10' y1='32' x2='54' y2='32' stroke='#64748b' stroke-width='1.5'/><line x1='32' y1='10' x2='32' y2='54' stroke='#64748b' stroke-width='1.5'/><line x1='14' y1='50' x2='50' y2='14' stroke='#9333ea' stroke-width='2.8' stroke-linecap='round'/><circle cx='32' cy='32' r='3' fill='#2563eb'/></svg>",
+    "rubric": [
+      {
+        "step": 1,
+        "goal": "比例の式 $y=ax$ と、原点を通る直線のグラフを、ノートに写せる。"
+      },
+      {
+        "step": 2,
+        "goal": "ノートを見ながら、1組の $x, y$ の値から比例の式を求められる。"
+      },
+      {
+        "step": 3,
+        "goal": "ヒントを見ずに、比例定数を見てグラフを1人で正しくかける。"
+      },
+      {
+        "step": 4,
+        "goal": "比例定数 $a$ が正のときと負のときのグラフのちがいを説明できる。"
+      }
+    ]
   },
   {
     "id": "svg-1-19",
@@ -168,7 +492,25 @@
     "keyword": "反比例のグラフ（双曲線）",
     "hours": 8,
     "motif": "第1象限と第3象限にある2つのなめらかな曲線",
-    "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' width='48' height='48'><rect width='64' height='64' rx='12' fill='#faf5ff'/><line x1='10' y1='32' x2='54' y2='32' stroke='#64748b' stroke-width='1.5'/><line x1='32' y1='10' x2='32' y2='54' stroke='#64748b' stroke-width='1.5'/><path d='M 36 12 Q 37 27, 52 28' fill='none' stroke='#9333ea' stroke-width='2.5' stroke-linecap='round'/><path d='M 28 52 Q 27 37, 12 36' fill='none' stroke='#9333ea' stroke-width='2.5' stroke-linecap='round'/></svg>"
+    "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' width='48' height='48'><rect width='64' height='64' rx='12' fill='#faf5ff'/><line x1='10' y1='32' x2='54' y2='32' stroke='#64748b' stroke-width='1.5'/><line x1='32' y1='10' x2='32' y2='54' stroke='#64748b' stroke-width='1.5'/><path d='M 36 12 Q 37 27, 52 28' fill='none' stroke='#9333ea' stroke-width='2.5' stroke-linecap='round'/><path d='M 28 52 Q 27 37, 12 36' fill='none' stroke='#9333ea' stroke-width='2.5' stroke-linecap='round'/></svg>",
+    "rubric": [
+      {
+        "step": 1,
+        "goal": "反比例の式 $y=\\frac{a}{x}$ と、双曲線のグラフを、ノートに写せる。"
+      },
+      {
+        "step": 2,
+        "goal": "ノートを見ながら、1組の $x, y$ の値から反比例の式を求められる。"
+      },
+      {
+        "step": 3,
+        "goal": "ヒントを見ずに、対応する点をとって双曲線を1人でかける。"
+      },
+      {
+        "step": 4,
+        "goal": "反比例のグラフがx軸やy軸と交わらない理由を、式で説明できる。"
+      }
+    ]
   },
   {
     "id": "svg-1-20",
@@ -177,7 +519,25 @@
     "keyword": "直線・線分・半直線",
     "hours": 1,
     "motif": "両端の点の有無による3種類の線の比較",
-    "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' width='48' height='48'><rect width='64' height='64' rx='12' fill='#f0fdf4'/><line x1='12' y1='18' x2='52' y2='18' stroke='#16a34a' stroke-width='2'/><line x1='18' y1='32' x2='52' y2='32' stroke='#16a34a' stroke-width='2'/><circle cx='18' cy='32' r='3' fill='#ea580c'/><line x1='18' y1='46' x2='46' y2='46' stroke='#16a34a' stroke-width='2.5'/><circle cx='18' cy='46' r='3' fill='#ea580c'/><circle cx='46' cy='46' r='3' fill='#ea580c'/></svg>"
+    "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' width='48' height='48'><rect width='64' height='64' rx='12' fill='#f0fdf4'/><line x1='12' y1='18' x2='52' y2='18' stroke='#16a34a' stroke-width='2'/><line x1='18' y1='32' x2='52' y2='32' stroke='#16a34a' stroke-width='2'/><circle cx='18' cy='32' r='3' fill='#ea580c'/><line x1='18' y1='46' x2='46' y2='46' stroke='#16a34a' stroke-width='2.5'/><circle cx='18' cy='46' r='3' fill='#ea580c'/><circle cx='46' cy='46' r='3' fill='#ea580c'/></svg>",
+    "rubric": [
+      {
+        "step": 1,
+        "goal": "直線・線分・半直線のちがいと記号の書き方を、ノートに写せる。"
+      },
+      {
+        "step": 2,
+        "goal": "ノートを見ながら、図の中の直線・線分・半直線を記号で表せる。"
+      },
+      {
+        "step": 3,
+        "goal": "ヒントを見ずに、平行や垂直の記号を使って1人で図形の関係を表せる。"
+      },
+      {
+        "step": 4,
+        "goal": "直線・線分・半直線の長さや伸び方のちがいを、図で説明できる。"
+      }
+    ]
   },
   {
     "id": "svg-1-21",
@@ -186,7 +546,25 @@
     "keyword": "平行移動",
     "hours": 2,
     "motif": "同じ向きと長さの平行な矢印でスライドする三角形",
-    "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' width='48' height='48'><rect width='64' height='64' rx='12' fill='#f0fdf4'/><polygon points='14,22 14,44 28,38' fill='rgba(22,163,74,0.15)' stroke='#86efac' stroke-width='2' stroke-linejoin='round'/><polygon points='36,22 36,44 50,38' fill='rgba(22,163,74,0.2)' stroke='#16a34a' stroke-width='2.5' stroke-linejoin='round'/><line x1='16' y1='22' x2='34' y2='22' stroke='#ea580c' stroke-width='2' stroke-dasharray='2,2'/><line x1='16' y1='44' x2='34' y2='44' stroke='#ea580c' stroke-width='2' stroke-dasharray='2,2'/></svg>"
+    "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' width='48' height='48'><rect width='64' height='64' rx='12' fill='#f0fdf4'/><polygon points='14,22 14,44 28,38' fill='rgba(22,163,74,0.15)' stroke='#86efac' stroke-width='2' stroke-linejoin='round'/><polygon points='36,22 36,44 50,38' fill='rgba(22,163,74,0.2)' stroke='#16a34a' stroke-width='2.5' stroke-linejoin='round'/><line x1='16' y1='22' x2='34' y2='22' stroke='#ea580c' stroke-width='2' stroke-dasharray='2,2'/><line x1='16' y1='44' x2='34' y2='44' stroke='#ea580c' stroke-width='2' stroke-dasharray='2,2'/></svg>",
+    "rubric": [
+      {
+        "step": 1,
+        "goal": "平行移動の性質と、対応する点を結ぶ図を、ていねいにノートに写せる。"
+      },
+      {
+        "step": 2,
+        "goal": "ノートを見ながら、指定された向きと長さだけ図形を平行移動できる。"
+      },
+      {
+        "step": 3,
+        "goal": "ヒントを見ずに、方眼や定規を使って平行移動した図形を1人でかける。"
+      },
+      {
+        "step": 4,
+        "goal": "平行移動した2つの図形で、対応する点を結ぶ線分の性質を説明できる。"
+      }
+    ]
   },
   {
     "id": "svg-1-22",
@@ -195,7 +573,25 @@
     "keyword": "回転移動",
     "hours": 1,
     "motif": "中心点Oのまわりに一定の角度だけ回る三角形",
-    "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' width='48' height='48'><rect width='64' height='64' rx='12' fill='#f0fdf4'/><circle cx='20' cy='44' r='3' fill='#ea580c'/><polygon points='20,44 16,20 28,22' fill='none' stroke='#86efac' stroke-width='2' stroke-linejoin='round'/><polygon points='20,44 44,36 42,48' fill='rgba(22,163,74,0.2)' stroke='#16a34a' stroke-width='2.5' stroke-linejoin='round'/><path d='M 24 22 A 22 22 0 0 1 42 36' fill='none' stroke='#ea580c' stroke-width='2' stroke-dasharray='3,2'/></svg>"
+    "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' width='48' height='48'><rect width='64' height='64' rx='12' fill='#f0fdf4'/><circle cx='20' cy='44' r='3' fill='#ea580c'/><polygon points='20,44 16,20 28,22' fill='none' stroke='#86efac' stroke-width='2' stroke-linejoin='round'/><polygon points='20,44 44,36 42,48' fill='rgba(22,163,74,0.2)' stroke='#16a34a' stroke-width='2.5' stroke-linejoin='round'/><path d='M 24 22 A 22 22 0 0 1 42 36' fill='none' stroke='#ea580c' stroke-width='2' stroke-dasharray='3,2'/></svg>",
+    "rubric": [
+      {
+        "step": 1,
+        "goal": "回転移動と回転の中心、点対称移動の図を、ていねいにノートに写せる。"
+      },
+      {
+        "step": 2,
+        "goal": "ノートを見ながら、中心と角度を確かめて図形を回転移動できる。"
+      },
+      {
+        "step": 3,
+        "goal": "ヒントを見ずに、点対称移動（180度回転）した図形を1人でかける。"
+      },
+      {
+        "step": 4,
+        "goal": "回転移動で対応する点と回転の中心との距離の関係を説明できる。"
+      }
+    ]
   },
   {
     "id": "svg-1-23",
@@ -204,7 +600,25 @@
     "keyword": "対称移動",
     "hours": 2,
     "motif": "対称の軸を折り目として反転する三角形",
-    "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' width='48' height='48'><rect width='64' height='64' rx='12' fill='#f0fdf4'/><line x1='32' y1='10' x2='32' y2='54' stroke='#ea580c' stroke-width='2' stroke-dasharray='3,3'/><polygon points='24,20 12,34 24,44' fill='rgba(22,163,74,0.15)' stroke='#86efac' stroke-width='2' stroke-linejoin='round'/><polygon points='40,20 52,34 40,44' fill='rgba(22,163,74,0.2)' stroke='#16a34a' stroke-width='2.5' stroke-linejoin='round'/></svg>"
+    "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' width='48' height='48'><rect width='64' height='64' rx='12' fill='#f0fdf4'/><line x1='32' y1='10' x2='32' y2='54' stroke='#ea580c' stroke-width='2' stroke-dasharray='3,3'/><polygon points='24,20 12,34 24,44' fill='rgba(22,163,74,0.15)' stroke='#86efac' stroke-width='2' stroke-linejoin='round'/><polygon points='40,20 52,34 40,44' fill='rgba(22,163,74,0.2)' stroke='#16a34a' stroke-width='2.5' stroke-linejoin='round'/></svg>",
+    "rubric": [
+      {
+        "step": 1,
+        "goal": "対称移動と対称の軸、垂直二等分線の関係を、ていねいにノートに写せる。"
+      },
+      {
+        "step": 2,
+        "goal": "ノートを見ながら、対称の軸を折り目として対称移動した図形をかける。"
+      },
+      {
+        "step": 3,
+        "goal": "ヒントを見ずに、2つの合同な図形の移動方法を1人で答えられる。"
+      },
+      {
+        "step": 4,
+        "goal": "対称の軸が対応する2点を結ぶ線分とどんな関係にあるか説明できる。"
+      }
+    ]
   },
   {
     "id": "svg-1-24",
@@ -213,7 +627,25 @@
     "keyword": "垂直二等分線の作図",
     "hours": 2,
     "motif": "線分の両端を中心とする2つの交わる円弧と垂線",
-    "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' width='48' height='48'><rect width='64' height='64' rx='12' fill='#f0fdf4'/><line x1='14' y1='32' x2='50' y2='32' stroke='#64748b' stroke-width='2'/><path d='M 26 14 A 20 20 0 0 1 26 50' fill='none' stroke='#86efac' stroke-width='1.8'/><path d='M 38 14 A 20 20 0 0 0 38 50' fill='none' stroke='#86efac' stroke-width='1.8'/><line x1='32' y1='10' x2='32' y2='54' stroke='#16a34a' stroke-width='2.5'/><polyline points='32,27 37,27 37,32' fill='none' stroke='#ea580c' stroke-width='1.5'/></svg>"
+    "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' width='48' height='48'><rect width='64' height='64' rx='12' fill='#f0fdf4'/><line x1='14' y1='32' x2='50' y2='32' stroke='#64748b' stroke-width='2'/><path d='M 26 14 A 20 20 0 0 1 26 50' fill='none' stroke='#86efac' stroke-width='1.8'/><path d='M 38 14 A 20 20 0 0 0 38 50' fill='none' stroke='#86efac' stroke-width='1.8'/><line x1='32' y1='10' x2='32' y2='54' stroke='#16a34a' stroke-width='2.5'/><polyline points='32,27 37,27 37,32' fill='none' stroke='#ea580c' stroke-width='1.5'/></svg>",
+    "rubric": [
+      {
+        "step": 1,
+        "goal": "線分の垂直二等分線の作図手順とコンパス弧の図を、ノートに写せる。"
+      },
+      {
+        "step": 2,
+        "goal": "ノートを見ながら、定規とコンパスで垂直二等分線を作図できる。"
+      },
+      {
+        "step": 3,
+        "goal": "ヒントを見ずに、線分の中点や垂直二等分線を1人で正しく作図できる。"
+      },
+      {
+        "step": 4,
+        "goal": "2点から等しい距離にある点の集まりがなぜその線になるか説明できる。"
+      }
+    ]
   },
   {
     "id": "svg-1-25",
@@ -222,7 +654,25 @@
     "keyword": "角の二等分線の作図",
     "hours": 2,
     "motif": "角の頂点と2辺上の点からのコンパス弧と二等分線",
-    "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' width='48' height='48'><rect width='64' height='64' rx='12' fill='#f0fdf4'/><polyline points='50,16 14,32 50,48' fill='none' stroke='#64748b' stroke-width='2' stroke-linejoin='round'/><path d='M 28 24 A 16 16 0 0 1 28 40' fill='none' stroke='#86efac' stroke-width='1.8'/><line x1='14' y1='32' x2='52' y2='32' stroke='#16a34a' stroke-width='2.5'/><circle cx='40' cy='32' r='2.5' fill='#ea580c'/></svg>"
+    "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' width='48' height='48'><rect width='64' height='64' rx='12' fill='#f0fdf4'/><polyline points='50,16 14,32 50,48' fill='none' stroke='#64748b' stroke-width='2' stroke-linejoin='round'/><path d='M 28 24 A 16 16 0 0 1 28 40' fill='none' stroke='#86efac' stroke-width='1.8'/><line x1='14' y1='32' x2='52' y2='32' stroke='#16a34a' stroke-width='2.5'/><circle cx='40' cy='32' r='2.5' fill='#ea580c'/></svg>",
+    "rubric": [
+      {
+        "step": 1,
+        "goal": "角の二等分線の作図手順とコンパス弧の図を、ていねいにノートに写せる。"
+      },
+      {
+        "step": 2,
+        "goal": "ノートを見ながら、定規とコンパスで角の二等分線を作図できる。"
+      },
+      {
+        "step": 3,
+        "goal": "ヒントを見ずに、45度などの角を二等分線の作図で1人で作れる。"
+      },
+      {
+        "step": 4,
+        "goal": "角の二等分線上の点と2辺までの距離の関係を、図で説明できる。"
+      }
+    ]
   },
   {
     "id": "svg-1-26",
@@ -231,7 +681,25 @@
     "keyword": "垂線の作図",
     "hours": 2,
     "motif": "直線外の点Pから直線へ下ろしたコンパス弧と直角記号",
-    "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' width='48' height='48'><rect width='64' height='64' rx='12' fill='#f0fdf4'/><line x1='10' y1='42' x2='54' y2='42' stroke='#64748b' stroke-width='2'/><circle cx='32' cy='16' r='3' fill='#ea580c'/><path d='M 18 38 A 24 24 0 0 0 46 38' fill='none' stroke='#86efac' stroke-width='1.8'/><line x1='32' y1='16' x2='32' y2='52' stroke='#16a34a' stroke-width='2.5'/><polyline points='32,37 37,37 37,42' fill='none' stroke='#ea580c' stroke-width='1.5'/></svg>"
+    "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' width='48' height='48'><rect width='64' height='64' rx='12' fill='#f0fdf4'/><line x1='10' y1='42' x2='54' y2='42' stroke='#64748b' stroke-width='2'/><circle cx='32' cy='16' r='3' fill='#ea580c'/><path d='M 18 38 A 24 24 0 0 0 46 38' fill='none' stroke='#86efac' stroke-width='1.8'/><line x1='32' y1='16' x2='32' y2='52' stroke='#16a34a' stroke-width='2.5'/><polyline points='32,37 37,37 37,42' fill='none' stroke='#ea580c' stroke-width='1.5'/></svg>",
+    "rubric": [
+      {
+        "step": 1,
+        "goal": "直線上の点・直線外の点を通る垂線の作図図を、ノートに写せる。"
+      },
+      {
+        "step": 2,
+        "goal": "ノートを見ながら、2通りの場面で垂線をコンパスで作図できる。"
+      },
+      {
+        "step": 3,
+        "goal": "ヒントを見ずに、点と直線との距離を示す垂線を1人で作図できる。"
+      },
+      {
+        "step": 4,
+        "goal": "2つの円の交点を使って垂線が引ける理由を、対称性で説明できる。"
+      }
+    ]
   },
   {
     "id": "svg-1-27",
@@ -240,7 +708,25 @@
     "keyword": "弧と弦",
     "hours": 1,
     "motif": "円周の一部（弧）と2点を結ぶ線分（弦）",
-    "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' width='48' height='48'><rect width='64' height='64' rx='12' fill='#f0fdf4'/><circle cx='32' cy='32' r='20' fill='none' stroke='#86efac' stroke-width='2'/><path d='M 16 20 A 20 20 0 0 1 48 20' fill='none' stroke='#ea580c' stroke-width='3' stroke-linecap='round'/><line x1='16' y1='20' x2='48' y2='20' stroke='#16a34a' stroke-width='2.5'/></svg>"
+    "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' width='48' height='48'><rect width='64' height='64' rx='12' fill='#f0fdf4'/><circle cx='32' cy='32' r='20' fill='none' stroke='#86efac' stroke-width='2'/><path d='M 16 20 A 20 20 0 0 1 48 20' fill='none' stroke='#ea580c' stroke-width='3' stroke-linecap='round'/><line x1='16' y1='20' x2='48' y2='20' stroke='#16a34a' stroke-width='2.5'/></svg>",
+    "rubric": [
+      {
+        "step": 1,
+        "goal": "円の弧と弦の意味と記号の書き方を、図とともにノートに写せる。"
+      },
+      {
+        "step": 2,
+        "goal": "ノートを見ながら、円周上の2点が決める弧と弦を記号で表せる。"
+      },
+      {
+        "step": 3,
+        "goal": "ヒントを見ずに、図の中から指定された弧や弦を1人で正しく示せる。"
+      },
+      {
+        "step": 4,
+        "goal": "同じ2点を結ぶ弧と弦のちがいを、図を指さしながら説明できる。"
+      }
+    ]
   },
   {
     "id": "svg-1-28",
@@ -249,7 +735,25 @@
     "keyword": "円の接線と接点",
     "hours": 2,
     "motif": "円と1点で触れる直線および中心から接点への垂直半径",
-    "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' width='48' height='48'><rect width='64' height='64' rx='12' fill='#f0fdf4'/><circle cx='32' cy='28' r='16' fill='none' stroke='#16a34a' stroke-width='2.5'/><line x1='10' y1='44' x2='54' y2='44' stroke='#ea580c' stroke-width='2.5'/><line x1='32' y1='28' x2='32' y2='44' stroke='#64748b' stroke-width='1.8' stroke-dasharray='2,2'/><polyline points='32,39 37,39 37,44' fill='none' stroke='#64748b' stroke-width='1.5'/><circle cx='32' cy='44' r='3' fill='#ea580c'/></svg>"
+    "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' width='48' height='48'><rect width='64' height='64' rx='12' fill='#f0fdf4'/><circle cx='32' cy='28' r='16' fill='none' stroke='#16a34a' stroke-width='2.5'/><line x1='10' y1='44' x2='54' y2='44' stroke='#ea580c' stroke-width='2.5'/><line x1='32' y1='28' x2='32' y2='44' stroke='#64748b' stroke-width='1.8' stroke-dasharray='2,2'/><polyline points='32,39 37,39 37,44' fill='none' stroke='#64748b' stroke-width='1.5'/><circle cx='32' cy='44' r='3' fill='#ea580c'/></svg>",
+    "rubric": [
+      {
+        "step": 1,
+        "goal": "円の接線・接点と、半径に垂直になる性質の図を、ノートに写せる。"
+      },
+      {
+        "step": 2,
+        "goal": "ノートを見ながら、円周上の接点を通る接線を作図できる。"
+      },
+      {
+        "step": 3,
+        "goal": "ヒントを見ずに、円の接線の性質を使って1人で図形の条件を求められる。"
+      },
+      {
+        "step": 4,
+        "goal": "円の接線が接点を通る半径と垂直になることを、作図と関連づけて説明できる。"
+      }
+    ]
   },
   {
     "id": "svg-1-29",
@@ -258,7 +762,25 @@
     "keyword": "おうぎ形と中心角",
     "hours": 2,
     "motif": "2つの半径と弧で囲まれた図形と中心角の印",
-    "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' width='48' height='48'><rect width='64' height='64' rx='12' fill='#f0fdf4'/><path d='M 20 48 L 20 14 A 34 34 0 0 1 50 32 Z' fill='rgba(22,163,74,0.18)' stroke='#16a34a' stroke-width='2.5' stroke-linejoin='round'/><path d='M 20 38 A 10 10 0 0 1 29 43' fill='none' stroke='#ea580c' stroke-width='2'/></svg>"
+    "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' width='48' height='48'><rect width='64' height='64' rx='12' fill='#f0fdf4'/><path d='M 20 48 L 20 14 A 34 34 0 0 1 50 32 Z' fill='rgba(22,163,74,0.18)' stroke='#16a34a' stroke-width='2.5' stroke-linejoin='round'/><path d='M 20 38 A 10 10 0 0 1 29 43' fill='none' stroke='#ea580c' stroke-width='2'/></svg>",
+    "rubric": [
+      {
+        "step": 1,
+        "goal": "おうぎ形の弧の長さと面積の公式・中心角の図を、ノートに写せる。"
+      },
+      {
+        "step": 2,
+        "goal": "ノートを見ながら、中心角の割合を使って弧の長さと面積を計算できる。"
+      },
+      {
+        "step": 3,
+        "goal": "ヒントを見ずに、半径と中心角から弧と面積を1人で求められる。"
+      },
+      {
+        "step": 4,
+        "goal": "おうぎ形の弧や面積が中心角に比例する理由を、円の式で説明できる。"
+      }
+    ]
   },
   {
     "id": "svg-1-30",
@@ -267,7 +789,25 @@
     "keyword": "角柱・円柱・角錐・円錐",
     "hours": 4,
     "motif": "柱体と錐体の見取図の対比",
-    "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' width='48' height='48'><rect width='64' height='64' rx='12' fill='#f0fdf4'/><ellipse cx='20' cy='20' rx='8' ry='3' fill='none' stroke='#16a34a' stroke-width='2'/><path d='M 12 20 L 12 46 A 8 3 0 0 0 28 46 L 28 20' fill='rgba(22,163,74,0.12)' stroke='#16a34a' stroke-width='2'/><polygon points='46,16 36,46 54,46' fill='rgba(234,88,12,0.15)' stroke='#ea580c' stroke-width='2' stroke-linejoin='round'/></svg>"
+    "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' width='48' height='48'><rect width='64' height='64' rx='12' fill='#f0fdf4'/><ellipse cx='20' cy='20' rx='8' ry='3' fill='none' stroke='#16a34a' stroke-width='2'/><path d='M 12 20 L 12 46 A 8 3 0 0 0 28 46 L 28 20' fill='rgba(22,163,74,0.12)' stroke='#16a34a' stroke-width='2'/><polygon points='46,16 36,46 54,46' fill='rgba(234,88,12,0.15)' stroke='#ea580c' stroke-width='2' stroke-linejoin='round'/></svg>",
+    "rubric": [
+      {
+        "step": 1,
+        "goal": "角柱・円柱・角錐・円錐の立体図と名称を、ていねいにノートに写せる。"
+      },
+      {
+        "step": 2,
+        "goal": "ノートを見ながら、立体の底面の形と側面の形から名前を答えられる。"
+      },
+      {
+        "step": 3,
+        "goal": "ヒントを見ずに、いろいろな立体を柱体と錐体に1人で分類できる。"
+      },
+      {
+        "step": 4,
+        "goal": "角柱と角錐の共通点とちがいを、底面や側面に注目して説明できる。"
+      }
+    ]
   },
   {
     "id": "svg-1-31",
@@ -276,7 +816,25 @@
     "keyword": "正多面体",
     "hours": 1,
     "motif": "正八面体のワイヤーフレーム",
-    "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' width='48' height='48'><rect width='64' height='64' rx='12' fill='#f0fdf4'/><polygon points='32,10 50,32 32,54 14,32' fill='rgba(22,163,74,0.15)' stroke='#16a34a' stroke-width='2.5' stroke-linejoin='round'/><polyline points='14,32 32,36 50,32' fill='none' stroke='#16a34a' stroke-width='2'/><line x1='32' y1='10' x2='32' y2='54' stroke='#ea580c' stroke-width='1.8'/></svg>"
+    "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' width='48' height='48'><rect width='64' height='64' rx='12' fill='#f0fdf4'/><polygon points='32,10 50,32 32,54 14,32' fill='rgba(22,163,74,0.15)' stroke='#16a34a' stroke-width='2.5' stroke-linejoin='round'/><polyline points='14,32 32,36 50,32' fill='none' stroke='#16a34a' stroke-width='2'/><line x1='32' y1='10' x2='32' y2='54' stroke='#ea580c' stroke-width='1.8'/></svg>",
+    "rubric": [
+      {
+        "step": 1,
+        "goal": "5種類の正多面体の名前と面の形の表を、ていねいにノートに写せる。"
+      },
+      {
+        "step": 2,
+        "goal": "ノートを見ながら、正多面体の面の形・面の数を表から読みとれる。"
+      },
+      {
+        "step": 3,
+        "goal": "ヒントを見ずに、5つの正多面体の特徴を1人で正しく答えられる。"
+      },
+      {
+        "step": 4,
+        "goal": "正多面体が5種類しかない理由や、面・辺・頂点の関係を説明できる。"
+      }
+    ]
   },
   {
     "id": "svg-1-32",
@@ -285,7 +843,25 @@
     "keyword": "直線と平面の位置関係・ねじれの位置",
     "hours": 3,
     "motif": "立方体の辺における平行・交わる・ねじれの2辺",
-    "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' width='48' height='48'><rect width='64' height='64' rx='12' fill='#f0fdf4'/><rect x='14' y='24' width='24' height='24' fill='none' stroke='#86efac' stroke-width='1.8'/><polyline points='14,24 24,14 48,14 48,38 38,48' fill='none' stroke='#86efac' stroke-width='1.8'/><line x1='38' y1='24' x2='48' y2='14' stroke='#86efac' stroke-width='1.8'/><line x1='14' y1='48' x2='38' y2='48' stroke='#16a34a' stroke-width='3' stroke-linecap='round'/><line x1='48' y1='14' x2='48' y2='38' stroke='#ea580c' stroke-width='3' stroke-linecap='round'/></svg>"
+    "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' width='48' height='48'><rect width='64' height='64' rx='12' fill='#f0fdf4'/><rect x='14' y='24' width='24' height='24' fill='none' stroke='#86efac' stroke-width='1.8'/><polyline points='14,24 24,14 48,14 48,38 38,48' fill='none' stroke='#86efac' stroke-width='1.8'/><line x1='38' y1='24' x2='48' y2='14' stroke='#86efac' stroke-width='1.8'/><line x1='14' y1='48' x2='38' y2='48' stroke='#16a34a' stroke-width='3' stroke-linecap='round'/><line x1='48' y1='14' x2='48' y2='38' stroke='#ea580c' stroke-width='3' stroke-linecap='round'/></svg>",
+    "rubric": [
+      {
+        "step": 1,
+        "goal": "空間の2直線の3つの位置関係（平行・交わる・ねじれ）の図を、ノートに写せる。"
+      },
+      {
+        "step": 2,
+        "goal": "ノートを見ながら、立方体の辺から平行や垂直な辺を見つけられる。"
+      },
+      {
+        "step": 3,
+        "goal": "ヒントを見ずに、ねじれの位置にある辺を1人で漏れなく見つけられる。"
+      },
+      {
+        "step": 4,
+        "goal": "「平行」と「ねじれの位置」のちがいを、同じ平面上にあるかで説明できる。"
+      }
+    ]
   },
   {
     "id": "svg-1-33",
@@ -294,7 +870,25 @@
     "keyword": "回転体と母線",
     "hours": 2,
     "motif": "軸を中心に回転する直角三角形と円錐の母線",
-    "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' width='48' height='48'><rect width='64' height='64' rx='12' fill='#f0fdf4'/><line x1='32' y1='10' x2='32' y2='54' stroke='#64748b' stroke-width='1.8' stroke-dasharray='3,2'/><polygon points='32,16 32,46 48,46' fill='rgba(22,163,74,0.2)' stroke='#16a34a' stroke-width='2' stroke-linejoin='round'/><line x1='32' y1='16' x2='48' y2='46' stroke='#ea580c' stroke-width='2.8'/><path d='M 20 46 A 12 4 0 0 0 44 46' fill='none' stroke='#64748b' stroke-width='1.8'/></svg>"
+    "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' width='48' height='48'><rect width='64' height='64' rx='12' fill='#f0fdf4'/><line x1='32' y1='10' x2='32' y2='54' stroke='#64748b' stroke-width='1.8' stroke-dasharray='3,2'/><polygon points='32,16 32,46 48,46' fill='rgba(22,163,74,0.2)' stroke='#16a34a' stroke-width='2' stroke-linejoin='round'/><line x1='32' y1='16' x2='48' y2='46' stroke='#ea580c' stroke-width='2.8'/><path d='M 20 46 A 12 4 0 0 0 44 46' fill='none' stroke='#64748b' stroke-width='1.8'/></svg>",
+    "rubric": [
+      {
+        "step": 1,
+        "goal": "回転体と母線の意味、回転前の平面図形の図を、ノートに写せる。"
+      },
+      {
+        "step": 2,
+        "goal": "ノートを見ながら、長方形や直角三角形を回転させた立体を答えられる。"
+      },
+      {
+        "step": 3,
+        "goal": "ヒントを見ずに、円柱や円錐の回転軸と母線を1人で見取図にかける。"
+      },
+      {
+        "step": 4,
+        "goal": "円錐がどんな平面図形をどう回転させてできるかを、図で説明できる。"
+      }
+    ]
   },
   {
     "id": "svg-1-34",
@@ -303,7 +897,25 @@
     "keyword": "立体の展開図",
     "hours": 6,
     "motif": "円錐の側面（おうぎ形）と底面（円）を開いた図",
-    "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' width='48' height='48'><rect width='64' height='64' rx='12' fill='#f0fdf4'/><path d='M 32 12 L 16 34 A 26 26 0 0 0 48 34 Z' fill='rgba(22,163,74,0.18)' stroke='#16a34a' stroke-width='2' stroke-linejoin='round'/><circle cx='32' cy='47' r='7' fill='rgba(234,88,12,0.18)' stroke='#ea580c' stroke-width='2'/></svg>"
+    "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' width='48' height='48'><rect width='64' height='64' rx='12' fill='#f0fdf4'/><path d='M 32 12 L 16 34 A 26 26 0 0 0 48 34 Z' fill='rgba(22,163,74,0.18)' stroke='#16a34a' stroke-width='2' stroke-linejoin='round'/><circle cx='32' cy='47' r='7' fill='rgba(234,88,12,0.18)' stroke='#ea580c' stroke-width='2'/></svg>",
+    "rubric": [
+      {
+        "step": 1,
+        "goal": "角柱・円柱・円錐の展開図と、長さが等しい辺の図を、ノートに写せる。"
+      },
+      {
+        "step": 2,
+        "goal": "ノートを見ながら、円柱の側面の横の長さや円錐の弧の長さを求められる。"
+      },
+      {
+        "step": 3,
+        "goal": "ヒントを見ずに、円錐の展開図の中心角と表面積を1人で計算できる。"
+      },
+      {
+        "step": 4,
+        "goal": "円錐の展開図でおうぎ形の中心角を求める式の意味を説明できる。"
+      }
+    ]
   },
   {
     "id": "svg-1-35",
@@ -312,7 +924,25 @@
     "keyword": "投影図",
     "hours": 2,
     "motif": "立面図（正面）と平面図（真上）を上下に並べた図",
-    "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' width='48' height='48'><rect width='64' height='64' rx='12' fill='#f0fdf4'/><polygon points='32,10 20,28 44,28' fill='rgba(22,163,74,0.18)' stroke='#16a34a' stroke-width='2' stroke-linejoin='round'/><line x1='12' y1='33' x2='52' y2='33' stroke='#64748b' stroke-width='1.5'/><circle cx='32' cy='46' r='10' fill='rgba(22,163,74,0.18)' stroke='#16a34a' stroke-width='2'/><circle cx='32' cy='46' r='2' fill='#ea580c'/></svg>"
+    "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' width='48' height='48'><rect width='64' height='64' rx='12' fill='#f0fdf4'/><polygon points='32,10 20,28 44,28' fill='rgba(22,163,74,0.18)' stroke='#16a34a' stroke-width='2' stroke-linejoin='round'/><line x1='12' y1='33' x2='52' y2='33' stroke='#64748b' stroke-width='1.5'/><circle cx='32' cy='46' r='10' fill='rgba(22,163,74,0.18)' stroke='#16a34a' stroke-width='2'/><circle cx='32' cy='46' r='2' fill='#ea580c'/></svg>",
+    "rubric": [
+      {
+        "step": 1,
+        "goal": "投影図（立面図と平面図）の並び方と読み方の図を、ノートに写せる。"
+      },
+      {
+        "step": 2,
+        "goal": "ノートを見ながら、立面図と平面図からどんな立体かを答えられる。"
+      },
+      {
+        "step": 3,
+        "goal": "ヒントを見ずに、円柱や角錐の投影図を1人で正しくかける。"
+      },
+      {
+        "step": 4,
+        "goal": "投影図のどこに立体の実際の高さや底面の長さが表れるか説明できる。"
+      }
+    ]
   },
   {
     "id": "svg-1-36",
@@ -321,7 +951,25 @@
     "keyword": "ヒストグラムと度数折れ線",
     "hours": 6,
     "motif": "柱状グラフとその上端の中点を結ぶ折れ線",
-    "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' width='48' height='48'><rect width='64' height='64' rx='12' fill='#fff7ed'/><rect x='14' y='36' width='9' height='14' fill='#fdba74' stroke='#ea580c' stroke-width='1.5'/><rect x='23' y='20' width='9' height='30' fill='#fdba74' stroke='#ea580c' stroke-width='1.5'/><rect x='32' y='26' width='9' height='24' fill='#fdba74' stroke='#ea580c' stroke-width='1.5'/><rect x='41' y='40' width='9' height='10' fill='#fdba74' stroke='#ea580c' stroke-width='1.5'/><polyline points='18.5,36 27.5,20 36.5,26 45.5,40' fill='none' stroke='#0284c7' stroke-width='2.5' stroke-linejoin='round'/></svg>"
+    "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' width='48' height='48'><rect width='64' height='64' rx='12' fill='#fff7ed'/><rect x='14' y='36' width='9' height='14' fill='#fdba74' stroke='#ea580c' stroke-width='1.5'/><rect x='23' y='20' width='9' height='30' fill='#fdba74' stroke='#ea580c' stroke-width='1.5'/><rect x='32' y='26' width='9' height='24' fill='#fdba74' stroke='#ea580c' stroke-width='1.5'/><rect x='41' y='40' width='9' height='10' fill='#fdba74' stroke='#ea580c' stroke-width='1.5'/><polyline points='18.5,36 27.5,20 36.5,26 45.5,40' fill='none' stroke='#0284c7' stroke-width='2.5' stroke-linejoin='round'/></svg>",
+    "rubric": [
+      {
+        "step": 1,
+        "goal": "度数分布表・ヒストグラム・度数折れ線・相対度数の例を、ノートに写せる。"
+      },
+      {
+        "step": 2,
+        "goal": "ノートを見ながら、データを度数分布表に整理し相対度数を計算できる。"
+      },
+      {
+        "step": 3,
+        "goal": "ヒントを見ずに、ヒストグラムと度数折れ線を1人で正しくかける。"
+      },
+      {
+        "step": 4,
+        "goal": "全体の人数がちがう2つのデータを比べるのに相対度数を使う理由を説明できる。"
+      }
+    ]
   },
   {
     "id": "svg-1-37",
@@ -330,6 +978,24 @@
     "keyword": "代表値（平均値・中央値・最頻値）と範囲",
     "hours": 5,
     "motif": "分布の山における代表値の位置と全体の幅",
-    "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' width='48' height='48'><rect width='64' height='64' rx='12' fill='#fff7ed'/><path d='M 12 44 Q 24 14, 34 30 T 52 44' fill='rgba(234,88,12,0.15)' stroke='#ea580c' stroke-width='2.5'/><line x1='26' y1='18' x2='26' y2='44' stroke='#0284c7' stroke-width='2' stroke-dasharray='2,2'/><line x1='12' y1='50' x2='52' y2='50' stroke='#64748b' stroke-width='2'/><line x1='12' y1='47' x2='12' y2='53' stroke='#64748b' stroke-width='2'/><line x1='52' y1='47' x2='52' y2='53' stroke='#64748b' stroke-width='2'/></svg>"
+    "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' width='48' height='48'><rect width='64' height='64' rx='12' fill='#fff7ed'/><path d='M 12 44 Q 24 14, 34 30 T 52 44' fill='rgba(234,88,12,0.15)' stroke='#ea580c' stroke-width='2.5'/><line x1='26' y1='18' x2='26' y2='44' stroke='#0284c7' stroke-width='2' stroke-dasharray='2,2'/><line x1='12' y1='50' x2='52' y2='50' stroke='#64748b' stroke-width='2'/><line x1='12' y1='47' x2='12' y2='53' stroke='#64748b' stroke-width='2'/><line x1='52' y1='47' x2='52' y2='53' stroke='#64748b' stroke-width='2'/></svg>",
+    "rubric": [
+      {
+        "step": 1,
+        "goal": "平均値・中央値・最頻値と範囲の求め方を、ていねいにノートに写せる。"
+      },
+      {
+        "step": 2,
+        "goal": "ノートを見ながら、並べ替えたデータから中央値と最頻値を求められる。"
+      },
+      {
+        "step": 3,
+        "goal": "ヒントを見ずに、3つの代表値と範囲を1人で正しく計算できる。"
+      },
+      {
+        "step": 4,
+        "goal": "データの散らばり方によって、どの代表値を使うとよいかを説明できる。"
+      }
+    ]
   }
 ]
