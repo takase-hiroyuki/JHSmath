@@ -563,3 +563,150 @@ body[data-page="drill"] .card h2 {
     height: 96px;
   }
 }
+/* =========================================
+   rubrics.html（ルーブリック一覧・拡大表示・印刷）
+   ========================================= */
+.rubrics-list {
+  display: grid;
+  gap: 1rem;
+}
+
+.rubric-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 1rem 1.25rem;
+}
+
+.rubric-card-header {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.65rem;
+  margin-bottom: 0.75rem;
+  padding-bottom: 0.6rem;
+  border-bottom: 1px solid var(--border-light);
+}
+
+.rubric-card-title-group {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  flex-wrap: wrap;
+}
+
+.rubric-mini-icon,
+.rubric-mini-icon svg {
+  width: 36px;
+  height: 36px;
+  display: block;
+}
+
+.rubric-card-title {
+  margin: 0;
+  font-size: 1.08rem;
+  font-weight: 700;
+}
+
+.rubric-steps {
+  display: grid;
+  gap: 0.5rem;
+}
+
+.rubric-step-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  background: var(--bg);
+  border: 1px solid var(--border-light);
+  border-radius: 8px;
+  padding: 0.55rem 0.8rem;
+}
+
+.rubric-step-main {
+  display: flex;
+  align-items: baseline;
+  gap: 0.6rem;
+  flex: 1 1 320px;
+}
+
+.step-badge {
+  flex: 0 0 auto;
+  display: inline-block;
+  padding: 0.12rem 0.55rem;
+  border-radius: 999px;
+  font-size: 0.76rem;
+  font-weight: 700;
+  background: #dbeafe;
+  color: #1e40af;
+}
+
+.step-badge.s2 { background: #dcfce7; color: #166534; }
+.step-badge.s3 { background: #fef3c7; color: #92400e; }
+.step-badge.s4 { background: #f3e8ff; color: #6b21a8; }
+
+.rubric-step-goal {
+  font-size: 0.95rem;
+  font-weight: 500;
+}
+
+.step-jump-link {
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: var(--primary);
+  text-decoration: none;
+  padding: 0.2rem 0.55rem;
+  border-radius: 6px;
+  background: #eff6ff;
+  border: 1px solid #bfdbfe;
+  white-space: nowrap;
+}
+
+.step-jump-link:hover {
+  background: #dbeafe;
+}
+
+.rubric-focus-box {
+  border: 2px solid var(--primary);
+  background: #ffffff;
+}
+
+.rubric-focus-box .rubric-card-title {
+  font-size: 1.35rem;
+}
+
+.rubric-focus-box .rubric-step-goal {
+  font-size: 1.15rem;
+  font-weight: 700;
+}
+
+@media print {
+  .no-print,
+  .step-jump-link,
+  .focus-btn {
+    display: none !important;
+  }
+  body {
+    background: #ffffff;
+  }
+  header {
+    border-bottom: 2px solid #0f172a;
+    padding: 0.5rem 0;
+  }
+  main {
+    padding: 0.75rem 0;
+  }
+  .rubric-card {
+    break-inside: avoid;
+    border: 1px solid #94a3b8;
+    padding: 0.7rem 0.9rem;
+  }
+  .rubric-step-row {
+    background: #ffffff;
+    border-color: #cbd5e1;
+    padding: 0.35rem 0.6rem;
+  }
+}

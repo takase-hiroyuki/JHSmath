@@ -547,8 +547,192 @@
     );
   }
 
+  // =========================================
+  // 5. rubrics.html（全85単元ルーブリック一覧・拡大表示）
+  // =========================================
+  async function initRubricsPage() {
+    let allIcons = [], activeGrade = "all", activeStep = "all", activeUnit = "all", focusId = null;
+
+    const badgeEl = $("rubricCountBadge");
+    const gradeTabsEl = $("rubricGradeTabs");
+    const stepTabsEl = $("rubricStepTabs");
+    const unitSelEl = $("rubricUnitSelect");
+    const searchEl = $("rubricSearchInput");
+    const focusPanelEl = $("rubricFocusPanel");
+    const listEl = $("rubricsList");
+
+    const stepSceneMap = {
+      1: { scene: "scene-note", label: "ノートを開く" },
+      2: { scene: "scene-practice", label: "練習問題へ" },
+      3: { scene: "scene-practice", label: "練習問題へ" },
+      4: { scene: "scene-explain", label: "説明場面へ" }
+    };
+
+    function rebuildUnitOptions() {
+      const target = activeGrade === "all"
+        ? allIcons
+        : allIcons.filter(i => String(i.grade) === String(activeGrade));
+      const units = [];
+      target.forEach(i => {
+        const key = `中${i.grade}・${i.unit}`;
+        if (!units.includes(key)) units.push(key);
+      });
+      const prev = unitSelEl.value;
+      unitSelEl.innerHTML = `<option value="all">すべての章を表示（${units.length}章）</option>` +
+        units.map(u => `<option value="${escapeXml(u)}">${escapeXml(u)}</option>`).join("");
+      unitSelEl.value = units.includes(prev) ? prev : "all";
+      activeUnit = unitSelEl.value;
+    }
+
+    function renderStepsHtml(item, showAllSteps) {
+      const steps = Array.isArray(item.rubric) ? item.rubric : [];
+      const visible = showAllSteps ? steps : steps.filter(s => String(s.step) === String(activeStep));
+      return visible.map(s => {
+        const jump = stepSceneMap[s.step] || { scene: "scene-note", label: "学習画面へ" };
+        const href = `./drill.html?id=${encodeURIComponent(item.id)}&scene=${encodeURIComponent(jump.scene)}&hour=1`;
+        return `
+          <div class="rubric-step-row">
+            <div class="rubric-step-main">
+              <span class="step-badge s${escapeXml(s.step)}">ステップ ${escapeXml(s.step)}</span>
+              <span class="rubric-step-goal">${escapeXml(s.goal)}</span>
+            </div>
+            <a class="step-jump-link" href="${href}">${escapeXml(jump.label)} →</a>
+          </div>`;
+      }).join("");
+    }
+
+    function render() {
+      let filtered = filterIcons(allIcons, { grade: activeGrade, query: searchEl.value });
+      if (activeUnit !== "all") {
+        filtered = filtered.filter(i => `中${i.grade}・${i.unit}` === activeUnit);
+      }
+
+      badgeEl.textContent = `${filtered.length} / ${allIcons.length} 単元`;
+
+      if (focusId) {
+        const target = allIcons.find(i => i.id === focusId);
+        if (target) {
+          focusPanelEl.classList.remove("hidden");
+          focusPanelEl.classList.add("rubric-focus-box");
+          focusPanelEl.innerHTML = `
+            <div class="rubric-card-header">
+              <div class="rubric-card-title-group">
+                <div class="rubric-mini-icon">${target.svg}</div>
+                <div>
+                  <span class="unit-tag">中${escapeXml(target.grade)}・${escapeXml(target.unit)}（${escapeXml(target.id)}）</span>
+                  <h2 class="rubric-card-title">${escapeXml(target.keyword)} の学習目標</h2>
+                </div>
+              </div>
+              <div class="btn-row no-print">
+                <a class="btn" href="./drill.html?id=${encodeURIComponent(target.id)}&scene=scene-note&hour=1">この単元の学習を始める</a>
+                <button type="button" class="clear-btn" id="closeFocusBtn">拡大を閉じる</button>
+              </div>
+            </div>
+            <div class="rubric-steps">${renderStepsHtml(target, true)}</div>`;
+        }
+      } else {
+        focusPanelEl.classList.add("hidden");
+        focusPanelEl.innerHTML = "";
+      }
+
+      if (filtered.length === 0) {
+        listEl.innerHTML = `<div class="empty-msg">該当する単元が見つかりませんでした。</div>`;
+      } else {
+        listEl.innerHTML = filtered.map(item => `
+          <article class="rubric-card">
+            <div class="rubric-card-header">
+              <div class="rubric-card-title-group">
+                <div class="rubric-mini-icon">${item.svg}</div>
+                <span class="id-tag" data-id="${escapeXml(item.id)}">${escapeXml(item.id)}</span>
+                <span class="unit-tag">中${escapeXml(item.grade)}・${escapeXml(item.unit)}</span>
+                <h2 class="rubric-card-title">${escapeXml(item.keyword)}</h2>
+              </div>
+              <div class="btn-row no-print">
+                <button type="button" class="clear-btn focus-btn" data-focus="${escapeXml(item.id)}">大きく表示</button>
+                <a class="back-link" href="./drill.html?id=${encodeURIComponent(item.id)}&scene=scene-note&hour=1">学習画面を開く</a>
+              </div>
+            </div>
+            <div class="rubric-steps">${renderStepsHtml(item, activeStep === "all")}</div>
+          </article>`).join("");
+      }
+
+      if (typeof renderMathInElement === "function") {
+        renderMathInElement(document.body, {
+          delimiters: [{ left: "$$", right: "$$", display: true }, { left: "$", right: "$", display: false }],
+          throwOnError: false
+        });
+      }
+    }
+
+    try {
+      ({ allIcons } = await loadMasterData(false));
+      rebuildUnitOptions();
+      render();
+    } catch (err) {
+      badgeEl.textContent = "エラー";
+      listEl.innerHTML = `<div class="empty-msg">読み込みエラー: ${escapeXml(err.message)}</div>`;
+    }
+
+    bindIdCopy(document.querySelector("main"));
+
+    gradeTabsEl.addEventListener("click", e => {
+      const btn = e.target.closest(".grade-btn");
+      if (!btn) return;
+      activeGrade = btn.dataset.grade;
+      gradeTabsEl.querySelectorAll(".grade-btn").forEach(b => b.classList.remove("active"));
+      btn.classList.add("active");
+      rebuildUnitOptions();
+      render();
+    });
+
+    stepTabsEl.addEventListener("click", e => {
+      const btn = e.target.closest(".tab-btn");
+      if (!btn) return;
+      activeStep = btn.dataset.step;
+      stepTabsEl.querySelectorAll(".tab-btn").forEach(b => b.classList.remove("active"));
+      btn.classList.add("active");
+      render();
+    });
+
+    unitSelEl.addEventListener("change", () => {
+      activeUnit = unitSelEl.value;
+      render();
+    });
+
+    searchEl.addEventListener("input", render);
+
+    $("rubricClearBtn").addEventListener("click", () => {
+      searchEl.value = "";
+      activeGrade = "all";
+      activeStep = "all";
+      focusId = null;
+      gradeTabsEl.querySelectorAll(".grade-btn").forEach(b => b.classList.toggle("active", b.dataset.grade === "all"));
+      stepTabsEl.querySelectorAll(".tab-btn").forEach(b => b.classList.toggle("active", b.dataset.step === "all"));
+      rebuildUnitOptions();
+      unitSelEl.value = "all";
+      activeUnit = "all";
+      render();
+    });
+
+    $("printRubricBtn").addEventListener("click", () => window.print());
+
+    document.querySelector("main").addEventListener("click", e => {
+      const fBtn = e.target.closest(".focus-btn");
+      if (fBtn) {
+        focusId = fBtn.dataset.focus;
+        render();
+        window.scrollTo({ top: 0, behavior: "smooth" });
+        return;
+      }
+      if (e.target.id === "closeFocusBtn") {
+        focusId = null;
+        render();
+      }
+    });
+  }
+
   document.addEventListener('DOMContentLoaded', () => {
-    const handlers = { index: initIndexPage, drill: initDrillPage, gallery: initGalleryPage, composer: initComposerPage };
+    const handlers = { index: initIndexPage, drill: initDrillPage, gallery: initGalleryPage, composer: initComposerPage, rubrics: initRubricsPage };
     handlers[document.body.dataset.page]?.();
   });
 })();

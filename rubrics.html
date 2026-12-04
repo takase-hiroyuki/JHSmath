@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>学習目標（ルーブリック）一覧 | JHSmath</title>
+  <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="./vendor/katex/katex.min.css" />
+  <link rel="stylesheet" href="./common.css" />
+  <script defer src="./vendor/katex/katex.min.js"></script>
+  <script defer src="./vendor/katex/contrib/auto-render.min.js"></script>
+  <script defer src="./common.js"></script>
+</head>
+<body data-page="rubrics">
+  <header>
+    <div class="container">
+      <div class="header-top">
+        <div>
+          <h1>
+            学習目標（ルーブリック）一覧
+            <span class="badge-count" id="rubricCountBadge">読み込み中...</span>
+          </h1>
+          <p class="subtitle">各単元でめざす4つのステップを確認できます（記録・保存は一切行いません）</p>
+        </div>
+        <div class="btn-row no-print">
+          <button type="button" class="clear-btn" id="printRubricBtn">印刷 / PDF保存</button>
+          <a class="back-link" href="./index.html">← 単元一覧へ戻る</a>
+        </div>
+      </div>
+
+      <div class="controls no-print">
+        <div class="filter-row">
+          <div class="grade-tabs" id="rubricGradeTabs">
+            <button type="button" class="grade-btn active" data-grade="all">すべて</button>
+            <button type="button" class="grade-btn" data-grade="1">中1</button>
+            <button type="button" class="grade-btn" data-grade="2">中2</button>
+            <button type="button" class="grade-btn" data-grade="3">中3</button>
+          </div>
+          <div class="grade-tabs" id="rubricStepTabs">
+            <button type="button" class="tab-btn active" data-step="all">全4ステップ表示</button>
+            <button type="button" class="tab-btn" data-step="1">ステップ1（写す）</button>
+            <button type="button" class="tab-btn" data-step="2">ステップ2（まねる）</button>
+            <button type="button" class="tab-btn" data-step="3">ステップ3（1人で）</button>
+            <button type="button" class="tab-btn" data-step="4">ステップ4（説明）</button>
+          </div>
+        </div>
+
+        <div class="search-row">
+          <select id="rubricUnitSelect" class="search-input" style="flex: 0 1 240px;">
+            <option value="all">すべての章を表示</option>
+          </select>
+          <input type="search" id="rubricSearchInput" class="search-input" placeholder="単元名・キーワードで検索（例：円周角、方程式、比例）" />
+          <button type="button" class="clear-btn" id="rubricClearBtn">条件クリア</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <div id="rubricFocusPanel" class="panel hidden"></div>
+    <div id="rubricsList" class="rubrics-list"></div>
+  </main>
+</body>
+</html>
