@@ -1,0 +1,62 @@
+{
+  "unit_id": "svg-1-01",
+  "title": "素因数分解",
+  "subtitle": "九九表のきまりから数のしくみを探り、自然数を素数の積に分解する",
+  "total_hours": 3,
+  "stage_type": "jxg",
+  "lessons": [
+    {
+      "hour": 1,
+      "topic": "イントロダクション（九九表のきまりと整数の見方）",
+      "scenes": {
+        "scene-explore": {
+          "problem_html": "<p>九九表の中から、縦2マス・横2マスの正方形で4つの数を囲みます。斜め向かいの2つの数をそれぞれかけ算すると、どんなきまりが見つかりますか。</p>",
+          "hint_html": "<p>例えば、2の段と3の段の「4, 6」と「6, 9」で試してみましょう。$4 \\times 9$ と $6 \\times 6$ はどちらもいくつになりますか。</p>",
+          "answer_html": "<p>斜め向かいの2つの数の積は<strong>いつでも等しく</strong>なります（例：$4 \\times 9 = 36$、$6 \\times 6 = 36$）。</p>"
+        },
+        "scene-note": {
+          "problem_html": "<div class='square-note'><div class='square-note-goal'><span class='note-tag'>めあて</span>九九表の数の並びからきまりを見つけよう</div><div class='square-note-body'><p>九九表を $2\\times 2$ で囲むと、<span class='note-red'>ななめの積</span>が等しい。</p><svg viewBox='0 0 220 110' width='220' height='110'><rect x='50' y='10' width='60' height='45' fill='#eff6ff' stroke='#2563eb' stroke-width='2'/><rect x='110' y='10' width='60' height='45' fill='#ffffff' stroke='#2563eb' stroke-width='2'/><rect x='50' y='55' width='60' height='45' fill='#ffffff' stroke='#2563eb' stroke-width='2'/><rect x='110' y='55' width='60' height='45' fill='#eff6ff' stroke='#2563eb' stroke-width='2'/><text x='80' y='38' font-size='18' text-anchor='middle' fill='#0f172a' font-weight='bold'>4</text><text x='140' y='38' font-size='18' text-anchor='middle' fill='#0f172a'>6</text><text x='80' y='83' font-size='18' text-anchor='middle' fill='#0f172a'>6</text><text x='140' y='83' font-size='18' text-anchor='middle' fill='#0f172a' font-weight='bold'>9</text><line x1='88' y1='40' x2='132' y2='75' stroke='#dc2626' stroke-width='2' stroke-dasharray='3,2'/><line x1='132' y1='40' x2='88' y2='75' stroke='#2563eb' stroke-width='2' stroke-dasharray='3,2'/></svg><p><span class='note-red'>$4 \\times 9 = 36$</span> ／ <span class='note-blue'>$6 \\times 6 = 36$</span></p></div><div class='square-note-motto'>ななめどうしをかけると同じ数！</div></div>",
+          "hint_html": "<p>正方形のマス目と、ななめの点線（赤・青）を色分けして写しましょう。</p>",
+          "answer_html": "<p>視写が完了したら、別の場所の $2\\times 2$ でも同じになるか1つ試して余白に書いてみましょう。</p>"
+        },
+        "scene-explain": {
+          "problem_html": "<p>九九表の別の場所（例：3の段と5の段の「12, 15」と「20, 25」）でも同じきまりが成り立つことを、ノートを見せながら説明しましょう。</p>",
+          "hint_html": "<p>$12 = 3 \\times 4$、$25 = 5 \\times 5$ のように、もとのかけ算に分けて比べると理由が分かります。</p>",
+          "answer_html": "<p>どちらも $3 \\times 4 \\times 5 \\times 5 = 300$ となり、使われているかけ算のパーツが同じだからです。</p>"
+        }
+      }
+    },
+    {
+      "hour": 2,
+      "topic": "自然数・素数と素因数分解",
+      "scenes": {
+        "scene-note": {
+          "problem_html": "<div class='square-note'><div class='square-note-goal'><span class='note-tag'>めあて</span>自然数を素数だけのかけ算に分けよう</div><div class='square-note-body'><p><strong>素数</strong>：$1$ とその数自身しか約数がない<span class='note-blue'>自然数</span><br>例：<span class='note-blue'>$2,\\ 3,\\ 5,\\ 7,\\ 11,\\ 13$</span>（<span class='note-red'>$1$ は素数ではない</span>）</p><svg viewBox='0 0 220 95' width='220' height='95'><text x='110' y='22' font-size='18' text-anchor='middle' fill='#0f172a' font-weight='bold'>12</text><line x1='102' y1='27' x2='75' y2='46' stroke='#64748b' stroke-width='2'/><line x1='118' y1='27' x2='145' y2='46' stroke='#64748b' stroke-width='2'/><circle cx='70' cy='54' r='13' fill='#fef2f2' stroke='#dc2626' stroke-width='2'/><text x='70' y='60' font-size='16' text-anchor='middle' fill='#dc2626' font-weight='bold'>2</text><text x='148' y='59' font-size='16' text-anchor='middle' fill='#0f172a' font-weight='bold'>6</text><line x1='142' y1='64' x2='122' y2='80' stroke='#64748b' stroke-width='2'/><line x1='154' y1='64' x2='174' y2='80' stroke='#64748b' stroke-width='2'/><circle cx='118' cy='82' r='12' fill='#fef2f2' stroke='#dc2626' stroke-width='2'/><text x='118' y='87' font-size='15' text-anchor='middle' fill='#dc2626' font-weight='bold'>2</text><circle cx='178' cy='82' r='12' fill='#fef2f2' stroke='#dc2626' stroke-width='2'/><text x='178' y='87' font-size='15' text-anchor='middle' fill='#dc2626' font-weight='bold'>3</text></svg><p><strong>素因数分解</strong>：$12 = <span class='note-red'>2^2 \\times 3</span>$</p></div><div class='square-note-motto'>1は素数じゃない！小さい素数でわる！</div></div>",
+          "hint_html": "<p>素数になった数字（2, 2, 3）を赤丸で囲むと、書き忘れを防げます。</p>",
+          "answer_html": "<p>小さい素数（2 → 3 → 5 → 7…）の順にわっていくとミスなく分解できます。</p>"
+        },
+        "scene-practice": {
+          "problem_html": "<p>次の数を素因数分解しましょう。<br>(1) $18$  (2) $20$  (3) $30$  (4) $60$</p>",
+          "hint_html": "<p>偶数ならまず $2$ でわり、$2$ でわれなくなったら $3$ や $5$ でわってみましょう。</p>",
+          "answer_html": "<p>(1) $18 = 2 \\times 3^2$<br>(2) $20 = 2^2 \\times 5$<br>(3) $30 = 2 \\times 3 \\times 5$<br>(4) $60 = 2^2 \\times 3 \\times 5$</p>"
+        }
+      }
+    },
+    {
+      "hour": 3,
+      "topic": "素因数分解の利用（約数・倍数の見つけ方）",
+      "scenes": {
+        "scene-note": {
+          "problem_html": "<div class='square-note'><div class='square-note-goal'><span class='note-tag'>めあて</span>素因数分解から約数や倍数を見つけよう</div><div class='square-note-body'><p>$18 = <span class='note-blue'>2</span> \\times <span class='note-red'>3^2</span>$ の約数は、パーツの組み合わせで作る。</p><svg viewBox='0 0 230 95' width='230' height='95'><rect x='15' y='10' width='200' height='75' rx='4' fill='#ffffff' stroke='#64748b' stroke-width='1.5'/><line x1='15' y1='35' x2='215' y2='35' stroke='#64748b' stroke-width='1.5'/><line x1='15' y1='60' x2='215' y2='60' stroke='#64748b' stroke-width='1.5'/><line x1='65' y1='10' x2='65' y2='85' stroke='#64748b' stroke-width='1.5'/><line x1='115' y1='10' x2='115' y2='85' stroke='#64748b' stroke-width='1.5'/><line x1='165' y1='10' x2='165' y2='85' stroke='#64748b' stroke-width='1.5'/><text x='90' y='28' font-size='13' text-anchor='middle' fill='#dc2626' font-weight='bold'>1</text><text x='140' y='28' font-size='13' text-anchor='middle' fill='#dc2626' font-weight='bold'>3</text><text x='190' y='28' font-size='13' text-anchor='middle' fill='#dc2626' font-weight='bold'>3^2</text><text x='40' y='52' font-size='13' text-anchor='middle' fill='#2563eb' font-weight='bold'>1</text><text x='90' y='52' font-size='14' text-anchor='middle' fill='#0f172a'>1</text><text x='140' y='52' font-size='14' text-anchor='middle' fill='#0f172a'>3</text><text x='190' y='52' font-size='14' text-anchor='middle' fill='#0f172a'>9</text><text x='40' y='77' font-size='13' text-anchor='middle' fill='#2563eb' font-weight='bold'>2</text><text x='90' y='77' font-size='14' text-anchor='middle' fill='#0f172a'>2</text><text x='140' y='77' font-size='14' text-anchor='middle' fill='#0f172a'>6</text><text x='190' y='77' font-size='14' text-anchor='middle' fill='#0f172a'>18</text></svg><p>約数は <span class='note-red'>$1,\\ 2,\\ 3,\\ 6,\\ 9,\\ 18$</span>（全部で6個）</p></div><div class='square-note-motto'>パーツの組み合わせ表でモレなし！</div></div>",
+          "hint_html": "<p>「使わない（1）」も表の1列目・1行目に入れるのがポイントです。</p>",
+          "answer_html": "<p>また、素因数に $2 \\times 3$ が入っていれば $6$ の倍数、$2^2$ が入っていれば $4$ の倍数だと分かります。</p>"
+        },
+        "scene-practice": {
+          "problem_html": "<p>(1) $12 = 2^2 \\times 3$ を利用して、$12$ の約数をすべて書きましょう。<br>(2) $60 = 2^2 \\times 3 \\times 5$ は、$15$ の倍数といえますか。理由も考えましょう。</p>",
+          "hint_html": "<p>(1) $2$ のグループ（$1, 2, 2^2$）と $3$ のグループ（$1, 3$）の表を作りましょう。<br>(2) $15 = 3 \\times 5$ が式の中にふくまれているか見ます。</p>",
+          "answer_html": "<p>(1) $1,\\ 2,\\ 3,\\ 4,\\ 6,\\ 12$（6個）<br>(2) いえる（$60 = 2^2 \\times (3 \\times 5) = 4 \\times 15$ となるため）。</p>"
+        }
+      }
+    }
+  ]
+}
