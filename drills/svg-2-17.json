@@ -1,0 +1,33 @@
+{
+  "unit_id": "svg-2-17",
+  "grade": 2,
+  "unit": "5章 三角形と四角形",
+  "title": "直角三角形の合同（斜辺）",
+  "total_hours": 2,
+  "lessons": [
+    {
+      "hour": 1,
+      "pages": "p.136～138",
+      "topic": "３　直角三角形の合同（直角三角形の合同（斜辺））",
+      "scenes": {
+        "scene-note": {
+          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 直角三角形の合同条件を利用して、図形の性質を証明よう</p><p><strong>【単元】</strong> 5章 三角形と四角形 ／ ３　直角三角形の合同（教科書 p.136～138）</p><ul><li>直角三角形の合同条件を利用して、図形の性質を証明する。</li><li>証明を振り返って、さらにわかることを考え、説明する。</li></ul></div>",
+          "hint_html": "<p>教科書 p.136～138 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
+          "answer_html": "<p><strong>学習目標：</strong>直角三角形の合同条件を利用して、図形の性質を証明することができる。</p>"
+        }
+      }
+    },
+    {
+      "hour": 2,
+      "pages": "p.138",
+      "topic": "基本の問題（直角三角形の合同（斜辺））",
+      "scenes": {
+        "scene-note": {
+          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 基本の問題の確認と演習</p><p><strong>【単元】</strong> 5章 三角形と四角形 ／ 基本の問題（教科書 p.138）</p><ul><li>基本の問題の要点を確認する</li></ul></div>",
+          "hint_html": "<p>教科書 p.138 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
+          "answer_html": "<p><strong>学習目標：</strong>基本の問題の確認と演習</p>"
+        }
+      }
+    }
+  ]
+}

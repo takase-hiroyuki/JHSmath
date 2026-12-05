@@ -1,0 +1,45 @@
+{
+  "unit_id": "svg-3-12",
+  "grade": 3,
+  "unit": "5章 相似な図形",
+  "title": "三角形の相似条件",
+  "total_hours": 3,
+  "lessons": [
+    {
+      "hour": 1,
+      "pages": "p.135～138",
+      "topic": "２　三角形の相似条件（三角形の相似条件）",
+      "scenes": {
+        "scene-note": {
+          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 三角形の相似条件をよう</p><p><strong>【単元】</strong> 5章 相似な図形 ／ ２　三角形の相似条件（教科書 p.135～138）</p><ul><li>ある三角形と相似な三角形をかくためには、何がわかればよいかを考える。</li><li>三角形の相似条件を確認する。</li></ul></div>",
+          "hint_html": "<p>教科書 p.135～138 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
+          "answer_html": "<p><strong>学習目標：</strong>三角形の相似条件を理解する。</p>"
+        }
+      }
+    },
+    {
+      "hour": 2,
+      "pages": "p.135～138",
+      "topic": "２　三角形の相似条件（三角形の相似条件）",
+      "scenes": {
+        "scene-note": {
+          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 三角形の相似条件を利用して、2つの三角形が相似かどうかを判断よう</p><p><strong>【単元】</strong> 5章 相似な図形 ／ ２　三角形の相似条件（教科書 p.135～138）</p><ul><li>2つの三角形が相似かどうかを、三角形の相似条件を使って判断する。</li></ul></div>",
+          "hint_html": "<p>教科書 p.135～138 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
+          "answer_html": "<p><strong>学習目標：</strong>三角形の相似条件を利用して、2つの三角形が相似かどうかを判断することができる。</p>"
+        }
+      }
+    },
+    {
+      "hour": 3,
+      "pages": "p.135～138",
+      "topic": "２　三角形の相似条件（三角形の相似条件）",
+      "scenes": {
+        "scene-note": {
+          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 三角形の相似条件を利用して、図形の性質を証明よう</p><p><strong>【単元】</strong> 5章 相似な図形 ／ ２　三角形の相似条件（教科書 p.135～138）</p><ul><li>三角形の相似条件を利用して、図形の性質を証明する。</li></ul></div>",
+          "hint_html": "<p>教科書 p.135～138 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
+          "answer_html": "<p><strong>学習目標：</strong>三角形の相似条件を利用して、図形の性質を証明することができる。</p>"
+        }
+      }
+    }
+  ]
+}

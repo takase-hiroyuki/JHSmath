@@ -1,0 +1,93 @@
+{
+  "unit_id": "svg-1-14",
+  "grade": 1,
+  "unit": "3章 方程式",
+  "title": "移項",
+  "total_hours": 7,
+  "lessons": [
+    {
+      "hour": 1,
+      "pages": "p.100～102",
+      "topic": "３　いろいろな方程式（移項）",
+      "scenes": {
+        "scene-note": {
+          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> かっこをふくむ方程式や、係数に小数をふくむ方程式を解くことがよう</p><p><strong>【単元】</strong> 3章 方程式 ／ ３　いろいろな方程式（教科書 p.100～102）</p><ul><li>かっこをふくむ方程式を解く。</li><li>係数に小数をふくむ方程式を解く。</li></ul></div>",
+          "hint_html": "<p>教科書 p.100～102 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
+          "answer_html": "<p><strong>学習目標：</strong>かっこをふくむ方程式や、係数に小数をふくむ方程式を解くことができる。</p>"
+        }
+      }
+    },
+    {
+      "hour": 2,
+      "pages": "p.100～102",
+      "topic": "３　いろいろな方程式（移項）",
+      "scenes": {
+        "scene-note": {
+          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 係数に分数をふくむ方程式を解くことができる。また、1次方程式を解く手順をよう</p><p><strong>【単元】</strong> 3章 方程式 ／ ３　いろいろな方程式（教科書 p.100～102）</p><ul><li>係数に分数をふくむ方程式を解く。</li><li>1次方程式を解く手順を確認する。</li></ul><p><strong>【用語・記号】</strong> 分母をはらう、1次方程式</p></div>",
+          "hint_html": "<p>教科書 p.100～102 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
+          "answer_html": "<p><strong>学習目標：</strong>係数に分数をふくむ方程式を解くことができる。また、1次方程式を解く手順を理解する。</p>"
+        }
+      }
+    },
+    {
+      "hour": 3,
+      "pages": "p.102",
+      "topic": "基本の問題（移項）",
+      "scenes": {
+        "scene-note": {
+          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 基本の問題の確認と演習</p><p><strong>【単元】</strong> 3章 方程式 ／ 基本の問題（教科書 p.102）</p><ul><li>基本の問題の要点を確認する</li></ul></div>",
+          "hint_html": "<p>教科書 p.102 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
+          "answer_html": "<p><strong>学習目標：</strong>基本の問題の確認と演習</p>"
+        }
+      }
+    },
+    {
+      "hour": 4,
+      "pages": "p.103～104",
+      "topic": "プランターの間隔は何cm？（移項）",
+      "scenes": {
+        "scene-note": {
+          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 具体的な問題を、方程式を利用して解決するときの考え方や手順をよう</p><p><strong>【単元】</strong> 3章 方程式 ／ プランターの間隔は何cm？（教科書 p.103～104）</p><ul><li>プランターの間隔を、逆算の考えや方程式を使って求め、それらの考えを比較する。</li><li>方程式を利用して問題を解決するときの手順を確認する。</li></ul></div>",
+          "hint_html": "<p>教科書 p.103～104 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
+          "answer_html": "<p><strong>学習目標：</strong>具体的な問題を、方程式を利用して解決するときの考え方や手順を理解する。</p>"
+        }
+      }
+    },
+    {
+      "hour": 5,
+      "pages": "p.105～108",
+      "topic": "１　１次方程式の利用（移項）",
+      "scenes": {
+        "scene-note": {
+          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 個数と代金に関する問題を、方程式を利用して解決よう</p><p><strong>【単元】</strong> 3章 方程式 ／ １　１次方程式の利用（教科書 p.105～108）</p><ul><li>個数と代金に関する問題を、方程式を利用して解決する。</li></ul></div>",
+          "hint_html": "<p>教科書 p.105～108 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
+          "answer_html": "<p><strong>学習目標：</strong>個数と代金に関する問題を、方程式を利用して解決することができる。</p>"
+        }
+      }
+    },
+    {
+      "hour": 6,
+      "pages": "p.105～108",
+      "topic": "１　１次方程式の利用（移項）",
+      "scenes": {
+        "scene-note": {
+          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 速さ・時間・道のりに関する問題を、方程式を利用して解決することができる。また、求めた解が問題に適しているかどうかを考え、説明よう</p><p><strong>【単元】</strong> 3章 方程式 ／ １　１次方程式の利用（教科書 p.105～108）</p><ul><li>速さ</li><li>時間</li><li>道のりに関する問題を、方程式を利用して解決する。</li><li>速さに関する問題で、求めた解が問題に適しているかどうかを考える。</li><li>方程式を利用して問題を解決するときの手順をまとめる。</li></ul></div>",
+          "hint_html": "<p>教科書 p.105～108 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
+          "answer_html": "<p><strong>学習目標：</strong>速さ・時間・道のりに関する問題を、方程式を利用して解決することができる。また、求めた解が問題に適しているかどうかを考え、説明することができる。</p>"
+        }
+      }
+    },
+    {
+      "hour": 7,
+      "pages": "p.105～108",
+      "topic": "１　１次方程式の利用（移項）",
+      "scenes": {
+        "scene-note": {
+          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 過不足に関する問題を、方程式を利用して解決よう</p><p><strong>【単元】</strong> 3章 方程式 ／ １　１次方程式の利用（教科書 p.105～108）</p><ul><li>過不足に関する問題を、方程式を利用して解決する。</li></ul></div>",
+          "hint_html": "<p>教科書 p.105～108 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
+          "answer_html": "<p><strong>学習目標：</strong>過不足に関する問題を、方程式を利用して解決することができる。</p>"
+        }
+      }
+    }
+  ]
+}

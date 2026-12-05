@@ -1,0 +1,69 @@
+{
+  "unit_id": "svg-1-16",
+  "grade": 1,
+  "unit": "4章 比例と反比例",
+  "title": "関数と変域",
+  "total_hours": 5,
+  "lessons": [
+    {
+      "hour": 1,
+      "pages": "p.117～119",
+      "topic": "満水になるまでの時間を予想しよう（関数と変域）",
+      "scenes": {
+        "scene-note": {
+          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 身のまわりの問題を、関数の考えを利用して解決よう</p><p><strong>【単元】</strong> 4章 比例と反比例 ／ 満水になるまでの時間を予想しよう（教科書 p.117～119）</p><ul><li>水槽が満水になるまでの時間を予想するために、水槽の形や水槽に入れる水の量の変化など、どんなことがわかればよいかを考える。</li></ul></div>",
+          "hint_html": "<p>教科書 p.117～119 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
+          "answer_html": "<p><strong>学習目標：</strong>身のまわりの問題を、関数の考えを利用して解決することができる。</p>"
+        }
+      }
+    },
+    {
+      "hour": 2,
+      "pages": "p.120～123",
+      "topic": "１　関数（関数と変域）",
+      "scenes": {
+        "scene-note": {
+          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> １　関数の確認と演習</p><p><strong>【単元】</strong> 4章 比例と反比例 ／ １　関数（教科書 p.120～123）</p><ul><li>１　関数の要点を確認する</li></ul></div>",
+          "hint_html": "<p>教科書 p.120～123 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
+          "answer_html": "<p><strong>学習目標：</strong>１　関数の確認と演習</p>"
+        }
+      }
+    },
+    {
+      "hour": 3,
+      "pages": "p.120～123",
+      "topic": "１　関数（関数と変域）",
+      "scenes": {
+        "scene-note": {
+          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 身のまわりの問題を解決するために、関数の関係にある2つの数量を見つけることがよう</p><p><strong>【単元】</strong> 4章 比例と反比例 ／ １　関数（教科書 p.120～123）</p><ul><li>シュレッダーで裁断された紙の量と関数の関係にある数量を考える。</li></ul></div>",
+          "hint_html": "<p>教科書 p.120～123 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
+          "answer_html": "<p><strong>学習目標：</strong>身のまわりの問題を解決するために、関数の関係にある2つの数量を見つけることができる。</p>"
+        }
+      }
+    },
+    {
+      "hour": 4,
+      "pages": "p.124～125",
+      "topic": "２　比例と反比例（関数と変域）",
+      "scenes": {
+        "scene-note": {
+          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 比例の意味を理解し、比例の関係を式に表すことができる。また、反比例の意味を理解し、反比例の関係を式に表すことがよう</p><p><strong>【単元】</strong> 4章 比例と反比例 ／ ２　比例と反比例（教科書 p.124～125）</p><ul><li>比例の意味を知る。</li><li>yをxの式で表して、yがxに比例するかどうかを調べる。</li><li>反比例の意味を知る。</li><li>yをxの式で表して、yがxに反比例するかどうかを調べる。</li></ul><p><strong>【用語・記号】</strong> yはxに比例する、比例定数（比例）、yはxに反比例する、比例定数（反比例）</p></div>",
+          "hint_html": "<p>教科書 p.124～125 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
+          "answer_html": "<p><strong>学習目標：</strong>比例の意味を理解し、比例の関係を式に表すことができる。また、反比例の意味を理解し、反比例の関係を式に表すことができる。</p>"
+        }
+      }
+    },
+    {
+      "hour": 5,
+      "pages": "p.126",
+      "topic": "基本の問題（関数と変域）",
+      "scenes": {
+        "scene-note": {
+          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 基本の問題の確認と演習</p><p><strong>【単元】</strong> 4章 比例と反比例 ／ 基本の問題（教科書 p.126）</p><ul><li>基本の問題の要点を確認する</li></ul></div>",
+          "hint_html": "<p>教科書 p.126 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
+          "answer_html": "<p><strong>学習目標：</strong>基本の問題の確認と演習</p>"
+        }
+      }
+    }
+  ]
+}

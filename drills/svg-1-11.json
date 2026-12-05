@@ -1,0 +1,81 @@
+{
+  "unit_id": "svg-1-11",
+  "grade": 1,
+  "unit": "2章 文字と式",
+  "title": "項と係数",
+  "total_hours": 6,
+  "lessons": [
+    {
+      "hour": 1,
+      "pages": "p.76～81",
+      "topic": "１　1次式の計算（項と係数）",
+      "scenes": {
+        "scene-note": {
+          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 項と係数の意味を理解し、文字の部分が同じ項を1つの項にまとめることがよう</p><p><strong>【単元】</strong> 2章 文字と式 ／ １　1次式の計算（教科書 p.76～81）</p><ul><li>項と係数の意味を知る。</li><li>文字の部分が同じ項を1つの項にまとめて簡単にする。</li></ul><p><strong>【用語・記号】</strong> 項、係数</p></div>",
+          "hint_html": "<p>教科書 p.76～81 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
+          "answer_html": "<p><strong>学習目標：</strong>項と係数の意味を理解し、文字の部分が同じ項を1つの項にまとめることができる。</p>"
+        }
+      }
+    },
+    {
+      "hour": 2,
+      "pages": "p.76～81",
+      "topic": "１　1次式の計算（項と係数）",
+      "scenes": {
+        "scene-note": {
+          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 1次式の加法や減法の計算がよう</p><p><strong>【単元】</strong> 2章 文字と式 ／ １　1次式の計算（教科書 p.76～81）</p><ul><li>1次式の加法や減法の計算をする。</li></ul></div>",
+          "hint_html": "<p>教科書 p.76～81 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
+          "answer_html": "<p><strong>学習目標：</strong>1次式の加法や減法の計算ができる。</p>"
+        }
+      }
+    },
+    {
+      "hour": 3,
+      "pages": "p.76～81",
+      "topic": "１　1次式の計算（項と係数）",
+      "scenes": {
+        "scene-note": {
+          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 1次式と数の乗法の計算がよう</p><p><strong>【単元】</strong> 2章 文字と式 ／ １　1次式の計算（教科書 p.76～81）</p><ul><li>1次式と数の乗法の計算をする。</li></ul></div>",
+          "hint_html": "<p>教科書 p.76～81 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
+          "answer_html": "<p><strong>学習目標：</strong>1次式と数の乗法の計算ができる。</p>"
+        }
+      }
+    },
+    {
+      "hour": 4,
+      "pages": "p.76～81",
+      "topic": "１　1次式の計算（項と係数）",
+      "scenes": {
+        "scene-note": {
+          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 1次式と数の除法の計算ができる。また、分配法則を使って、1次式のいろいろな計算がよう</p><p><strong>【単元】</strong> 2章 文字と式 ／ １　1次式の計算（教科書 p.76～81）</p><ul><li>1次式と数の除法を乗法になおして計算する。</li><li>分配法則を使って、1次式のいろいろな計算をする。</li></ul></div>",
+          "hint_html": "<p>教科書 p.76～81 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
+          "answer_html": "<p><strong>学習目標：</strong>1次式と数の除法の計算ができる。また、分配法則を使って、1次式のいろいろな計算ができる。</p>"
+        }
+      }
+    },
+    {
+      "hour": 5,
+      "pages": "p.82",
+      "topic": "基本の問題（項と係数）",
+      "scenes": {
+        "scene-note": {
+          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 基本の問題の確認と演習</p><p><strong>【単元】</strong> 2章 文字と式 ／ 基本の問題（教科書 p.82）</p><ul><li>基本の問題の要点を確認する</li></ul></div>",
+          "hint_html": "<p>教科書 p.82 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
+          "answer_html": "<p><strong>学習目標：</strong>基本の問題の確認と演習</p>"
+        }
+      }
+    },
+    {
+      "hour": 6,
+      "pages": "p.83～84",
+      "topic": "棒の本数を求めてみよう（項と係数）",
+      "scenes": {
+        "scene-note": {
+          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 文字を用いた式を活用して、立方体をつなげた棒の本数を求める式を考え、その求め方を説明よう</p><p><strong>【単元】</strong> 2章 文字と式 ／ 棒の本数を求めてみよう（教科書 p.83～84）</p><ul><li>立方体をつなげた棒の本数を求める式を考え、その求め方を説明する。</li><li>複数の考え方をもとにした式を比べて、どのようなことがいえるかを話し合う。</li></ul></div>",
+          "hint_html": "<p>教科書 p.83～84 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
+          "answer_html": "<p><strong>学習目標：</strong>文字を用いた式を活用して、立方体をつなげた棒の本数を求める式を考え、その求め方を説明することができる。</p>"
+        }
+      }
+    }
+  ]
+}

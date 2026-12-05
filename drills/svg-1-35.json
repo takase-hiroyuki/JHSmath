@@ -1,0 +1,33 @@
+{
+  "unit_id": "svg-1-35",
+  "grade": 1,
+  "unit": "6章 空間図形",
+  "title": "投影図",
+  "total_hours": 2,
+  "lessons": [
+    {
+      "hour": 1,
+      "pages": "p.221",
+      "topic": "基本の問題（投影図）",
+      "scenes": {
+        "scene-note": {
+          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 基本の問題の確認と演習</p><p><strong>【単元】</strong> 6章 空間図形 ／ 基本の問題（教科書 p.221）</p><ul><li>基本の問題の要点を確認する</li></ul></div>",
+          "hint_html": "<p>教科書 p.221 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
+          "answer_html": "<p><strong>学習目標：</strong>基本の問題の確認と演習</p>"
+        }
+      }
+    },
+    {
+      "hour": 2,
+      "pages": "p.222",
+      "topic": "章の問題Ａ（投影図）",
+      "scenes": {
+        "scene-note": {
+          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 章の問題Ａの確認と演習</p><p><strong>【単元】</strong> 6章 空間図形 ／ 章の問題Ａ（教科書 p.222）</p><ul><li>章の問題Ａの要点を確認する</li></ul></div>",
+          "hint_html": "<p>教科書 p.222 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
+          "answer_html": "<p><strong>学習目標：</strong>章の問題Ａの確認と演習</p>"
+        }
+      }
+    }
+  ]
+}

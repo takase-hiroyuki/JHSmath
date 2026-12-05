@@ -1,0 +1,129 @@
+{
+  "unit_id": "svg-3-06",
+  "grade": 3,
+  "unit": "3章 2次方程式",
+  "title": "2次方程式の解き方（平方完成・因数分解）",
+  "total_hours": 10,
+  "lessons": [
+    {
+      "hour": 1,
+      "pages": "p.69～71",
+      "topic": "ロープで囲んだ長方形の面積は？（2次方程式の解き方（平方完成・因数分解））",
+      "scenes": {
+        "scene-note": {
+          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 具体的な問題を解決することを通して、2次方程式の必要性をよう</p><p><strong>【単元】</strong> 3章 2次方程式 ／ ロープで囲んだ長方形の面積は？（教科書 p.69～71）</p><ul><li>周の長さが24mの長方形を図にかいて、縦、横の長さと面積について調べる。</li><li>面積が34m2のとき、縦と横の長さを求めるための方程式をつくる。</li></ul></div>",
+          "hint_html": "<p>教科書 p.69～71 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
+          "answer_html": "<p><strong>学習目標：</strong>具体的な問題を解決することを通して、2次方程式の必要性を理解する。</p>"
+        }
+      }
+    },
+    {
+      "hour": 2,
+      "pages": "p.72～73",
+      "topic": "１　２次方程式とその解（2次方程式の解き方（平方完成・因数分解））",
+      "scenes": {
+        "scene-note": {
+          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 2次方程式とその解の意味をよう</p><p><strong>【単元】</strong> 3章 2次方程式 ／ １　２次方程式とその解（教科書 p.72～73）</p><ul><li>2次方程式の意味を知る。</li><li>2次方程式の解と2次方程式を解くことの意味を知る。</li></ul><p><strong>【用語・記号】</strong> 2次方程式、（2次方程式の）解、（2次方程式を）解く</p></div>",
+          "hint_html": "<p>教科書 p.72～73 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
+          "answer_html": "<p><strong>学習目標：</strong>2次方程式とその解の意味を理解する。</p>"
+        }
+      }
+    },
+    {
+      "hour": 3,
+      "pages": "p.74～77",
+      "topic": "２　平方根の考えを使った解き方（2次方程式の解き方（平方完成・因数分解））",
+      "scenes": {
+        "scene-note": {
+          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 平方根の考えを使って、ax2＋c＝0、(x＋▲) 2＝●の形をした2次方程式を解くことがよう</p><p><strong>【単元】</strong> 3章 2次方程式 ／ ２　平方根の考えを使った解き方（教科書 p.74～77）</p><ul><li>平方根の考えをもとにして、2次方程式の解き方を考える。</li><li>平方根の考えを使って、ax2＋c＝0、(x＋▲) 2＝●の形をした2次方程式を解く。</li></ul></div>",
+          "hint_html": "<p>教科書 p.74～77 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
+          "answer_html": "<p><strong>学習目標：</strong>平方根の考えを使って、ax2＋c＝0、(x＋▲) 2＝●の形をした2次方程式を解くことができる。</p>"
+        }
+      }
+    },
+    {
+      "hour": 4,
+      "pages": "p.74～77",
+      "topic": "２　平方根の考えを使った解き方（2次方程式の解き方（平方完成・因数分解））",
+      "scenes": {
+        "scene-note": {
+          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> x2＋px＋q＝0の形をした2次方程式を、(x＋▲) 2＝●の形に変形して解く方法をよう</p><p><strong>【単元】</strong> 3章 2次方程式 ／ ２　平方根の考えを使った解き方（教科書 p.74～77）</p><ul><li>x2＋px＋q＝0の形をした2次方程式を、　(x＋▲) 2＝●の形に変形して解く方法を考える。</li></ul></div>",
+          "hint_html": "<p>教科書 p.74～77 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
+          "answer_html": "<p><strong>学習目標：</strong>x2＋px＋q＝0の形をした2次方程式を、(x＋▲) 2＝●の形に変形して解く方法を理解する。</p>"
+        }
+      }
+    },
+    {
+      "hour": 5,
+      "pages": "p.74～77",
+      "topic": "２　平方根の考えを使った解き方（2次方程式の解き方（平方完成・因数分解））",
+      "scenes": {
+        "scene-note": {
+          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> x2＋px＋q＝0の形をした2次方程式を、(x＋▲) 2＝●の形に変形して解くことがよう</p><p><strong>【単元】</strong> 3章 2次方程式 ／ ２　平方根の考えを使った解き方（教科書 p.74～77）</p><ul><li>x2＋px＋q＝0の形をした2次方程式を、　(x＋▲) 2＝●の形に変形して解く。</li></ul></div>",
+          "hint_html": "<p>教科書 p.74～77 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
+          "answer_html": "<p><strong>学習目標：</strong>x2＋px＋q＝0の形をした2次方程式を、(x＋▲) 2＝●の形に変形して解くことができる。</p>"
+        }
+      }
+    },
+    {
+      "hour": 6,
+      "pages": "p.78～80",
+      "topic": "３　２次方程式の解の公式（2次方程式の解き方（平方完成・因数分解））",
+      "scenes": {
+        "scene-note": {
+          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 2次方程式の解の公式の意味をよう</p><p><strong>【単元】</strong> 3章 2次方程式 ／ ３　２次方程式の解の公式（教科書 p.78～80）</p><ul><li>2次方程式3x2＋5x＋1＝0の解き方にならって、2次方程式ax2＋bx＋c＝0を解くことで、解の公式が導けることを知る。</li></ul><p><strong>【用語・記号】</strong> 解の公式</p></div>",
+          "hint_html": "<p>教科書 p.78～80 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
+          "answer_html": "<p><strong>学習目標：</strong>2次方程式の解の公式の意味を理解する。</p>"
+        }
+      }
+    },
+    {
+      "hour": 7,
+      "pages": "p.78～80",
+      "topic": "３　２次方程式の解の公式（2次方程式の解き方（平方完成・因数分解））",
+      "scenes": {
+        "scene-note": {
+          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 解の公式を使って2次方程式を解くことがよう</p><p><strong>【単元】</strong> 3章 2次方程式 ／ ３　２次方程式の解の公式（教科書 p.78～80）</p><ul><li>解の公式を使って2次方程式を解く。</li></ul></div>",
+          "hint_html": "<p>教科書 p.78～80 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
+          "answer_html": "<p><strong>学習目標：</strong>解の公式を使って2次方程式を解くことができる。</p>"
+        }
+      }
+    },
+    {
+      "hour": 8,
+      "pages": "p.81～82",
+      "topic": "４　因数分解を使った解き方（2次方程式の解き方（平方完成・因数分解））",
+      "scenes": {
+        "scene-note": {
+          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 因数分解を使って2次方程式を解くことがよう</p><p><strong>【単元】</strong> 3章 2次方程式 ／ ４　因数分解を使った解き方（教科書 p.81～82）</p><ul><li>因数分解の考えをもとにして、2次方程式の解き方を考える。</li><li>因数分解を使って2次方程式を解く。</li><li>x2＝4xの解き方の誤りを指摘し、正しい解を求める。</li></ul></div>",
+          "hint_html": "<p>教科書 p.81～82 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
+          "answer_html": "<p><strong>学習目標：</strong>因数分解を使って2次方程式を解くことができる。</p>"
+        }
+      }
+    },
+    {
+      "hour": 9,
+      "pages": "p.83～84",
+      "topic": "５　いろいろな２次方程式（2次方程式の解き方（平方完成・因数分解））",
+      "scenes": {
+        "scene-note": {
+          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> いろいろな2次方程式を、適当な方法で解くことがよう</p><p><strong>【単元】</strong> 3章 2次方程式 ／ ５　いろいろな２次方程式（教科書 p.83～84）</p><ul><li>2次方程式の解き方を振り返って、どの方法で解いても解は同じになることを確認する。</li><li>いろいろな2次方程式を、適当な方法で解く。</li></ul></div>",
+          "hint_html": "<p>教科書 p.83～84 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
+          "answer_html": "<p><strong>学習目標：</strong>いろいろな2次方程式を、適当な方法で解くことができる。</p>"
+        }
+      }
+    },
+    {
+      "hour": 10,
+      "pages": "p.84",
+      "topic": "基本の問題（2次方程式の解き方（平方完成・因数分解））",
+      "scenes": {
+        "scene-note": {
+          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 基本の問題の確認と演習</p><p><strong>【単元】</strong> 3章 2次方程式 ／ 基本の問題（教科書 p.84）</p><ul><li>基本の問題の要点を確認する</li></ul></div>",
+          "hint_html": "<p>教科書 p.84 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
+          "answer_html": "<p><strong>学習目標：</strong>基本の問題の確認と演習</p>"
+        }
+      }
+    }
+  ]
+}

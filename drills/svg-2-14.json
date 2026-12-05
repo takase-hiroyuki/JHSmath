@@ -1,0 +1,45 @@
+{
+  "unit_id": "svg-2-14",
+  "grade": 2,
+  "unit": "4章 平行と合同",
+  "title": "仮定と結論",
+  "total_hours": 3,
+  "lessons": [
+    {
+      "hour": 1,
+      "pages": "p.116～121",
+      "topic": "３　証明のすすめ方（仮定と結論）",
+      "scenes": {
+        "scene-note": {
+          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 根拠となることがらを明らかにして、簡単な図形の性質を証明よう</p><p><strong>【単元】</strong> 4章 平行と合同 ／ ３　証明のすすめ方（教科書 p.116～121）</p><ul><li>根拠となることがらを明らかにして、簡単な図形の性質を証明する。</li><li>証明の書き方を確認する。</li><li>証明のためにかいた図と、仮定が同じで異なる図をかいた場合、その証明がどうなるかを考える。</li></ul></div>",
+          "hint_html": "<p>教科書 p.116～121 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
+          "answer_html": "<p><strong>学習目標：</strong>根拠となることがらを明らかにして、簡単な図形の性質を証明することができる。</p>"
+        }
+      }
+    },
+    {
+      "hour": 2,
+      "pages": "p.121",
+      "topic": "基本の問題（仮定と結論）",
+      "scenes": {
+        "scene-note": {
+          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 基本の問題の確認と演習</p><p><strong>【単元】</strong> 4章 平行と合同 ／ 基本の問題（教科書 p.121）</p><ul><li>基本の問題の要点を確認する</li></ul></div>",
+          "hint_html": "<p>教科書 p.121 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
+          "answer_html": "<p><strong>学習目標：</strong>基本の問題の確認と演習</p>"
+        }
+      }
+    },
+    {
+      "hour": 3,
+      "pages": "p.122",
+      "topic": "章の問題Ａ（仮定と結論）",
+      "scenes": {
+        "scene-note": {
+          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 章の問題Ａの確認と演習</p><p><strong>【単元】</strong> 4章 平行と合同 ／ 章の問題Ａ（教科書 p.122）</p><ul><li>章の問題Ａの要点を確認する</li></ul></div>",
+          "hint_html": "<p>教科書 p.122 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
+          "answer_html": "<p><strong>学習目標：</strong>章の問題Ａの確認と演習</p>"
+        }
+      }
+    }
+  ]
+}

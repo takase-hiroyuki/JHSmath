@@ -1,0 +1,69 @@
+{
+  "unit_id": "svg-1-08",
+  "grade": 1,
+  "unit": "1章 正負の数",
+  "title": "分配法則",
+  "total_hours": 5,
+  "lessons": [
+    {
+      "hour": 1,
+      "pages": "p.54～55",
+      "topic": "４　数の範囲と四則（分配法則）",
+      "scenes": {
+        "scene-note": {
+          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 数の範囲と四則計算の可能性について調べ、その関係を考えることがよう</p><p><strong>【単元】</strong> 1章 正負の数 ／ ４　数の範囲と四則（教科書 p.54～55）</p><ul><li>自然数どうしの加法、減法、乗法、除法の表を完成させるためには、どんな数が必要であるかを考える。</li><li>数の範囲とその範囲でいつでもできる四則について調べる。</li></ul></div>",
+          "hint_html": "<p>教科書 p.54～55 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
+          "answer_html": "<p><strong>学習目標：</strong>数の範囲と四則計算の可能性について調べ、その関係を考えることができる。</p>"
+        }
+      }
+    },
+    {
+      "hour": 2,
+      "pages": "p.56",
+      "topic": "基本の問題（分配法則）",
+      "scenes": {
+        "scene-note": {
+          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 基本の問題の確認と演習</p><p><strong>【単元】</strong> 1章 正負の数 ／ 基本の問題（教科書 p.56）</p><ul><li>基本の問題の要点を確認する</li></ul></div>",
+          "hint_html": "<p>教科書 p.56 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
+          "answer_html": "<p><strong>学習目標：</strong>基本の問題の確認と演習</p>"
+        }
+      }
+    },
+    {
+      "hour": 3,
+      "pages": "p.57～58",
+      "topic": "身長の平均をくふうして求めてみよう（分配法則）",
+      "scenes": {
+        "scene-note": {
+          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 正負の数を利用して、身長の平均をくふうして求める方法を考え、説明よう</p><p><strong>【単元】</strong> 1章 正負の数 ／ 身長の平均をくふうして求めてみよう（教科書 p.57～58）</p><ul><li>身長の平均を、基準を決めてくふうして求める方法を考え、説明する。</li><li>複数の考え方を比べて、似ているところやちがうところを話し合う。</li></ul></div>",
+          "hint_html": "<p>教科書 p.57～58 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
+          "answer_html": "<p><strong>学習目標：</strong>正負の数を利用して、身長の平均をくふうして求める方法を考え、説明することができる。</p>"
+        }
+      }
+    },
+    {
+      "hour": 4,
+      "pages": "p.59",
+      "topic": "１　正負の数の利用（分配法則）",
+      "scenes": {
+        "scene-note": {
+          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 身のまわりの問題を、正負の数を利用して解決よう</p><p><strong>【単元】</strong> 1章 正負の数 ／ １　正負の数の利用（教科書 p.59）</p><ul><li>正負の数を利用して、売れたパンの個数の平均をくふうして求める。</li><li>正負の数で表された前の地点との標高差をもとにして、基準の位置との標高のちがいを調べる。</li></ul></div>",
+          "hint_html": "<p>教科書 p.59 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
+          "answer_html": "<p><strong>学習目標：</strong>身のまわりの問題を、正負の数を利用して解決することができる。</p>"
+        }
+      }
+    },
+    {
+      "hour": 5,
+      "pages": "p.60",
+      "topic": "章の問題Ａ（分配法則）",
+      "scenes": {
+        "scene-note": {
+          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 章の問題Ａの確認と演習</p><p><strong>【単元】</strong> 1章 正負の数 ／ 章の問題Ａ（教科書 p.60）</p><ul><li>章の問題Ａの要点を確認する</li></ul></div>",
+          "hint_html": "<p>教科書 p.60 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
+          "answer_html": "<p><strong>学習目標：</strong>章の問題Ａの確認と演習</p>"
+        }
+      }
+    }
+  ]
+}

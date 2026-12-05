@@ -1,0 +1,21 @@
+{
+  "unit_id": "svg-1-05",
+  "grade": 1,
+  "unit": "1章 正負の数",
+  "title": "絶対値",
+  "total_hours": 1,
+  "lessons": [
+    {
+      "hour": 1,
+      "pages": "p.29",
+      "topic": "正負の数のたし算はどうなるのかな？（絶対値）",
+      "scenes": {
+        "scene-note": {
+          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 東西への移動をもとにして、正負の数の加法の意味を考えることがよう</p><p><strong>【単元】</strong> 1章 正負の数 ／ 正負の数のたし算はどうなるのかな？（教科書 p.29）</p><ul><li>東西への移動をもとにして、正負の数で、2つの数のたし算を考える。</li><li>加法の意味を知る。</li></ul><p><strong>【用語・記号】</strong> 加法</p></div>",
+          "hint_html": "<p>教科書 p.29 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
+          "answer_html": "<p><strong>学習目標：</strong>東西への移動をもとにして、正負の数の加法の意味を考えることができる。</p>"
+        }
+      }
+    }
+  ]
+}

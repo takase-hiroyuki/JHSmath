@@ -1,0 +1,81 @@
+{
+  "unit_id": "svg-2-02",
+  "grade": 2,
+  "unit": "1章 式の計算",
+  "title": "同類項",
+  "total_hours": 6,
+  "lessons": [
+    {
+      "hour": 1,
+      "pages": "p.14～18",
+      "topic": "１　多項式の計算（同類項）",
+      "scenes": {
+        "scene-note": {
+          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 同類項の意味を理解し、同類項をまとめる計算や、多項式の加法や減法の計算がよう</p><p><strong>【単元】</strong> 1章 式の計算 ／ １　多項式の計算（教科書 p.14～18）</p><ul><li>1年で学習した同類項をまとめる計算を振り返って、2つの文字をふくむ計算について考える。</li><li>同類項の意味を知る。</li><li>同類項をまとめる計算や多項式の加法や減法の計算をする。</li></ul><p><strong>【用語・記号】</strong> 同類項</p></div>",
+          "hint_html": "<p>教科書 p.14～18 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
+          "answer_html": "<p><strong>学習目標：</strong>同類項の意味を理解し、同類項をまとめる計算や、多項式の加法や減法の計算ができる。</p>"
+        }
+      }
+    },
+    {
+      "hour": 2,
+      "pages": "p.14～18",
+      "topic": "１　多項式の計算（同類項）",
+      "scenes": {
+        "scene-note": {
+          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 多項式と数の乗法や除法の計算がよう</p><p><strong>【単元】</strong> 1章 式の計算 ／ １　多項式の計算（教科書 p.14～18）</p><ul><li>1年で学習した多項式と数の乗法の計算を振り返って、2つの文字をふくむ計算について考える。</li><li>多項式と数の乗法や除法の計算をする。</li></ul></div>",
+          "hint_html": "<p>教科書 p.14～18 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
+          "answer_html": "<p><strong>学習目標：</strong>多項式と数の乗法や除法の計算ができる。</p>"
+        }
+      }
+    },
+    {
+      "hour": 3,
+      "pages": "p.14～18",
+      "topic": "１　多項式の計算（同類項）",
+      "scenes": {
+        "scene-note": {
+          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> いろいろな多項式の計算がよう</p><p><strong>【単元】</strong> 1章 式の計算 ／ １　多項式の計算（教科書 p.14～18）</p><ul><li>いろいろな多項式の計算をする。</li></ul></div>",
+          "hint_html": "<p>教科書 p.14～18 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
+          "answer_html": "<p><strong>学習目標：</strong>いろいろな多項式の計算ができる。</p>"
+        }
+      }
+    },
+    {
+      "hour": 4,
+      "pages": "p.19～21",
+      "topic": "２　単項式の乗法と除法（同類項）",
+      "scenes": {
+        "scene-note": {
+          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 単項式どうしの乗法や除法の計算がよう</p><p><strong>【単元】</strong> 1章 式の計算 ／ ２　単項式の乗法と除法（教科書 p.19～21）</p><ul><li>単項式の乗法や除法の計算方法を、面積図を使って考える。</li><li>単項式どうしの乗法や除法の計算をする。</li></ul></div>",
+          "hint_html": "<p>教科書 p.19～21 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
+          "answer_html": "<p><strong>学習目標：</strong>単項式どうしの乗法や除法の計算ができる。</p>"
+        }
+      }
+    },
+    {
+      "hour": 5,
+      "pages": "p.19～21",
+      "topic": "２　単項式の乗法と除法（同類項）",
+      "scenes": {
+        "scene-note": {
+          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 単項式どうしの乗法と除法の混じった計算ができる。また、式の値をくふうして求めることがよう</p><p><strong>【単元】</strong> 1章 式の計算 ／ ２　単項式の乗法と除法（教科書 p.19～21）</p><ul><li>単項式どうしの乗法と除法の混じった式を計算する。</li><li>式の値をくふうして求める方法を考え、その方法で式の値を求める。</li></ul></div>",
+          "hint_html": "<p>教科書 p.19～21 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
+          "answer_html": "<p><strong>学習目標：</strong>単項式どうしの乗法と除法の混じった計算ができる。また、式の値をくふうして求めることができる。</p>"
+        }
+      }
+    },
+    {
+      "hour": 6,
+      "pages": "p.22",
+      "topic": "基本の問題（同類項）",
+      "scenes": {
+        "scene-note": {
+          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 基本の問題の確認と演習</p><p><strong>【単元】</strong> 1章 式の計算 ／ 基本の問題（教科書 p.22）</p><ul><li>基本の問題の要点を確認する</li></ul></div>",
+          "hint_html": "<p>教科書 p.22 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
+          "answer_html": "<p><strong>学習目標：</strong>基本の問題の確認と演習</p>"
+        }
+      }
+    }
+  ]
+}

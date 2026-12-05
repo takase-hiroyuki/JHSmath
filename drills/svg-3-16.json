@@ -1,0 +1,45 @@
+{
+  "unit_id": "svg-3-16",
+  "grade": 3,
+  "unit": "5章 相似な図形",
+  "title": "平行線と比の定理",
+  "total_hours": 3,
+  "lessons": [
+    {
+      "hour": 1,
+      "pages": "p.151～153",
+      "topic": "２　平行線と比（平行線と比の定理）",
+      "scenes": {
+        "scene-note": {
+          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 平行線と比の定理を見いだし、それを利用して線分の長さを求めることがよう</p><p><strong>【単元】</strong> 5章 相似な図形 ／ ２　平行線と比（教科書 p.151～153）</p><ul><li>平行線に直線が交わるときの線分の長さの求め方を考え、説明する。</li><li>平行線と比の定理を確認する。</li><li>平行線と比の定理を利用して、線分の長さを求める。</li></ul></div>",
+          "hint_html": "<p>教科書 p.151～153 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
+          "answer_html": "<p><strong>学習目標：</strong>平行線と比の定理を見いだし、それを利用して線分の長さを求めることができる。</p>"
+        }
+      }
+    },
+    {
+      "hour": 2,
+      "pages": "p.151～153",
+      "topic": "２　平行線と比（平行線と比の定理）",
+      "scenes": {
+        "scene-note": {
+          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 平行線と比の定理を利用して、図形の性質を証明よう</p><p><strong>【単元】</strong> 5章 相似な図形 ／ ２　平行線と比（教科書 p.151～153）</p><ul><li>平行線と比の定理を利用して、線分の長さをあたえられた比に分ける。</li><li>平行線と比の定理を利用して、図形の性質を証明する。</li></ul></div>",
+          "hint_html": "<p>教科書 p.151～153 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
+          "answer_html": "<p><strong>学習目標：</strong>平行線と比の定理を利用して、図形の性質を証明することができる。</p>"
+        }
+      }
+    },
+    {
+      "hour": 3,
+      "pages": "p.154",
+      "topic": "基本の問題（平行線と比の定理）",
+      "scenes": {
+        "scene-note": {
+          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 基本の問題の確認と演習</p><p><strong>【単元】</strong> 5章 相似な図形 ／ 基本の問題（教科書 p.154）</p><ul><li>基本の問題の要点を確認する</li></ul></div>",
+          "hint_html": "<p>教科書 p.154 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
+          "answer_html": "<p><strong>学習目標：</strong>基本の問題の確認と演習</p>"
+        }
+      }
+    }
+  ]
+}

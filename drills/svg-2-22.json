@@ -1,0 +1,57 @@
+{
+  "unit_id": "svg-2-22",
+  "grade": 2,
+  "unit": "6章 確率",
+  "title": "確率と余事象",
+  "total_hours": 4,
+  "lessons": [
+    {
+      "hour": 1,
+      "pages": "p.172",
+      "topic": "基本の問題（確率と余事象）",
+      "scenes": {
+        "scene-note": {
+          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 基本の問題の確認と演習</p><p><strong>【単元】</strong> 6章 確率 ／ 基本の問題（教科書 p.172）</p><ul><li>基本の問題の要点を確認する</li></ul></div>",
+          "hint_html": "<p>教科書 p.172 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
+          "answer_html": "<p><strong>学習目標：</strong>基本の問題の確認と演習</p>"
+        }
+      }
+    },
+    {
+      "hour": 2,
+      "pages": "p.173～174",
+      "topic": "出やすい組み合わせは？（確率と余事象）",
+      "scenes": {
+        "scene-note": {
+          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 身のまわりの事象の起こりやすさを、確率をもとにして考え、説明よう</p><p><strong>【単元】</strong> 6章 確率 ／ 出やすい組み合わせは？（教科書 p.173～174）</p><ul><li>2枚のスクラッチカードを削るとき、どの組み合わせが出やすいかを、確率をもとにして考え、説明する。</li></ul></div>",
+          "hint_html": "<p>教科書 p.173～174 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
+          "answer_html": "<p><strong>学習目標：</strong>身のまわりの事象の起こりやすさを、確率をもとにして考え、説明することができる。</p>"
+        }
+      }
+    },
+    {
+      "hour": 3,
+      "pages": "p.175",
+      "topic": "１　確率による説明（確率と余事象）",
+      "scenes": {
+        "scene-note": {
+          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 身のまわりの事象の起こりやすさを、確率をもとにして考え、説明よう</p><p><strong>【単元】</strong> 6章 確率 ／ １　確率による説明（教科書 p.175）</p><ul><li>くじびきの順番とあたりやすさの関係を、確率をもとにして考え、説明する。</li></ul></div>",
+          "hint_html": "<p>教科書 p.175 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
+          "answer_html": "<p><strong>学習目標：</strong>身のまわりの事象の起こりやすさを、確率をもとにして考え、説明することができる。</p>"
+        }
+      }
+    },
+    {
+      "hour": 4,
+      "pages": "p.176",
+      "topic": "章の問題Ａ（確率と余事象）",
+      "scenes": {
+        "scene-note": {
+          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 章の問題Ａの確認と演習</p><p><strong>【単元】</strong> 6章 確率 ／ 章の問題Ａ（教科書 p.176）</p><ul><li>章の問題Ａの要点を確認する</li></ul></div>",
+          "hint_html": "<p>教科書 p.176 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
+          "answer_html": "<p><strong>学習目標：</strong>章の問題Ａの確認と演習</p>"
+        }
+      }
+    }
+  ]
+}

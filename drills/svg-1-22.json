@@ -1,0 +1,21 @@
+{
+  "unit_id": "svg-1-22",
+  "grade": 1,
+  "unit": "5章 平面図形",
+  "title": "回転移動",
+  "total_hours": 1,
+  "lessons": [
+    {
+      "hour": 1,
+      "pages": "p.160～167",
+      "topic": "１　図形の移動（回転移動）",
+      "scenes": {
+        "scene-note": {
+          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 対称移動の意味とその性質をよう</p><p><strong>【単元】</strong> 5章 平面図形 ／ １　図形の移動（教科書 p.160～167）</p><ul><li>正六角形の模様の中の2つの図形の関係を移動の見方で観察し、対称移動について知る。</li><li>対称移動の性質をもとにして、ある図形を対称移動させた図形をかく。</li><li>線対称な図形を対称移動の見方で捉える。</li></ul><p><strong>【用語・記号】</strong> 対称移動、対称の軸、垂線、⊥、中点、垂直二等分線</p></div>",
+          "hint_html": "<p>教科書 p.160～167 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
+          "answer_html": "<p><strong>学習目標：</strong>対称移動の意味とその性質を理解する。</p>"
+        }
+      }
+    }
+  ]
+}

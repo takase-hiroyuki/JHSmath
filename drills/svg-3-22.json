@@ -1,0 +1,57 @@
+{
+  "unit_id": "svg-3-22",
+  "grade": 3,
+  "unit": "7章 三平方の定理",
+  "title": "三平方の定理",
+  "total_hours": 4,
+  "lessons": [
+    {
+      "hour": 1,
+      "pages": "p.187～189",
+      "topic": "3つの正方形の面積の関係は？（三平方の定理）",
+      "scenes": {
+        "scene-note": {
+          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 直角三角形の各辺を1辺とする3つの正方形の面積の間に成り立つ関係を見いだすことがよう</p><p><strong>【単元】</strong> 7章 三平方の定理 ／ 3つの正方形の面積の関係は？（教科書 p.187～189）</p><ul><li>直角三角形の直角をはさむ2辺をそれぞれ1辺とする正方形を分割して、斜辺を1辺とする正方形に重ねる。</li><li>方眼を使って直角三角形と各辺を1辺とする3つの正方形をかき、それらの面積の間の関係を調べる。</li></ul></div>",
+          "hint_html": "<p>教科書 p.187～189 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
+          "answer_html": "<p><strong>学習目標：</strong>直角三角形の各辺を1辺とする3つの正方形の面積の間に成り立つ関係を見いだすことができる。</p>"
+        }
+      }
+    },
+    {
+      "hour": 2,
+      "pages": "p.190～191",
+      "topic": "１　三平方の定理（三平方の定理）",
+      "scenes": {
+        "scene-note": {
+          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 三平方の定理の意味を理解し、それが証明できることを知る</p><p><strong>【単元】</strong> 7章 三平方の定理 ／ １　三平方の定理（教科書 p.190～191）</p><ul><li>直角三角形の3辺の長さの間に成り立つ関係を証明する。</li><li>三平方の定理を確認する。</li><li>三平方の定理を利用して、直角三角形の辺の長さを求める。</li></ul><p><strong>【用語・記号】</strong> 三平方の定理</p></div>",
+          "hint_html": "<p>教科書 p.190～191 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
+          "answer_html": "<p><strong>学習目標：</strong>三平方の定理の意味を理解し、それが証明できることを知る。</p>"
+        }
+      }
+    },
+    {
+      "hour": 3,
+      "pages": "p.192～193",
+      "topic": "２　三平方の定理の逆（三平方の定理）",
+      "scenes": {
+        "scene-note": {
+          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 三平方の定理の逆が成り立つことを知る</p><p><strong>【単元】</strong> 7章 三平方の定理 ／ ２　三平方の定理の逆（教科書 p.192～193）</p><ul><li>三平方の定理の逆が成り立つかどうかを考える。</li><li>三平方の定理の逆を確認する。</li><li>三平方の定理の逆を利用して、三角形が直角三角形であるかどうかを考える。</li></ul></div>",
+          "hint_html": "<p>教科書 p.192～193 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
+          "answer_html": "<p><strong>学習目標：</strong>三平方の定理の逆が成り立つことを知る。</p>"
+        }
+      }
+    },
+    {
+      "hour": 4,
+      "pages": "p.194",
+      "topic": "基本の問題（三平方の定理）",
+      "scenes": {
+        "scene-note": {
+          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 基本の問題の確認と演習</p><p><strong>【単元】</strong> 7章 三平方の定理 ／ 基本の問題（教科書 p.194）</p><ul><li>基本の問題の要点を確認する</li></ul></div>",
+          "hint_html": "<p>教科書 p.194 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
+          "answer_html": "<p><strong>学習目標：</strong>基本の問題の確認と演習</p>"
+        }
+      }
+    }
+  ]
+}

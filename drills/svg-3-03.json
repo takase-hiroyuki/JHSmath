@@ -1,0 +1,69 @@
+{
+  "unit_id": "svg-3-03",
+  "grade": 3,
+  "unit": "2章 平方根",
+  "title": "平方根と根号",
+  "total_hours": 5,
+  "lessons": [
+    {
+      "hour": 1,
+      "pages": "p.41～43",
+      "topic": "いろいろな面積の正方形をかいてみよう（平方根と根号）",
+      "scenes": {
+        "scene-note": {
+          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 方眼を使ってかいた正方形には、1辺の長さが整数で表せない場合があることをよう</p><p><strong>【単元】</strong> 2章 平方根 ／ いろいろな面積の正方形をかいてみよう（教科書 p.41～43）</p><ul><li>1辺の長さが1cmの方眼を使って、いろいろな面積の正方形をかく。</li><li>正方形の1辺の長さをはかったり、計算したりして調べる。</li></ul></div>",
+          "hint_html": "<p>教科書 p.41～43 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
+          "answer_html": "<p><strong>学習目標：</strong>方眼を使ってかいた正方形には、1辺の長さが整数で表せない場合があることを理解する。</p>"
+        }
+      }
+    },
+    {
+      "hour": 2,
+      "pages": "p.44～49",
+      "topic": "１　平方根（平方根と根号）",
+      "scenes": {
+        "scene-note": {
+          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 2乗して2になる数は、かぎりなく続く小数であり、根号を使って表すことをよう</p><p><strong>【単元】</strong> 2章 平方根 ／ １　平方根（教科書 p.44～49）</p><ul><li>2乗して2になる数の近似値を求める。</li></ul><p><strong>【用語・記号】</strong> √、根号、近似値</p></div>",
+          "hint_html": "<p>教科書 p.44～49 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
+          "answer_html": "<p><strong>学習目標：</strong>2乗して2になる数は、かぎりなく続く小数であり、根号を使って表すことを理解する。</p>"
+        }
+      }
+    },
+    {
+      "hour": 3,
+      "pages": "p.44～49",
+      "topic": "１　平方根（平方根と根号）",
+      "scenes": {
+        "scene-note": {
+          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 平方根の意味を理解し、ある数の平方根を求めることがよう</p><p><strong>【単元】</strong> 2章 平方根 ／ １　平方根（教科書 p.44～49）</p><ul><li>平方根の意味を知る。</li><li>ある数の平方根を求める。</li><li>を、根号を使わずに表す。</li></ul><p><strong>【用語・記号】</strong> 平方根</p></div>",
+          "hint_html": "<p>教科書 p.44～49 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
+          "answer_html": "<p><strong>学習目標：</strong>平方根の意味を理解し、ある数の平方根を求めることができる。</p>"
+        }
+      }
+    },
+    {
+      "hour": 4,
+      "pages": "p.44～49",
+      "topic": "１　平方根（平方根と根号）",
+      "scenes": {
+        "scene-note": {
+          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 平方根の大小関係を理解し、平方根の大小を不等号を使って表すことがよう</p><p><strong>【単元】</strong> 2章 平方根 ／ １　平方根（教科書 p.44～49）</p><ul><li>正方形の1辺の長さを比べて、平方根の大小を調べる。</li><li>平方根の大小を、不等号を使って表す。</li></ul></div>",
+          "hint_html": "<p>教科書 p.44～49 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
+          "answer_html": "<p><strong>学習目標：</strong>平方根の大小関係を理解し、平方根の大小を不等号を使って表すことができる。</p>"
+        }
+      }
+    },
+    {
+      "hour": 5,
+      "pages": "p.44～49",
+      "topic": "１　平方根（平方根と根号）",
+      "scenes": {
+        "scene-note": {
+          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 有理数、無理数の意味を理解し、これまでに学んだ数を有理数と無理数に分類よう</p><p><strong>【単元】</strong> 2章 平方根 ／ １　平方根（教科書 p.44～49）</p><ul><li>これまでに学んだ数を振り返って、有理数と無理数に分類する。</li><li>有理数と無理数を合わせると、数直線上の点に対応する数をすべて表すことができることを知る。</li><li>有理数を小数で表したときの特徴を調べる。</li></ul><p><strong>【用語・記号】</strong> 有理数、無理数</p></div>",
+          "hint_html": "<p>教科書 p.44～49 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
+          "answer_html": "<p><strong>学習目標：</strong>有理数、無理数の意味を理解し、これまでに学んだ数を有理数と無理数に分類できる。</p>"
+        }
+      }
+    }
+  ]
+}

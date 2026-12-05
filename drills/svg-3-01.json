@@ -1,0 +1,129 @@
+{
+  "unit_id": "svg-3-01",
+  "grade": 3,
+  "unit": "1章 多項式",
+  "title": "式の展開と乗法公式（面積図）",
+  "total_hours": 10,
+  "lessons": [
+    {
+      "hour": 1,
+      "pages": "p.11～14",
+      "topic": "先にゴールするのはどのコース？（式の展開と乗法公式（面積図））",
+      "scenes": {
+        "scene-note": {
+          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 具体的な問題を、文字式とその計算を利用して解決することを通して、文字のよさをよう</p><p><strong>【単元】</strong> 1章 多項式 ／ 先にゴールするのはどのコース？（教科書 p.11～14）</p><ul><li>どのコースが先にゴールするかを、コースの長さを比べて予想し、実際の映像で確認する。</li><li>点Ｐの位置を変えるとどうなるかを、文字式とその計算を使って考える。</li></ul></div>",
+          "hint_html": "<p>教科書 p.11～14 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
+          "answer_html": "<p><strong>学習目標：</strong>具体的な問題を、文字式とその計算を利用して解決することを通して、文字のよさを理解する。</p>"
+        }
+      }
+    },
+    {
+      "hour": 2,
+      "pages": "p.15",
+      "topic": "１　多項式と単項式の乗除（式の展開と乗法公式（面積図））",
+      "scenes": {
+        "scene-note": {
+          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 単項式と多項式の乗法や多項式を単項式でわる除法の計算がよう</p><p><strong>【単元】</strong> 1章 多項式 ／ １　多項式と単項式の乗除（教科書 p.15）</p><ul><li>単項式と多項式の乗法の計算をする。</li><li>多項式を単項式でわる除法の計算をする。</li></ul></div>",
+          "hint_html": "<p>教科書 p.15 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
+          "answer_html": "<p><strong>学習目標：</strong>単項式と多項式の乗法や多項式を単項式でわる除法の計算ができる。</p>"
+        }
+      }
+    },
+    {
+      "hour": 3,
+      "pages": "p.16～17",
+      "topic": "２　多項式の乗法（式の展開と乗法公式（面積図））",
+      "scenes": {
+        "scene-note": {
+          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 式を展開することの意味を理解し、多項式どうしの積を展開よう</p><p><strong>【単元】</strong> 1章 多項式 ／ ２　多項式の乗法（教科書 p.16～17）</p><ul><li>多項式と多項式の乗法を、面積図を用いたり、1つの多項式を文字に置きかえたりして考える。</li><li>式を展開することの意味を知る。</li><li>多項式どうしの積を展開する。</li></ul><p><strong>【用語・記号】</strong> 展開する</p></div>",
+          "hint_html": "<p>教科書 p.16～17 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
+          "answer_html": "<p><strong>学習目標：</strong>式を展開することの意味を理解し、多項式どうしの積を展開できる。</p>"
+        }
+      }
+    },
+    {
+      "hour": 4,
+      "pages": "p.18～24",
+      "topic": "３　乗法公式（式の展開と乗法公式（面積図））",
+      "scenes": {
+        "scene-note": {
+          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 乗法公式1を見いだし、それを利用して式を展開よう</p><p><strong>【単元】</strong> 1章 多項式 ／ ３　乗法公式（教科書 p.18～24）</p><ul><li>(x＋a)(x＋b)を展開したり、面積図を用いたりして、乗法公式1をつくる。</li><li>乗法公式1を利用して、式を展開する。</li></ul></div>",
+          "hint_html": "<p>教科書 p.18～24 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
+          "answer_html": "<p><strong>学習目標：</strong>乗法公式1を見いだし、それを利用して式を展開できる。</p>"
+        }
+      }
+    },
+    {
+      "hour": 5,
+      "pages": "p.18～24",
+      "topic": "３　乗法公式（式の展開と乗法公式（面積図））",
+      "scenes": {
+        "scene-note": {
+          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 乗法公式2、3を見いだし、それらを利用して式を展開よう</p><p><strong>【単元】</strong> 1章 多項式 ／ ３　乗法公式（教科書 p.18～24）</p><ul><li>乗法公式1をもとにして、和の平方、差の平方を展開するための乗法公式2、3をつくる。</li><li>乗法公式2、3を利用して、式を展開する。</li></ul></div>",
+          "hint_html": "<p>教科書 p.18～24 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
+          "answer_html": "<p><strong>学習目標：</strong>乗法公式2、3を見いだし、それらを利用して式を展開できる。</p>"
+        }
+      }
+    },
+    {
+      "hour": 6,
+      "pages": "p.18～24",
+      "topic": "３　乗法公式（式の展開と乗法公式（面積図））",
+      "scenes": {
+        "scene-note": {
+          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 乗法公式4を見いだし、それを利用して式を展開よう</p><p><strong>【単元】</strong> 1章 多項式 ／ ３　乗法公式（教科書 p.18～24）</p><ul><li>乗法公式1をもとにして、和と差の積を展開するための乗法公式4をつくる。</li><li>乗法公式4を利用して、式を展開する。</li></ul></div>",
+          "hint_html": "<p>教科書 p.18～24 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
+          "answer_html": "<p><strong>学習目標：</strong>乗法公式4を見いだし、それを利用して式を展開できる。</p>"
+        }
+      }
+    },
+    {
+      "hour": 7,
+      "pages": "p.18～24",
+      "topic": "３　乗法公式（式の展開と乗法公式（面積図））",
+      "scenes": {
+        "scene-note": {
+          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 乗法公式を利用して、いろいろな式をくふうして展開よう</p><p><strong>【単元】</strong> 1章 多項式 ／ ３　乗法公式（教科書 p.18～24）</p><ul><li>式の一部を１つの文字におきかえて、式を展開する。</li><li>式の展開と加法、減法を組み合わせた式の計算をする。</li></ul></div>",
+          "hint_html": "<p>教科書 p.18～24 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
+          "answer_html": "<p><strong>学習目標：</strong>乗法公式を利用して、いろいろな式をくふうして展開できる。</p>"
+        }
+      }
+    },
+    {
+      "hour": 8,
+      "pages": "p.24",
+      "topic": "基本の問題（式の展開と乗法公式（面積図））",
+      "scenes": {
+        "scene-note": {
+          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 基本の問題の確認と演習</p><p><strong>【単元】</strong> 1章 多項式 ／ 基本の問題（教科書 p.24）</p><ul><li>基本の問題の要点を確認する</li></ul></div>",
+          "hint_html": "<p>教科書 p.24 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
+          "answer_html": "<p><strong>学習目標：</strong>基本の問題の確認と演習</p>"
+        }
+      }
+    },
+    {
+      "hour": 9,
+      "pages": "p.25",
+      "topic": "長方形の縦と横の長さは？（式の展開と乗法公式（面積図））",
+      "scenes": {
+        "scene-note": {
+          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 式の展開とは逆に、多項式をいくつかの式の積で表すことができることをよう</p><p><strong>【単元】</strong> 1章 多項式 ／ 長方形の縦と横の長さは？（教科書 p.25）</p><ul><li>正方形や長方形を組み合わせて、あたえられた面積の長方形をつくり、縦と横の長さがどんな式で表されるかを調べる。</li></ul></div>",
+          "hint_html": "<p>教科書 p.25 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
+          "answer_html": "<p><strong>学習目標：</strong>式の展開とは逆に、多項式をいくつかの式の積で表すことができることを理解する。</p>"
+        }
+      }
+    },
+    {
+      "hour": 10,
+      "pages": "p.26～27",
+      "topic": "１　因数分解（式の展開と乗法公式（面積図））",
+      "scenes": {
+        "scene-note": {
+          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 式を因数分解することの意味を理解し、共通な因数をくくり出して、式を因数分解よう</p><p><strong>【単元】</strong> 1章 多項式 ／ １　因数分解（教科書 p.26～27）</p><ul><li>式の因数、式を因数分解することの意味を知る。</li><li>共通な因数をくくり出して、式を因数分解する。</li></ul><p><strong>【用語・記号】</strong> (数の)因数、素因数、(多項式の)因数、因数分解する</p></div>",
+          "hint_html": "<p>教科書 p.26～27 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
+          "answer_html": "<p><strong>学習目標：</strong>式を因数分解することの意味を理解し、共通な因数をくくり出して、式を因数分解できる。</p>"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "unit_id": "svg-1-27",
+  "grade": 1,
+  "unit": "5章 平面図形",
+  "title": "弧と弦",
+  "total_hours": 1,
+  "lessons": [
+    {
+      "hour": 1,
+      "pages": "p.180",
+      "topic": "基本の問題（弧と弦）",
+      "scenes": {
+        "scene-note": {
+          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 基本の問題の確認と演習</p><p><strong>【単元】</strong> 5章 平面図形 ／ 基本の問題（教科書 p.180）</p><ul><li>基本の問題の要点を確認する</li></ul></div>",
+          "hint_html": "<p>教科書 p.180 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
+          "answer_html": "<p><strong>学習目標：</strong>基本の問題の確認と演習</p>"
+        }
+      }
+    }
+  ]
+}

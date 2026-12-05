@@ -1,0 +1,45 @@
+{
+  "unit_id": "svg-3-04",
+  "grade": 3,
+  "unit": "2章 平方根",
+  "title": "有理数と無理数",
+  "total_hours": 3,
+  "lessons": [
+    {
+      "hour": 1,
+      "pages": "p.50",
+      "topic": "基本の問題（有理数と無理数）",
+      "scenes": {
+        "scene-note": {
+          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 基本の問題の確認と演習</p><p><strong>【単元】</strong> 2章 平方根 ／ 基本の問題（教科書 p.50）</p><ul><li>基本の問題の要点を確認する</li></ul></div>",
+          "hint_html": "<p>教科書 p.50 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
+          "answer_html": "<p><strong>学習目標：</strong>基本の問題の確認と演習</p>"
+        }
+      }
+    },
+    {
+      "hour": 2,
+      "pages": "p.51",
+      "topic": "新しい数の世界の計算を考えよう（有理数と無理数）",
+      "scenes": {
+        "scene-note": {
+          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 根号をふくむ式の乗法や除法の計算方法をよう</p><p><strong>【単元】</strong> 2章 平方根 ／ 新しい数の世界の計算を考えよう（教科書 p.51）</p><ul><li>をと計算してよいかどうかを、具体的な数や近似値を用いて考える。</li><li>となることを、論理的に説明する。</li></ul></div>",
+          "hint_html": "<p>教科書 p.51 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
+          "answer_html": "<p><strong>学習目標：</strong>根号をふくむ式の乗法や除法の計算方法を理解する。</p>"
+        }
+      }
+    },
+    {
+      "hour": 3,
+      "pages": "p.52～56",
+      "topic": "１　根号をふくむ式の乗除（有理数と無理数）",
+      "scenes": {
+        "scene-note": {
+          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 根号のついた数を変形することができる。また、根号のついた数を変形して、近似値を求めることがよう</p><p><strong>【単元】</strong> 2章 平方根 ／ １　根号をふくむ式の乗除（教科書 p.52～56）</p><ul><li>をの形に表したり、をの形に表したりする。</li><li>根号のついた数を変形して、近似値を求める。</li></ul></div>",
+          "hint_html": "<p>教科書 p.52～56 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
+          "answer_html": "<p><strong>学習目標：</strong>根号のついた数を変形することができる。また、根号のついた数を変形して、近似値を求めることができる。</p>"
+        }
+      }
+    }
+  ]
+}

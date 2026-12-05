@@ -1,0 +1,45 @@
+{
+  "unit_id": "svg-1-12",
+  "grade": 1,
+  "unit": "2章 文字と式",
+  "title": "等式・不等式",
+  "total_hours": 3,
+  "lessons": [
+    {
+      "hour": 1,
+      "pages": "p.85",
+      "topic": "１　数の表し方（等式・不等式）",
+      "scenes": {
+        "scene-note": {
+          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> いろいろな整数を文字を用いた式で表したり、式が表す数を読みとったりよう</p><p><strong>【単元】</strong> 2章 文字と式 ／ １　数の表し方（教科書 p.85）</p><ul><li>いろいろな整数を、文字を用いた式で表したり、式が表す数を読みとったりする。</li></ul></div>",
+          "hint_html": "<p>教科書 p.85 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
+          "answer_html": "<p><strong>学習目標：</strong>いろいろな整数を文字を用いた式で表したり、式が表す数を読みとったりすることができる。</p>"
+        }
+      }
+    },
+    {
+      "hour": 2,
+      "pages": "p.86～87",
+      "topic": "２　数量の間の関係の表し方（等式・不等式）",
+      "scenes": {
+        "scene-note": {
+          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 等式、不等式の意味を理解し、数量の間の関係を等式や不等式で表したり、等式や不等式が表す数量の関係を読みとったりよう</p><p><strong>【単元】</strong> 2章 文字と式 ／ ２　数量の間の関係の表し方（教科書 p.86～87）</p><ul><li>等式、不等式の意味を知る。</li><li>数量の間の関係を等式や不等式で表す。</li><li>等式や不等式が、どんな数量の関係を表しているかを考える。</li></ul><p><strong>【用語・記号】</strong> 等式、不等式、左辺、右辺、≧、≦</p></div>",
+          "hint_html": "<p>教科書 p.86～87 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
+          "answer_html": "<p><strong>学習目標：</strong>等式、不等式の意味を理解し、数量の間の関係を等式や不等式で表したり、等式や不等式が表す数量の関係を読みとったりすることができる。</p>"
+        }
+      }
+    },
+    {
+      "hour": 3,
+      "pages": "p.88",
+      "topic": "章の問題Ａ（等式・不等式）",
+      "scenes": {
+        "scene-note": {
+          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 章の問題Ａの確認と演習</p><p><strong>【単元】</strong> 2章 文字と式 ／ 章の問題Ａ（教科書 p.88）</p><ul><li>章の問題Ａの要点を確認する</li></ul></div>",
+          "hint_html": "<p>教科書 p.88 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
+          "answer_html": "<p><strong>学習目標：</strong>章の問題Ａの確認と演習</p>"
+        }
+      }
+    }
+  ]
+}

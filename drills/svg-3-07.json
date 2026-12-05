@@ -1,0 +1,69 @@
+{
+  "unit_id": "svg-3-07",
+  "grade": 3,
+  "unit": "3章 2次方程式",
+  "title": "2次方程式の解の公式",
+  "total_hours": 5,
+  "lessons": [
+    {
+      "hour": 1,
+      "pages": "p.85～86",
+      "topic": "畑に通路をつくろう（2次方程式の解の公式）",
+      "scenes": {
+        "scene-note": {
+          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 具体的な問題を、2次方程式を利用して解決するときの考え方や手順をよう</p><p><strong>【単元】</strong> 3章 2次方程式 ／ 畑に通路をつくろう（教科書 p.85～86）</p><ul><li>畑の通路の幅を、2次方程式を利用して求めることについて考える。</li><li>2次方程式を使って文章題を解く手順を確認する。</li></ul></div>",
+          "hint_html": "<p>教科書 p.85～86 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
+          "answer_html": "<p><strong>学習目標：</strong>具体的な問題を、2次方程式を利用して解決するときの考え方や手順を理解する。</p>"
+        }
+      }
+    },
+    {
+      "hour": 2,
+      "pages": "p.87～89",
+      "topic": "１　２次方程式の利用（2次方程式の解の公式）",
+      "scenes": {
+        "scene-note": {
+          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 数に関する問題を、2次方程式を利用して解決よう</p><p><strong>【単元】</strong> 3章 2次方程式 ／ １　２次方程式の利用（教科書 p.87～89）</p><ul><li>数に関する問題を、2次方程式を利用して解決する。</li></ul></div>",
+          "hint_html": "<p>教科書 p.87～89 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
+          "answer_html": "<p><strong>学習目標：</strong>数に関する問題を、2次方程式を利用して解決することができる。</p>"
+        }
+      }
+    },
+    {
+      "hour": 3,
+      "pages": "p.87～89",
+      "topic": "１　２次方程式の利用（2次方程式の解の公式）",
+      "scenes": {
+        "scene-note": {
+          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 長方形の紙から作った直方体の容器の容積に関する問題を、2次方程式を利用して解決よう</p><p><strong>【単元】</strong> 3章 2次方程式 ／ １　２次方程式の利用（教科書 p.87～89）</p><ul><li>長方形の紙から作った直方体の容器の容積に関する問題を、2次方程式を利用して解決する。</li></ul></div>",
+          "hint_html": "<p>教科書 p.87～89 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
+          "answer_html": "<p><strong>学習目標：</strong>長方形の紙から作った直方体の容器の容積に関する問題を、2次方程式を利用して解決することができる。</p>"
+        }
+      }
+    },
+    {
+      "hour": 4,
+      "pages": "p.87～89",
+      "topic": "１　２次方程式の利用（2次方程式の解の公式）",
+      "scenes": {
+        "scene-note": {
+          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 図形の動点に関する問題を、2次方程式を利用して解決よう</p><p><strong>【単元】</strong> 3章 2次方程式 ／ １　２次方程式の利用（教科書 p.87～89）</p><ul><li>図形の動点に関する問題を、2次方程式を利用して解決する。</li></ul></div>",
+          "hint_html": "<p>教科書 p.87～89 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
+          "answer_html": "<p><strong>学習目標：</strong>図形の動点に関する問題を、2次方程式を利用して解決することができる。</p>"
+        }
+      }
+    },
+    {
+      "hour": 5,
+      "pages": "p.90",
+      "topic": "章の問題Ａ（2次方程式の解の公式）",
+      "scenes": {
+        "scene-note": {
+          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 章の問題Ａの確認と演習</p><p><strong>【単元】</strong> 3章 2次方程式 ／ 章の問題Ａ（教科書 p.90）</p><ul><li>章の問題Ａの要点を確認する</li></ul></div>",
+          "hint_html": "<p>教科書 p.90 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
+          "answer_html": "<p><strong>学習目標：</strong>章の問題Ａの確認と演習</p>"
+        }
+      }
+    }
+  ]
+}

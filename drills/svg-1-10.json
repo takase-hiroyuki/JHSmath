@@ -1,0 +1,33 @@
+{
+  "unit_id": "svg-1-10",
+  "grade": 1,
+  "unit": "2章 文字と式",
+  "title": "代入と式の値",
+  "total_hours": 2,
+  "lessons": [
+    {
+      "hour": 1,
+      "pages": "p.74",
+      "topic": "基本の問題（代入と式の値）",
+      "scenes": {
+        "scene-note": {
+          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 基本の問題の確認と演習</p><p><strong>【単元】</strong> 2章 文字と式 ／ 基本の問題（教科書 p.74）</p><ul><li>基本の問題の要点を確認する</li></ul></div>",
+          "hint_html": "<p>教科書 p.74 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
+          "answer_html": "<p><strong>学習目標：</strong>基本の問題の確認と演習</p>"
+        }
+      }
+    },
+    {
+      "hour": 2,
+      "pages": "p.75",
+      "topic": "棒の本数を求める式は？（代入と式の値）",
+      "scenes": {
+        "scene-note": {
+          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 棒の本数を求める式から、その求め方を読みとって、図を使って説明よう</p><p><strong>【単元】</strong> 2章 文字と式 ／ 棒の本数を求める式は？（教科書 p.75）</p><ul><li>棒の本数を求める式を読みとって、その求め方を、図を使って説明する。</li></ul></div>",
+          "hint_html": "<p>教科書 p.75 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
+          "answer_html": "<p><strong>学習目標：</strong>棒の本数を求める式から、その求め方を読みとって、図を使って説明することができる。</p>"
+        }
+      }
+    }
+  ]
+}

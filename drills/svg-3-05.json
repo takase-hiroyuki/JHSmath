@@ -1,0 +1,105 @@
+{
+  "unit_id": "svg-3-05",
+  "grade": 3,
+  "unit": "2章 平方根",
+  "title": "分母の有理化",
+  "total_hours": 8,
+  "lessons": [
+    {
+      "hour": 1,
+      "pages": "p.52～56",
+      "topic": "１　根号をふくむ式の乗除（分母の有理化）",
+      "scenes": {
+        "scene-note": {
+          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 分母を有理化することの意味を理解し、ある数の分母を有理化よう</p><p><strong>【単元】</strong> 2章 平方根 ／ １　根号をふくむ式の乗除（教科書 p.52～56）</p><ul><li>分母を有理化することの意味を知る。</li><li>ある数の分母を有理化する。</li></ul><p><strong>【用語・記号】</strong> 分母を有理化する</p></div>",
+          "hint_html": "<p>教科書 p.52～56 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
+          "answer_html": "<p><strong>学習目標：</strong>分母を有理化することの意味を理解し、ある数の分母を有理化することができる。</p>"
+        }
+      }
+    },
+    {
+      "hour": 2,
+      "pages": "p.52～56",
+      "topic": "１　根号をふくむ式の乗除（分母の有理化）",
+      "scenes": {
+        "scene-note": {
+          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 根号をふくむ式の乗法や除法の計算がよう</p><p><strong>【単元】</strong> 2章 平方根 ／ １　根号をふくむ式の乗除（教科書 p.52～56）</p><ul><li>根号をふくむ式の乗法や除法を、くふうして計算する。</li></ul></div>",
+          "hint_html": "<p>教科書 p.52～56 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
+          "answer_html": "<p><strong>学習目標：</strong>根号をふくむ式の乗法や除法の計算ができる。</p>"
+        }
+      }
+    },
+    {
+      "hour": 3,
+      "pages": "p.57～59",
+      "topic": "２　根号をふくむ式の加減（分母の有理化）",
+      "scenes": {
+        "scene-note": {
+          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> をと計算できない理由を、近似値や面積図を用いて考え、説明よう</p><p><strong>【単元】</strong> 2章 平方根 ／ ２　根号をふくむ式の加減（教科書 p.57～59）</p><ul><li>をと計算してよいかどうかを、近似値や面積図を用いて考え、説明する。</li></ul></div>",
+          "hint_html": "<p>教科書 p.57～59 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
+          "answer_html": "<p><strong>学習目標：</strong>をと計算できない理由を、近似値や面積図を用いて考え、説明することができる。</p>"
+        }
+      }
+    },
+    {
+      "hour": 4,
+      "pages": "p.57～59",
+      "topic": "２　根号をふくむ式の加減（分母の有理化）",
+      "scenes": {
+        "scene-note": {
+          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 根号をふくむ式の加法や減法の計算がよう</p><p><strong>【単元】</strong> 2章 平方根 ／ ２　根号をふくむ式の加減（教科書 p.57～59）</p><ul><li>面積が5cm2の正方形を4つ並べてできる正方形の1辺の長さを、いろいろな考え方で表す。</li><li>根号をふくむ式の加法や減法の計算をする。</li></ul></div>",
+          "hint_html": "<p>教科書 p.57～59 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
+          "answer_html": "<p><strong>学習目標：</strong>根号をふくむ式の加法や減法の計算ができる。</p>"
+        }
+      }
+    },
+    {
+      "hour": 5,
+      "pages": "p.60～61",
+      "topic": "３　根号をふくむ式のいろいろな計算（分母の有理化）",
+      "scenes": {
+        "scene-note": {
+          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 分配法則や乗法公式を利用して、根号をふくむ式を計算できる。また、根号をふくむ式の計算を使って、式の値を求めることがよう</p><p><strong>【単元】</strong> 2章 平方根 ／ ３　根号をふくむ式のいろいろな計算（教科書 p.60～61）</p><ul><li>分配法則や乗法公式を使って、根号をふくむ式を計算する。</li><li>根号をふくむ式の計算を使って、式の値を求める。</li></ul></div>",
+          "hint_html": "<p>教科書 p.60～61 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
+          "answer_html": "<p><strong>学習目標：</strong>分配法則や乗法公式を利用して、根号をふくむ式を計算できる。また、根号をふくむ式の計算を使って、式の値を求めることができる。</p>"
+        }
+      }
+    },
+    {
+      "hour": 6,
+      "pages": "p.62",
+      "topic": "基本の問題（分母の有理化）",
+      "scenes": {
+        "scene-note": {
+          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 基本の問題の確認と演習</p><p><strong>【単元】</strong> 2章 平方根 ／ 基本の問題（教科書 p.62）</p><ul><li>基本の問題の要点を確認する</li></ul></div>",
+          "hint_html": "<p>教科書 p.62 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
+          "answer_html": "<p><strong>学習目標：</strong>基本の問題の確認と演習</p>"
+        }
+      }
+    },
+    {
+      "hour": 7,
+      "pages": "p.63～65",
+      "topic": "コピー用紙はどんな長方形？（分母の有理化）",
+      "scenes": {
+        "scene-note": {
+          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 数の平方根を具体的な場面で活用よう</p><p><strong>【単元】</strong> 2章 平方根 ／ コピー用紙はどんな長方形？（教科書 p.63～65）</p><ul><li>B5判のコピー用紙の、短い辺と長い辺の長さの比を、紙を折ったり図をかいたりして考える。</li></ul></div>",
+          "hint_html": "<p>教科書 p.63～65 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
+          "answer_html": "<p><strong>学習目標：</strong>数の平方根を具体的な場面で活用することができる。</p>"
+        }
+      }
+    },
+    {
+      "hour": 8,
+      "pages": "p.66",
+      "topic": "章の問題Ａ（分母の有理化）",
+      "scenes": {
+        "scene-note": {
+          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 章の問題Ａの確認と演習</p><p><strong>【単元】</strong> 2章 平方根 ／ 章の問題Ａ（教科書 p.66）</p><ul><li>章の問題Ａの要点を確認する</li></ul></div>",
+          "hint_html": "<p>教科書 p.66 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
+          "answer_html": "<p><strong>学習目標：</strong>章の問題Ａの確認と演習</p>"
+        }
+      }
+    }
+  ]
+}

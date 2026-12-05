@@ -1,0 +1,45 @@
+{
+  "unit_id": "svg-3-20",
+  "grade": 3,
+  "unit": "6章 円",
+  "title": "直径と円周角",
+  "total_hours": 3,
+  "lessons": [
+    {
+      "hour": 1,
+      "pages": "p.178",
+      "topic": "基本の問題（直径と円周角）",
+      "scenes": {
+        "scene-note": {
+          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 基本の問題の確認と演習</p><p><strong>【単元】</strong> 6章 円 ／ 基本の問題（教科書 p.178）</p><ul><li>基本の問題の要点を確認する</li></ul></div>",
+          "hint_html": "<p>教科書 p.178 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
+          "answer_html": "<p><strong>学習目標：</strong>基本の問題の確認と演習</p>"
+        }
+      }
+    },
+    {
+      "hour": 2,
+      "pages": "p.179",
+      "topic": "船の位置を調べよう（直径と円周角）",
+      "scenes": {
+        "scene-note": {
+          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 円周角の定理の逆を利用して、見込む角についての条件をみたす点の求め方を考えることがよう</p><p><strong>【単元】</strong> 6章 円 ／ 船の位置を調べよう（教科書 p.179）</p><ul><li>船から周辺の灯台を見たときの、灯台を見込む角度から、地図上の船の位置を求める方法を考える。</li></ul></div>",
+          "hint_html": "<p>教科書 p.179 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
+          "answer_html": "<p><strong>学習目標：</strong>円周角の定理の逆を利用して、見込む角についての条件をみたす点の求め方を考えることができる。</p>"
+        }
+      }
+    },
+    {
+      "hour": 3,
+      "pages": "p.180～183",
+      "topic": "１　円周角の定理の利用（直径と円周角）",
+      "scenes": {
+        "scene-note": {
+          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 円周角の定理を利用して、円外の1点からの接線を作図する方法を考えることがよう</p><p><strong>【単元】</strong> 6章 円 ／ １　円周角の定理の利用（教科書 p.180～183）</p><ul><li>円外の1点からの接線を作図する方法を考える。</li><li>円外の1点からの接線を作図する。</li></ul></div>",
+          "hint_html": "<p>教科書 p.180～183 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
+          "answer_html": "<p><strong>学習目標：</strong>円周角の定理を利用して、円外の1点からの接線を作図する方法を考えることができる。</p>"
+        }
+      }
+    }
+  ]
+}

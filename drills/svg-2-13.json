@@ -1,0 +1,33 @@
+{
+  "unit_id": "svg-2-13",
+  "grade": 2,
+  "unit": "4章 平行と合同",
+  "title": "三角形の合同条件",
+  "total_hours": 2,
+  "lessons": [
+    {
+      "hour": 1,
+      "pages": "p.113～115",
+      "topic": "２　三角形の合同条件（三角形の合同条件）",
+      "scenes": {
+        "scene-note": {
+          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 2つの三角形が合同かどうかを、三角形の合同条件を使って判断よう</p><p><strong>【単元】</strong> 4章 平行と合同 ／ ２　三角形の合同条件（教科書 p.113～115）</p><ul><li>2つの三角形が合同かどうかを、三角形の合同条件を使って判断する。</li></ul></div>",
+          "hint_html": "<p>教科書 p.113～115 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
+          "answer_html": "<p><strong>学習目標：</strong>2つの三角形が合同かどうかを、三角形の合同条件を使って判断することができる。</p>"
+        }
+      }
+    },
+    {
+      "hour": 2,
+      "pages": "p.116～121",
+      "topic": "３　証明のすすめ方（三角形の合同条件）",
+      "scenes": {
+        "scene-note": {
+          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> ことがらの仮定と結論の意味をよう</p><p><strong>【単元】</strong> 4章 平行と合同 ／ ３　証明のすすめ方（教科書 p.116～121）</p><ul><li>角の二等分線の作図の方法が正しいことを、三角形の合同条件を利用して証明することについて考える。</li><li>ことがらの仮定と結論の意味を知る。</li></ul><p><strong>【用語・記号】</strong> 仮定、結論</p></div>",
+          "hint_html": "<p>教科書 p.116～121 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
+          "answer_html": "<p><strong>学習目標：</strong>ことがらの仮定と結論の意味を理解する。</p>"
+        }
+      }
+    }
+  ]
+}

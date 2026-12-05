@@ -1,0 +1,682 @@
+[
+  {
+    "unit_id": "svg-1-01",
+    "grade": 1,
+    "unit": "0章 算数から数学へ",
+    "title": "素因数分解",
+    "hours": 3,
+    "status": "done"
+  },
+  {
+    "unit_id": "svg-1-02",
+    "grade": 1,
+    "unit": "0章 算数から数学へ",
+    "title": "累乗と指数",
+    "hours": 1,
+    "status": "done"
+  },
+  {
+    "unit_id": "svg-1-03",
+    "grade": 1,
+    "unit": "1章 正負の数",
+    "title": "正の数・負の数",
+    "hours": 3,
+    "status": "done"
+  },
+  {
+    "unit_id": "svg-1-04",
+    "grade": 1,
+    "unit": "1章 正負の数",
+    "title": "数直線・原点",
+    "hours": 1,
+    "status": "done"
+  },
+  {
+    "unit_id": "svg-1-05",
+    "grade": 1,
+    "unit": "1章 正負の数",
+    "title": "絶対値",
+    "hours": 1,
+    "status": "done"
+  },
+  {
+    "unit_id": "svg-1-06",
+    "grade": 1,
+    "unit": "1章 正負の数",
+    "title": "正負の数の加法・減法",
+    "hours": 8,
+    "status": "done"
+  },
+  {
+    "unit_id": "svg-1-07",
+    "grade": 1,
+    "unit": "1章 正負の数",
+    "title": "逆数",
+    "hours": 7,
+    "status": "done"
+  },
+  {
+    "unit_id": "svg-1-08",
+    "grade": 1,
+    "unit": "1章 正負の数",
+    "title": "分配法則",
+    "hours": 5,
+    "status": "done"
+  },
+  {
+    "unit_id": "svg-1-09",
+    "grade": 1,
+    "unit": "2章 文字と式",
+    "title": "文字を使った式",
+    "hours": 7,
+    "status": "done"
+  },
+  {
+    "unit_id": "svg-1-10",
+    "grade": 1,
+    "unit": "2章 文字と式",
+    "title": "代入と式の値",
+    "hours": 2,
+    "status": "done"
+  },
+  {
+    "unit_id": "svg-1-11",
+    "grade": 1,
+    "unit": "2章 文字と式",
+    "title": "項と係数",
+    "hours": 6,
+    "status": "done"
+  },
+  {
+    "unit_id": "svg-1-12",
+    "grade": 1,
+    "unit": "2章 文字と式",
+    "title": "等式・不等式",
+    "hours": 3,
+    "status": "done"
+  },
+  {
+    "unit_id": "svg-1-13",
+    "grade": 1,
+    "unit": "3章 方程式",
+    "title": "方程式と等式の性質",
+    "hours": 4,
+    "status": "done"
+  },
+  {
+    "unit_id": "svg-1-14",
+    "grade": 1,
+    "unit": "3章 方程式",
+    "title": "移項",
+    "hours": 7,
+    "status": "done"
+  },
+  {
+    "unit_id": "svg-1-15",
+    "grade": 1,
+    "unit": "3章 方程式",
+    "title": "比例式",
+    "hours": 3,
+    "status": "done"
+  },
+  {
+    "unit_id": "svg-1-16",
+    "grade": 1,
+    "unit": "4章 比例と反比例",
+    "title": "関数と変域",
+    "hours": 5,
+    "status": "done"
+  },
+  {
+    "unit_id": "svg-1-17",
+    "grade": 1,
+    "unit": "4章 比例と反比例",
+    "title": "座標軸・座標",
+    "hours": 2,
+    "status": "done"
+  },
+  {
+    "unit_id": "svg-1-18",
+    "grade": 1,
+    "unit": "4章 比例と反比例",
+    "title": "比例のグラフ",
+    "hours": 7,
+    "status": "done"
+  },
+  {
+    "unit_id": "svg-1-19",
+    "grade": 1,
+    "unit": "4章 比例と反比例",
+    "title": "反比例のグラフ（双曲線）",
+    "hours": 8,
+    "status": "done"
+  },
+  {
+    "unit_id": "svg-1-20",
+    "grade": 1,
+    "unit": "5章 平面図形",
+    "title": "直線・線分・半直線",
+    "hours": 1,
+    "status": "done"
+  },
+  {
+    "unit_id": "svg-1-21",
+    "grade": 1,
+    "unit": "5章 平面図形",
+    "title": "平行移動",
+    "hours": 2,
+    "status": "done"
+  },
+  {
+    "unit_id": "svg-1-22",
+    "grade": 1,
+    "unit": "5章 平面図形",
+    "title": "回転移動",
+    "hours": 1,
+    "status": "done"
+  },
+  {
+    "unit_id": "svg-1-23",
+    "grade": 1,
+    "unit": "5章 平面図形",
+    "title": "対称移動",
+    "hours": 2,
+    "status": "done"
+  },
+  {
+    "unit_id": "svg-1-24",
+    "grade": 1,
+    "unit": "5章 平面図形",
+    "title": "垂直二等分線の作図",
+    "hours": 2,
+    "status": "done"
+  },
+  {
+    "unit_id": "svg-1-25",
+    "grade": 1,
+    "unit": "5章 平面図形",
+    "title": "角の二等分線の作図",
+    "hours": 2,
+    "status": "done"
+  },
+  {
+    "unit_id": "svg-1-26",
+    "grade": 1,
+    "unit": "5章 平面図形",
+    "title": "垂線の作図",
+    "hours": 2,
+    "status": "done"
+  },
+  {
+    "unit_id": "svg-1-27",
+    "grade": 1,
+    "unit": "5章 平面図形",
+    "title": "弧と弦",
+    "hours": 1,
+    "status": "done"
+  },
+  {
+    "unit_id": "svg-1-28",
+    "grade": 1,
+    "unit": "5章 平面図形",
+    "title": "円の接線と接点",
+    "hours": 2,
+    "status": "done"
+  },
+  {
+    "unit_id": "svg-1-29",
+    "grade": 1,
+    "unit": "5章 平面図形",
+    "title": "おうぎ形と中心角",
+    "hours": 2,
+    "status": "done"
+  },
+  {
+    "unit_id": "svg-1-30",
+    "grade": 1,
+    "unit": "6章 空間図形",
+    "title": "角柱・円柱・角錐・円錐",
+    "hours": 4,
+    "status": "done"
+  },
+  {
+    "unit_id": "svg-1-31",
+    "grade": 1,
+    "unit": "6章 空間図形",
+    "title": "正多面体",
+    "hours": 1,
+    "status": "done"
+  },
+  {
+    "unit_id": "svg-1-32",
+    "grade": 1,
+    "unit": "6章 空間図形",
+    "title": "直線と平面の位置関係・ねじれの位置",
+    "hours": 3,
+    "status": "done"
+  },
+  {
+    "unit_id": "svg-1-33",
+    "grade": 1,
+    "unit": "6章 空間図形",
+    "title": "回転体と母線",
+    "hours": 2,
+    "status": "done"
+  },
+  {
+    "unit_id": "svg-1-34",
+    "grade": 1,
+    "unit": "6章 空間図形",
+    "title": "立体の展開図",
+    "hours": 6,
+    "status": "done"
+  },
+  {
+    "unit_id": "svg-1-35",
+    "grade": 1,
+    "unit": "6章 空間図形",
+    "title": "投影図",
+    "hours": 2,
+    "status": "done"
+  },
+  {
+    "unit_id": "svg-1-36",
+    "grade": 1,
+    "unit": "7章 データの分析と活用",
+    "title": "ヒストグラムと度数折れ線",
+    "hours": 6,
+    "status": "done"
+  },
+  {
+    "unit_id": "svg-1-37",
+    "grade": 1,
+    "unit": "7章 データの分析と活用",
+    "title": "代表値（平均値・中央値・最頻値）と範囲",
+    "hours": 5,
+    "status": "done"
+  },
+  {
+    "unit_id": "svg-2-01",
+    "grade": 2,
+    "unit": "1章 式の計算",
+    "title": "単項式・多項式・次数",
+    "hours": 2,
+    "status": "done"
+  },
+  {
+    "unit_id": "svg-2-02",
+    "grade": 2,
+    "unit": "1章 式の計算",
+    "title": "同類項",
+    "hours": 6,
+    "status": "done"
+  },
+  {
+    "unit_id": "svg-2-03",
+    "grade": 2,
+    "unit": "1章 式の計算",
+    "title": "単項式の乗法・除法（面積図）",
+    "hours": 7,
+    "status": "done"
+  },
+  {
+    "unit_id": "svg-2-04",
+    "grade": 2,
+    "unit": "2章 連立方程式",
+    "title": "連立方程式の加減法",
+    "hours": 7,
+    "status": "done"
+  },
+  {
+    "unit_id": "svg-2-05",
+    "grade": 2,
+    "unit": "2章 連立方程式",
+    "title": "連立方程式の代入法",
+    "hours": 5,
+    "status": "done"
+  },
+  {
+    "unit_id": "svg-2-06",
+    "grade": 2,
+    "unit": "3章 1次関数",
+    "title": "1次関数の傾きと切片",
+    "hours": 8,
+    "status": "done"
+  },
+  {
+    "unit_id": "svg-2-07",
+    "grade": 2,
+    "unit": "3章 1次関数",
+    "title": "変化の割合",
+    "hours": 6,
+    "status": "done"
+  },
+  {
+    "unit_id": "svg-2-08",
+    "grade": 2,
+    "unit": "3章 1次関数",
+    "title": "2元1次方程式と連立方程式のグラフ",
+    "hours": 5,
+    "status": "done"
+  },
+  {
+    "unit_id": "svg-2-09",
+    "grade": 2,
+    "unit": "4章 平行と合同",
+    "title": "多角形の内角と外角",
+    "hours": 3,
+    "status": "done"
+  },
+  {
+    "unit_id": "svg-2-10",
+    "grade": 2,
+    "unit": "4章 平行と合同",
+    "title": "対頂角",
+    "hours": 2,
+    "status": "done"
+  },
+  {
+    "unit_id": "svg-2-11",
+    "grade": 2,
+    "unit": "4章 平行と合同",
+    "title": "同位角と錯角",
+    "hours": 3,
+    "status": "done"
+  },
+  {
+    "unit_id": "svg-2-12",
+    "grade": 2,
+    "unit": "4章 平行と合同",
+    "title": "合同な図形",
+    "hours": 2,
+    "status": "done"
+  },
+  {
+    "unit_id": "svg-2-13",
+    "grade": 2,
+    "unit": "4章 平行と合同",
+    "title": "三角形の合同条件",
+    "hours": 2,
+    "status": "done"
+  },
+  {
+    "unit_id": "svg-2-14",
+    "grade": 2,
+    "unit": "4章 平行と合同",
+    "title": "仮定と結論",
+    "hours": 3,
+    "status": "done"
+  },
+  {
+    "unit_id": "svg-2-15",
+    "grade": 2,
+    "unit": "5章 三角形と四角形",
+    "title": "二等辺三角形（頂角・底辺・底角）",
+    "hours": 4,
+    "status": "done"
+  },
+  {
+    "unit_id": "svg-2-16",
+    "grade": 2,
+    "unit": "5章 三角形と四角形",
+    "title": "逆と反例",
+    "hours": 2,
+    "status": "done"
+  },
+  {
+    "unit_id": "svg-2-17",
+    "grade": 2,
+    "unit": "5章 三角形と四角形",
+    "title": "直角三角形の合同（斜辺）",
+    "hours": 2,
+    "status": "done"
+  },
+  {
+    "unit_id": "svg-2-18",
+    "grade": 2,
+    "unit": "5章 三角形と四角形",
+    "title": "平行四辺形の性質と条件",
+    "hours": 8,
+    "status": "done"
+  },
+  {
+    "unit_id": "svg-2-19",
+    "grade": 2,
+    "unit": "5章 三角形と四角形",
+    "title": "特別な平行四辺形（長方形・ひし形・正方形）",
+    "hours": 3,
+    "status": "done"
+  },
+  {
+    "unit_id": "svg-2-20",
+    "grade": 2,
+    "unit": "5章 三角形と四角形",
+    "title": "平行線と面積（等積変形）",
+    "hours": 2,
+    "status": "done"
+  },
+  {
+    "unit_id": "svg-2-21",
+    "grade": 2,
+    "unit": "6章 確率",
+    "title": "樹形図",
+    "hours": 5,
+    "status": "done"
+  },
+  {
+    "unit_id": "svg-2-22",
+    "grade": 2,
+    "unit": "6章 確率",
+    "title": "確率と余事象",
+    "hours": 4,
+    "status": "done"
+  },
+  {
+    "unit_id": "svg-2-23",
+    "grade": 2,
+    "unit": "7章 データの比較",
+    "title": "四分位数と箱ひげ図",
+    "hours": 5,
+    "status": "done"
+  },
+  {
+    "unit_id": "svg-3-01",
+    "grade": 3,
+    "unit": "1章 多項式",
+    "title": "式の展開と乗法公式（面積図）",
+    "hours": 10,
+    "status": "done"
+  },
+  {
+    "unit_id": "svg-3-02",
+    "grade": 3,
+    "unit": "1章 多項式",
+    "title": "因数分解",
+    "hours": 9,
+    "status": "done"
+  },
+  {
+    "unit_id": "svg-3-03",
+    "grade": 3,
+    "unit": "2章 平方根",
+    "title": "平方根と根号",
+    "hours": 5,
+    "status": "done"
+  },
+  {
+    "unit_id": "svg-3-04",
+    "grade": 3,
+    "unit": "2章 平方根",
+    "title": "有理数と無理数",
+    "hours": 3,
+    "status": "done"
+  },
+  {
+    "unit_id": "svg-3-05",
+    "grade": 3,
+    "unit": "2章 平方根",
+    "title": "分母の有理化",
+    "hours": 8,
+    "status": "done"
+  },
+  {
+    "unit_id": "svg-3-06",
+    "grade": 3,
+    "unit": "3章 2次方程式",
+    "title": "2次方程式の解き方（平方完成・因数分解）",
+    "hours": 10,
+    "status": "done"
+  },
+  {
+    "unit_id": "svg-3-07",
+    "grade": 3,
+    "unit": "3章 2次方程式",
+    "title": "2次方程式の解の公式",
+    "hours": 5,
+    "status": "done"
+  },
+  {
+    "unit_id": "svg-3-08",
+    "grade": 3,
+    "unit": "4章 関数y=ax^2",
+    "title": "関数y=ax^2のグラフ（放物線）",
+    "hours": 8,
+    "status": "done"
+  },
+  {
+    "unit_id": "svg-3-09",
+    "grade": 3,
+    "unit": "4章 関数y=ax^2",
+    "title": "放物線の変化の割合と変域",
+    "hours": 9,
+    "status": "done"
+  },
+  {
+    "unit_id": "svg-3-10",
+    "grade": 3,
+    "unit": "5章 相似な図形",
+    "title": "相似な図形と相似比",
+    "hours": 3,
+    "status": "done"
+  },
+  {
+    "unit_id": "svg-3-11",
+    "grade": 3,
+    "unit": "5章 相似な図形",
+    "title": "相似の中心と相似の位置",
+    "hours": 1,
+    "status": "done"
+  },
+  {
+    "unit_id": "svg-3-12",
+    "grade": 3,
+    "unit": "5章 相似な図形",
+    "title": "三角形の相似条件",
+    "hours": 3,
+    "status": "done"
+  },
+  {
+    "unit_id": "svg-3-13",
+    "grade": 3,
+    "unit": "5章 相似な図形",
+    "title": "誤差と有効数字",
+    "hours": 2,
+    "status": "done"
+  },
+  {
+    "unit_id": "svg-3-14",
+    "grade": 3,
+    "unit": "5章 相似な図形",
+    "title": "三角形と比の定理",
+    "hours": 3,
+    "status": "done"
+  },
+  {
+    "unit_id": "svg-3-15",
+    "grade": 3,
+    "unit": "5章 相似な図形",
+    "title": "中点連結定理",
+    "hours": 2,
+    "status": "done"
+  },
+  {
+    "unit_id": "svg-3-16",
+    "grade": 3,
+    "unit": "5章 相似な図形",
+    "title": "平行線と比の定理",
+    "hours": 3,
+    "status": "done"
+  },
+  {
+    "unit_id": "svg-3-17",
+    "grade": 3,
+    "unit": "5章 相似な図形",
+    "title": "相似比と面積比",
+    "hours": 3,
+    "status": "done"
+  },
+  {
+    "unit_id": "svg-3-18",
+    "grade": 3,
+    "unit": "5章 相似な図形",
+    "title": "相似比と体積比",
+    "hours": 3,
+    "status": "done"
+  },
+  {
+    "unit_id": "svg-3-19",
+    "grade": 3,
+    "unit": "6章 円",
+    "title": "円周角の定理",
+    "hours": 5,
+    "status": "done"
+  },
+  {
+    "unit_id": "svg-3-20",
+    "grade": 3,
+    "unit": "6章 円",
+    "title": "直径と円周角",
+    "hours": 3,
+    "status": "done"
+  },
+  {
+    "unit_id": "svg-3-21",
+    "grade": 3,
+    "unit": "6章 円",
+    "title": "円周角の定理の逆",
+    "hours": 2,
+    "status": "done"
+  },
+  {
+    "unit_id": "svg-3-22",
+    "grade": 3,
+    "unit": "7章 三平方の定理",
+    "title": "三平方の定理",
+    "hours": 4,
+    "status": "done"
+  },
+  {
+    "unit_id": "svg-3-23",
+    "grade": 3,
+    "unit": "7章 三平方の定理",
+    "title": "特別な直角三角形の辺の比",
+    "hours": 4,
+    "status": "done"
+  },
+  {
+    "unit_id": "svg-3-24",
+    "grade": 3,
+    "unit": "7章 三平方の定理",
+    "title": "空間図形と三平方の定理",
+    "hours": 5,
+    "status": "done"
+  },
+  {
+    "unit_id": "svg-3-25",
+    "grade": 3,
+    "unit": "8章 標本調査",
+    "title": "母集団と標本（無作為抽出）",
+    "hours": 6,
+    "status": "done"
+  }
+]

@@ -1,0 +1,45 @@
+{
+  "unit_id": "svg-1-15",
+  "grade": 1,
+  "unit": "3章 方程式",
+  "title": "比例式",
+  "total_hours": 3,
+  "lessons": [
+    {
+      "hour": 1,
+      "pages": "p.109～111",
+      "topic": "２　比例式の利用（比例式）",
+      "scenes": {
+        "scene-note": {
+          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 比例式の性質を理解し、その性質を利用して文字の値を求めたり、具体的な問題を解決したりよう</p><p><strong>【単元】</strong> 3章 方程式 ／ ２　比例式の利用（教科書 p.109～111）</p><ul><li>比の値が等しいことを表す式を変形して、比例式の性質を見いだす。</li><li>比例式の性質を利用して、文字の値を求めたり、具体的な問題を解決したりする。</li></ul><p><strong>【用語・記号】</strong> 比例式</p></div>",
+          "hint_html": "<p>教科書 p.109～111 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
+          "answer_html": "<p><strong>学習目標：</strong>比例式の性質を理解し、その性質を利用して文字の値を求めたり、具体的な問題を解決したりすることができる。</p>"
+        }
+      }
+    },
+    {
+      "hour": 2,
+      "pages": "p.109～111",
+      "topic": "２　比例式の利用（比例式）",
+      "scenes": {
+        "scene-note": {
+          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> ２　比例式の利用の確認と演習</p><p><strong>【単元】</strong> 3章 方程式 ／ ２　比例式の利用（教科書 p.109～111）</p><ul><li>２　比例式の利用の要点を確認する</li></ul></div>",
+          "hint_html": "<p>教科書 p.109～111 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
+          "answer_html": "<p><strong>学習目標：</strong>２　比例式の利用の確認と演習</p>"
+        }
+      }
+    },
+    {
+      "hour": 3,
+      "pages": "p.114",
+      "topic": "章の問題Ａ（比例式）",
+      "scenes": {
+        "scene-note": {
+          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 章の問題Ａの確認と演習</p><p><strong>【単元】</strong> 3章 方程式 ／ 章の問題Ａ（教科書 p.114）</p><ul><li>章の問題Ａの要点を確認する</li></ul></div>",
+          "hint_html": "<p>教科書 p.114 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
+          "answer_html": "<p><strong>学習目標：</strong>章の問題Ａの確認と演習</p>"
+        }
+      }
+    }
+  ]
+}

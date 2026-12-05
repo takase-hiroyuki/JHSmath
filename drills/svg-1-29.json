@@ -1,0 +1,33 @@
+{
+  "unit_id": "svg-1-29",
+  "grade": 1,
+  "unit": "5章 平面図形",
+  "title": "おうぎ形と中心角",
+  "total_hours": 2,
+  "lessons": [
+    {
+      "hour": 1,
+      "pages": "p.184～185",
+      "topic": "１　おうぎ形（おうぎ形と中心角）",
+      "scenes": {
+        "scene-note": {
+          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> おうぎ形の弧の長さや面積を求めることがよう</p><p><strong>【単元】</strong> 5章 平面図形 ／ １　おうぎ形（教科書 p.184～185）</p><ul><li>おうぎ形の弧の長さや面積の求め方を、中心角に比例することをもとにして考える。</li><li>おうぎ形の弧の長さや面積を求める。</li></ul></div>",
+          "hint_html": "<p>教科書 p.184～185 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
+          "answer_html": "<p><strong>学習目標：</strong>おうぎ形の弧の長さや面積を求めることができる。</p>"
+        }
+      }
+    },
+    {
+      "hour": 2,
+      "pages": "p.188",
+      "topic": "章の問題Ａ（おうぎ形と中心角）",
+      "scenes": {
+        "scene-note": {
+          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 章の問題Ａの確認と演習</p><p><strong>【単元】</strong> 5章 平面図形 ／ 章の問題Ａ（教科書 p.188）</p><ul><li>章の問題Ａの要点を確認する</li></ul></div>",
+          "hint_html": "<p>教科書 p.188 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
+          "answer_html": "<p><strong>学習目標：</strong>章の問題Ａの確認と演習</p>"
+        }
+      }
+    }
+  ]
+}

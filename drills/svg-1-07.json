@@ -1,0 +1,93 @@
+{
+  "unit_id": "svg-1-07",
+  "grade": 1,
+  "unit": "1章 正負の数",
+  "title": "逆数",
+  "total_hours": 7,
+  "lessons": [
+    {
+      "hour": 1,
+      "pages": "p.42～47",
+      "topic": "１　乗法（逆数）",
+      "scenes": {
+        "scene-note": {
+          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 正負の数の乗法の計算がよう</p><p><strong>【単元】</strong> 1章 正負の数 ／ １　乗法（教科書 p.42～47）</p><ul><li>正負の数の乗法の計算をする。</li><li>小数や分数の乗法を計算する。</li><li>ある数と－1との積を考える。</li><li>ある数と1や0との積を考える。</li></ul></div>",
+          "hint_html": "<p>教科書 p.42～47 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
+          "answer_html": "<p><strong>学習目標：</strong>正負の数の乗法の計算ができる。</p>"
+        }
+      }
+    },
+    {
+      "hour": 2,
+      "pages": "p.42～47",
+      "topic": "１　乗法（逆数）",
+      "scenes": {
+        "scene-note": {
+          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 正負の数で、乗法の交換法則と結合法則が成り立つことを理解し、いくつかの数の乗法をくふうして計算よう</p><p><strong>【単元】</strong> 1章 正負の数 ／ １　乗法（教科書 p.42～47）</p><ul><li>算数で学習したかけ算の計算法則が、正負の数でも成り立つかどうかを調べる。</li><li>乗法の交換法則、結合法則を利用して、いくつかの数の乗法を計算する。</li></ul><p><strong>【用語・記号】</strong> 乗法の交換法則、乗法の結合法則</p></div>",
+          "hint_html": "<p>教科書 p.42～47 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
+          "answer_html": "<p><strong>学習目標：</strong>正負の数で、乗法の交換法則と結合法則が成り立つことを理解し、いくつかの数の乗法をくふうして計算することができる。</p>"
+        }
+      }
+    },
+    {
+      "hour": 3,
+      "pages": "p.42～47",
+      "topic": "１　乗法（逆数）",
+      "scenes": {
+        "scene-note": {
+          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 正負の数の累乗の計算がよう</p><p><strong>【単元】</strong> 1章 正負の数 ／ １　乗法（教科書 p.42～47）</p><ul><li>正負の数の累乗の計算をする。</li></ul></div>",
+          "hint_html": "<p>教科書 p.42～47 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
+          "answer_html": "<p><strong>学習目標：</strong>正負の数の累乗の計算ができる。</p>"
+        }
+      }
+    },
+    {
+      "hour": 4,
+      "pages": "p.48～51",
+      "topic": "２　除法（逆数）",
+      "scenes": {
+        "scene-note": {
+          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 正負の数の除法を、乗法の逆算をもとにして考え、正負の数の除法の計算がよう</p><p><strong>【単元】</strong> 1章 正負の数 ／ ２　除法（教科書 p.48～51）</p><ul><li>除法を乗法の逆算とみて、正負の数で、2つの数のわり算を考える。</li><li>除法の意味を知る。</li><li>0をある数でわった商は0になること、0でわる除法は考えないことを知る。</li><li>正負の数の除法の計算をする。</li><li>分子や分母が負の数の分数の表し方を考える。</li></ul><p><strong>【用語・記号】</strong> 除法</p></div>",
+          "hint_html": "<p>教科書 p.48～51 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
+          "answer_html": "<p><strong>学習目標：</strong>正負の数の除法を、乗法の逆算をもとにして考え、正負の数の除法の計算ができる。</p>"
+        }
+      }
+    },
+    {
+      "hour": 5,
+      "pages": "p.48～51",
+      "topic": "２　除法（逆数）",
+      "scenes": {
+        "scene-note": {
+          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 正負の数の除法を、逆数を使って乗法になおして計算よう</p><p><strong>【単元】</strong> 1章 正負の数 ／ ２　除法（教科書 p.48～51）</p><ul><li>正負の数の逆数を考える。</li><li>正負の数の除法は、わる数の逆数をかけることと同じであることを確認する。</li><li>除法を乗法になおして計算する。</li><li>四則の意味を知る。</li></ul><p><strong>【用語・記号】</strong> 逆数、四則</p></div>",
+          "hint_html": "<p>教科書 p.48～51 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
+          "answer_html": "<p><strong>学習目標：</strong>正負の数の除法を、逆数を使って乗法になおして計算することができる。</p>"
+        }
+      }
+    },
+    {
+      "hour": 6,
+      "pages": "p.52～53",
+      "topic": "３　四則の混じった計算（逆数）",
+      "scenes": {
+        "scene-note": {
+          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 正負の数の四則の混じった計算がよう</p><p><strong>【単元】</strong> 1章 正負の数 ／ ３　四則の混じった計算（教科書 p.52～53）</p><ul><li>正負の数の四則の混じった式を、計算順序にしたがって計算する。</li><li>算数で学習したかっこのある式の計算のくふうが、正負の数でも成り立つかどうかを調べる。</li></ul></div>",
+          "hint_html": "<p>教科書 p.52～53 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
+          "answer_html": "<p><strong>学習目標：</strong>正負の数の四則の混じった計算ができる。</p>"
+        }
+      }
+    },
+    {
+      "hour": 7,
+      "pages": "p.52～53",
+      "topic": "３　四則の混じった計算（逆数）",
+      "scenes": {
+        "scene-note": {
+          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 正負の数の分配法則を利用した計算がよう</p><p><strong>【単元】</strong> 1章 正負の数 ／ ３　四則の混じった計算（教科書 p.52～53）</p><ul><li>分配法則を利用して、正負の数の計算をする。</li></ul><p><strong>【用語・記号】</strong> 分配法則</p></div>",
+          "hint_html": "<p>教科書 p.52～53 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
+          "answer_html": "<p><strong>学習目標：</strong>正負の数の分配法則を利用した計算ができる。</p>"
+        }
+      }
+    }
+  ]
+}

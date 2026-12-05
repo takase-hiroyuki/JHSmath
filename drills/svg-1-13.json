@@ -1,0 +1,57 @@
+{
+  "unit_id": "svg-1-13",
+  "grade": 1,
+  "unit": "3章 方程式",
+  "title": "方程式と等式の性質",
+  "total_hours": 4,
+  "lessons": [
+    {
+      "hour": 1,
+      "pages": "p.91～93",
+      "topic": "りんごの個数を求めてみよう（方程式と等式の性質）",
+      "scenes": {
+        "scene-note": {
+          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 数量を求める問題を、既習の内容を活用して解決することを通して、方程式の必要性をよう</p><p><strong>【単元】</strong> 3章 方程式 ／ りんごの個数を求めてみよう（教科書 p.91～93）</p><ul><li>収穫したりんごの個数が何個あるかを、式や図を使って求める。</li></ul></div>",
+          "hint_html": "<p>教科書 p.91～93 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
+          "answer_html": "<p><strong>学習目標：</strong>数量を求める問題を、既習の内容を活用して解決することを通して、方程式の必要性を理解する。</p>"
+        }
+      }
+    },
+    {
+      "hour": 2,
+      "pages": "p.94～97",
+      "topic": "１　方程式とその解（方程式と等式の性質）",
+      "scenes": {
+        "scene-note": {
+          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 方程式とその解の意味を理解し、文字に値を代入して方程式の解を求めることがよう</p><p><strong>【単元】</strong> 3章 方程式 ／ １　方程式とその解（教科書 p.94～97）</p><ul><li>方程式とその解の意味を知る。</li><li>方程式の中の文字に値を代入して、解であるかどうかを確かめる。</li></ul><p><strong>【用語・記号】</strong> 方程式、（方程式の）解</p></div>",
+          "hint_html": "<p>教科書 p.94～97 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
+          "answer_html": "<p><strong>学習目標：</strong>方程式とその解の意味を理解し、文字に値を代入して方程式の解を求めることができる。</p>"
+        }
+      }
+    },
+    {
+      "hour": 3,
+      "pages": "p.94～97",
+      "topic": "１　方程式とその解（方程式と等式の性質）",
+      "scenes": {
+        "scene-note": {
+          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 等式の性質を使って、方程式を解くことがよう</p><p><strong>【単元】</strong> 3章 方程式 ／ １　方程式とその解（教科書 p.94～97）</p><ul><li>方程式を解く方法を、てんびんの操作と結びつけて考える。</li><li>等式の性質を使って方程式を解く。</li></ul><p><strong>【用語・記号】</strong> 方程式を解く、等式の性質</p></div>",
+          "hint_html": "<p>教科書 p.94～97 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
+          "answer_html": "<p><strong>学習目標：</strong>等式の性質を使って、方程式を解くことができる。</p>"
+        }
+      }
+    },
+    {
+      "hour": 4,
+      "pages": "p.98～99",
+      "topic": "２　方程式の解き方（方程式と等式の性質）",
+      "scenes": {
+        "scene-note": {
+          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 移項の意味を理解し、移項の考えを使って方程式を解くことがよう</p><p><strong>【単元】</strong> 3章 方程式 ／ ２　方程式の解き方（教科書 p.98～99）</p><ul><li>等式の性質を使って方程式を解く過程を振り返って、移項の考えを見いだす。</li><li>移項の考えを使って方程式を解く。</li><li>移項の考えを使って方程式を解く手順を確認する。</li></ul><p><strong>【用語・記号】</strong> 移項</p></div>",
+          "hint_html": "<p>教科書 p.98～99 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
+          "answer_html": "<p><strong>学習目標：</strong>移項の意味を理解し、移項の考えを使って方程式を解くことができる。</p>"
+        }
+      }
+    }
+  ]
+}

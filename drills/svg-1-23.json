@@ -1,0 +1,33 @@
+{
+  "unit_id": "svg-1-23",
+  "grade": 1,
+  "unit": "5章 平面図形",
+  "title": "対称移動",
+  "total_hours": 2,
+  "lessons": [
+    {
+      "hour": 1,
+      "pages": "p.160～167",
+      "topic": "１　図形の移動（対称移動）",
+      "scenes": {
+        "scene-note": {
+          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 2つの合同な図形の関係を移動の見方で捉え、説明よう</p><p><strong>【単元】</strong> 5章 平面図形 ／ １　図形の移動（教科書 p.160～167）</p><ul><li>正六角形の模様の中の2つの図形の関係を移動の見方で観察し、その移動の方法を平行移動、回転移動、対称移動を用いて説明する。</li><li>図形の合同の意味を確認する。</li></ul></div>",
+          "hint_html": "<p>教科書 p.160～167 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
+          "answer_html": "<p><strong>学習目標：</strong>2つの合同な図形の関係を移動の見方で捉え、説明することができる。</p>"
+        }
+      }
+    },
+    {
+      "hour": 2,
+      "pages": "p.168",
+      "topic": "基本の問題（対称移動）",
+      "scenes": {
+        "scene-note": {
+          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 基本の問題の確認と演習</p><p><strong>【単元】</strong> 5章 平面図形 ／ 基本の問題（教科書 p.168）</p><ul><li>基本の問題の要点を確認する</li></ul></div>",
+          "hint_html": "<p>教科書 p.168 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
+          "answer_html": "<p><strong>学習目標：</strong>基本の問題の確認と演習</p>"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "unit_id": "svg-1-17",
+  "grade": 1,
+  "unit": "4章 比例と反比例",
+  "title": "座標軸・座標",
+  "total_hours": 2,
+  "lessons": [
+    {
+      "hour": 1,
+      "pages": "p.127",
+      "topic": "負の数の世界へひろげてみよう（座標軸・座標）",
+      "scenes": {
+        "scene-note": {
+          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> xの変域や比例定数を負の数にひろげても、比例の性質が成り立つことをよう</p><p><strong>【単元】</strong> 4章 比例と反比例 ／ 負の数の世界へひろげてみよう（教科書 p.127）</p><ul><li>算数で学習した比例の性質やグラフの特徴を振り返る。</li><li>xの変域や比例定数のとりうる範囲を負の数にひろげても、比例の性質が成り立つかどうかを調べる。</li></ul></div>",
+          "hint_html": "<p>教科書 p.127 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
+          "answer_html": "<p><strong>学習目標：</strong>xの変域や比例定数を負の数にひろげても、比例の性質が成り立つことを理解する。</p>"
+        }
+      }
+    },
+    {
+      "hour": 2,
+      "pages": "p.128～129",
+      "topic": "１　比例の表と式（座標軸・座標）",
+      "scenes": {
+        "scene-note": {
+          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> yがxに比例するとき、1組のx、yの値から、比例の式を求めることがよう</p><p><strong>【単元】</strong> 4章 比例と反比例 ／ １　比例の表と式（教科書 p.128～129）</p><ul><li>xの変域や比例定数が負の数の場合をふくめた比例の式を考える。</li></ul></div>",
+          "hint_html": "<p>教科書 p.128～129 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
+          "answer_html": "<p><strong>学習目標：</strong>yがxに比例するとき、1組のx、yの値から、比例の式を求めることができる。</p>"
+        }
+      }
+    }
+  ]
+}

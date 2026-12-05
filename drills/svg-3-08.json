@@ -1,0 +1,105 @@
+{
+  "unit_id": "svg-3-08",
+  "grade": 3,
+  "unit": "4章 関数y=ax^2",
+  "title": "関数y=ax^2のグラフ（放物線）",
+  "total_hours": 8,
+  "lessons": [
+    {
+      "hour": 1,
+      "pages": "p.93～95",
+      "topic": "ジェットコースターの進むようすは？（関数y=ax^2のグラフ（放物線））",
+      "scenes": {
+        "scene-note": {
+          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 具体的な事象の中の2つの数量の変化や対応のようすを調べ、変化の割合が一定ではない関数があることをよう</p><p><strong>【単元】</strong> 4章 関数y=ax^2 ／ ジェットコースターの進むようすは？（教科書 p.93～95）</p><ul><li>ジェットコースターでは、進んだ距離が時間にともなってどのように変化するかを調べる。</li></ul></div>",
+          "hint_html": "<p>教科書 p.93～95 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
+          "answer_html": "<p><strong>学習目標：</strong>具体的な事象の中の2つの数量の変化や対応のようすを調べ、変化の割合が一定ではない関数があることを理解する。</p>"
+        }
+      }
+    },
+    {
+      "hour": 2,
+      "pages": "p.96～98",
+      "topic": "１　関数y＝ax2（関数y=ax^2のグラフ（放物線））",
+      "scenes": {
+        "scene-note": {
+          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 関数y＝ax2の意味を具体的な事象の変化を調べることを通してよう</p><p><strong>【単元】</strong> 4章 関数y=ax^2 ／ １　関数y＝ax2（教科書 p.96～98）</p><ul><li>ジェットコースターが斜面を下りる場合を、球が斜面を転がる場面におきかえて、時間と距離の関係を調べる。</li><li>関数y＝ax2の意味を知る。</li></ul><p><strong>【用語・記号】</strong> yはxの2乗に比例する、比例定数(関数y＝ax2)</p></div>",
+          "hint_html": "<p>教科書 p.96～98 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
+          "answer_html": "<p><strong>学習目標：</strong>関数y＝ax2の意味を具体的な事象の変化を調べることを通して理解する。</p>"
+        }
+      }
+    },
+    {
+      "hour": 3,
+      "pages": "p.96～98",
+      "topic": "１　関数y＝ax2（関数y=ax^2のグラフ（放物線））",
+      "scenes": {
+        "scene-note": {
+          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 関数y＝ax2の意味を理解し、 y＝ax2の式に表すことがよう</p><p><strong>【単元】</strong> 4章 関数y=ax^2 ／ １　関数y＝ax2（教科書 p.96～98）</p><ul><li>yをxの式で表して、yはxの2乗に比例するかどうかを調べる。</li><li>1組のx、yの値の組から、y＝ax2の式を求める。</li></ul></div>",
+          "hint_html": "<p>教科書 p.96～98 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
+          "answer_html": "<p><strong>学習目標：</strong>関数y＝ax2の意味を理解し、 y＝ax2の式に表すことができる。</p>"
+        }
+      }
+    },
+    {
+      "hour": 4,
+      "pages": "p.99",
+      "topic": "関数y＝ax2の性質を調べてみよう（関数y=ax^2のグラフ（放物線））",
+      "scenes": {
+        "scene-note": {
+          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 関数y＝x2のグラフの特徴をよう</p><p><strong>【単元】</strong> 4章 関数y=ax^2 ／ 関数y＝ax2の性質を調べてみよう（教科書 p.99）</p><ul><li>比例や1次関数の性質を調べたときの経験を振り返って、関数y＝ax2の性質の調べ方に見通しをもつ。</li><li>関数y＝x2のグラフがどのような形になるかを調べる。</li><li>関数y＝x2のグラフの特徴を調べる。</li></ul></div>",
+          "hint_html": "<p>教科書 p.99 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
+          "answer_html": "<p><strong>学習目標：</strong>関数y＝x2のグラフの特徴を理解する。</p>"
+        }
+      }
+    },
+    {
+      "hour": 5,
+      "pages": "p.100～106",
+      "topic": "１　関数y＝ax2のグラフ（関数y=ax^2のグラフ（放物線））",
+      "scenes": {
+        "scene-note": {
+          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 関数y＝x2とy＝2x2のグラフ、関数y＝2x2とy＝－2x2のグラフの関係をよう</p><p><strong>【単元】</strong> 4章 関数y=ax^2 ／ １　関数y＝ax2のグラフ（教科書 p.100～106）</p><ul><li>関数y＝x2のグラフをもとにして、y＝2x2のグラフをかき、その特徴を調べる。</li><li>関数y＝2x2のグラフをもとにして、　y＝－2x2のグラフをかき、その特徴を調べる。</li></ul></div>",
+          "hint_html": "<p>教科書 p.100～106 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
+          "answer_html": "<p><strong>学習目標：</strong>関数y＝x2とy＝2x2のグラフ、関数y＝2x2とy＝－2x2のグラフの関係を理解する。</p>"
+        }
+      }
+    },
+    {
+      "hour": 6,
+      "pages": "p.100～106",
+      "topic": "１　関数y＝ax2のグラフ（関数y=ax^2のグラフ（放物線））",
+      "scenes": {
+        "scene-note": {
+          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 関数y＝ax2のグラフの特徴をよう</p><p><strong>【単元】</strong> 4章 関数y=ax^2 ／ １　関数y＝ax2のグラフ（教科書 p.100～106）</p><ul><li>関数y＝ax2のグラフについて、aの値をいろいろにとって、その特徴を調べる。</li><li>関数y＝ax2のグラフの特徴をまとめる。</li></ul><p><strong>【用語・記号】</strong> 放物線</p></div>",
+          "hint_html": "<p>教科書 p.100～106 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
+          "answer_html": "<p><strong>学習目標：</strong>関数y＝ax2のグラフの特徴を理解する。</p>"
+        }
+      }
+    },
+    {
+      "hour": 7,
+      "pages": "p.107～112",
+      "topic": "２　関数y＝ax2の値の変化（関数y=ax^2のグラフ（放物線））",
+      "scenes": {
+        "scene-note": {
+          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 関数y＝ax2の値の変化の特徴をよう</p><p><strong>【単元】</strong> 4章 関数y=ax^2 ／ ２　関数y＝ax2の値の変化（教科書 p.107～112）</p><ul><li>関数y＝ax2の値の増減について調べる。</li><li>比例y＝axと関数y＝ax2の変化の割合を比べ、その特徴を調べる。</li></ul></div>",
+          "hint_html": "<p>教科書 p.107～112 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
+          "answer_html": "<p><strong>学習目標：</strong>関数y＝ax2の値の変化の特徴を理解する。</p>"
+        }
+      }
+    },
+    {
+      "hour": 8,
+      "pages": "p.107～112",
+      "topic": "２　関数y＝ax2の値の変化（関数y=ax^2のグラフ（放物線））",
+      "scenes": {
+        "scene-note": {
+          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 関数y＝ax2の変化の割合を求めることができる。また、変化の割合の意味をグラフと関連づけてよう</p><p><strong>【単元】</strong> 4章 関数y=ax^2 ／ ２　関数y＝ax2の値の変化（教科書 p.107～112）</p><ul><li>関数y＝ax2の変化の割合を求める。</li></ul></div>",
+          "hint_html": "<p>教科書 p.107～112 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
+          "answer_html": "<p><strong>学習目標：</strong>関数y＝ax2の変化の割合を求めることができる。また、変化の割合の意味をグラフと関連づけて理解する。</p>"
+        }
+      }
+    }
+  ]
+}

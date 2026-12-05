@@ -1,0 +1,117 @@
+{
+  "unit_id": "svg-3-09",
+  "grade": 3,
+  "unit": "4章 関数y=ax^2",
+  "title": "放物線の変化の割合と変域",
+  "total_hours": 9,
+  "lessons": [
+    {
+      "hour": 1,
+      "pages": "p.107～112",
+      "topic": "２　関数y＝ax2の値の変化（放物線の変化の割合と変域）",
+      "scenes": {
+        "scene-note": {
+          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 関数y＝ax2で、xの変域に対応するyの変域を求めることがよう</p><p><strong>【単元】</strong> 4章 関数y=ax^2 ／ ２　関数y＝ax2の値の変化（教科書 p.107～112）</p><ul><li>関数y＝ax2で、xの変域に対応するyの変域を求める。</li><li>比例y＝axと関数y＝ax2の特徴を、振り返ってまとめる。</li></ul></div>",
+          "hint_html": "<p>教科書 p.107～112 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
+          "answer_html": "<p><strong>学習目標：</strong>関数y＝ax2で、xの変域に対応するyの変域を求めることができる。</p>"
+        }
+      }
+    },
+    {
+      "hour": 2,
+      "pages": "p.107～112",
+      "topic": "２　関数y＝ax2の値の変化（放物線の変化の割合と変域）",
+      "scenes": {
+        "scene-note": {
+          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 具体的な事象において、関数y＝ax2の変化の割合の意味を考え、説明よう</p><p><strong>【単元】</strong> 4章 関数y=ax^2 ／ ２　関数y＝ax2の値の変化（教科書 p.107～112）</p><ul><li>ジェットコースターの例で、変化の割合がどんなことを表しているかを考える。</li><li>平均の速さを求めることができる。</li></ul></div>",
+          "hint_html": "<p>教科書 p.107～112 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
+          "answer_html": "<p><strong>学習目標：</strong>具体的な事象において、関数y＝ax2の変化の割合の意味を考え、説明することができる。</p>"
+        }
+      }
+    },
+    {
+      "hour": 3,
+      "pages": "p.113",
+      "topic": "基本の問題（放物線の変化の割合と変域）",
+      "scenes": {
+        "scene-note": {
+          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 基本の問題の確認と演習</p><p><strong>【単元】</strong> 4章 関数y=ax^2 ／ 基本の問題（教科書 p.113）</p><ul><li>基本の問題の要点を確認する</li></ul></div>",
+          "hint_html": "<p>教科書 p.113 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
+          "answer_html": "<p><strong>学習目標：</strong>基本の問題の確認と演習</p>"
+        }
+      }
+    },
+    {
+      "hour": 4,
+      "pages": "p.115～116",
+      "topic": "走行時の速さを推測しよう（放物線の変化の割合と変域）",
+      "scenes": {
+        "scene-note": {
+          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 具体的な事象の中の2つの数量の間の関係を、関数y＝ax2とみなして、問題を解決よう</p><p><strong>【単元】</strong> 4章 関数y=ax^2 ／ 走行時の速さを推測しよう（教科書 p.115～116）</p><ul><li>自動車の走行時の速さを、速さとブレーキ痕の長さの関係をもとにして予想する。</li></ul></div>",
+          "hint_html": "<p>教科書 p.115～116 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
+          "answer_html": "<p><strong>学習目標：</strong>具体的な事象の中の2つの数量の間の関係を、関数y＝ax2とみなして、問題を解決することができる。</p>"
+        }
+      }
+    },
+    {
+      "hour": 5,
+      "pages": "p.117～119",
+      "topic": "１　関数の利用（放物線の変化の割合と変域）",
+      "scenes": {
+        "scene-note": {
+          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 具体的な事象の中の2つの数量の間の関係を、関数y＝ax2で捉え、問題を解決よう</p><p><strong>【単元】</strong> 4章 関数y=ax^2 ／ １　関数の利用（教科書 p.117～119）</p><ul><li>身のまわりの問題を、関数y＝ax2やそのグラフを利用して解決する。</li></ul></div>",
+          "hint_html": "<p>教科書 p.117～119 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
+          "answer_html": "<p><strong>学習目標：</strong>具体的な事象の中の2つの数量の間の関係を、関数y＝ax2で捉え、問題を解決することができる。</p>"
+        }
+      }
+    },
+    {
+      "hour": 6,
+      "pages": "p.117～119",
+      "topic": "１　関数の利用（放物線の変化の割合と変域）",
+      "scenes": {
+        "scene-note": {
+          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 放物線と直線の2つの交点の座標や2つの交点を通る直線の式を求めることがよう</p><p><strong>【単元】</strong> 4章 関数y=ax^2 ／ １　関数の利用（教科書 p.117～119）</p><ul><li>放物線と直線2つの交点の座標や2つの交点を通る直線の式を求める。</li></ul></div>",
+          "hint_html": "<p>教科書 p.117～119 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
+          "answer_html": "<p><strong>学習目標：</strong>放物線と直線の2つの交点の座標や2つの交点を通る直線の式を求めることができる。</p>"
+        }
+      }
+    },
+    {
+      "hour": 7,
+      "pages": "p.120～121",
+      "topic": "２　いろいろな関数（放物線の変化の割合と変域）",
+      "scenes": {
+        "scene-note": {
+          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> いろいろな事象の中から関数関係を見いだし、その変化や対応の特徴を捉え、説明よう</p><p><strong>【単元】</strong> 4章 関数y=ax^2 ／ ２　いろいろな関数（教科書 p.120～121）</p><ul><li>いろいろな事象の中から関数関係を見つけ、その変化や対応のようすを調べる。</li></ul></div>",
+          "hint_html": "<p>教科書 p.120～121 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
+          "answer_html": "<p><strong>学習目標：</strong>いろいろな事象の中から関数関係を見いだし、その変化や対応の特徴を捉え、説明することができる。</p>"
+        }
+      }
+    },
+    {
+      "hour": 8,
+      "pages": "p.120～121",
+      "topic": "２　いろいろな関数（放物線の変化の割合と変域）",
+      "scenes": {
+        "scene-note": {
+          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> ２　いろいろな関数の確認と演習</p><p><strong>【単元】</strong> 4章 関数y=ax^2 ／ ２　いろいろな関数（教科書 p.120～121）</p><ul><li>２　いろいろな関数の要点を確認する</li></ul></div>",
+          "hint_html": "<p>教科書 p.120～121 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
+          "answer_html": "<p><strong>学習目標：</strong>２　いろいろな関数の確認と演習</p>"
+        }
+      }
+    },
+    {
+      "hour": 9,
+      "pages": "p.124",
+      "topic": "章の問題Ａ（放物線の変化の割合と変域）",
+      "scenes": {
+        "scene-note": {
+          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 章の問題Ａの確認と演習</p><p><strong>【単元】</strong> 4章 関数y=ax^2 ／ 章の問題Ａ（教科書 p.124）</p><ul><li>章の問題Ａの要点を確認する</li></ul></div>",
+          "hint_html": "<p>教科書 p.124 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
+          "answer_html": "<p><strong>学習目標：</strong>章の問題Ａの確認と演習</p>"
+        }
+      }
+    }
+  ]
+}

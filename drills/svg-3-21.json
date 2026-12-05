@@ -1,0 +1,33 @@
+{
+  "unit_id": "svg-3-21",
+  "grade": 3,
+  "unit": "6章 円",
+  "title": "円周角の定理の逆",
+  "total_hours": 2,
+  "lessons": [
+    {
+      "hour": 1,
+      "pages": "p.180～183",
+      "topic": "１　円周角の定理の利用（円周角の定理の逆）",
+      "scenes": {
+        "scene-note": {
+          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 円周角の定理を利用して、図形の性質を見いだし、証明よう</p><p><strong>【単元】</strong> 6章 円 ／ １　円周角の定理の利用（教科書 p.180～183）</p><ul><li>円と交わる直線でできる図形の中に、相似な図形を見つけ、相似であることを証明する。</li></ul></div>",
+          "hint_html": "<p>教科書 p.180～183 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
+          "answer_html": "<p><strong>学習目標：</strong>円周角の定理を利用して、図形の性質を見いだし、証明することができる。</p>"
+        }
+      }
+    },
+    {
+      "hour": 2,
+      "pages": "p.184",
+      "topic": "章の問題Ａ（円周角の定理の逆）",
+      "scenes": {
+        "scene-note": {
+          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 章の問題Ａの確認と演習</p><p><strong>【単元】</strong> 6章 円 ／ 章の問題Ａ（教科書 p.184）</p><ul><li>章の問題Ａの要点を確認する</li></ul></div>",
+          "hint_html": "<p>教科書 p.184 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
+          "answer_html": "<p><strong>学習目標：</strong>章の問題Ａの確認と演習</p>"
+        }
+      }
+    }
+  ]
+}

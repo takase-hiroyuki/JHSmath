@@ -1,0 +1,33 @@
+{
+  "unit_id": "svg-1-25",
+  "grade": 1,
+  "unit": "5章 平面図形",
+  "title": "角の二等分線の作図",
+  "total_hours": 2,
+  "lessons": [
+    {
+      "hour": 1,
+      "pages": "p.171～178",
+      "topic": "２　基本の作図（角の二等分線の作図）",
+      "scenes": {
+        "scene-note": {
+          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 垂線を作図する方法を理解し、作図よう</p><p><strong>【単元】</strong> 5章 平面図形 ／ ２　基本の作図（教科書 p.171～178）</p><ul><li>垂線を作図する方法を、線対称な図形の性質をもとにして考える。</li><li>点と直線との距離、平行な2直線の距離の意味を知る。</li></ul></div>",
+          "hint_html": "<p>教科書 p.171～178 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
+          "answer_html": "<p><strong>学習目標：</strong>垂線を作図する方法を理解し、作図することができる。</p>"
+        }
+      }
+    },
+    {
+      "hour": 2,
+      "pages": "p.171～178",
+      "topic": "２　基本の作図（角の二等分線の作図）",
+      "scenes": {
+        "scene-note": {
+          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 線分の垂直二等分線を作図する方法を理解し、作図よう</p><p><strong>【単元】</strong> 5章 平面図形 ／ ２　基本の作図（教科書 p.171～178）</p><ul><li>線分の垂直二等分線を作図する方法を、線対称な図形の性質をもとにして考える。</li><li>2点から等距離にある点は、線分の垂直二等分線上にあることを知る。</li></ul></div>",
+          "hint_html": "<p>教科書 p.171～178 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
+          "answer_html": "<p><strong>学習目標：</strong>線分の垂直二等分線を作図する方法を理解し、作図することができる。</p>"
+        }
+      }
+    }
+  ]
+}

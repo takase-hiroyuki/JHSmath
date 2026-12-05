@@ -1,0 +1,105 @@
+{
+  "unit_id": "svg-1-06",
+  "grade": 1,
+  "unit": "1章 正負の数",
+  "title": "正負の数の加法・減法",
+  "total_hours": 8,
+  "lessons": [
+    {
+      "hour": 1,
+      "pages": "p.30～33",
+      "topic": "１　加法（正負の数の加法・減法）",
+      "scenes": {
+        "scene-note": {
+          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 正負の数の加法の計算がよう</p><p><strong>【単元】</strong> 1章 正負の数 ／ １　加法（教科書 p.30～33）</p><ul><li>同符号、異符号の数の加法について、加えた2つの数と和の符号や絶対値に着目して、計算方法を考える。</li><li>正負の数の加法の計算をする。</li><li>0との加法について考える。</li><li>分数や小数の加法の計算をする。</li></ul></div>",
+          "hint_html": "<p>教科書 p.30～33 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
+          "answer_html": "<p><strong>学習目標：</strong>正負の数の加法の計算ができる。</p>"
+        }
+      }
+    },
+    {
+      "hour": 2,
+      "pages": "p.30～33",
+      "topic": "１　加法（正負の数の加法・減法）",
+      "scenes": {
+        "scene-note": {
+          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 正負の数では、加法の交換法則と結合法則が成り立つことを理解し、いくつかの数の加法をくふうして計算よう</p><p><strong>【単元】</strong> 1章 正負の数 ／ １　加法（教科書 p.30～33）</p><ul><li>算数で学習したたし算の計算法則が、正負の数でも成り立つかどうかを調べる。</li><li>加法の交換法則、結合法則を利用して、いくつかの数の加法を計算する。</li></ul><p><strong>【用語・記号】</strong> 加法の交換法則、加法の結合法則</p></div>",
+          "hint_html": "<p>教科書 p.30～33 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
+          "answer_html": "<p><strong>学習目標：</strong>正負の数では、加法の交換法則と結合法則が成り立つことを理解し、いくつかの数の加法をくふうして計算することができる。</p>"
+        }
+      }
+    },
+    {
+      "hour": 3,
+      "pages": "p.34～36",
+      "topic": "２　減法（正負の数の加法・減法）",
+      "scenes": {
+        "scene-note": {
+          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 正負の数の減法の意味を、加法をもとにして考え、理解よう</p><p><strong>【単元】</strong> 1章 正負の数 ／ ２　減法（教科書 p.34～36）</p><ul><li>減法を加法の逆算とみて、正負の数で、2つの数のひき算を考える。</li><li>減法の意味を知る。</li><li>数直線を使って、正負の数の減法の計算方法を考える。</li></ul><p><strong>【用語・記号】</strong> 減法</p></div>",
+          "hint_html": "<p>教科書 p.34～36 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
+          "answer_html": "<p><strong>学習目標：</strong>正負の数の減法の意味を、加法をもとにして考え、理解することができる。</p>"
+        }
+      }
+    },
+    {
+      "hour": 4,
+      "pages": "p.34～36",
+      "topic": "２　減法（正負の数の加法・減法）",
+      "scenes": {
+        "scene-note": {
+          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 正負の数の減法を、加法になおして計算よう</p><p><strong>【単元】</strong> 1章 正負の数 ／ ２　減法（教科書 p.34～36）</p><ul><li>正負の数の減法の計算をする。</li><li>0からある数をひくこと、ある数から0をひくことについて考える。</li><li>分数や小数の加法の計算をする。</li></ul></div>",
+          "hint_html": "<p>教科書 p.34～36 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
+          "answer_html": "<p><strong>学習目標：</strong>正負の数の減法を、加法になおして計算することができる。</p>"
+        }
+      }
+    },
+    {
+      "hour": 5,
+      "pages": "p.37～39",
+      "topic": "３　加法と減法の混じった計算（正負の数の加法・減法）",
+      "scenes": {
+        "scene-note": {
+          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 正負の数の加法と減法の混じった式を、項の和とみることがよう</p><p><strong>【単元】</strong> 1章 正負の数 ／ ３　加法と減法の混じった計算（教科書 p.37～39）</p><ul><li>正負の数の加法と減法の混じった式を、項の和とみる。</li><li>正負の数の加法と減法の混じった式を、項を書き並べた式に表す。</li></ul><p><strong>【用語・記号】</strong> 項</p></div>",
+          "hint_html": "<p>教科書 p.37～39 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
+          "answer_html": "<p><strong>学習目標：</strong>正負の数の加法と減法の混じった式を、項の和とみることができる。</p>"
+        }
+      }
+    },
+    {
+      "hour": 6,
+      "pages": "p.37～39",
+      "topic": "３　加法と減法の混じった計算（正負の数の加法・減法）",
+      "scenes": {
+        "scene-note": {
+          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 正負の数の加法と減法の混じった式の計算がよう</p><p><strong>【単元】</strong> 1章 正負の数 ／ ３　加法と減法の混じった計算（教科書 p.37～39）</p><ul><li>正負の数の加法と減法の混じった式の計算をする。</li></ul></div>",
+          "hint_html": "<p>教科書 p.37～39 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
+          "answer_html": "<p><strong>学習目標：</strong>正負の数の加法と減法の混じった式の計算ができる。</p>"
+        }
+      }
+    },
+    {
+      "hour": 7,
+      "pages": "p.40",
+      "topic": "基本の問題（正負の数の加法・減法）",
+      "scenes": {
+        "scene-note": {
+          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 基本の問題の確認と演習</p><p><strong>【単元】</strong> 1章 正負の数 ／ 基本の問題（教科書 p.40）</p><ul><li>基本の問題の要点を確認する</li></ul></div>",
+          "hint_html": "<p>教科書 p.40 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
+          "answer_html": "<p><strong>学習目標：</strong>基本の問題の確認と演習</p>"
+        }
+      }
+    },
+    {
+      "hour": 8,
+      "pages": "p.41",
+      "topic": "正負の数のかけ算はどうなるのかな？（正負の数の加法・減法）",
+      "scenes": {
+        "scene-note": {
+          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 東西への移動をもとにして、正負の数の乗法の意味を考え、理解よう</p><p><strong>【単元】</strong> 1章 正負の数 ／ 正負の数のかけ算はどうなるのかな？（教科書 p.41）</p><ul><li>九九表を負の数の範囲にひろげて、2つの数のかけ算を調べる。</li><li>東西への移動をもとにして、正負の数で、2つの数のかけ算を考える。</li><li>乗法の意味を知る。</li></ul><p><strong>【用語・記号】</strong> 乗法</p></div>",
+          "hint_html": "<p>教科書 p.41 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
+          "answer_html": "<p><strong>学習目標：</strong>東西への移動をもとにして、正負の数の乗法の意味を考え、理解することができる。</p>"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,117 @@
+{
+  "unit_id": "svg-3-02",
+  "grade": 3,
+  "unit": "1章 多項式",
+  "title": "因数分解",
+  "total_hours": 9,
+  "lessons": [
+    {
+      "hour": 1,
+      "pages": "p.28～32",
+      "topic": "２　公式を利用する因数分解（因数分解）",
+      "scenes": {
+        "scene-note": {
+          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 乗法公式1を逆にみて、公式1’を導き、それを利用して、式を因数分解よう</p><p><strong>【単元】</strong> 1章 多項式 ／ ２　公式を利用する因数分解（教科書 p.28～32）</p><ul><li>x2＋7x＋12の因数分解を、面積図を使って考える。</li><li>公式1’を利用して、式を因数分解する。</li></ul></div>",
+          "hint_html": "<p>教科書 p.28～32 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
+          "answer_html": "<p><strong>学習目標：</strong>乗法公式1を逆にみて、公式1’を導き、それを利用して、式を因数分解できる。</p>"
+        }
+      }
+    },
+    {
+      "hour": 2,
+      "pages": "p.28～32",
+      "topic": "２　公式を利用する因数分解（因数分解）",
+      "scenes": {
+        "scene-note": {
+          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 乗法公式2、3、4を逆にみて、公式2’、3’、4’ を導き、それらを利用して、式を因数分解よう</p><p><strong>【単元】</strong> 1章 多項式 ／ ２　公式を利用する因数分解（教科書 p.28～32）</p><ul><li>x2＋6x＋9の因数分解を、公式1’を使って考える。</li><li>公式2’、3’、4’を利用して、式を因数分解する。</li></ul></div>",
+          "hint_html": "<p>教科書 p.28～32 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
+          "answer_html": "<p><strong>学習目標：</strong>乗法公式2、3、4を逆にみて、公式2’、3’、4’ を導き、それらを利用して、式を因数分解できる。</p>"
+        }
+      }
+    },
+    {
+      "hour": 3,
+      "pages": "p.28～32",
+      "topic": "２　公式を利用する因数分解（因数分解）",
+      "scenes": {
+        "scene-note": {
+          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 因数分解の公式を利用して、いろいろな式をくふうして因数分解よう</p><p><strong>【単元】</strong> 1章 多項式 ／ ２　公式を利用する因数分解（教科書 p.28～32）</p><ul><li>共通因数をくくり出してから、式を因数分解する。</li><li>式の一部を１つの文字におきかえて、式を因数分解する。</li></ul></div>",
+          "hint_html": "<p>教科書 p.28～32 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
+          "answer_html": "<p><strong>学習目標：</strong>因数分解の公式を利用して、いろいろな式をくふうして因数分解できる。</p>"
+        }
+      }
+    },
+    {
+      "hour": 4,
+      "pages": "p.32",
+      "topic": "基本の問題（因数分解）",
+      "scenes": {
+        "scene-note": {
+          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 基本の問題の確認と演習</p><p><strong>【単元】</strong> 1章 多項式 ／ 基本の問題（教科書 p.32）</p><ul><li>基本の問題の要点を確認する</li></ul></div>",
+          "hint_html": "<p>教科書 p.32 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
+          "answer_html": "<p><strong>学習目標：</strong>基本の問題の確認と演習</p>"
+        }
+      }
+    },
+    {
+      "hour": 5,
+      "pages": "p.33～34",
+      "topic": "数の性質を予想しよう（因数分解）",
+      "scenes": {
+        "scene-note": {
+          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 数の性質を予想し、その予想が正しいことを文字式とその計算を利用して証明する</p><p><strong>【単元】</strong> 1章 多項式 ／ 数の性質を予想しよう（教科書 p.33～34）</p><ul><li>2つの続いた奇数の積に1を加えた数の性質を予想し、それがいつでも成り立つことを証明する。</li></ul></div>",
+          "hint_html": "<p>教科書 p.33～34 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
+          "answer_html": "<p><strong>学習目標：</strong>数の性質を予想し、その予想が正しいことを文字式とその計算を利用して証明する。</p>"
+        }
+      }
+    },
+    {
+      "hour": 6,
+      "pages": "p.35～37",
+      "topic": "１　式の計算の利用（因数分解）",
+      "scenes": {
+        "scene-note": {
+          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 乗法公式や因数分解の公式を利用して、数の計算の結果や式の値をくふうして求めることがよう</p><p><strong>【単元】</strong> 1章 多項式 ／ １　式の計算の利用（教科書 p.35～37）</p><ul><li>展開や因数分解を利用して、数の計算の結果や式の値をくふうして求める。</li></ul></div>",
+          "hint_html": "<p>教科書 p.35～37 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
+          "answer_html": "<p><strong>学習目標：</strong>乗法公式や因数分解の公式を利用して、数の計算の結果や式の値をくふうして求めることができる。</p>"
+        }
+      }
+    },
+    {
+      "hour": 7,
+      "pages": "p.35～37",
+      "topic": "１　式の計算の利用（因数分解）",
+      "scenes": {
+        "scene-note": {
+          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 数の性質が成り立つことを、文字を使って証明よう</p><p><strong>【単元】</strong> 1章 多項式 ／ １　式の計算の利用（教科書 p.35～37）</p><ul><li>2つの続いた奇数について、大きい数の平方から小さい数の平方をひいた差がどんな数になるかを予想し、文字を使って証明することができる。</li></ul></div>",
+          "hint_html": "<p>教科書 p.35～37 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
+          "answer_html": "<p><strong>学習目標：</strong>数の性質が成り立つことを、文字を使って証明することができる。</p>"
+        }
+      }
+    },
+    {
+      "hour": 8,
+      "pages": "p.35～37",
+      "topic": "１　式の計算の利用（因数分解）",
+      "scenes": {
+        "scene-note": {
+          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 図形の性質が成り立つことを、文字式とその計算を利用して証明よう</p><p><strong>【単元】</strong> 1章 多項式 ／ １　式の計算の利用（教科書 p.35～37）</p><ul><li>幅一定の図形の面積は、(幅)×(真ん中を通る線の長さ)で求められることを、式の計算を利用して証明する。</li></ul></div>",
+          "hint_html": "<p>教科書 p.35～37 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
+          "answer_html": "<p><strong>学習目標：</strong>図形の性質が成り立つことを、文字式とその計算を利用して証明することができる。</p>"
+        }
+      }
+    },
+    {
+      "hour": 9,
+      "pages": "p.38",
+      "topic": "章の問題Ａ（因数分解）",
+      "scenes": {
+        "scene-note": {
+          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 章の問題Ａの確認と演習</p><p><strong>【単元】</strong> 1章 多項式 ／ 章の問題Ａ（教科書 p.38）</p><ul><li>章の問題Ａの要点を確認する</li></ul></div>",
+          "hint_html": "<p>教科書 p.38 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
+          "answer_html": "<p><strong>学習目標：</strong>章の問題Ａの確認と演習</p>"
+        }
+      }
+    }
+  ]
+}
