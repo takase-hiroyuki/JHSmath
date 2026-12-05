@@ -91,16 +91,16 @@
     const badgeWidth = scene.badge_label.length * 14 + 20;
     const badgeCenterX = t.badge_x + badgeWidth / 2;
     const badgeTextY = t.badge_y + 17;
-    const titleSize = titleText.length > 13 ? Math.max(15, Math.floor(296 / titleText.length)) : 21;
-    const subSize = subText.length > 22 ? Math.max(11, Math.floor(296 / subText.length)) : 13;
+    const titleSize = titleText.length > 20 ? Math.max(16, Math.floor(456 / titleText.length)) : 22;
+    const subSize = subText.length > 32 ? Math.max(12, Math.floor(456 / subText.length)) : 14;
 
-    return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 180" width="600" height="180">
+    return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 180" width="760" height="180">
   ${baseInner}
   <g transform="translate(${x}, ${y}) scale(${scale})">${iconInner}</g>
   <text x="${badgeCenterX}" y="${badgeTextY}" text-anchor="middle" font-family="'Hiragino Sans', 'Noto Sans JP', sans-serif" font-size="13" font-weight="700" fill="#ffffff">${escapeXml(scene.badge_label)}</text>
   <text x="${t.unit_x}" y="${t.unit_y}" font-family="'Hiragino Sans', 'Noto Sans JP', sans-serif" font-size="13" font-weight="700" fill="#475569">${escapeXml(unitText)}</text>
   <text x="${t.title_x}" y="${t.title_y}" font-family="'Hiragino Sans', 'Noto Sans JP', sans-serif" font-size="${titleSize}" font-weight="700" fill="#0f172a">${escapeXml(titleText)}</text>
-  <line x1="152" y1="108" x2="448" y2="108" stroke="#e2e8f0" stroke-width="1.5"/>
+  <line x1="152" y1="108" x2="608" y2="108" stroke="#e2e8f0" stroke-width="1.5"/>
   <text x="${t.sub_x}" y="${t.sub_y}" font-family="'Hiragino Sans', 'Noto Sans JP', sans-serif" font-size="${subSize}" font-weight="500" fill="#334155">${escapeXml(subText)}</text>
 </svg>`;
   }
@@ -332,7 +332,11 @@
       const unitLabel = total > 1
         ? `中${currentIcon.grade}・${currentIcon.unit}（第${currentHour}時 / 全${total}時間）`
         : `中${currentIcon.grade}・${currentIcon.unit}`;
-      bannerEl.innerHTML = composeBannerSvg(scene, currentIcon, unitLabel, lesson?.topic || drillData?.title || currentIcon.keyword, drillData?.subtitle || currentIcon.motif);
+      const bannerTitle = drillData?.title || currentIcon.keyword;
+      const bannerSub = lesson?.topic
+        ? (total > 1 ? `第${currentHour}時：${lesson.topic}` : lesson.topic)
+        : (drillData?.subtitle || currentIcon.motif);
+      bannerEl.innerHTML = composeBannerSvg(scene, currentIcon, unitLabel, bannerTitle, bannerSub);
 
       document.title = `${currentIcon.keyword}（第${currentHour}時） | JHSmath`;
       titleEl.textContent = total > 1
