@@ -323,15 +323,18 @@
           Array.from({ length: total }, (_, idx) => {
             const h = idx + 1;
             const l = Array.isArray(drillData?.lessons) ? drillData.lessons.find(x => Number(x.hour) === h) : null;
-            return `<button type="button" class="hour-btn ${h === currentHour ? 'active' : ''}" data-hour="${h}">${escapeXml(l?.topic ? `第${h}時：${l.topic}` : `第${h}時`)}</button>`;
+            const pTag = l?.pages ? `［教科書 ${l.pages}］` : '';
+            return `<button type="button" class="hour-btn ${h === currentHour ? 'active' : ''}" data-hour="${h}">${escapeXml((l?.topic ? `第${h}時：${l.topic}` : `第${h}時`) + pTag)}</button>`;
           }).join('');
       } else {
         hourBarEl.classList.add('hidden');
       }
 
+      const pageSuffix = lesson?.pages ? `・教科書 ${lesson.pages}` : '';
+      const pagePipe = lesson?.pages ? `｜教科書 ${lesson.pages}` : '';
       const unitLabel = total > 1
-        ? `中${currentIcon.grade}・${currentIcon.unit}（第${currentHour}時 / 全${total}時間）`
-        : `中${currentIcon.grade}・${currentIcon.unit}`;
+        ? `中${currentIcon.grade}・${currentIcon.unit}（第${currentHour}時 / 全${total}時間${pageSuffix}）`
+        : `中${currentIcon.grade}・${currentIcon.unit}${lesson?.pages ? `（教科書 ${lesson.pages}）` : ''}`;
       const bannerTitle = drillData?.title || currentIcon.keyword;
       const bannerSub = lesson?.topic
         ? (total > 1 ? `第${currentHour}時：${lesson.topic}` : lesson.topic)
@@ -340,8 +343,8 @@
 
       document.title = `${currentIcon.keyword}（第${currentHour}時） | JHSmath`;
       titleEl.textContent = total > 1
-        ? `${currentIcon.keyword} ― 第${currentHour}時 / 全${total}時間（中${currentIcon.grade}・${currentIcon.unit}）`
-        : `${currentIcon.keyword}（中${currentIcon.grade}・${currentIcon.unit}）`;
+        ? `${currentIcon.keyword} ― 第${currentHour}時 / 全${total}時間（中${currentIcon.grade}・${currentIcon.unit}${pagePipe}）`
+        : `${currentIcon.keyword}（中${currentIcon.grade}・${currentIcon.unit}${pagePipe}）`;
 
       hintEl.classList.remove('open');
       answerEl.classList.remove('open');

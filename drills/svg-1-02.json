@@ -10,7 +10,7 @@
       "topic": "累乗と指数の表し方（2乗・平方、3乗・立方）",
       "scenes": {
         "scene-note": {
-          "problem_html": "<div class='square-note'><div class='square-note-goal'><span class='note-tag'>めあて</span>同じ数のかけ算を指数を使って表そう</div><div class='square-note-body'><p>同じ数をいくつかかけたものを、その数の<strong>累乗</strong>という。</p><svg viewBox='0 0 220 90' width='220' height='90'><text x='62' y='56' font-size='34' text-anchor='middle' fill='#2563eb' font-weight='bold'>2</text><text x='86' y='34' font-size='20' text-anchor='middle' fill='#dc2626' font-weight='bold'>3</text><line x1='128' y1='26' x2='98' y2='26' stroke='#dc2626' stroke-width='2'/><polyline points='103,22 97,26 103,30' fill='none' stroke='#dc2626' stroke-width='2'/><text x='158' y='31' font-size='15' text-anchor='middle' fill='#dc2626' font-weight='bold'>指数</text><text x='158' y='52' font-size='12' text-anchor='middle' fill='#475569'>(かけた個数)</text><text x='110' y='80' font-size='14' text-anchor='middle' fill='#0f172a'>2 × 2 × 2 = 2^3</text></svg><p>$5^2$（$5$ の <span class='note-red'>$2$ 乗</span>＝<strong>平方</strong>）／ $2^3$（$2$ の <span class='note-red'>$3$ 乗</span>＝<strong>立方</strong>）</p></div><div class='square-note-motto'>右上の小さい数が「かけた個数」！</div></div>",
+          "problem_html": "<div class='square-note'><div class='square-note-goal'><span class='note-tag'>【めあて】</span>同じ数のかけ算を指数を使って表そう</div><div class='square-note-body'><p>同じ数をいくつかかけたものを、その数の<strong>累乗</strong>という。</p><svg viewBox='0 0 220 90' width='220' height='90'><text x='62' y='56' font-size='34' text-anchor='middle' fill='#2563eb' font-weight='bold'>2</text><text x='86' y='34' font-size='20' text-anchor='middle' fill='#dc2626' font-weight='bold'>3</text><line x1='128' y1='26' x2='98' y2='26' stroke='#dc2626' stroke-width='2'/><polyline points='103,22 97,26 103,30' fill='none' stroke='#dc2626' stroke-width='2'/><text x='158' y='31' font-size='15' text-anchor='middle' fill='#dc2626' font-weight='bold'>指数</text><text x='158' y='52' font-size='12' text-anchor='middle' fill='#475569'>(かけた個数)</text><text x='110' y='80' font-size='14' text-anchor='middle' fill='#0f172a'>2 × 2 × 2 = 2^3</text></svg><p>$5^2$（$5$ の <span class='note-red'>$2$ 乗</span>＝<strong>平方</strong>）／ $2^3$（$2$ の <span class='note-red'>$3$ 乗</span>＝<strong>立方</strong>）</p></div><div class='square-note-motto'>右上の小さい数が「かけた個数」！</div></div>",
           "hint_html": "<p>指数（右上の数字）は赤色で大きくはっきりと書き、元の数と区別しましょう。</p>",
           "answer_html": "<p>注意：$2^3$ は $2 \\times 3 = 6$ ではなく、$2 \\times 2 \\times 2 = 8$ です。</p>"
         },
@@ -24,7 +24,8 @@
           "hint_html": "<p>$2^3$ は「$2$ を $3$ 個かけた積」、$2 \\times 3$ は「$2$ を $3$ 個たした和」であることを比べます。</p>",
           "answer_html": "<p>$2^3 = 2 \\times 2 \\times 2 = 8$ であり、$2 \\times 3 = 6$ とは計算の意味も答えもちがいます。</p>"
         }
-      }
+      },
+      "pages": "p.16"
     }
   ]
 }
