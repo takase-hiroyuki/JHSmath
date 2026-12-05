@@ -2,30 +2,42 @@
   "unit_id": "svg-1-26",
   "grade": 1,
   "unit": "5章 平面図形",
-  "title": "垂線の作図",
+  "title": "垂線の作図と点と直線の距離",
+  "subtitle": "直線上にある点・ない点を通る垂線の作図方法と、点と直線の距離・平行線間の距離を理解する",
   "total_hours": 2,
+  "stage_type": "jxg",
   "lessons": [
     {
       "hour": 1,
-      "pages": "p.171～178",
-      "topic": "２　基本の作図（垂線の作図）",
+      "pages": "p.172〜173・178",
+      "topic": "垂線の作図（直線上にない点・直線上にある点）",
       "scenes": {
         "scene-note": {
-          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 角の二等分線を作図する方法を理解し、作図することができる。また、直線上の点を通り、その直線に垂直な直線を作図する方法を考え、説明よう</p><p><strong>【単元】</strong> 5章 平面図形 ／ ２　基本の作図（教科書 p.171～178）</p><ul><li>角の二等分線を作図する方法を、線対称な図形の性質をもとにして考える。</li><li>角の2辺までの距離が等しい点は、その角の二等分線上にあることを知る。</li><li>直線上の点を通り、その直線に垂直な直線を作図する方法を考える。</li></ul><p><strong>【用語・記号】</strong> （角の）二等分線</p></div>",
-          "hint_html": "<p>教科書 p.171～178 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
-          "answer_html": "<p><strong>学習目標：</strong>角の二等分線を作図する方法を理解し、作図することができる。また、直線上の点を通り、その直線に垂直な直線を作図する方法を考え、説明することができる。</p>"
+          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> $2$ 通りの「垂線の作図」をマスターしよう。</p><svg viewBox='0 0 200 130' width='200' height='130' style='display:block;margin:6px auto;'><line x1='10' y1='52' x2='90' y2='52' stroke='#222' stroke-width='1.5'/><circle cx='50' cy='24' r='3' fill='#222'/><text x='57' y='26' font-size='10' fill='#222'>P</text><path d='M 24 52 A 35 35 0 0 0 76 52' fill='none' stroke='#1976d2' stroke-width='1.5'/><path d='M 40 82 A 35 35 0 0 0 60 82' fill='none' stroke='#1976d2' stroke-width='1.5'/><line x1='50' y1='14' x2='50' y2='96' stroke='#d32f2f' stroke-width='2'/><text x='50' y='112' font-size='9' text-anchor='middle' fill='#222' font-weight='bold'>① 直線外P：交点2つ→下交点</text><line x1='110' y1='84' x2='190' y2='84' stroke='#222' stroke-width='1.5'/><circle cx='150' cy='84' r='3' fill='#222'/><text x='156' y='96' font-size='10' fill='#222'>O</text><path d='M 126 84 A 24 24 0 0 1 174 84' fill='none' stroke='#1976d2' stroke-width='1.5'/><path d='M 140 42 A 35 35 0 0 1 160 42' fill='none' stroke='#1976d2' stroke-width='1.5'/><line x1='150' y1='26' x2='150' y2='98' stroke='#d32f2f' stroke-width='2'/><text x='150' y='112' font-size='9' text-anchor='middle' fill='#222' font-weight='bold'>② 直線上O：180°の二等分線</text></svg><p><strong>【合言葉】</strong> 直線に $2$ 点印をつけて、反対側でバツ印！</p></div>",
+          "hint_html": "<p>直線上にある点 $O$ を通る垂線は、平角 $180^\\circ$ の「角の二等分線」の作図とまったく同じ手順になるよ。</p>",
+          "answer_html": "<p><strong>板書確認：</strong> 三角形の高さは、頂点から向かい合う辺（またはその延長）にひいた垂線の長さになる。</p>"
+        },
+        "scene-practice": {
+          "problem_html": "<p><strong>【練習】</strong> $\\triangle ABC$ で、辺 $BC$ を底辺とするときの高さを示す線分を作図したいとき、どの点からどの辺に垂線をひけばよいですか。</p>",
+          "hint_html": "<p>底辺 $BC$ の向かい側にある頂点に注目しよう。</p>",
+          "answer_html": "<p><strong>頂点 $A$ から辺 $BC$（またはその延長）に垂線をひく</strong></p>"
         }
       }
     },
     {
       "hour": 2,
-      "pages": "p.179～180",
-      "topic": "３　いろいろな作図（垂線の作図）",
+      "pages": "p.174",
+      "topic": "点と直線の距離・平行な2直線の距離",
       "scenes": {
         "scene-note": {
-          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 基本的な作図を利用して、円の接線やいろいろな条件をみたす図形を作図よう</p><p><strong>【単元】</strong> 5章 平面図形 ／ ３　いろいろな作図（教科書 p.179～180）</p><ul><li>円の接線、接点の意味と円の接線の性質を知る。</li><li>基本的な作図を利用して、円の接線やいろいろな条件をみたす図形を作図する。</li></ul><p><strong>【用語・記号】</strong> 接する、接線、接点</p></div>",
-          "hint_html": "<p>教科書 p.179～180 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
-          "answer_html": "<p><strong>学習目標：</strong>基本的な作図を利用して、円の接線やいろいろな条件をみたす図形を作図することができる。</p>"
+          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 「点と直線の距離」の意味を知ろう。</p><svg viewBox='0 0 200 130' width='200' height='130' style='display:block;margin:6px auto;'><line x1='20' y1='85' x2='180' y2='85' stroke='#222' stroke-width='2'/><text x='172' y='78' font-size='10' fill='#222'>l</text><circle cx='100' cy='25' r='3.5' fill='#222'/><text x='108' y='27' font-size='10' fill='#222'>P</text><line x1='100' y1='25' x2='45' y2='85' stroke='#1976d2' stroke-width='1.5' stroke-dasharray='3,2'/><line x1='100' y1='25' x2='100' y2='85' stroke='#d32f2f' stroke-width='2.5'/><polyline points='100,77 108,77 108,85' fill='none' stroke='#d32f2f' stroke-width='1.5'/><text x='100' y='98' font-size='10' text-anchor='middle' fill='#d32f2f' font-weight='bold'>Q</text><text x='138' y='56' font-size='10' fill='#d32f2f' font-weight='bold'>最短 ＝ 垂線 PQ</text><text x='100' y='118' font-size='10' text-anchor='middle' fill='#222' font-weight='bold'>点Pと直線 l の距離 ＝ 垂線 PQ の長さ</text></svg><p><strong>【合言葉】</strong> 最短距離はいつでも「まっすぐ垂直（$90^\\circ$）」！</p></div>",
+          "hint_html": "<p>点 $P$ から直線 $l$ 上の点へ引いた線分のうち、いちばん短いのが垂線 $PQ$ であることを写そう。</p>",
+          "answer_html": "<p><strong>板書確認：</strong> 平行な2直線 $l,\\ m$ では、$l$ 上のどこに点をとっても $m$ との距離は一定になる（平行な2直線の距離）。</p>"
+        },
+        "scene-practice": {
+          "problem_html": "<p><strong>【練習】</strong> 1マスが $1\\text{cm}$ の方眼紙に、横の直線 $l$ がひかれています。直線 $l$ から上に $2$ マスの位置にある点 $A$、上に $3$ マスの位置にある点 $B$、下に $1$ マスの位置にある点 $F$ について答えなさい。</p><p>(1) 点 $A,\\ B,\\ F$ のうち、直線 $l$ までの距離がもっとも短いのはどれですか。</p><p>(2) 点 $B$ と直線 $l$ との距離は何 $\\text{cm}$ ですか。</p>",
+          "hint_html": "<p>直線 $l$ までの垂直なマス目の数を比べよう。</p>",
+          "answer_html": "<p>(1) <strong>点 $F$</strong>（距離 $1\\text{cm}$） (2) <strong>$3\\text{cm}$</strong></p>"
         }
       }
     }

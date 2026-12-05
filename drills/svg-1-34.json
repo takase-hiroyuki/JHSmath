@@ -2,78 +2,110 @@
   "unit_id": "svg-1-34",
   "grade": 1,
   "unit": "6章 空間図形",
-  "title": "立体の展開図",
+  "title": "立体の展開図・体積と表面積",
+  "subtitle": "円錐の展開図の中心角と、柱体・錐体・球の体積および表面積の求め方を身につける",
   "total_hours": 6,
+  "stage_type": "jxg",
   "lessons": [
     {
       "hour": 1,
-      "pages": "p.210～211",
-      "topic": "４　立体の投影図（立体の展開図）",
+      "pages": "p.207〜209",
+      "topic": "円柱・円錐の展開図と中心角の求め方",
       "scenes": {
         "scene-note": {
-          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 投影図の意味を理解し、立体の投影図から、その立体を読みとったり、投影図に立体のどの部分の実際の長さがあらわれるかを考え、説明したりよう</p><p><strong>【単元】</strong> 6章 空間図形 ／ ４　立体の投影図（教科書 p.210～211）</p><ul><li>平面に図をかいて、円錐の高さを調べる方法について考える。</li><li>投影図の意味と立体の投影図のかき方を知る。</li><li>立体の投影図から、その立体を読みとったり、投影図に立体のどの部分の実際の長さがあらわれるかを考えたりする。</li></ul><p><strong>【用語・記号】</strong> 投影図</p></div>",
-          "hint_html": "<p>教科書 p.210～211 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
-          "answer_html": "<p><strong>学習目標：</strong>投影図の意味を理解し、立体の投影図から、その立体を読みとったり、投影図に立体のどの部分の実際の長さがあらわれるかを考え、説明したりすることができる。</p>"
+          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 円錐の展開図の「中心角」を求めよう。</p><svg viewBox='0 0 200 130' width='200' height='130' style='display:block;margin:6px auto;'><path d='M 65 45 L 25 65 A 45 45 0 1 0 105 65 Z' fill='none' stroke='#222' stroke-width='1.5'/><path d='M 25 65 A 45 45 0 1 0 105 65' fill='none' stroke='#d32f2f' stroke-width='2.5'/><circle cx='65' cy='106' r='16' fill='none' stroke='#d32f2f' stroke-width='2'/><text x='38' y='52' font-size='9' fill='#1976d2' font-weight='bold'>母線 l</text><text x='65' y='110' font-size='9' text-anchor='middle' fill='#222'>半径 r</text><text x='115' y='32' font-size='10' fill='#d32f2f' font-weight='bold'>おうぎ形の弧 ＝ 底面の円周</text><text x='115' y='54' font-size='10' fill='#1976d2' font-weight='bold'>中心角 ＝ 360° × r / l</text><text x='115' y='76' font-size='9' fill='#222'>例：r=3, l=4 のとき</text><text x='115' y='92' font-size='10' fill='#222' font-weight='bold'>360° × 3/4 = 270°</text></svg><p><strong>【合言葉】</strong> おうぎ形の弧 $=$ 底面の円周、中心角 $= 360^\\circ \\times \\dfrac{\\text{半径}}{\\text{母線}}$！</p></div>",
+          "hint_html": "<p>円柱の展開図では側面の長方形の横の長さが底面の円周 $2\\pi r$ に等しく、円錐の展開図ではおうぎ形の弧の長さが底面の円周 $2\\pi r$ に等しくなるよ。</p>",
+          "answer_html": "<p><strong>板書確認：</strong> $\\dfrac{2\\pi r}{2\\pi l} = \\dfrac{r}{l}$ と約分できるため、中心角はいつも $360^\\circ\\times\\dfrac{r}{l}$ で求められる。</p>"
+        },
+        "scene-practice": {
+          "problem_html": "<p><strong>【練習】</strong> 底面の半径が $4\\text{cm}$、母線の長さが $8\\text{cm}$ の円錐の展開図について、次の問いに答えなさい。</p><p>(1) 側面になるおうぎ形の半径と弧の長さを求めなさい。</p><p>(2) 側面になるおうぎ形の中心角は何度ですか。</p>",
+          "hint_html": "<p>(1) おうぎ形の半径は母線と同じ $8\\text{cm}$、弧の長さは半径 $4\\text{cm}$ の円周と同じだね。</p>",
+          "answer_html": "<p>(1) 半径：<strong>$8\\text{cm}$</strong>、弧の長さ：<strong>$8\\pi\\text{cm}$</strong> (2) $360^\\circ\\times\\dfrac{4}{8} =$ <strong>$180^\\circ$</strong></p>"
         }
       }
     },
     {
       "hour": 2,
-      "pages": "p.212",
-      "topic": "基本の問題（立体の展開図）",
+      "pages": "p.213〜214",
+      "topic": "角柱・円柱の体積（V = Sh）",
       "scenes": {
         "scene-note": {
-          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 基本の問題の確認と演習</p><p><strong>【単元】</strong> 6章 空間図形 ／ 基本の問題（教科書 p.212）</p><ul><li>基本の問題の要点を確認する</li></ul></div>",
-          "hint_html": "<p>教科書 p.212 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
-          "answer_html": "<p><strong>学習目標：</strong>基本の問題の確認と演習</p>"
+          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 「角柱・円柱の体積」の公式を確認しよう。</p><svg viewBox='0 0 200 130' width='200' height='130' style='display:block;margin:6px auto;'><rect x='45' y='16' width='110' height='36' rx='4' fill='none' stroke='#d32f2f' stroke-width='2'/><text x='100' y='39' font-size='14' text-anchor='middle' fill='#d32f2f' font-weight='bold'>柱体の体積： V = Sh</text><text x='100' y='68' font-size='11' text-anchor='middle' fill='#222' font-weight='bold'>（体積 ＝ 底面積 S × 高さ h）</text><line x1='10' y1='78' x2='190' y2='78' stroke='#222' stroke-width='1' stroke-dasharray='3,2'/><text x='14' y='98' font-size='10' fill='#1976d2' font-weight='bold'>・直角三角柱(底辺3, 高さ4, 柱の高さ6)：</text><text x='24' y='116' font-size='10' fill='#222'>S = 3×4÷2 = 6 → V = 6 × 6 = 36 cm³</text></svg><p><strong>【合言葉】</strong> 柱の体積は「底面積 $\\times$ 高さ」！</p></div>",
+          "hint_html": "<p>底面積を $S$、高さを $h$ とすると、角柱でも円柱でも同じ式 $V=Sh$ で体積を求められるよ。</p>",
+          "answer_html": "<p><strong>板書確認：</strong> 底面の半径が $r$、高さが $h$ の円柱の体積は $V = \\pi r^2 h$ となる。</p>"
+        },
+        "scene-practice": {
+          "problem_html": "<p><strong>【練習】</strong> 次の立体の体積を求めなさい。</p><p>(1) 底面が縦 $3\\text{cm}$、横 $4\\text{cm}$ の長方形で、高さが $8\\text{cm}$ の四角柱</p><p>(2) 底面の半径が $5\\text{cm}$、高さが $10\\text{cm}$ の円柱</p>",
+          "hint_html": "<p>(2) 円柱の底面積は $\\pi\\times 5^2 = 25\\pi\\text{cm}^2$ だね。</p>",
+          "answer_html": "<p>(1) $(3\\times 4)\\times 8 =$ <strong>$96\\text{cm}^3$</strong> (2) $25\\pi\\times 10 =$ <strong>$250\\pi\\text{cm}^3$</strong></p>"
         }
       }
     },
     {
       "hour": 3,
-      "pages": "p.213",
-      "topic": "広いのはどちらのテント？（立体の展開図）",
+      "pages": "p.215〜216",
+      "topic": "角錐・円錐の体積（V = 1/3 Sh）",
       "scenes": {
         "scene-note": {
-          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 角柱や円柱の体積の求め方を理解し、それらを求めることがよう</p><p><strong>【単元】</strong> 6章 空間図形 ／ 広いのはどちらのテント？（教科書 p.213）</p><ul><li>２つのテントを三角柱と三角錐とみなして、体積の求め方を考える。</li><li>算数で学習した角柱や円柱の体積の求め方を、底面の多角形や円をその面と垂直な方向に高さの分だけ動かした立体とみることと関連づけて捉え直す。</li><li>角柱や円柱の体積を求める。</li></ul></div>",
-          "hint_html": "<p>教科書 p.213 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
-          "answer_html": "<p><strong>学習目標：</strong>角柱や円柱の体積の求め方を理解し、それらを求めることができる。</p>"
+          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 「角錐・円錐の体積」の公式を覚えよう。</p><svg viewBox='0 0 200 130' width='200' height='130' style='display:block;margin:6px auto;'><rect x='35' y='14' width='130' height='38' rx='4' fill='none' stroke='#1976d2' stroke-width='2'/><text x='100' y='38' font-size='14' text-anchor='middle' fill='#1976d2' font-weight='bold'>錐体の体積： V = (1/3)Sh</text><text x='100' y='68' font-size='10' text-anchor='middle' fill='#222' font-weight='bold'>底面積・高さが等しい柱体の「1/3」になる！</text><line x1='10' y1='78' x2='190' y2='78' stroke='#222' stroke-width='1' stroke-dasharray='3,2'/><text x='14' y='98' font-size='10' fill='#d32f2f' font-weight='bold'>・円錐（半径 r、高さ h）：V = (1/3)πr²h</text><text x='14' y='118' font-size='10' fill='#222'>例：半径5cm, 高さ9cm → 1/3 × 25π × 9 = 75π cm³</text></svg><p><strong>【合言葉】</strong> とんがり（錐体）は「$\\dfrac{1}{3}$」をかけ忘れない！</p></div>",
+          "hint_html": "<p>立方体の対角線を結ぶと合同な正四角錐 $6$ 個に分かれること、円錐の容器 $3$ 杯分で同じ底面・高さの円柱がいっぱいになることを思い出そう。</p>",
+          "answer_html": "<p><strong>板書確認：</strong> $\\dfrac{1}{3}$ をかける前に、高さや底面積の $3$ の倍数と先に約分すると計算が速い。</p>"
+        },
+        "scene-practice": {
+          "problem_html": "<p><strong>【練習】</strong> 次の立体の体積を求めなさい。</p><p>(1) 底面が $1$ 辺 $4\\text{cm}$ の正方形で、高さが $7\\text{cm}$ の正四角錐</p><p>(2) 底面の半径が $5\\text{cm}$、高さが $9\\text{cm}$ の円錐</p>",
+          "hint_html": "<p>(1) $\\dfrac{1}{3}\\times (4\\times 4)\\times 7$ を計算しよう。</p>",
+          "answer_html": "<p>(1) <strong>$\\dfrac{112}{3}\\text{cm}^3$</strong> (2) <strong>$75\\pi\\text{cm}^3$</strong></p>"
         }
       }
     },
     {
       "hour": 4,
-      "pages": "p.214～216",
-      "topic": "１　体積（立体の展開図）",
+      "pages": "p.217",
+      "topic": "角錐・円柱の表面積（側面積＋底面積）",
       "scenes": {
         "scene-note": {
-          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 角錐や円錐の体積の求め方を理解し、それらを求めることがよう</p><p><strong>【単元】</strong> 6章 空間図形 ／ １　体積（教科書 p.214～216）</p><ul><li>巻末の紙で作った模型を組み合わせたり、水を使った実験を行ったりして、角錐や円錐の体積を、底面積が等しく、高さが等しい角柱や円柱の体積と比べ、それらの求め方を考える。</li><li>角錐や円錐の体積を求める。</li></ul></div>",
-          "hint_html": "<p>教科書 p.214～216 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
-          "answer_html": "<p><strong>学習目標：</strong>角錐や円錐の体積の求め方を理解し、それらを求めることができる。</p>"
+          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 展開図から「表面積」を求めよう。</p><svg viewBox='0 0 200 130' width='200' height='130' style='display:block;margin:6px auto;'><text x='100' y='22' font-size='11' text-anchor='middle' fill='#222' font-weight='bold'>表面積 ＝ すべての面の面積の和</text><text x='12' y='44' font-size='11' fill='#d32f2f' font-weight='bold'>・柱体：表面積 ＝ 側面積 ＋ 底面積 × 2</text><text x='12' y='66' font-size='11' fill='#1976d2' font-weight='bold'>・錐体：表面積 ＝ 側面積 ＋ 底面積 × 1</text><line x1='10' y1='78' x2='190' y2='78' stroke='#222' stroke-width='1' stroke-dasharray='3,2'/><text x='12' y='98' font-size='10' fill='#222' font-weight='bold'>例：半径5cm, 高さ10cmの円柱の表面積</text><text x='18' y='116' font-size='10' fill='#222'>側面積(10×10π) + 底面積×2(25π×2) = 150π cm²</text></svg><p><strong>【合言葉】</strong> 柱は底面「$2$ つ」、錐は底面「$1$ つ」！</p></div>",
+          "hint_html": "<p>1つの底面の面積を「底面積」、側面全体の面積を「側面積」、すべての面の面積の和を「表面積」と呼ぶことを写そう。</p>",
+          "answer_html": "<p><strong>板書確認：</strong> 円柱の側面積は展開すると長方形になり、$\\text{高さ} \\times \\text{底面の円周}$ で求められる。</p>"
+        },
+        "scene-practice": {
+          "problem_html": "<p><strong>【練習】</strong> 次の立体の表面積を求めなさい。</p><p>(1) 底面が $1$ 辺 $4\\text{m}$ の正方形で、側面の二等辺三角形の高さが $2.8\\text{m}$ の正四角錐</p><p>(2) 底面の半径が $4\\text{cm}$、高さが $6\\text{cm}$ の円柱</p>",
+          "hint_html": "<p>(1) 側面は底辺 $4\\text{m}$・高さ $2.8\\text{m}$ の三角形が $4$ 枚あるよ。(2) 底面は $2$ つあることに注意しよう。</p>",
+          "answer_html": "<p>(1) $(4\\times 2.8\\div 2)\\times 4 + 4\\times 4 = 22.4 + 16 =$ <strong>$38.4\\text{m}^2$</strong> (2) $6\\times 8\\pi + 16\\pi\\times 2 =$ <strong>$80\\pi\\text{cm}^2$</strong></p>"
         }
       }
     },
     {
       "hour": 5,
-      "pages": "p.217～218",
-      "topic": "２　表面積（立体の展開図）",
+      "pages": "p.218",
+      "topic": "円錐の表面積（側面積と底面積の和）",
       "scenes": {
         "scene-note": {
-          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 角柱や円柱、円錐の表面積の求め方を理解し、それらを求めることがよう</p><p><strong>【単元】</strong> 6章 空間図形 ／ ２　表面積（教科書 p.217～218）</p><ul><li>階段の形をした立体の表面積の求め方を考える。</li><li>円柱の表面積の求め方を、展開図をもとにして考える。</li><li>角柱や円柱の表面積を求める。</li><li>円錐の表面積の求め方を、展開図をもとにして考える。</li><li>円錐の表面積を求める。</li></ul><p><strong>【用語・記号】</strong> 表面積、底面積、側面積</p></div>",
-          "hint_html": "<p>教科書 p.217～218 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
-          "answer_html": "<p><strong>学習目標：</strong>角柱や円柱、円錐の表面積の求め方を理解し、それらを求めることができる。</p>"
+          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 「円錐の表面積」を素早く求めよう。</p><svg viewBox='0 0 200 130' width='200' height='130' style='display:block;margin:6px auto;'><text x='12' y='22' font-size='11' fill='#222' font-weight='bold'>底面の半径 r、母線 l の円錐：</text><text x='16' y='46' font-size='11' fill='#d32f2f' font-weight='bold'>① 側面積 ＝ π × l² × (r / l) ＝ πlr</text><text x='16' y='68' font-size='11' fill='#1976d2' font-weight='bold'>② 底面積 ＝ πr²</text><line x1='10' y1='80' x2='190' y2='80' stroke='#222' stroke-width='1' stroke-dasharray='3,2'/><text x='16' y='100' font-size='10' fill='#222' font-weight='bold'>例：半径 3cm, 母線 8cm の円錐</text><text x='16' y='118' font-size='10' fill='#222'>側面積 24π + 底面積 9π = 33π cm²</text></svg><p><strong>【合言葉】</strong> 円錐の側面積は「$\\pi \\times \\text{母線} \\times \\text{半径}$」！</p></div>",
+          "hint_html": "<p>おうぎ形の面積公式 $S=\\dfrac{1}{2}lr$（$l$ は弧の長さ $2\\pi r$、半径は母線）を使うと、側面積は $\\dfrac{1}{2}\\times 2\\pi r\\times(\\text{母線})$ になるよ。</p>",
+          "answer_html": "<p><strong>板書確認：</strong> 側面積を求めたあと、最後に底面の円の面積 $\\pi r^2$ をたし忘れないように注意する。</p>"
+        },
+        "scene-practice": {
+          "problem_html": "<p><strong>【練習】</strong> 底面の半径が $3\\text{cm}$、母線の長さが $9\\text{cm}$ の円錐について、次の問いに答えなさい。</p><p>(1) 側面積を求めなさい。</p><p>(2) 表面積を求めなさい。</p>",
+          "hint_html": "<p>(1) 展開図のおうぎ形の割合は $\\dfrac{3}{9} = \\dfrac{1}{3}$ になるね。</p>",
+          "answer_html": "<p>(1) $\\pi\\times 9^2\\times\\dfrac{1}{3} =$ <strong>$27\\pi\\text{cm}^2$</strong> (2) $27\\pi + \\pi\\times 3^2 =$ <strong>$36\\pi\\text{cm}^2$</strong></p>"
         }
       }
     },
     {
       "hour": 6,
-      "pages": "p.219～221",
-      "topic": "３　球の体積と表面積（立体の展開図）",
+      "pages": "p.219〜220",
+      "topic": "球の体積と表面積（V = 4/3 πr^3, S = 4πr^2）",
       "scenes": {
         "scene-note": {
-          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 球の体積や表面積の求め方を理解し、それらを求めることがよう</p><p><strong>【単元】</strong> 6章 空間図形 ／ ３　球の体積と表面積（教科書 p.219～221）</p><ul><li>実験を行うなどして、球の体積や表面積を、その球がちょうど入る円柱の体積や表面積と比べ、その求め方を考える。</li><li>球の体積と表面積を求める。</li></ul></div>",
-          "hint_html": "<p>教科書 p.219～221 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
-          "answer_html": "<p><strong>学習目標：</strong>球の体積や表面積の求め方を理解し、それらを求めることができる。</p>"
+          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 「球の体積と表面積」の公式を覚えよう。</p><svg viewBox='0 0 200 130' width='200' height='130' style='display:block;margin:6px auto;'><circle cx='48' cy='62' r='32' fill='none' stroke='#222' stroke-width='2'/><ellipse cx='48' cy='62' rx='32' ry='9' fill='none' stroke='#222' stroke-width='1' stroke-dasharray='3,2'/><line x1='48' y1='62' x2='80' y2='62' stroke='#d32f2f' stroke-width='2'/><text x='64' y='57' font-size='10' text-anchor='middle' fill='#d32f2f' font-weight='bold'>r</text><rect x='94' y='20' width='96' height='36' rx='4' fill='none' stroke='#1976d2' stroke-width='1.5'/><text x='142' y='43' font-size='12' text-anchor='middle' fill='#1976d2' font-weight='bold'>体積 V = (4/3)πr³</text><rect x='94' y='68' width='96' height='36' rx='4' fill='none' stroke='#d32f2f' stroke-width='1.5'/><text x='142' y='91' font-size='12' text-anchor='middle' fill='#d32f2f' font-weight='bold'>表面積 S = 4πr²</text><text x='100' y='122' font-size='10' text-anchor='middle' fill='#222'>※ちょうど入る円柱の体積の 2/3、側面積と等しい</text></svg><p><strong>【合言葉】</strong> 身の上に心配あるので参上（$V=\\dfrac{4}{3}\\pi r^3$）、心配ある事情（$S=4\\pi r^2$）！</p></div>",
+          "hint_html": "<p>体積は半径の $3$ 乗（$r^3$）、表面積は半径の $2$ 乗（$r^2$）になることを区別して写そう。</p>",
+          "answer_html": "<p><strong>板書確認：</strong> 半球の表面積を求めるときは、球の表面積の半分 $2\\pi r^2$ に切り口の円の面積 $\\pi r^2$ をたして $3\\pi r^2$ になる。</p>"
+        },
+        "scene-practice": {
+          "problem_html": "<p><strong>【練習】</strong> 次の問いに答えなさい。</p><p>(1) 半径が $3\\text{cm}$ の球の体積と表面積を求めなさい。</p><p>(2) 半径が $6\\text{cm}$、中心角が $90^\\circ$ のおうぎ形（四分円）を、半径を軸として $1$ 回転させてできる半球の体積と表面積を求めなさい。</p>",
+          "hint_html": "<p>(2) 半球の表面積は「球の表面積の半分 $+$ 底面の円の面積」だよ。</p>",
+          "answer_html": "<p>(1) 体積：<strong>$36\\pi\\text{cm}^3$</strong>、表面積：<strong>$36\\pi\\text{cm}^2$</strong></p><p>(2) 体積：<strong>$144\\pi\\text{cm}^3$</strong>、表面積：$72\\pi + 36\\pi =$ <strong>$108\\pi\\text{cm}^2$</strong></p>"
         }
       }
     }

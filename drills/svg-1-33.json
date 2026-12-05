@@ -2,30 +2,42 @@
   "unit_id": "svg-1-33",
   "grade": 1,
   "unit": "6章 空間図形",
-  "title": "回転体と母線",
+  "title": "面の動きと回転体・母線",
+  "subtitle": "面の平行移動や回転によってできる立体、母線の意味、回転体の切り口の特徴を理解する",
   "total_hours": 2,
+  "stage_type": "jxg",
   "lessons": [
     {
       "hour": 1,
-      "pages": "p.207～209",
-      "topic": "３　立体の展開図（回転体と母線）",
+      "pages": "p.204〜205",
+      "topic": "面の平行移動・回転体と母線",
       "scenes": {
         "scene-note": {
-          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 角錐、円錐の展開図とその特徴をよう</p><p><strong>【単元】</strong> 6章 空間図形 ／ ３　立体の展開図（教科書 p.207～209）</p><ul><li>正四角錐の展開図をかいて、その特徴を調べる。</li><li>底面が正多角形の角錐で、底面の辺の数を増やしていくと、その展開図はどうなるかを考える。</li><li>円錐の展開図で、側面になるおうぎ形の弧の長さは底面の円周に等しいことを確かめ、その長さを求める。</li></ul></div>",
-          "hint_html": "<p>教科書 p.207～209 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
-          "answer_html": "<p><strong>学習目標：</strong>角錐、円錐の展開図とその特徴を理解する。</p>"
+          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 平面図形を「回転」させてできる立体を知ろう。</p><svg viewBox='0 0 200 130' width='200' height='130' style='display:block;margin:6px auto;'><line x1='52' y1='14' x2='52' y2='106' stroke='#d32f2f' stroke-width='1.5' stroke-dasharray='3,2'/><text x='52' y='11' font-size='9' text-anchor='middle' fill='#d32f2f'>軸l</text><rect x='28' y='26' width='24' height='68' fill='none' stroke='#222' stroke-width='1.5'/><ellipse cx='52' cy='26' rx='24' ry='6' fill='none' stroke='#1976d2' stroke-width='1.5'/><ellipse cx='52' cy='94' rx='24' ry='6' fill='none' stroke='#1976d2' stroke-width='1.5'/><line x1='76' y1='26' x2='76' y2='94' stroke='#1976d2' stroke-width='1.5'/><text x='52' y='118' font-size='10' text-anchor='middle' fill='#1976d2' font-weight='bold'>長方形 → 円柱</text><line x1='148' y1='14' x2='148' y2='106' stroke='#d32f2f' stroke-width='1.5' stroke-dasharray='3,2'/><text x='148' y='11' font-size='9' text-anchor='middle' fill='#d32f2f'>軸l</text><polygon points='148,26 122,94 148,94' fill='none' stroke='#222' stroke-width='1.5'/><ellipse cx='148' cy='94' rx='26' ry='6' fill='none' stroke='#d32f2f' stroke-width='1.5'/><line x1='148' y1='26' x2='174' y2='94' stroke='#d32f2f' stroke-width='1.5'/><text x='118' y='58' font-size='9' fill='#d32f2f' font-weight='bold'>母線</text><text x='148' y='118' font-size='10' text-anchor='middle' fill='#d32f2f' font-weight='bold'>直角三角形 → 円錐</text></svg><p><strong>【合言葉】</strong> 側面をえがく線分を「母線」という！</p></div>",
+          "hint_html": "<p>角柱や円柱は「底面を垂直な方向に平行移動させた立体」、円柱や円錐は「平面図形を1回転させた回転体」とみることができるよ。</p>",
+          "answer_html": "<p><strong>板書確認：</strong> 半円を直径を軸として $1$ 回転させると「球」ができる。</p>"
+        },
+        "scene-practice": {
+          "problem_html": "<p><strong>【練習】</strong> 次の平面図形を、指定した直線を軸として $1$ 回転させてできる立体の名前を答えなさい。</p><p>(1) 長方形の1辺を軸として1回転させた立体</p><p>(2) 直角三角形の直角をはさむ1辺を軸として1回転させた立体</p><p>(3) 半円の直径を軸として1回転させた立体</p>",
+          "hint_html": "<p>回転の軸から最も離れた辺や曲線が、立体の側面や表面をつくるよ。</p>",
+          "answer_html": "<p>(1) <strong>円柱</strong> (2) <strong>円錐</strong> (3) <strong>球</strong></p>"
         }
       }
     },
     {
       "hour": 2,
-      "pages": "p.207～209",
-      "topic": "３　立体の展開図（回転体と母線）",
+      "pages": "p.205〜206",
+      "topic": "回転体の切り口（線対称な図形）と複合回転体",
       "scenes": {
         "scene-note": {
-          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 円錐の展開図で、側面になるおうぎ形の中心角を求め、展開図をかくことがよう</p><p><strong>【単元】</strong> 6章 空間図形 ／ ３　立体の展開図（教科書 p.207～209）</p><ul><li>円錐の展開図をかくために、側面になるおうぎ形の中心角を求める。</li><li>円錐の展開図をかく。</li></ul></div>",
-          "hint_html": "<p>教科書 p.207～209 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
-          "answer_html": "<p><strong>学習目標：</strong>円錐の展開図で、側面になるおうぎ形の中心角を求め、展開図をかくことができる。</p>"
+          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 「回転体の切り口」の性質を覚えよう。</p><svg viewBox='0 0 200 130' width='200' height='130' style='display:block;margin:6px auto;'><text x='12' y='22' font-size='11' fill='#d32f2f' font-weight='bold'>① 回転の軸を含む平面で切る：</text><text x='22' y='42' font-size='11' fill='#222'>→ 回転の軸を対称の軸とする「線対称な図形」</text><text x='32' y='60' font-size='10' fill='#1976d2'>（円柱→長方形、円錐→二等辺三角形、球→円）</text><line x1='10' y1='72' x2='190' y2='72' stroke='#222' stroke-width='1' stroke-dasharray='3,2'/><text x='12' y='92' font-size='11' fill='#1976d2' font-weight='bold'>② 回転の軸に垂直な平面で切る：</text><text x='22' y='112' font-size='11' fill='#222'>→ 切り口はいつでも「円」になる</text></svg><p><strong>【合言葉】</strong> 軸に沿って切ると「線対称」、輪切りにすると「円」！</p></div>",
+          "hint_html": "<p>台形を垂直な辺を軸に回転させるとプリン型（円錐台）になり、軸を含む平面で切ると等脚台形が現れるよ。</p>",
+          "answer_html": "<p><strong>板書確認：</strong> 球を平面で切るとき、球の中心を通るように切ると切り口の円がもっとも大きくなる。</p>"
+        },
+        "scene-practice": {
+          "problem_html": "<p><strong>【練習】</strong> 円錐を次の平面で切ったとき、その切り口はどんな図形になりますか。</p><p>(1) 回転の軸を含む平面で切ったとき</p><p>(2) 回転の軸に垂直な平面で切ったとき</p>",
+          "hint_html": "<p>(1) 頂点を通り底面に垂直に真っ二つに切ったときの断面を想像しよう。</p>",
+          "answer_html": "<p>(1) <strong>二等辺三角形</strong> (2) <strong>円</strong></p>"
         }
       }
     }

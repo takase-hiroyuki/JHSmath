@@ -3,41 +3,58 @@
   "grade": 1,
   "unit": "6章 空間図形",
   "title": "直線と平面の位置関係・ねじれの位置",
+  "subtitle": "空間内の2直線の位置関係（交わる・平行・ねじれの位置）と、直線と平面・平面どうしの垂直を理解する",
   "total_hours": 3,
+  "stage_type": "jxg",
   "lessons": [
     {
       "hour": 1,
-      "pages": "p.198～203",
-      "topic": "１　直線や平面の位置関係（直線と平面の位置関係・ねじれの位置）",
+      "pages": "p.197〜200",
+      "topic": "2直線の位置関係とねじれの位置",
       "scenes": {
         "scene-note": {
-          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 空間内にある直線と平面の垂直、平面と平面のつくる角をよう</p><p><strong>【単元】</strong> 6章 空間図形 ／ １　直線や平面の位置関係（教科書 p.198～203）</p><ul><li>空間内にある直線と平面の垂直について考える。</li><li>空間内にある平面と平面のつくる角について考える。</li><li>点と平面との距離、平面と平面との距離の意味を知る。</li></ul></div>",
-          "hint_html": "<p>教科書 p.198～203 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
-          "answer_html": "<p><strong>学習目標：</strong>空間内にある直線と平面の垂直、平面と平面のつくる角を理解する。</p>"
+          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 空間内の $2$ 直線の位置関係と「ねじれの位置」を知ろう。</p><svg viewBox='0 0 200 130' width='200' height='130' style='display:block;margin:6px auto;'><text x='12' y='20' font-size='10' fill='#222' font-weight='bold'>平面が1つに決まる：一直線上にない3点（直線と1点）</text><line x1='10' y1='30' x2='190' y2='30' stroke='#222' stroke-width='1' stroke-dasharray='3,2'/><text x='12' y='48' font-size='11' fill='#1976d2' font-weight='bold'>① 同じ平面上にある → 交わる ／ 平行 (l // m)</text><text x='12' y='72' font-size='11' fill='#d32f2f' font-weight='bold'>② 同じ平面上にない → ねじれの位置</text><text x='22' y='92' font-size='10' fill='#222'>（平行でなく、交わらない2直線）</text><text x='12' y='116' font-size='10' fill='#222'>※2平面の交わりは直線（交線）になる</text></svg><p><strong>【合言葉】</strong> ねじれの位置は「交わる辺」と「平行な辺」を除いた残り！</p></div>",
+          "hint_html": "<p>直方体で辺 $AE$ とねじれの位置にある辺を探すときは、まず $AE$ と交わる4辺と平行な3辺に印をつけて消すと確実だよ。</p>",
+          "answer_html": "<p><strong>板書確認：</strong> カメラの三脚がガタつかないのは、一直線上にない $3$ 点で平面が $1$ つに決まるからである。</p>"
+        },
+        "scene-practice": {
+          "problem_html": "<p><strong>【練習】</strong> 直方体 $ABCD-EFGH$（上の面が $ABCD$、下の面が $EFGH$）について、次の問いに答えなさい。</p><p>(1) 辺 $AE$ と平行な辺をすべて答えなさい。</p><p>(2) 辺 $AE$ とねじれの位置にある辺をすべて答えなさい。</p>",
+          "hint_html": "<p>(2) 辺 $AE$ と交わる $4$ 辺（$AB, AD, EF, EH$）と平行な $3$ 辺を除いた残りの $4$ 辺を答えよう。</p>",
+          "answer_html": "<p>(1) <strong>辺 $BF$、辺 $CG$、辺 $DH$</strong> (2) <strong>辺 $BC$、辺 $CD$、辺 $FG$、辺 $GH$</strong></p>"
         }
       }
     },
     {
       "hour": 2,
-      "pages": "p.204～206",
-      "topic": "２　面の動き（直線と平面の位置関係・ねじれの位置）",
+      "pages": "p.201〜202",
+      "topic": "直線と平面の垂直・2平面のつくる角",
       "scenes": {
         "scene-note": {
-          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 角柱や円柱、円錐、球などを、平面図形の移動によってできた立体とみることがよう</p><p><strong>【単元】</strong> 6章 空間図形 ／ ２　面の動き（教科書 p.204～206）</p><ul><li>面をその面と垂直な方向に動かしてできる立体について考える。</li><li>長方形や直角三角形を空間で回転させてできる立体について考える。</li><li>母線、回転体の意味を知る。</li></ul><p><strong>【用語・記号】</strong> 母線、回転体</p></div>",
-          "hint_html": "<p>教科書 p.204～206 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
-          "answer_html": "<p><strong>学習目標：</strong>角柱や円柱、円錐、球などを、平面図形の移動によってできた立体とみることができる。</p>"
+          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 「直線と平面の垂直」の条件を知ろう。</p><svg viewBox='0 0 200 130' width='200' height='130' style='display:block;margin:6px auto;'><polygon points='25,85 65,60 175,60 135,85' fill='none' stroke='#222' stroke-width='1.5'/><text x='158' y='78' font-size='10' fill='#222'>P</text><line x1='100' y1='18' x2='100' y2='72' stroke='#d32f2f' stroke-width='2.5'/><text x='108' y='26' font-size='10' fill='#d32f2f' font-weight='bold'>l</text><line x1='55' y1='72' x2='145' y2='72' stroke='#1976d2' stroke-width='1.5'/><line x1='78' y1='62' x2='122' y2='82' stroke='#1976d2' stroke-width='1.5'/><text x='148' y='74' font-size='9' fill='#1976d2'>m</text><text x='126' y='83' font-size='9' fill='#1976d2'>n</text><polyline points='100,64 108,64 108,72' fill='none' stroke='#d32f2f' stroke-width='1.5'/><text x='100' y='105' font-size='10' text-anchor='middle' fill='#222' font-weight='bold'>交点Oを通る「異なる2直線 m, n」に垂直なら</text><text x='100' y='122' font-size='10' text-anchor='middle' fill='#d32f2f' font-weight='bold'>直線 l ⊥ 平面 P</text></svg><p><strong>【合言葉】</strong> 机に垂直を立てるには三角定規を「$2$ 方向」から当てる！</p></div>",
+          "hint_html": "<p>平面 $P$ に垂直な直線を含む平面は、平面 $P$ に垂直（$P\\perp Q$）になることも押さえておこう。</p>",
+          "answer_html": "<p><strong>板書確認：</strong> $1$ 本の直線に垂直なだけでは斜めに傾くことがあるため、交わる異なる $2$ 直線に垂直であることを確かめる。</p>"
+        },
+        "scene-practice": {
+          "problem_html": "<p><strong>【練習】</strong> 長方形の紙を半分に折って机の面 $P$ に立てたとき、折り目の直線 $EF$ が底辺の直線 $FB$ と直線 $FC$ の両方に垂直になっています。</p><p>(1) 直線 $EF$ は平面 $P$ とどんな関係にありますか。</p><p>(2) 直線 $EF$ を含む面 $ABFE$ と平面 $P$ のつくる角は何度ですか。</p>",
+          "hint_html": "<p>(1) 交点 $F$ を通る平面 $P$ 上の異なる2直線 $FB,\\ FC$ に垂直だね。</p>",
+          "answer_html": "<p>(1) <strong>垂直である（$EF\\perp P$）</strong> (2) <strong>$90^\\circ$（垂直）</strong></p>"
         }
       }
     },
     {
       "hour": 3,
-      "pages": "p.207～209",
-      "topic": "３　立体の展開図（直線と平面の位置関係・ねじれの位置）",
+      "pages": "p.203",
+      "topic": "点と平面の距離・立体の高さ",
       "scenes": {
         "scene-note": {
-          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 角柱、円柱の展開図とその特徴をよう</p><p><strong>【単元】</strong> 6章 空間図形 ／ ３　立体の展開図（教科書 p.207～209）</p><ul><li>円柱と正三角柱の側面にかけたひものようすを展開図に表し、どちらが短いかを考える。</li><li>角柱や円柱の展開図で、側面になる長方形の横の長さは、底面の多角形や円の周の長さに等しいことを確かめ、それらの長さを求める。</li></ul></div>",
-          "hint_html": "<p>教科書 p.207～209 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
-          "answer_html": "<p><strong>学習目標：</strong>角柱、円柱の展開図とその特徴を理解する。</p>"
+          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 「点と平面の距離」と「立体の高さ」を知ろう。</p><svg viewBox='0 0 200 130' width='200' height='130' style='display:block;margin:6px auto;'><polygon points='20,90 55,65 180,65 145,90' fill='none' stroke='#222' stroke-width='1.5'/><circle cx='100' cy='24' r='3.5' fill='#222'/><text x='108' y='26' font-size='10' fill='#222'>A</text><line x1='100' y1='24' x2='100' y2='78' stroke='#d32f2f' stroke-width='2.5'/><polyline points='100,70 108,70 108,78' fill='none' stroke='#d32f2f' stroke-width='1.5'/><text x='100' y='89' font-size='10' text-anchor='middle' fill='#d32f2f' font-weight='bold'>H</text><text x='145' y='48' font-size='10' fill='#d32f2f' font-weight='bold'>垂線 AH ＝ 距離</text><text x='100' y='108' font-size='10' text-anchor='middle' fill='#1976d2' font-weight='bold'>・角柱・円柱の高さ ＝ 2つの底面間の距離</text><text x='100' y='124' font-size='10' text-anchor='middle' fill='#222' font-weight='bold'>・角錐・円錐の高さ ＝ 頂点と底面との距離</text></svg><p><strong>【合言葉】</strong> 高さは斜めの辺ではなく「底面に垂直な長さ」！</p></div>",
+          "hint_html": "<p>点 $A$ から平面 $P$ にひいた垂線 $AH$ の長さを「点 $A$ と平面 $P$ との距離」ということを写そう。</p>",
+          "answer_html": "<p><strong>板書確認：</strong> 円錐の高さは母線の長さではなく、頂点から底面に垂直におろした線分の長さである。</p>"
+        },
+        "scene-practice": {
+          "problem_html": "<p><strong>【練習】</strong> 次の空らんにあてはまることばを答えなさい。</p><p>(1) 点 $A$ から平面 $P$ にひいた垂線と $P$ との交点を $H$ とするとき、線分 $AH$ の長さを、点 $A$ と平面 $P$ との（ ① ）という。</p><p>(2) 角錐や円錐では、底面とそれに対する（ ② ）との距離が、その立体の高さである。</p>",
+          "hint_html": "<p>どちらも「垂直に測った最短の長さ」を表すことばが入るよ。</p>",
+          "answer_html": "<p>① <strong>距離</strong> ② <strong>頂点</strong></p>"
         }
       }
     }

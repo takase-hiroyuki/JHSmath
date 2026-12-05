@@ -2,90 +2,132 @@
   "unit_id": "svg-1-07",
   "grade": 1,
   "unit": "1章 正負の数",
-  "title": "逆数",
+  "title": "正負の数の乗法と除法",
+  "subtitle": "同符号・異符号の乗除、累乗の指数、逆数を使った除法の計算を身につける",
   "total_hours": 7,
+  "stage_type": "jxg",
   "lessons": [
     {
       "hour": 1,
-      "pages": "p.42～47",
-      "topic": "１　乗法（逆数）",
+      "pages": "p.41〜43",
+      "topic": "正負の数の乗法（東西の移動と同符号・異符号の積）",
       "scenes": {
+        "scene-explore": {
+          "problem_html": "<p><strong>【課題】</strong> 東西にのびる道で、東への移動を正の数、西への移動を負の数で表し、現在より後の時間を正の数、前の時間を負の数で表そう。</p><p>西へ向かって時速 $4\\text{km}$（$-4$）で歩いている人が、現在地点にいるとき、<strong>$2$ 時間前（$-2$）</strong>にはどちらへ何 $\\text{km}$ の位置にいましたか。</p>",
+          "hint_html": "<p>西へ向かって歩いているのだから、$2$ 時間前は現在地点よりも東側にいたはずだね。</p>",
+          "answer_html": "<p><strong>答え：</strong> 東へ $8\\text{km}$（<strong>$+8$</strong>）</p><p>式で表すと $(-4)\\times(-2)=+8$ となり、負の数どうしの積は正の数になる。</p>"
+        },
         "scene-note": {
-          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 正負の数の乗法の計算がよう</p><p><strong>【単元】</strong> 1章 正負の数 ／ １　乗法（教科書 p.42～47）</p><ul><li>正負の数の乗法の計算をする。</li><li>小数や分数の乗法を計算する。</li><li>ある数と－1との積を考える。</li><li>ある数と1や0との積を考える。</li></ul></div>",
-          "hint_html": "<p>教科書 p.42～47 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
-          "answer_html": "<p><strong>学習目標：</strong>正負の数の乗法の計算ができる。</p>"
+          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 正負の数のかけ算（乗法）の符号を決めよう。</p><svg viewBox='0 0 200 130' width='200' height='130' style='display:block;margin:6px auto;'><rect x='8' y='12' width='184' height='46' rx='4' fill='none' stroke='#d32f2f' stroke-width='1.5'/><text x='16' y='30' font-size='11' fill='#d32f2f' font-weight='bold'>① 同符号の積 → 正の符号（＋）</text><text x='20' y='49' font-size='11' fill='#222'>(+5)×(+4) = +20 ／ (-5)×(-4) = +20</text><rect x='8' y='68' width='184' height='46' rx='4' fill='none' stroke='#1976d2' stroke-width='1.5'/><text x='16' y='86' font-size='11' fill='#1976d2' font-weight='bold'>② 異符号の積 → 負の符号（−）</text><text x='20' y='105' font-size='11' fill='#222'>(+5)×(-4) = -20 ／ (-5)×(+4) = -20</text></svg><p><strong>【合言葉】</strong> 同符号は $+$、異符号は $-$！</p></div>",
+          "hint_html": "<p>加法とちがい、乗法では「$(-)\\times(-)$ が $(+)$ になる」ことを赤枠で確認しよう。</p>",
+          "answer_html": "<p><strong>板書確認：</strong> かけ算（乗法）の結果を「積」という。まず符号を決め、次に絶対値どうしをかける。</p>"
+        },
+        "scene-practice": {
+          "problem_html": "<p><strong>【練習】</strong> 次の計算をしなさい。</p><p>(1) $(-6)\\times(-8)$  (2) $(+6)\\times(-7)$  (3) $(-2)\\times(+17)$  (4) $\\left(-\\dfrac{3}{4}\\right)\\times\\left(-\\dfrac{4}{9}\\right)$</p>",
+          "hint_html": "<p>(1)(4) 同符号なので答えは $+$、(2)(3) 異符号なので答えは $-$ になるよ。</p>",
+          "answer_html": "<p>(1) <strong>$48$</strong> (2) <strong>$-42$</strong> (3) <strong>$-34$</strong> (4) <strong>$\\dfrac{1}{3}$</strong></p>"
         }
       }
     },
     {
       "hour": 2,
-      "pages": "p.42～47",
-      "topic": "１　乗法（逆数）",
+      "pages": "p.44〜45",
+      "topic": "-1との積と乗法の交換法則・結合法則",
       "scenes": {
         "scene-note": {
-          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 正負の数で、乗法の交換法則と結合法則が成り立つことを理解し、いくつかの数の乗法をくふうして計算よう</p><p><strong>【単元】</strong> 1章 正負の数 ／ １　乗法（教科書 p.42～47）</p><ul><li>算数で学習したかけ算の計算法則が、正負の数でも成り立つかどうかを調べる。</li><li>乗法の交換法則、結合法則を利用して、いくつかの数の乗法を計算する。</li></ul><p><strong>【用語・記号】</strong> 乗法の交換法則、乗法の結合法則</p></div>",
-          "hint_html": "<p>教科書 p.42～47 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
-          "answer_html": "<p><strong>学習目標：</strong>正負の数で、乗法の交換法則と結合法則が成り立つことを理解し、いくつかの数の乗法をくふうして計算することができる。</p>"
+          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> $-1$ をかける意味と計算法則を使おう。</p><svg viewBox='0 0 200 130' width='200' height='130' style='display:block;margin:6px auto;'><text x='12' y='26' font-size='11' fill='#d32f2f' font-weight='bold'>・(-1)をかけると符号が変わる</text><text x='22' y='46' font-size='11' fill='#222'>-(-3) = (-1)×(-3) = +3</text><line x1='10' y1='58' x2='190' y2='58' stroke='#222' stroke-width='1' stroke-dasharray='3,2'/><text x='12' y='76' font-size='11' fill='#1976d2' font-weight='bold'>・交換・結合法則で計算をくふう</text><text x='18' y='96' font-size='11' fill='#222'>(-15) × 13 × (-2)</text><text x='18' y='116' font-size='11' fill='#1976d2' font-weight='bold'>= 13 × {(-15)×(-2)} = 13 × 30 = 390</text></svg><p><strong>【合言葉】</strong> $-1$ をかけると符号が反転する。</p></div>",
+          "hint_html": "<p>$(-15)\\times(-2)=30$ のように、かけるとキリのよい数になるペアを先に計算しよう。</p>",
+          "answer_html": "<p><strong>板書確認：</strong> どんな数に $0$ をかけても積は $0$ になる（$a\\times 0=0$）。</p>"
+        },
+        "scene-practice": {
+          "problem_html": "<p><strong>【練習】</strong> 次の計算をしなさい。</p><p>(1) $-(-5)$  (2) $(-5)\\times 17\\times(-2)$  (3) $(-4)\\times(-9)\\times 25$</p>",
+          "hint_html": "<p>(2) $(-5)\\times(-2)=10$、(3) $(-4)\\times 25=-100$ を先に作ろう。</p>",
+          "answer_html": "<p>(1) <strong>$5$</strong> (2) <strong>$170$</strong> (3) <strong>$900$</strong></p>"
         }
       }
     },
     {
       "hour": 3,
-      "pages": "p.42～47",
-      "topic": "１　乗法（逆数）",
+      "pages": "p.46",
+      "topic": "いくつかの数の乗法（負の数の個数と積の符号）",
       "scenes": {
         "scene-note": {
-          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 正負の数の累乗の計算がよう</p><p><strong>【単元】</strong> 1章 正負の数 ／ １　乗法（教科書 p.42～47）</p><ul><li>正負の数の累乗の計算をする。</li></ul></div>",
-          "hint_html": "<p>教科書 p.42～47 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
-          "answer_html": "<p><strong>学習目標：</strong>正負の数の累乗の計算ができる。</p>"
+          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 3つ以上の数の積の符号をすぐ決めよう。</p><svg viewBox='0 0 200 130' width='200' height='130' style='display:block;margin:6px auto;'><rect x='8' y='12' width='184' height='46' rx='4' fill='none' stroke='#1976d2' stroke-width='1.5'/><text x='16' y='30' font-size='11' fill='#1976d2' font-weight='bold'>負の数が 奇数個（1,3,5…）→ 負（−）</text><text x='20' y='49' font-size='11' fill='#222'>(-1)×(-2)×(-3) = -6（3個で−）</text><rect x='8' y='68' width='184' height='46' rx='4' fill='none' stroke='#d32f2f' stroke-width='1.5'/><text x='16' y='86' font-size='11' fill='#d32f2f' font-weight='bold'>負の数が 偶数個（2,4,6…）→ 正（＋）</text><text x='20' y='105' font-size='11' fill='#222'>(-1)×(-2)×(-3)×(-4) = +24（4個で＋）</text></svg><p><strong>【合言葉】</strong> 負が奇数個なら $-$、偶数個なら $+$！</p></div>",
+          "hint_html": "<p>計算を始める前に、式の中に「$-$」の数が何個あるかを数えるのがポイントだよ。</p>",
+          "answer_html": "<p><strong>板書確認：</strong> 符号を決めたあとは、すべての数の絶対値をかけ合わせる。</p>"
+        },
+        "scene-practice": {
+          "problem_html": "<p><strong>【練習】</strong> 次の計算をしなさい。</p><p>(1) $2\\times(-3)\\times 9$  (2) $(-2)\\times(-7)\\times 5\\times(-4)$  (3) $\\left(-\\dfrac{5}{3}\\right)\\times(-6)\\times\\left(-\\dfrac{2}{5}\\right)$</p>",
+          "hint_html": "<p>(1) 負は1個（奇数）で $-$、(2)(3) 負は3個（奇数）で $-$ になるよ。</p>",
+          "answer_html": "<p>(1) <strong>$-54$</strong> (2) <strong>$-280$</strong> (3) <strong>$-4$</strong></p>"
         }
       }
     },
     {
       "hour": 4,
-      "pages": "p.48～51",
-      "topic": "２　除法（逆数）",
+      "pages": "p.47",
+      "topic": "負の数の累乗（(-3)^2 と -3^2 のちがい）",
       "scenes": {
         "scene-note": {
-          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 正負の数の除法を、乗法の逆算をもとにして考え、正負の数の除法の計算がよう</p><p><strong>【単元】</strong> 1章 正負の数 ／ ２　除法（教科書 p.48～51）</p><ul><li>除法を乗法の逆算とみて、正負の数で、2つの数のわり算を考える。</li><li>除法の意味を知る。</li><li>0をある数でわった商は0になること、0でわる除法は考えないことを知る。</li><li>正負の数の除法の計算をする。</li><li>分子や分母が負の数の分数の表し方を考える。</li></ul><p><strong>【用語・記号】</strong> 除法</p></div>",
-          "hint_html": "<p>教科書 p.48～51 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
-          "answer_html": "<p><strong>学習目標：</strong>正負の数の除法を、乗法の逆算をもとにして考え、正負の数の除法の計算ができる。</p>"
+          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> $(-3)^2$ と $-3^2$ のちがいを見分けよう。</p><svg viewBox='0 0 200 130' width='200' height='130' style='display:block;margin:6px auto;'><rect x='8' y='12' width='184' height='46' rx='4' fill='none' stroke='#d32f2f' stroke-width='1.5'/><text x='16' y='30' font-size='11' fill='#d32f2f' font-weight='bold'>かっこの外に指数：(-3)を2回かける</text><text x='20' y='49' font-size='12' fill='#222'>(-3)² = (-3) × (-3) = +9</text><rect x='8' y='68' width='184' height='46' rx='4' fill='none' stroke='#1976d2' stroke-width='1.5'/><text x='16' y='86' font-size='11' fill='#1976d2' font-weight='bold'>数字の右上に指数：3だけを2回かける</text><text x='20' y='105' font-size='12' fill='#222'>-3² = -(3 × 3) = -9</text></svg><p><strong>【合言葉】</strong> 指数のすぐ左にあるものだけを繰り返す！</p></div>",
+          "hint_html": "<p>指数の $2$ が「かっこ全体」についているか、「数字の $3$」だけについているかを色分けしよう。</p>",
+          "answer_html": "<p><strong>板書確認：</strong> $(-2)^3 = (-2)\\times(-2)\\times(-2) = -8$ のように、負の数の奇数乗は負になる。</p>"
+        },
+        "scene-practice": {
+          "problem_html": "<p><strong>【練習】</strong> 次の計算をしなさい。</p><p>(1) $(-2)^3$  (2) $-5^2$  (3) $(-3)\\times(-4)^2$  (4) $(-3)\\times(-4^2)$</p>",
+          "hint_html": "<p>(3) $(-4)^2 = +16$、(4) $-4^2 = -16$ になることに注意しよう。</p>",
+          "answer_html": "<p>(1) <strong>$-8$</strong> (2) <strong>$-25$</strong> (3) <strong>$-48$</strong> (4) <strong>$48$</strong></p>"
         }
       }
     },
     {
       "hour": 5,
-      "pages": "p.48～51",
-      "topic": "２　除法（逆数）",
+      "pages": "p.48〜49",
+      "topic": "正負の数の除法（商の符号と負の分数）",
       "scenes": {
         "scene-note": {
-          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 正負の数の除法を、逆数を使って乗法になおして計算よう</p><p><strong>【単元】</strong> 1章 正負の数 ／ ２　除法（教科書 p.48～51）</p><ul><li>正負の数の逆数を考える。</li><li>正負の数の除法は、わる数の逆数をかけることと同じであることを確認する。</li><li>除法を乗法になおして計算する。</li><li>四則の意味を知る。</li></ul><p><strong>【用語・記号】</strong> 逆数、四則</p></div>",
-          "hint_html": "<p>教科書 p.48～51 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
-          "answer_html": "<p><strong>学習目標：</strong>正負の数の除法を、逆数を使って乗法になおして計算することができる。</p>"
+          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 正負の数のわり算（除法）を計算しよう。</p><svg viewBox='0 0 200 130' width='200' height='130' style='display:block;margin:6px auto;'><text x='14' y='24' font-size='11' fill='#d32f2f' font-weight='bold'>・同符号の商 → ＋：(-12)÷(-4) = +3</text><text x='14' y='48' font-size='11' fill='#1976d2' font-weight='bold'>・異符号の商 → −：(+12)÷(-4) = -3</text><text x='14' y='72' font-size='11' fill='#222'>・0をわる：0÷(-7) = 0（※0でわるのは×）</text><line x1='10' y1='84' x2='190' y2='84' stroke='#222' stroke-width='1' stroke-dasharray='3,2'/><text x='100' y='108' font-size='12' text-anchor='middle' fill='#d32f2f' font-weight='bold'>分数の符号： (-3)/5 = 3/(-5) = - 3/5</text></svg><p><strong>【合言葉】</strong> 商の符号ルールは乗法とまったく同じ！</p></div>",
+          "hint_html": "<p>負の分数では、マイナス符号を分数の前に出して書くことを覚えておこう。</p>",
+          "answer_html": "<p><strong>板書確認：</strong> わり算（除法）の結果を「商」という。$0$ でわる除法は考えない。</p>"
+        },
+        "scene-practice": {
+          "problem_html": "<p><strong>【練習】</strong> 次の計算をしなさい。</p><p>(1) $(-32)\\div(-4)$  (2) $(+36)\\div(-6)$  (3) $0\\div(-7)$  (4) $(-96)\\div 8$</p>",
+          "hint_html": "<p>(1) 同符号なので $+$、(2)(4) 異符号なので $-$ になるよ。</p>",
+          "answer_html": "<p>(1) <strong>$8$</strong> (2) <strong>$-6$</strong> (3) <strong>$0$</strong> (4) <strong>$-12$</strong></p>"
         }
       }
     },
     {
       "hour": 6,
-      "pages": "p.52～53",
-      "topic": "３　四則の混じった計算（逆数）",
+      "pages": "p.50",
+      "topic": "正負の数の逆数と除法",
       "scenes": {
         "scene-note": {
-          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 正負の数の四則の混じった計算がよう</p><p><strong>【単元】</strong> 1章 正負の数 ／ ３　四則の混じった計算（教科書 p.52～53）</p><ul><li>正負の数の四則の混じった式を、計算順序にしたがって計算する。</li><li>算数で学習したかっこのある式の計算のくふうが、正負の数でも成り立つかどうかを調べる。</li></ul></div>",
-          "hint_html": "<p>教科書 p.52～53 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
-          "answer_html": "<p><strong>学習目標：</strong>正負の数の四則の混じった計算ができる。</p>"
+          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 逆数を使って除法を乗法になおそう。</p><svg viewBox='0 0 200 130' width='200' height='130' style='display:block;margin:6px auto;'><text x='14' y='24' font-size='11' fill='#222' font-weight='bold'>積が 1 になる2数 → 逆数（符号はそのまま）</text><text x='22' y='46' font-size='11' fill='#1976d2'>-2/5 の逆数は -5/2 ／ -3 の逆数は -1/3</text><line x1='10' y1='60' x2='190' y2='60' stroke='#222' stroke-width='1' stroke-dasharray='3,2'/><text x='14' y='82' font-size='11' fill='#d32f2f' font-weight='bold'>わる数の逆数をかける：</text><text x='22' y='106' font-size='12' fill='#222'>8/9 ÷ (-2/3) = 8/9 × (-3/2) = -4/3</text></svg><p><strong>【合言葉】</strong> 逆数にしても「符号は変えない」！</p></div>",
+          "hint_html": "<p>減法とちがい、逆数にするときは「分母と分子を入れかえるだけ」で符号はそのままにするよ。</p>",
+          "answer_html": "<p><strong>板書確認：</strong> $0$ に何をかけても $1$ にならないので、$0$ の逆数はない。</p>"
+        },
+        "scene-practice": {
+          "problem_html": "<p><strong>【練習】</strong> 次の問いに答えなさい。</p><p>(1) $-\\dfrac{15}{4}$ の逆数をいいなさい。 (2) $-6$ の逆数をいいなさい。</p><p>(3) $\\dfrac{9}{8}\\div\\left(-\\dfrac{3}{4}\\right)$ を計算しなさい。 (4) $6\\div\\left(-\\dfrac{3}{2}\\right)$ を計算しなさい。</p>",
+          "hint_html": "<p>(2) $-6 = -\\dfrac{6}{1}$ と考えて分母・分子を入れかえよう。</p>",
+          "answer_html": "<p>(1) <strong>$-\\dfrac{4}{15}$</strong> (2) <strong>$-\\dfrac{1}{6}$</strong> (3) <strong>$-\\dfrac{3}{2}$</strong> (4) <strong>$-4$</strong></p>"
         }
       }
     },
     {
       "hour": 7,
-      "pages": "p.52～53",
-      "topic": "３　四則の混じった計算（逆数）",
+      "pages": "p.51",
+      "topic": "乗法と除法の混じった計算",
       "scenes": {
         "scene-note": {
-          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 正負の数の分配法則を利用した計算がよう</p><p><strong>【単元】</strong> 1章 正負の数 ／ ３　四則の混じった計算（教科書 p.52～53）</p><ul><li>分配法則を利用して、正負の数の計算をする。</li></ul><p><strong>【用語・記号】</strong> 分配法則</p></div>",
-          "hint_html": "<p>教科書 p.52～53 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
-          "answer_html": "<p><strong>学習目標：</strong>正負の数の分配法則を利用した計算ができる。</p>"
+          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 乗除の混じった式を乗法だけで計算しよう。</p><svg viewBox='0 0 200 130' width='200' height='130' style='display:block;margin:6px auto;'><text x='14' y='24' font-size='11' fill='#222'>8 ÷ (-14/5) × (-7)</text><text x='14' y='48' font-size='11' fill='#d32f2f' font-weight='bold'>= 8 × (-5/14) × (-7)</text><text x='14' y='74' font-size='11' fill='#1976d2' font-weight='bold'>= + ( 8 × 5/14 × 7 )</text><text x='14' y='98' font-size='12' fill='#222' font-weight='bold'>= +20（＝ 20）</text><text x='14' y='118' font-size='10' fill='#222'>※わり算の後ろだけを逆数にしてから約分！</text></svg><p><strong>【合言葉】</strong> 全部かけ算になおし、1つの分数で約分！</p></div>",
+          "hint_html": "<p>わり算より先に後ろのかけ算を計算してしまう誤答（p.51 問8）に気をつけよう。</p>",
+          "answer_html": "<p><strong>板書確認：</strong> 乗法だけの式になおせば、負の数の個数で符号を決め、一気に約分できる。</p>"
+        },
+        "scene-practice": {
+          "problem_html": "<p><strong>【練習】</strong> 次の計算をしなさい。</p><p>(1) $(-12)\\div\\dfrac{3}{4}\\times(-8)$  (2) $(-6)\\div 4\\times(-14)$  (3) $28\\div\\dfrac{7}{10}\\times(-2)$</p>",
+          "hint_html": "<p>(3) $28\\times\\dfrac{10}{7}\\times(-2)$ になおしてから約分しよう。</p>",
+          "answer_html": "<p>(1) <strong>$128$</strong> (2) <strong>$21$</strong> (3) <strong>$-80$</strong></p>"
         }
       }
     }

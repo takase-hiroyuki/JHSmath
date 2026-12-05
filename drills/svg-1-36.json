@@ -2,78 +2,110 @@
   "unit_id": "svg-1-36",
   "grade": 1,
   "unit": "7章 データの分析と活用",
-  "title": "ヒストグラムと度数折れ線",
+  "title": "ヒストグラム・度数折れ線と相対度数",
+  "subtitle": "度数分布表・累積度数・ヒストグラム・度数折れ線と、相対度数・累積相対度数による比較を理解する",
   "total_hours": 6,
+  "stage_type": "jxg",
   "lessons": [
     {
       "hour": 1,
-      "pages": "p.225～227",
-      "topic": "現在のチームを分析しよう（ヒストグラムと度数折れ線）",
+      "pages": "p.225〜228",
+      "topic": "度数分布表の読み方と累積度数",
       "scenes": {
         "scene-note": {
-          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 既習のデータの整理や分析の方法を、問題解決に生かそうとしている</p><p><strong>【単元】</strong> 7章 データの分析と活用 ／ 現在のチームを分析しよう（教科書 p.225～227）</p><ul><li>現在のチームの1500m走の記録が、優勝時のチームの記録と比べて遅くなったかどうかを調べる方法について話し合う。</li></ul></div>",
-          "hint_html": "<p>教科書 p.225～227 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
-          "answer_html": "<p><strong>学習目標：</strong>既習のデータの整理や分析の方法を、問題解決に生かそうとしている。</p>"
+          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 「度数分布表」と「累積度数」の求め方を知ろう。</p><svg viewBox='0 0 200 130' width='200' height='130' style='display:block;margin:6px auto;'><text x='12' y='20' font-size='10' fill='#222' font-weight='bold'>・階級：区間（以上〜未満） ／ 度数：入る個数</text><line x1='12' y1='32' x2='188' y2='32' stroke='#222' stroke-width='1.5'/><text x='45' y='44' font-size='9' text-anchor='middle' fill='#222' font-weight='bold'>階級(秒)</text><text x='105' y='44' font-size='9' text-anchor='middle' fill='#1976d2' font-weight='bold'>度数(人)</text><text x='160' y='44' font-size='9' text-anchor='middle' fill='#d32f2f' font-weight='bold'>累積度数</text><line x1='12' y1='49' x2='188' y2='49' stroke='#222' stroke-width='1'/><text x='45' y='63' font-size='9' text-anchor='middle' fill='#222'>290〜300</text><text x='105' y='63' font-size='9' text-anchor='middle' fill='#1976d2'>3</text><text x='160' y='63' font-size='9' text-anchor='middle' fill='#d32f2f' font-weight='bold'>3</text><text x='45' y='79' font-size='9' text-anchor='middle' fill='#222'>300〜310</text><text x='105' y='79' font-size='9' text-anchor='middle' fill='#1976d2'>2</text><text x='160' y='79' font-size='9' text-anchor='middle' fill='#d32f2f' font-weight='bold'>5 (3+2)</text><text x='45' y='95' font-size='9' text-anchor='middle' fill='#222'>310〜320</text><text x='105' y='95' font-size='9' text-anchor='middle' fill='#1976d2'>2</text><text x='160' y='95' font-size='9' text-anchor='middle' fill='#d32f2f' font-weight='bold'>7 (5+2)</text><text x='100' y='118' font-size='10' text-anchor='middle' fill='#d32f2f' font-weight='bold'>累積度数 ＝ 最初の階級からその階級までの合計</text></svg><p><strong>【合言葉】</strong> 「以上」はその数を含み、「未満」は含まない！</p></div>",
+          "hint_html": "<p>たとえば「$300$ 秒以上 $310$ 秒未満」の階級には、$300$ 秒ちょうどは入り、$310$ 秒ちょうどは1つ下の階級に入るよ。</p>",
+          "answer_html": "<p><strong>板書確認：</strong> 累積度数を使うと、「記録の速いほうから何番目がどの階級に入るか」や「基準値未満の人数」がすぐに分かる。</p>"
+        },
+        "scene-practice": {
+          "problem_html": "<p><strong>【練習】</strong> あるクラスの $1500\\text{m}$ 走の記録を整理したところ、$290$〜$300$ 秒が $3$ 人、$300$〜$310$ 秒が $2$ 人、$310$〜$320$ 秒が $2$ 人、$320$〜$330$ 秒が $5$ 人でした。</p><p>(1) $300$ 秒の記録は、「$290$〜$300$」と「$300$〜$310$」のどちらの階級に入りますか。</p><p>(2) $320$ 秒以上 $330$ 秒未満の階級の累積度数を求めなさい。</p>",
+          "hint_html": "<p>(2) 最初の階級から $320$〜$330$ 秒の階級までの度数をすべてたし合わせよう。</p>",
+          "answer_html": "<p>(1) <strong>$300$ 秒以上 $310$ 秒未満</strong>の階級 (2) $3+2+2+5 =$ <strong>$12$ 人</strong></p>"
         }
       }
     },
     {
       "hour": 2,
-      "pages": "p.228～233",
-      "topic": "１　データの分布の見方（ヒストグラムと度数折れ線）",
+      "pages": "p.229",
+      "topic": "ヒストグラム（柱状グラフ）の特徴",
       "scenes": {
         "scene-note": {
-          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> データを度数分布表やヒストグラムに表し、分布の特徴を読みとり、説明よう</p><p><strong>【単元】</strong> 7章 データの分析と活用 ／ １　データの分布の見方（教科書 p.228～233）</p><ul><li>現在のチームと優勝時のチームの1500ｍ走の記録を度数分布表やヒストグラム、度数折れ線に表し、それぞれの分布の特徴を読みとる。</li><li>階級の幅の異なる複数のヒストグラムを比較し、検討する。</li></ul><p><strong>【用語・記号】</strong> 累積度数、ヒストグラム、度数折れ線</p></div>",
-          "hint_html": "<p>教科書 p.228～233 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
-          "answer_html": "<p><strong>学習目標：</strong>データを度数分布表やヒストグラムに表し、分布の特徴を読みとり、説明することができる。</p>"
+          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 「ヒストグラム」の特徴と読み取り方を知ろう。</p><svg viewBox='0 0 200 130' width='200' height='130' style='display:block;margin:6px auto;'><line x1='24' y1='96' x2='184' y2='96' stroke='#222' stroke-width='1.5'/><line x1='24' y1='96' x2='24' y2='16' stroke='#222' stroke-width='1.5'/><rect x='34' y='72' width='26' height='24' fill='none' stroke='#1976d2' stroke-width='1.5'/><rect x='60' y='48' width='26' height='48' fill='none' stroke='#1976d2' stroke-width='1.5'/><rect x='86' y='24' width='26' height='72' fill='none' stroke='#d32f2f' stroke-width='2'/><rect x='112' y='40' width='26' height='56' fill='none' stroke='#1976d2' stroke-width='1.5'/><rect x='138' y='64' width='26' height='32' fill='none' stroke='#1976d2' stroke-width='1.5'/><text x='99' y='20' font-size='9' text-anchor='middle' fill='#d32f2f' font-weight='bold'>山の頂上(最頻)</text><text x='100' y='118' font-size='10' text-anchor='middle' fill='#222' font-weight='bold'>長方形をすき間なく並べる（面積が度数に比例）</text></svg><p><strong>【合言葉】</strong> 棒グラフとちがい、長方形どうしを「くっつけて」かく！</p></div>",
+          "hint_html": "<p>度数分布表を柱状のグラフに表したものを「ヒストグラム（柱状グラフ）」といい、分布全体の山のかたちや広がりが一目でわかるよ。</p>",
+          "answer_html": "<p><strong>板書確認：</strong> ヒストグラムでは、それぞれの長方形の面積がその階級の度数に比例している。</p>"
+        },
+        "scene-practice": {
+          "problem_html": "<p><strong>【練習】</strong> ヒストグラムについて、次の問いに答えなさい。</p><p>(1) ヒストグラムは別名何というグラフですか。</p><p>(2) ヒストグラムの各長方形の面積は、その階級の何に比例していますか。</p>",
+          "hint_html": "<p>(1) 柱が並んだ形から漢字3文字の別名がついているよ。</p>",
+          "answer_html": "<p>(1) <strong>柱状グラフ</strong> (2) <strong>度数</strong></p>"
         }
       }
     },
     {
       "hour": 3,
-      "pages": "p.228～233",
-      "topic": "１　データの分布の見方（ヒストグラムと度数折れ線）",
+      "pages": "p.230",
+      "topic": "度数折れ線（度数分布多角形）と階級の幅",
       "scenes": {
         "scene-note": {
-          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 相対度数の必要性と意味を理解し、2つのデータを相対度数の折れ線に表して、分布を比較し、説明よう</p><p><strong>【単元】</strong> 7章 データの分析と活用 ／ １　データの分布の見方（教科書 p.228～233）</p><ul><li>現在のチームと優勝時のチームの1500ｍ走の記録の相対度数を求め、折れ線に表して、2つの分布を比較する。</li><li>現在のチームと優勝時のチームで、1500m走を6分未満で走った生徒の割合を、累積相対度数を用いて比較する。</li></ul><p><strong>【用語・記号】</strong> 相対度数、累積相対度数</p></div>",
-          "hint_html": "<p>教科書 p.228～233 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
-          "answer_html": "<p><strong>学習目標：</strong>相対度数の必要性と意味を理解し、2つのデータを相対度数の折れ線に表して、分布を比較し、説明することができる。</p>"
+          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 「度数折れ線」のかき方と階級の幅の工夫を知ろう。</p><svg viewBox='0 0 200 130' width='200' height='130' style='display:block;margin:6px auto;'><line x1='16' y1='88' x2='184' y2='88' stroke='#222' stroke-width='1.5'/><rect x='40' y='64' width='28' height='24' fill='none' stroke='#1976d2' stroke-width='1'/><rect x='68' y='40' width='28' height='48' fill='none' stroke='#1976d2' stroke-width='1'/><rect x='96' y='22' width='28' height='66' fill='none' stroke='#1976d2' stroke-width='1'/><rect x='124' y='52' width='28' height='36' fill='none' stroke='#1976d2' stroke-width='1'/><polyline points='26,88 54,64 82,40 110,22 138,52 166,88' fill='none' stroke='#d32f2f' stroke-width='2.5'/><circle cx='26' cy='88' r='3' fill='#d32f2f'/><circle cx='166' cy='88' r='3' fill='#d32f2f'/><text x='100' y='108' font-size='10' text-anchor='middle' fill='#d32f2f' font-weight='bold'>上の辺の中点を結び、両端は度数0の点へおろす</text><text x='100' y='123' font-size='9' text-anchor='middle' fill='#222'>※階級の幅を変えると見え方が変わるため比較検討する</text></svg><p><strong>【合言葉】</strong> 各柱の「てっぺんの真ん中」を結び、両端は $0$ へ着地！</p></div>",
+          "hint_html": "<p>度数折れ線（度数分布多角形）をかくときは、左端の1つ手前と右端の1つ先の「度数 $0$ の中点」まで線を結ぶことを忘れずに写そう。</p>",
+          "answer_html": "<p><strong>板書確認：</strong> 同じデータでも階級の幅が広すぎたり狭すぎたりすると特徴が変わるため、目的に応じて適切な幅を選ぶ。</p>"
+        },
+        "scene-practice": {
+          "problem_html": "<p><strong>【練習】</strong> ヒストグラムから度数折れ線（度数分布多角形）をかくときの手順について、空らんにあてはまることばを答えなさい。</p><p>おのおのの長方形の（ ① ）の中点を順に結ぶ。ただし、左端は1つ手前の階級の度数を（ ② ）とし、右端は1つ先の階級の度数を（ ② ）として結ぶ。</p>",
+          "hint_html": "<p>長方形の上側の辺の真ん中どうしをつなぎ、最後は横軸（度数 $0$）におろすよ。</p>",
+          "answer_html": "<p>① <strong>上の辺</strong> ② <strong>$0$</strong></p>"
         }
       }
     },
     {
       "hour": 4,
-      "pages": "p.234～235",
-      "topic": "２　データの分布の特徴の表し方（ヒストグラムと度数折れ線）",
+      "pages": "p.231〜232",
+      "topic": "相対度数（全体の度数が異なるデータの比較）",
       "scenes": {
         "scene-note": {
-          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 代表値や範囲を用いてデータの分布の傾向を読みとり、説明よう</p><p><strong>【単元】</strong> 7章 データの分析と活用 ／ ２　データの分布の特徴の表し方（教科書 p.234～235）</p><ul><li>現在のチームと優勝時のチームの1500ｍ走の記録の代表値や範囲を求め、それらを用いて、現在のチームの記録が優勝時のチームと比べて遅くなったといえるかどうかを説明する。</li></ul><p><strong>【用語・記号】</strong> 平均値、中央値（メジアン）、最頻値（モード）、範囲（レンジ）</p></div>",
-          "hint_html": "<p>教科書 p.234～235 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
-          "answer_html": "<p><strong>学習目標：</strong>代表値や範囲を用いてデータの分布の傾向を読みとり、説明することができる。</p>"
+          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 総数がちがうデータを「相対度数」で比べよう。</p><svg viewBox='0 0 200 130' width='200' height='130' style='display:block;margin:6px auto;'><rect x='14' y='14' width='172' height='46' rx='4' fill='none' stroke='#d32f2f' stroke-width='2'/><text x='100' y='34' font-size='12' text-anchor='middle' fill='#d32f2f' font-weight='bold'>相対度数 ＝ (その階級の度数) ÷ (度数の合計)</text><text x='100' y='52' font-size='10' text-anchor='middle' fill='#222'>※すべての階級の相対度数の合計は必ず 1（1.00）</text><text x='14' y='80' font-size='11' fill='#1976d2' font-weight='bold'>例：全体 25人のうち 6人の階級</text><text x='22' y='100' font-size='12' fill='#222' font-weight='bold'>相対度数 ＝ 6 ÷ 25 ＝ 0.24（24%）</text><text x='14' y='120' font-size='10' fill='#222'>→ 人数がちがう集団どうしを公平に比べられる！</text></svg><p><strong>【合言葉】</strong> 人数がちがうときは「度数」ではなく「相対度数」！</p></div>",
+          "hint_html": "<p>42人のチームと25人のチームのように全体の人数が違うときは、度数そのままではなく「割合（相対度数）」で比較することを写そう。</p>",
+          "answer_html": "<p><strong>板書確認：</strong> 四捨五入の関係で各階級の相対度数をたすと $0.99$ や $1.01$ になる場合でも、合計欄は必ず $1.00$ と書く。</p>"
+        },
+        "scene-practice": {
+          "problem_html": "<p><strong>【練習】</strong> 次の相対度数を、小数第2位まで（割り切れないときは小数第3位を四捨五入して）求めなさい。</p><p>(1) 度数の合計が $40$ 人のデータで、度数が $12$ 人の階級の相対度数</p><p>(2) 度数の合計が $25$ 人のデータで、度数が $4$ 人の階級の相対度数</p><p>(3) 度数の合計が $42$ 人のデータで、度数が $8$ 人の階級の相対度数</p>",
+          "hint_html": "<p>「その階級の度数 $\\div$ 度数の合計」を計算しよう。</p>",
+          "answer_html": "<p>(1) $12\\div 40 =$ <strong>$0.30$</strong>（$0.3$） (2) $4\\div 25 =$ <strong>$0.16$</strong> (3) $8\\div 42 = 0.190\\dots \\rightarrow$ <strong>$0.19$</strong></p>"
         }
       }
     },
     {
       "hour": 5,
-      "pages": "p.236",
-      "topic": "基本の問題（ヒストグラムと度数折れ線）",
+      "pages": "p.233",
+      "topic": "累積相対度数による達成率の比較",
       "scenes": {
         "scene-note": {
-          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 基本の問題の確認と演習</p><p><strong>【単元】</strong> 7章 データの分析と活用 ／ 基本の問題（教科書 p.236）</p><ul><li>基本の問題の要点を確認する</li></ul></div>",
-          "hint_html": "<p>教科書 p.236 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
-          "answer_html": "<p><strong>学習目標：</strong>基本の問題の確認と演習</p>"
+          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 「累積相対度数」で全体の割合を比べよう。</p><svg viewBox='0 0 200 130' width='200' height='130' style='display:block;margin:6px auto;'><text x='12' y='24' font-size='11' fill='#d32f2f' font-weight='bold'>累積相対度数 ＝ 最初の階級からの相対度数の合計</text><text x='12' y='46' font-size='10' fill='#222'>（※ 累積度数 ÷ 度数の合計 でも求められる）</text><line x1='10' y1='58' x2='190' y2='58' stroke='#222' stroke-width='1' stroke-dasharray='3,2'/><text x='12' y='78' font-size='11' fill='#1976d2' font-weight='bold'>例：360秒(6分)未満の累積相対度数</text><text x='18' y='98' font-size='11' fill='#222'>・現在のチーム：0.76（全体の 76%）</text><text x='18' y='118' font-size='11' fill='#d32f2f' font-weight='bold'>・優勝時チーム：0.88（全体の 88%）→ 達成率が高い</text></svg><p><strong>【合言葉】</strong> 相対度数を上から順に足していくと「累積相対度数」！</p></div>",
+          "hint_html": "<p>累積相対度数に $100$ をかけると、「最初の階級からその階級までに入るデータが全体の何％か」がすぐに分かるよ。</p>",
+          "answer_html": "<p><strong>板書確認：</strong> 最後の階級の累積相対度数は、四捨五入の誤差があっても必ず $1.00$ と書く。</p>"
+        },
+        "scene-practice": {
+          "problem_html": "<p><strong>【練習】</strong> ある中学校の女子 $40$ 人の $50\\text{m}$ 走の記録で、最初の階級から順に度数が $2$ 人、$4$ 人、$8$ 人、$12$ 人でした。</p><p>(1) $4$ 番目の階級までの累積度数は何人ですか。</p><p>(2) $4$ 番目の階級の累積相対度数を求めなさい。</p>",
+          "hint_html": "<p>(2) 累積度数を全体の人数 $40$ 人でわると累積相対度数が求められるよ。</p>",
+          "answer_html": "<p>(1) $2+4+8+12 =$ <strong>$26$ 人</strong> (2) $26\\div 40 =$ <strong>$0.65$</strong></p>"
         }
       }
     },
     {
       "hour": 6,
-      "pages": "p.237～238",
-      "topic": "運動時間は増えたかな？（ヒストグラムと度数折れ線）",
+      "pages": "p.236",
+      "topic": "1節 データの整理と分析 基本の問題（前半）",
       "scenes": {
         "scene-note": {
-          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 目的に応じてデータを収集して分析し、そのデータの分布の傾向を読みとり、批判的に考察し判断よう</p><p><strong>【単元】</strong> 7章 データの分析と活用 ／ 運動時間は増えたかな？（教科書 p.237～238）</p><ul><li>運動時間のデータを分析し、データの分布の傾向を適切に読みとれるようにヒストグラムに表し、その傾向を説明する。</li></ul></div>",
-          "hint_html": "<p>教科書 p.237～238 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
-          "answer_html": "<p><strong>学習目標：</strong>目的に応じてデータを収集して分析し、そのデータの分布の傾向を読みとり、批判的に考察し判断することができる。</p>"
+          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 度数分布表・相対度数の計算を確認しよう。</p><svg viewBox='0 0 200 130' width='200' height='130' style='display:block;margin:6px auto;'><text x='12' y='24' font-size='11' fill='#222' font-weight='bold'>40名の 50m走データ（階級の幅 0.4秒）：</text><text x='18' y='48' font-size='11' fill='#1976d2' font-weight='bold'>① 7.0〜7.4(2人)：相対度数 = 2÷40 = 0.05</text><text x='18' y='72' font-size='11' fill='#1976d2' font-weight='bold'>② 7.4〜7.8(4人)：相対度数 = 4÷40 = 0.10</text><text x='18' y='96' font-size='11' fill='#1976d2' font-weight='bold'>③ 7.8〜8.2(8人)：相対度数 = 8÷40 = 0.20</text><text x='18' y='118' font-size='11' fill='#d32f2f' font-weight='bold'>④ 8.2〜8.6(12人)：累積相対度数 = 0.65</text></svg><p><strong>【合言葉】</strong> 相対度数は小数第2位までしっかり書く！</p></div>",
+          "hint_html": "<p>p.236 基本の問題 1・2 のように、度数が $4$ 人で合計 $40$ 人のときの相対度数は $0.1$ ではなく「$0.10$」と桁をそろえて書こう。</p>",
+          "answer_html": "<p><strong>板書確認：</strong> 度数分布表の相対度数の列は、他の階級と小数点以下の桁数（小数第2位など）をそろえて表記する。</p>"
+        },
+        "scene-practice": {
+          "problem_html": "<p><strong>【練習】</strong> 生徒 $40$ 人の記録を階級の幅 $0.4$ 秒で整理した度数分布表について答えなさい。</p><p>(1)「$7.0$ 秒以上 $7.4$ 秒未満」の次の階級を、同じ表し方で答えなさい。</p><p>(2) 度数が $10$ 人の階級の相対度数を求めなさい。</p>",
+          "hint_html": "<p>(1) $7.4$ に階級の幅 $0.4$ をたした値が次の区切りになるね。</p>",
+          "answer_html": "<p>(1) <strong>$7.4$ 秒以上 $7.8$ 秒未満</strong> (2) $10\\div 40 =$ <strong>$0.25$</strong></p>"
         }
       }
     }

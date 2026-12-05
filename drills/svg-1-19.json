@@ -2,102 +2,149 @@
   "unit_id": "svg-1-19",
   "grade": 1,
   "unit": "4章 比例と反比例",
-  "title": "反比例のグラフ（双曲線）",
+  "title": "反比例のグラフ（双曲線）と比例・反比例の利用",
+  "subtitle": "反比例の性質と双曲線の特徴を理解し、身のまわりの問題を比例・反比例で解決する",
   "total_hours": 8,
+  "stage_type": "jxg",
   "lessons": [
     {
       "hour": 1,
-      "pages": "p.142～145",
-      "topic": "２　反比例のグラフ（反比例のグラフ（双曲線））",
+      "pages": "p.139〜141",
+      "topic": "負の数にひろげた反比例の性質と式の求め方",
       "scenes": {
         "scene-note": {
-          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 反比例のグラフは、その式をみたす点の集合であり、なめらかな2つの曲線であることをよう</p><p><strong>【単元】</strong> 4章 比例と反比例 ／ ２　反比例のグラフ（教科書 p.142～145）</p><ul><li>変域を負の数にひろげたときの反比例のグラフがどのようになるかを、点を細かくとって調べる。</li></ul></div>",
-          "hint_html": "<p>教科書 p.142～145 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
-          "answer_html": "<p><strong>学習目標：</strong>反比例のグラフは、その式をみたす点の集合であり、なめらかな2つの曲線であることを理解する。</p>"
+          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 負の数の反比例の性質と式の求め方を学ぼう。</p><svg viewBox='0 0 200 130' width='200' height='130' style='display:block;margin:6px auto;'><text x='12' y='22' font-size='10' fill='#222' font-weight='bold'>負の変域・負の比例定数でも同じ性質が成り立つ：</text><text x='16' y='40' font-size='10' fill='#1976d2' font-weight='bold'>・x が 2倍, 3倍… になると y は 1/2倍, 1/3倍… になる</text><line x1='10' y1='50' x2='190' y2='50' stroke='#222' stroke-width='1' stroke-dasharray='3,2'/><text x='12' y='68' font-size='11' fill='#d32f2f' font-weight='bold'>例：y は x に反比例し、x = 5 のとき y = -4</text><text x='20' y='88' font-size='11' fill='#222'>比例定数 a = xy = 5 × (-4) = -20</text><text x='20' y='110' font-size='12' fill='#d32f2f' font-weight='bold'>答：y = - 20/x</text></svg><p><strong>【合言葉】</strong> 反比例の比例定数 $a$ は「$a = xy$」で一発！</p></div>",
+          "hint_html": "<p>反比例では $x=0$ のときは考えないこと、$a=xy$ で比例定数がすぐ求められることを写そう。</p>",
+          "answer_html": "<p><strong>板書確認：</strong> $y=-\\dfrac{20}{x}$ のように、比例定数が負の数のときはマイナスを分数の前に出して書く。</p>"
+        },
+        "scene-practice": {
+          "problem_html": "<p><strong>【練習】</strong> $y$ は $x$ に反比例するとき、次のそれぞれの場合について、$y$ を $x$ の式で表しなさい。</p><p>(1) $x=2$ のとき $y=-8$  (2) $x=5$ のとき $y=4$  (3) $x=-2$ のとき $y=6$</p>",
+          "hint_html": "<p>$a=xy$ を使ってそれぞれの比例定数を計算しよう。</p>",
+          "answer_html": "<p>(1) <strong>$y=-\\dfrac{16}{x}$</strong> (2) <strong>$y=\\dfrac{20}{x}$</strong> (3) <strong>$y=-\\dfrac{12}{x}$</strong></p>"
         }
       }
     },
     {
       "hour": 2,
-      "pages": "p.142～145",
-      "topic": "２　反比例のグラフ（反比例のグラフ（双曲線））",
+      "pages": "p.142〜144",
+      "topic": "反比例のグラフ（双曲線）とかき方の注意点",
       "scenes": {
         "scene-note": {
-          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 反比例のグラフの特徴を理解する。また、反比例のグラフをかくことがよう</p><p><strong>【単元】</strong> 4章 比例と反比例 ／ ２　反比例のグラフ（教科書 p.142～145）</p><ul><li>比例定数が負の数の場合の反比例のグラフをかいて、正の数の場合との共通点やちがいを調べる。また、xの値を大きくしたり0に近づけたりするとグラフはどうなるかを調べる。</li><li>反比例のグラフをかく。</li></ul><p><strong>【用語・記号】</strong> 双曲線</p></div>",
-          "hint_html": "<p>教科書 p.142～145 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
-          "answer_html": "<p><strong>学習目標：</strong>反比例のグラフの特徴を理解する。また、反比例のグラフをかくことができる。</p>"
+          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 反比例のグラフ「双曲線」の特徴を知ろう。</p><svg viewBox='0 0 200 130' width='200' height='130' style='display:block;margin:6px auto;'><line x1='24' y1='65' x2='176' y2='65' stroke='#222' stroke-width='1'/><line x1='100' y1='115' x2='100' y2='14' stroke='#222' stroke-width='1'/><path d='M 108 18 Q 116 55 170 59' fill='none' stroke='#d32f2f' stroke-width='2.5'/><path d='M 92 112 Q 84 75 30 71' fill='none' stroke='#d32f2f' stroke-width='2.5'/><text x='145' y='32' font-size='10' fill='#d32f2f' font-weight='bold'>y = 6/x</text><text x='14' y='24' font-size='10' fill='#222' font-weight='bold'>・なめらかな2つの曲線 → 双曲線</text><text x='14' y='118' font-size='10' fill='#1976d2' font-weight='bold'>※ x軸・y軸には近づくが、絶対に交わらない！</text></svg><p><strong>【合言葉】</strong> 直線で折れ曲がらず、軸にぶつからない滑らかな2本！</p></div>",
+          "hint_html": "<p>点どうしを定規で折れ線に結んだり、$x$ 軸・$y$ 軸にぶつけたりする誤答（p.144）に気をつけて写そう。</p>",
+          "answer_html": "<p><strong>板書確認：</strong> 反比例のグラフは原点を通りらない2つの対称な曲線（双曲線）になる。</p>"
+        },
+        "scene-practice": {
+          "problem_html": "<p><strong>【練習】</strong> 反比例 $y=\\dfrac{6}{x}$ のグラフについて、次の問いに答えなさい。</p><p>(1) このグラフの曲線の名前を何といいますか。</p><p>(2) 次の点のうち、このグラフ上にある点をすべて選びなさい。</p><p>ア：$(1,\\ 6)$  イ：$(0,\\ 6)$  ウ：$(-2,\\ -3)$  エ：$(3,\\ -2)$</p>",
+          "hint_html": "<p>$x$ 座標と $y$ 座標をかけた値 $xy$ が $6$ になる点を探そう。</p>",
+          "answer_html": "<p>(1) <strong>双曲線</strong> (2) <strong>ア、ウ</strong>（どちらも $xy=6$ になる）</p>"
         }
       }
     },
     {
       "hour": 3,
-      "pages": "p.142～145",
-      "topic": "２　反比例のグラフ（反比例のグラフ（双曲線））",
+      "pages": "p.145",
+      "topic": "反比例 y = a/x の増減とグラフの位置",
       "scenes": {
         "scene-note": {
-          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 反比例の値の変化の特徴をよう</p><p><strong>【単元】</strong> 4章 比例と反比例 ／ ２　反比例のグラフ（教科書 p.142～145）</p><ul><li>反比例について、xの値が増加したときのyの値の変化の様子を、比例定数が正の数の場合と負の数の場合で、表やグラフを用いて調べる。</li><li>反比例の性質を調べる方法を振り返る。</li></ul></div>",
-          "hint_html": "<p>教科書 p.142～145 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
-          "answer_html": "<p><strong>学習目標：</strong>反比例の値の変化の特徴を理解する。</p>"
+          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 反比例のグラフの位置と増減をまとめよう。</p><svg viewBox='0 0 200 130' width='200' height='130' style='display:block;margin:6px auto;'><line x1='14' y1='50' x2='86' y2='50' stroke='#222' stroke-width='1'/><line x1='50' y1='84' x2='50' y2='16' stroke='#222' stroke-width='1'/><path d='M 55 20 Q 60 44 84 46' fill='none' stroke='#d32f2f' stroke-width='2'/><path d='M 45 80 Q 40 56 16 54' fill='none' stroke='#d32f2f' stroke-width='2'/><text x='50' y='12' font-size='10' text-anchor='middle' fill='#d32f2f' font-weight='bold'>① a &gt; 0（右上・左下）</text><text x='50' y='100' font-size='9' text-anchor='middle' fill='#222'>x&gt;0, x&lt;0 どちらも</text><text x='50' y='115' font-size='10' text-anchor='middle' fill='#d32f2f' font-weight='bold'>x 増加 → y は減少</text><line x1='114' y1='50' x2='186' y2='50' stroke='#222' stroke-width='1'/><line x1='150' y1='84' x2='150' y2='16' stroke='#222' stroke-width='1'/><path d='M 145 20 Q 140 44 116 46' fill='none' stroke='#1976d2' stroke-width='2'/><path d='M 155 80 Q 160 56 184 54' fill='none' stroke='#1976d2' stroke-width='2'/><text x='150' y='12' font-size='10' text-anchor='middle' fill='#1976d2' font-weight='bold'>② a &lt; 0（左上・右下）</text><text x='150' y='100' font-size='9' text-anchor='middle' fill='#222'>x&gt;0, x&lt;0 どちらも</text><text x='150' y='115' font-size='10' text-anchor='middle' fill='#1976d2' font-weight='bold'>x 増加 → y は増加</text></svg><p><strong>【合言葉】</strong> $a\\gt 0$ は右上・左下（減少）、$a\\lt 0$ は左上・右下（増加）！</p></div>",
+          "hint_html": "<p>比例とは増減が逆になり、$a\\gt 0$ のときは $x$ が増えると $y$ は減少し、$a\\lt 0$ のときは $y$ が増加することを写そう。</p>",
+          "answer_html": "<p><strong>板書確認：</strong> 反比例では $x\\gt 0$ の範囲と $x\\lt 0$ の範囲を別々に分けて増減を考える。</p>"
+        },
+        "scene-practice": {
+          "problem_html": "<p><strong>【練習】</strong> 反比例 $y=-\\dfrac{8}{x}$ について、次の問いに答えなさい。</p><p>(1) グラフは座標平面のどの部分にできますか（「右上と左下」または「左上と右下」で答えなさい）。</p><p>(2) $x\\gt 0$ のとき、$x$ の値が増加すると $y$ の値は増加しますか、減少しますか。</p>",
+          "hint_html": "<p>比例定数 $a=-8$ で負の数（$a\\lt 0$）だね。</p>",
+          "answer_html": "<p>(1) <strong>左上と右下</strong> (2) <strong>増加する</strong></p>"
         }
       }
     },
     {
       "hour": 4,
-      "pages": "p.146～147",
-      "topic": "３　反比例の表、式、グラフ（反比例のグラフ（双曲線））",
+      "pages": "p.146〜148",
+      "topic": "反比例の表・式・グラフと3節 基本の問題",
       "scenes": {
         "scene-note": {
-          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 反比例の表、式、グラフを関連づけて理解する。また、反比例のグラフから式を求めることがよう</p><p><strong>【単元】</strong> 4章 比例と反比例 ／ ３　反比例の表、式、グラフ（教科書 p.146～147）</p><ul><li>反比例の表やグラフから式を求める方法を考える。</li><li>反比例の表、式、グラフのどこに比例定数があらわれるかをまとめる。</li><li>反比例のグラフから式を求める。</li></ul></div>",
-          "hint_html": "<p>教科書 p.146～147 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
-          "answer_html": "<p><strong>学習目標：</strong>反比例の表、式、グラフを関連づけて理解する。また、反比例のグラフから式を求めることができる。</p>"
+          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> グラフや表から反比例の式を求めよう。</p><svg viewBox='0 0 200 130' width='200' height='130' style='display:block;margin:6px auto;'><line x1='24' y1='78' x2='176' y2='78' stroke='#222' stroke-width='1'/><line x1='74' y1='115' x2='74' y2='14' stroke='#222' stroke-width='1'/><path d='M 84 18 Q 96 64 166 70' fill='none' stroke='#d32f2f' stroke-width='2.5'/><circle cx='106' cy='46' r='4' fill='#1976d2'/><text x='128' y='44' font-size='10' fill='#1976d2' font-weight='bold'>(2, 3)</text><text x='14' y='24' font-size='11' fill='#222' font-weight='bold'>① グラフが通る整数座標 (2, 3) を読む</text><text x='14' y='44' font-size='11' fill='#d32f2f' font-weight='bold'>② a = xy = 2 × 3 = 6</text><text x='14' y='118' font-size='11' fill='#222' font-weight='bold'>答：y = 6/x</text></svg><p><strong>【合言葉】</strong> 曲線上の格子点 $(x, y)$ をかけて $a=xy$！</p></div>",
+          "hint_html": "<p>表でもグラフでも、対応する $x$ と $y$ の積 $xy$ が比例定数 $a$ に等しくなることを使って式を作ろう。</p>",
+          "answer_html": "<p><strong>板書確認：</strong> $(3,2)$ や $(-2,-3)$ を選んでも $3\\times 2 = 6$、$(-2)\\times(-3) = 6$ と同じ比例定数になる。</p>"
+        },
+        "scene-practice": {
+          "problem_html": "<p><strong>【練習】</strong> $y$ は $x$ に反比例し、$x=3$ のとき $y=-8$ です。</p><p>(1) $y$ を $x$ の式で表しなさい。</p><p>(2) $x=2$、$x=-4$ のときの $y$ の値をそれぞれ求めなさい。</p>",
+          "hint_html": "<p>(1) $a = 3\\times(-8) = -24$ になるね。</p>",
+          "answer_html": "<p>(1) <strong>$y=-\\dfrac{24}{x}$</strong> (2) $x=2$ のとき <strong>$-12$</strong>、$x=-4$ のとき <strong>$6$</strong></p>"
         }
       }
     },
     {
       "hour": 5,
-      "pages": "p.149～150",
-      "topic": "待ち時間を予想するためには？（反比例のグラフ（双曲線））",
+      "pages": "p.149〜150",
+      "topic": "比例とみなして考える（ポップコーンの待ち時間）",
       "scenes": {
+        "scene-explore": {
+          "problem_html": "<p><strong>【課題】</strong> ポップコーンのワゴンに $20$ 人が並んでいます。並び始めてから $5$ 分後には、行列の人数が $13$ 人に減っていました。</p><p>行列が一定の速さで進むとみなすとき、あおいさんが買い終わるまでにあと何分かかりますか。</p>",
+          "hint_html": "<p>$5$ 分間で $20-13 = 7$ 人進んだね。残り $13$ 人分進む時間を比例の式で考えよう。</p>",
+          "answer_html": "<p>$x$ 人進むのにかかる時間を $y$ 分とすると、$7$ 人で $5$ 分より $y=\\dfrac{5}{7}x$</p><p>$x=13$ を代入すると $y = \\dfrac{5}{7}\\times 13 = \\dfrac{65}{7} = 9\\dfrac{2}{7}$（約 <strong>$9$ 分</strong>、または $9$ 分 $17$ 秒）</p>"
+        },
         "scene-note": {
-          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 身のまわりの問題で、関数の関係にある数量を見いだし、その関係を比例とみなして解決よう</p><p><strong>【単元】</strong> 4章 比例と反比例 ／ 待ち時間を予想するためには？（教科書 p.149～150）</p><ul><li>行列の待ち時間を予想するために、どんなことがわかればよいかを考える。</li><li>1人がポップコーンを買うのにかかる時間を一定と考えて、並んでいる人数から待ち時間を予想する。</li></ul></div>",
-          "hint_html": "<p>教科書 p.149～150 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
-          "answer_html": "<p><strong>学習目標：</strong>身のまわりの問題で、関数の関係にある数量を見いだし、その関係を比例とみなして解決することができる。</p>"
+          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 2つの数量を「比例とみなして」予想しよう。</p><svg viewBox='0 0 200 130' width='200' height='130' style='display:block;margin:6px auto;'><text x='12' y='24' font-size='11' fill='#d32f2f' font-weight='bold'>行列が一定の速さで進むと仮定する：</text><text x='18' y='46' font-size='11' fill='#222'>5分間で 20人 → 13人（7人進んだ）</text><text x='18' y='70' font-size='11' fill='#1976d2' font-weight='bold'>待ち時間 y 分は人数 x 人に比例：y = (5/7)x</text><text x='18' y='94' font-size='11' fill='#222'>残り 13人 → y = (5/7)×13 = 65/7 ≒ 9.3分</text><text x='18' y='118' font-size='10' fill='#222'>※現実の現象を比例とみなすと見通しが立つ！</text></svg><p><strong>【合言葉】</strong> 「一定の割合で進む」とみなせば比例が使える！</p></div>",
+          "hint_html": "<p>現実には一人ずつ買う時間が少し違っても、「一定の速さ」と仮定することで比例の式が使えるよさを写そう。</p>",
+          "answer_html": "<p><strong>板書確認：</strong> コピー用紙の枚数を重さから予想したり、歩数から距離を予想したりするのも「比例とみなす」考え方。</p>"
+        },
+        "scene-practice": {
+          "problem_html": "<p><strong>【練習】</strong> あるコピー用紙 $50$ 枚の重さをはかったら $200\\text{g}$ ありました。同じコピー用紙の束の重さをはかったら $1400\\text{g}$ ありました。この束はおよそ何枚ありますか。</p>",
+          "hint_html": "<p>枚数 $x$ 枚と重さ $y\\text{g}$ が比例するとみなすと、$1$ 枚あたり $200\\div 50 = 4\\text{g}$ だね。</p>",
+          "answer_html": "<p>$y=4x$ に $y=1400$ を代入して $x = 1400\\div 4 =$ <strong>$350$ 枚</strong></p>"
         }
       }
     },
     {
       "hour": 6,
-      "pages": "p.151～153",
-      "topic": "１　比例と反比例の利用（反比例のグラフ（双曲線））",
+      "pages": "p.151〜152",
+      "topic": "比例と反比例の利用（スライドショー・電子レンジ）",
       "scenes": {
         "scene-note": {
-          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 身のまわりの問題を比例や反比例を利用して解決することができる。また、A＝BCで表される関係において、それらの数量の間の関係を考えることがよう</p><p><strong>【単元】</strong> 4章 比例と反比例 ／ １　比例と反比例の利用（教科書 p.151～153）</p><ul><li>身のまわりの問題を、比例や反比例を用いて解決する。</li><li>A＝BCの式で、A、B、Cのうち、1つの変数の値を決めたとき、他の2つの変数の関係がどうなるかを調べる。</li></ul></div>",
-          "hint_html": "<p>教科書 p.151～153 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
-          "answer_html": "<p><strong>学習目標：</strong>身のまわりの問題を比例や反比例を利用して解決することができる。また、A＝BCで表される関係において、それらの数量の間の関係を考えることができる。</p>"
+          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 積 $A = BC$ の関係から比例・反比例を見抜こう。</p><svg viewBox='0 0 200 130' width='200' height='130' style='display:block;margin:6px auto;'><text x='100' y='24' font-size='12' text-anchor='middle' fill='#222' font-weight='bold'>曲の長さ A = 1枚の時間 B × 枚数 C</text><line x1='10' y1='34' x2='190' y2='34' stroke='#222' stroke-width='1' stroke-dasharray='3,2'/><text x='12' y='54' font-size='11' fill='#d32f2f' font-weight='bold'>① C(50枚)を固定 → A = 50B（AはBに比例）</text><text x='12' y='78' font-size='11' fill='#1976d2' font-weight='bold'>② A(200秒)を固定 → BC = 200（CはBに反比例）</text><text x='12' y='104' font-size='10' fill='#222' font-weight='bold'>電子レンジ：出力 x W × 時間 y 秒 = 一定</text><text x='18' y='120' font-size='10' fill='#222'>1500W × 30秒 = 45000 → y = 45000 / x</text></svg><p><strong>【合言葉】</strong> 積が一定なら反比例、商が一定なら比例！</p></div>",
+          "hint_html": "<p>スライドショーの曲の長さを $200$ 秒に固定すると、$1$ 枚の秒数を長くすれば枚数が減る反比例の関係になるよ。</p>",
+          "answer_html": "<p><strong>板書確認：</strong> 電子レンジの温め時間は「出力 $\\times$ 時間」のエネルギー量が一定なので反比例する。</p>"
+        },
+        "scene-practice": {
+          "problem_html": "<p><strong>【練習】</strong> 電子レンジの出力が $1500\\text{W}$ のときに温める時間の目安が $30$ 秒の弁当があります（出力と温める時間は反比例します）。</p><p>(1) 出力を $x\\text{W}$、温める時間を $y$ 秒とするとき、$y$ を $x$ の式で表しなさい。</p><p>(2) 出力を $600\\text{W}$ にして温めるとき、何分何秒温めればよいですか。</p>",
+          "hint_html": "<p>(1) $xy = 1500\\times 30 = 45000$ になるね。(2) $x=600$ を代入して秒数を求め、分と秒になおそう。</p>",
+          "answer_html": "<p>(1) <strong>$y=\\dfrac{45000}{x}$</strong> (2) $y=45000\\div 600 = 75$ 秒 $=$ <strong>$1$ 分 $15$ 秒</strong></p>"
         }
       }
     },
     {
       "hour": 7,
-      "pages": "p.151～153",
-      "topic": "１　比例と反比例の利用（反比例のグラフ（双曲線））",
+      "pages": "p.153",
+      "topic": "比例のグラフの利用（車いすマラソンのグラフ）",
       "scenes": {
         "scene-note": {
-          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 身のまわりの問題を、比例のグラフを利用して解決よう</p><p><strong>【単元】</strong> 4章 比例と反比例 ／ １　比例と反比例の利用（教科書 p.151～153）</p><ul><li>身のまわりの問題を、比例のグラフを利用して解決する。</li><li>比例のグラフから、具体的な事象を読みとる。</li></ul></div>",
-          "hint_html": "<p>教科書 p.151～153 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
-          "answer_html": "<p><strong>学習目標：</strong>身のまわりの問題を、比例のグラフを利用して解決することができる。</p>"
+          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 2つの比例のグラフから時間と距離を読み取ろう。</p><svg viewBox='0 0 200 130' width='200' height='130' style='display:block;margin:6px auto;'><line x1='28' y1='105' x2='182' y2='105' stroke='#222' stroke-width='1.5'/><line x1='28' y1='105' x2='28' y2='14' stroke='#222' stroke-width='1.5'/><line x1='28' y1='105' x2='96' y2='18' stroke='#d32f2f' stroke-width='2.5'/><text x='86' y='16' font-size='9' fill='#d32f2f' font-weight='bold'>先頭(300m/分)</text><line x1='28' y1='105' x2='164' y2='18' stroke='#1976d2' stroke-width='2.5'/><text x='158' y='16' font-size='9' fill='#1976d2' font-weight='bold'>最後(150m/分)</text><line x1='28' y1='47' x2='118' y2='47' stroke='#222' stroke-width='1' stroke-dasharray='3,2'/><text x='12' y='50' font-size='9' fill='#222'>6000m</text><text x='73' y='118' font-size='9' text-anchor='middle' fill='#d32f2f'>20分</text><text x='118' y='118' font-size='9' text-anchor='middle' fill='#1976d2'>40分</text></svg><p><strong>【合言葉】</strong> 横にたどれば時間差、縦にたどれば距離の差！</p></div>",
+          "hint_html": "<p>縦軸 $y=6000\\text{m}$ の目もりを横にたどると、先頭は $20$ 分、最後は $40$ 分に通過していることが読み取れるよ。</p>",
+          "answer_html": "<p><strong>板書確認：</strong> $20$ 分後の距離の差は、縦軸 $x=20$ の目もりから $6000 - 3000 = 3000\\text{m}$ と読み取れる。</p>"
+        },
+        "scene-practice": {
+          "problem_html": "<p><strong>【練習】</strong> 先頭の選手は分速 $300\\text{m}$（$y=300x$）、最後の選手は分速 $150\\text{m}$（$y=150x$）で走る車いすマラソンについて答えなさい。</p><p>(1) スタートから $6000\\text{m}$ の地点では、先頭の選手が通過してから何分後に最後の選手が通過しますか。</p><p>(2) スタートしてから $20$ 分後に、先頭の選手と最後の選手は何 $\\text{m}$ はなれていますか。</p>",
+          "hint_html": "<p>(1) $6000\\div 150$ と $6000\\div 300$ の差を求めよう。</p>",
+          "answer_html": "<p>(1) $40 - 20 =$ <strong>$20$ 分後</strong> (2) $6000 - 3000 =$ <strong>$3000\\text{m}$</strong></p>"
         }
       }
     },
     {
       "hour": 8,
       "pages": "p.154",
-      "topic": "章の問題Ａ（反比例のグラフ（双曲線））",
+      "topic": "4章 比例と反比例 章の問題 A（総まとめ）",
       "scenes": {
         "scene-note": {
-          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 章の問題Ａの確認と演習</p><p><strong>【単元】</strong> 4章 比例と反比例 ／ 章の問題Ａ（教科書 p.154）</p><ul><li>章の問題Ａの要点を確認する</li></ul></div>",
-          "hint_html": "<p>教科書 p.154 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
-          "answer_html": "<p><strong>学習目標：</strong>章の問題Ａの確認と演習</p>"
+          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 4章「比例と反比例」の重要ポイントを確認しよう。</p><svg viewBox='0 0 200 130' width='200' height='130' style='display:block;margin:6px auto;'><text x='12' y='24' font-size='11' fill='#d32f2f' font-weight='bold'>① 比例 y=ax：x=0 のとき y=0、x=1 で y=a</text><text x='12' y='48' font-size='11' fill='#1976d2' font-weight='bold'>② 反比例 y=a/x：積 xy が一定、x=1 で y=a</text><text x='12' y='72' font-size='11' fill='#222' font-weight='bold'>③ 反比例でない例：周の長さ24cmの長方形</text><text x='22' y='92' font-size='10' fill='#222'>縦 x、横 y → x + y = 12（y = 12 - x）</text><text x='22' y='112' font-size='10' fill='#d32f2f'>※ 積 xy が一定ではないので反比例ではない！</text></svg><p><strong>【合言葉】</strong> 「片方が増えると減る」だけでは反比例ではない！</p></div>",
+          "hint_html": "<p>章の問題 A（p.154）の6番「周の長さ $24\\text{cm}$ の長方形の縦と横は反比例ではない理由」を確実に押さえよう。</p>",
+          "answer_html": "<p><strong>板書確認：</strong> 縦 $x$ と横 $y$ の関係は $y=12-x$ であり、$x$ が $2$ 倍になっても $y$ は $\\dfrac{1}{2}$ 倍にならず、積 $xy$ も一定ではない。</p>"
+        },
+        "scene-practice": {
+          "problem_html": "<p><strong>【練習】</strong> 次の問いに答えなさい。</p><p>(1) $y$ は $x$ に反比例し、$x=-4$ のとき $y=-2$ です。$y$ を $x$ の式で表しなさい。</p><p>(2) $30\\text{L}$ 入る容器に毎分 $x\\text{L}$ ずつ水を入れるとき、いっぱいになるまでにかかる時間 $y$ 分を $x$ の式で表しなさい。</p><p>(3) 周の長さが $24\\text{cm}$ の長方形の縦 $x\\text{cm}$ と横 $y\\text{cm}$ の関係を式で表し、反比例しない理由を説明しなさい。</p>",
+          "hint_html": "<p>(1) $a = (-4)\\times(-2) = 8$ になるね。</p>",
+          "answer_html": "<p>(1) <strong>$y=\\dfrac{8}{x}$</strong> (2) <strong>$y=\\dfrac{30}{x}$</strong> (3) <strong>$y=12-x$</strong>（$y=\\dfrac{a}{x}$ の形にならず、$xy$ が一定でないため反比例しない）</p>"
         }
       }
     }

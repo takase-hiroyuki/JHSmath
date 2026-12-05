@@ -2,66 +2,98 @@
   "unit_id": "svg-1-16",
   "grade": 1,
   "unit": "4章 比例と反比例",
-  "title": "関数と変域",
+  "title": "関数と変域・比例と反比例の式",
+  "subtitle": "関数と変域の意味を理解し、2つの数量の関係を比例・反比例の式で表す",
   "total_hours": 5,
+  "stage_type": "jxg",
   "lessons": [
     {
       "hour": 1,
-      "pages": "p.117～119",
-      "topic": "満水になるまでの時間を予想しよう（関数と変域）",
+      "pages": "p.117〜120",
+      "topic": "ともなって変わる2つの数量と関数",
       "scenes": {
+        "scene-explore": {
+          "problem_html": "<p><strong>【課題】</strong> 空の水そうに一定の割合で水を入れると、$10$ 分後に底から $30\\text{cm}$ の深さまで水がたまりました。</p><p>満水の深さを $180\\text{cm}$ とするとき、水を入れ始めてから何分後に満水になりますか。また、$x$ 分後の水の深さを $y\\text{cm}$ とすると、$x$ を決めたとき $y$ の値はいくつ決まりますか。</p>",
+          "hint_html": "<p>$10$ 分で $30\\text{cm}$ 増えるので、$1$ 分間に $3\\text{cm}$ ずつ深くなるね。$180\\div 3$ を計算しよう。</p>",
+          "answer_html": "<p>・満水になる時間：<strong>$60$ 分後</strong></p><p>・$x$ の値を決めると、それにともなって $y$ の値も<strong>ただ $1$ つ決まる</strong>（$y$ は $x$ の関数である）。</p>"
+        },
         "scene-note": {
-          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 身のまわりの問題を、関数の考えを利用して解決よう</p><p><strong>【単元】</strong> 4章 比例と反比例 ／ 満水になるまでの時間を予想しよう（教科書 p.117～119）</p><ul><li>水槽が満水になるまでの時間を予想するために、水槽の形や水槽に入れる水の量の変化など、どんなことがわかればよいかを考える。</li></ul></div>",
-          "hint_html": "<p>教科書 p.117～119 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
-          "answer_html": "<p><strong>学習目標：</strong>身のまわりの問題を、関数の考えを利用して解決することができる。</p>"
+          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 「変数」と「関数」の意味を知ろう。</p><svg viewBox='0 0 200 130' width='200' height='130' style='display:block;margin:6px auto;'><rect x='14' y='24' width='46' height='36' rx='4' fill='none' stroke='#1976d2' stroke-width='2'/><text x='37' y='46' font-size='12' text-anchor='middle' fill='#1976d2' font-weight='bold'>入力 x</text><line x1='60' y1='42' x2='136' y2='42' stroke='#222' stroke-width='2'/><polygon points='136,42 128,38 128,46' fill='#222'/><text x='98' y='35' font-size='10' text-anchor='middle' fill='#222'>ただ1つ決まる</text><rect x='138' y='24' width='48' height='36' rx='4' fill='none' stroke='#d32f2f' stroke-width='2'/><text x='162' y='46' font-size='12' text-anchor='middle' fill='#d32f2f' font-weight='bold'>出力 y</text><text x='14' y='84' font-size='11' fill='#222' font-weight='bold'>・変数：いろいろな値をとる文字（x, y）</text><text x='14' y='108' font-size='11' fill='#d32f2f' font-weight='bold'>・関数：x を決めると y がただ1つ決まる関係</text></svg><p><strong>【合言葉】</strong> $x$ が決まれば $y$ も $1$ つに決まるのが「関数」！</p></div>",
+          "hint_html": "<p>入力 $x$（青）に対して出力 $y$（赤）がただ1つに決まる対応図をノートに写そう。</p>",
+          "answer_html": "<p><strong>板書確認：</strong> 長方形の縦の長さだけを決めても横の長さが分からなければ面積は決まらないので、面積は縦の長さの関数ではない。</p>"
+        },
+        "scene-practice": {
+          "problem_html": "<p><strong>【練習】</strong> 次の(1)〜(3)で、$y$ は $x$ の関数であるといえますか。</p><p>(1) 半径 $x\\text{cm}$ の円の面積は $y\\text{cm}^2$ である。</p><p>(2) $20\\text{km}$ はなれた目的地へ時速 $x\\text{km}$ で行くと $y$ 時間かかる。</p><p>(3) $x$ 歳の人の身長は $y\\text{cm}$ である。</p>",
+          "hint_html": "<p>(3) 同じ年齢でも人によって身長はさまざまなので、$1$ つには決まらないね。</p>",
+          "answer_html": "<p>(1) <strong>いえる</strong> (2) <strong>いえる</strong> (3) <strong>いえない</strong></p>"
         }
       }
     },
     {
       "hour": 2,
-      "pages": "p.120～123",
-      "topic": "１　関数（関数と変域）",
+      "pages": "p.121〜123",
+      "topic": "変域と数直線上の表し方（●と○）",
       "scenes": {
         "scene-note": {
-          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> １　関数の確認と演習</p><p><strong>【単元】</strong> 4章 比例と反比例 ／ １　関数（教科書 p.120～123）</p><ul><li>１　関数の要点を確認する</li></ul></div>",
-          "hint_html": "<p>教科書 p.120～123 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
-          "answer_html": "<p><strong>学習目標：</strong>１　関数の確認と演習</p>"
+          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 「変域」を不等号と数直線で表そう。</p><svg viewBox='0 0 200 130' width='200' height='130' style='display:block;margin:6px auto;'><text x='14' y='22' font-size='11' fill='#222' font-weight='bold'>変域：変数のとりうる値の範囲</text><line x1='24' y1='46' x2='176' y2='46' stroke='#222' stroke-width='1.5'/><line x1='54' y1='46' x2='146' y2='46' stroke='#d32f2f' stroke-width='4'/><circle cx='54' cy='46' r='4.5' fill='#fff' stroke='#d32f2f' stroke-width='2'/><circle cx='146' cy='46' r='4.5' fill='#d32f2f'/><text x='54' y='64' font-size='11' text-anchor='middle' fill='#222'>0</text><text x='146' y='64' font-size='11' text-anchor='middle' fill='#222'>5</text><text x='100' y='84' font-size='12' text-anchor='middle' fill='#d32f2f' font-weight='bold'>0 &lt; x ≦ 5（0より大きく5以下）</text><text x='14' y='106' font-size='10' fill='#1976d2' font-weight='bold'>・端の数を含む（≦, ≧）→ 黒丸 ●</text><text x='14' y='122' font-size='10' fill='#d32f2f' font-weight='bold'>・端の数を含まない（&lt;, &gt;）→ 白丸 ○</text></svg><p><strong>【合言葉】</strong> 含むなら黒丸 $\\bullet$、含まないなら白丸 $\\circ$！</p></div>",
+          "hint_html": "<p>数直線の端で「その数を含むとき（$\\leqq,\\ \\geqq$）は $\\bullet$」「含まないとき（$\\lt,\\ \\gt$）は $\\circ$」を使うルールを写そう。</p>",
+          "answer_html": "<p><strong>板書確認：</strong> 水そうが $0$ 分から $60$ 分で満水になるときの時間の変域は $0\\leqq x\\leqq 60$、水の深さの変域は $0\\leqq y\\leqq 180$ となる。</p>"
+        },
+        "scene-practice": {
+          "problem_html": "<p><strong>【練習】</strong> 次の変域を、不等号を使って表しなさい。</p><p>(1) 変数 $x$ が $4$ 未満の範囲の値をとるとき</p><p>(2) 変数 $x$ が $0$ より大きく $5$ 以下の範囲の値をとるとき</p><p>(3) 空の水そうに $180\\text{cm}$ の深さまで水を入れるときの水の深さ $y\\text{cm}$ の変域</p>",
+          "hint_html": "<p>(1)「未満」はその数を含まないよ。(3) 最初は $0\\text{cm}$、満水は $180\\text{cm}$ だね。</p>",
+          "answer_html": "<p>(1) <strong>$x\\lt 4$</strong> (2) <strong>$0\\lt x\\leqq 5$</strong> (3) <strong>$0\\leqq y\\leqq 180$</strong></p>"
         }
       }
     },
     {
       "hour": 3,
-      "pages": "p.120～123",
-      "topic": "１　関数（関数と変域）",
+      "pages": "p.124",
+      "topic": "比例の式と比例定数（y = ax）",
       "scenes": {
         "scene-note": {
-          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 身のまわりの問題を解決するために、関数の関係にある2つの数量を見つけることがよう</p><p><strong>【単元】</strong> 4章 比例と反比例 ／ １　関数（教科書 p.120～123）</p><ul><li>シュレッダーで裁断された紙の量と関数の関係にある数量を考える。</li></ul></div>",
-          "hint_html": "<p>教科書 p.120～123 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
-          "answer_html": "<p><strong>学習目標：</strong>身のまわりの問題を解決するために、関数の関係にある2つの数量を見つけることができる。</p>"
+          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 「比例」の式と「比例定数」を確認しよう。</p><svg viewBox='0 0 200 130' width='200' height='130' style='display:block;margin:6px auto;'><rect x='24' y='14' width='152' height='36' rx='4' fill='none' stroke='#d32f2f' stroke-width='2'/><text x='100' y='37' font-size='14' text-anchor='middle' fill='#d32f2f' font-weight='bold'>比例の式： y = ax</text><text x='14' y='72' font-size='11' fill='#222' font-weight='bold'>・a は決まった数（定数）→ 比例定数</text><text x='14' y='94' font-size='11' fill='#1976d2' font-weight='bold'>・x≠0 のとき、商 y/x の値は一定で a に等しい</text><text x='14' y='116' font-size='10' fill='#222'>例：縦4cm、横xcmの長方形の面積 → y = 4x (a=4)</text></svg><p><strong>【合言葉】</strong> 比例は $y=ax$、わり算 $\\dfrac{y}{x}$ がいつも一定！</p></div>",
+          "hint_html": "<p>一定の数やそれを表す文字を「定数」といい、比例の式 $y=ax$ の $a$ を「比例定数」というよ。</p>",
+          "answer_html": "<p><strong>板書確認：</strong> 時速 $4\\text{km}$ で $x$ 時間歩いた道のり $y\\text{km}$ は $y=4x$ で、比例定数 $4$ は「歩く速さ」を表している。</p>"
+        },
+        "scene-practice": {
+          "problem_html": "<p><strong>【練習】</strong> 次の(1)(2)について、$y$ を $x$ の式で表し、$y$ が $x$ に比例することを示しなさい。また、その比例定数をいいなさい。</p><p>(1) 底辺が $12\\text{cm}$、高さが $x\\text{cm}$ の平行四辺形の面積は $y\\text{cm}^2$ である。</p><p>(2) 時速 $4\\text{km}$ で $x$ 時間歩いたら $y\\text{km}$ 進んだ。</p>",
+          "hint_html": "<p>$y=ax$ の形で表されることを示し、$x$ の前の数が比例定数になるよ。</p>",
+          "answer_html": "<p>(1) <strong>$y=12x$</strong>（$y=ax$ の形なので比例する／比例定数：<strong>$12$</strong>）</p><p>(2) <strong>$y=4x$</strong>（$y=ax$ の形なので比例する／比例定数：<strong>$4$</strong>）</p>"
         }
       }
     },
     {
       "hour": 4,
-      "pages": "p.124～125",
-      "topic": "２　比例と反比例（関数と変域）",
+      "pages": "p.125",
+      "topic": "反比例の式と比例定数（y = a/x）",
       "scenes": {
         "scene-note": {
-          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 比例の意味を理解し、比例の関係を式に表すことができる。また、反比例の意味を理解し、反比例の関係を式に表すことがよう</p><p><strong>【単元】</strong> 4章 比例と反比例 ／ ２　比例と反比例（教科書 p.124～125）</p><ul><li>比例の意味を知る。</li><li>yをxの式で表して、yがxに比例するかどうかを調べる。</li><li>反比例の意味を知る。</li><li>yをxの式で表して、yがxに反比例するかどうかを調べる。</li></ul><p><strong>【用語・記号】</strong> yはxに比例する、比例定数（比例）、yはxに反比例する、比例定数（反比例）</p></div>",
-          "hint_html": "<p>教科書 p.124～125 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
-          "answer_html": "<p><strong>学習目標：</strong>比例の意味を理解し、比例の関係を式に表すことができる。また、反比例の意味を理解し、反比例の関係を式に表すことができる。</p>"
+          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 「反比例」の式と「比例定数」を確認しよう。</p><svg viewBox='0 0 200 130' width='200' height='130' style='display:block;margin:6px auto;'><rect x='24' y='14' width='152' height='36' rx='4' fill='none' stroke='#1976d2' stroke-width='2'/><text x='100' y='37' font-size='14' text-anchor='middle' fill='#1976d2' font-weight='bold'>反比例の式： y = a / x</text><text x='14' y='72' font-size='11' fill='#222' font-weight='bold'>・反比例でも定数 a を 比例定数 という</text><text x='14' y='94' font-size='11' fill='#d32f2f' font-weight='bold'>・積 xy の値は一定で、比例定数 a に等しい</text><text x='14' y='116' font-size='10' fill='#222'>例：面積18cm²の長方形 (横x, 縦y) → xy=18, y=18/x</text></svg><p><strong>【合言葉】</strong> 反比例は $y=\\dfrac{a}{x}$、かけ算 $xy$ がいつも一定！</p></div>",
+          "hint_html": "<p>反比例の式 $y=\\dfrac{a}{x}$ の分子 $a$ も「比例定数」と呼ぶこと、$x$ と $y$ の積 $xy$ が一定になることを写そう。</p>",
+          "answer_html": "<p><strong>板書確認：</strong> 比例は「商 $\\dfrac{y}{x}$ が一定」、反比例は「積 $xy$ が一定」と対比して覚えると見分けやすい。</p>"
+        },
+        "scene-practice": {
+          "problem_html": "<p><strong>【練習】</strong> 次の(1)(2)について、$y$ を $x$ の式で表し、$y$ が $x$ に反比例することを示しなさい。また、その比例定数をいいなさい。</p><p>(1) 面積が $8\\text{cm}^2$ の平行四辺形の底辺を $x\\text{cm}$ とすると、高さは $y\\text{cm}$ になる。</p><p>(2) $120\\text{cm}$ のひもを $x$ 等分すると、$1$ 本の長さは $y\\text{cm}$ になる。</p>",
+          "hint_html": "<p>(1) 底辺 $\\times$ 高さ $=$ 面積 より $xy=8$ となるね。</p>",
+          "answer_html": "<p>(1) <strong>$y=\\dfrac{8}{x}$</strong>（$y=\\dfrac{a}{x}$ の形なので反比例する／比例定数：<strong>$8$</strong>）</p><p>(2) <strong>$y=\\dfrac{120}{x}$</strong>（$y=\\dfrac{a}{x}$ の形なので反比例する／比例定数：<strong>$120$</strong>）</p>"
         }
       }
     },
     {
       "hour": 5,
       "pages": "p.126",
-      "topic": "基本の問題（関数と変域）",
+      "topic": "1節 関数と比例・反比例 基本の問題",
       "scenes": {
         "scene-note": {
-          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 基本の問題の確認と演習</p><p><strong>【単元】</strong> 4章 比例と反比例 ／ 基本の問題（教科書 p.126）</p><ul><li>基本の問題の要点を確認する</li></ul></div>",
-          "hint_html": "<p>教科書 p.126 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
-          "answer_html": "<p><strong>学習目標：</strong>基本の問題の確認と演習</p>"
+          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 比例・反比例・その他の関数を見分けよう。</p><svg viewBox='0 0 200 130' width='200' height='130' style='display:block;margin:6px auto;'><text x='12' y='24' font-size='11' fill='#d32f2f' font-weight='bold'>① 比例：y = ax（直径xcmの円周 → y = πx）</text><text x='12' y='50' font-size='11' fill='#1976d2' font-weight='bold'>② 反比例：y = a/x（1200mを分速xm → y = 1200/x）</text><text x='12' y='76' font-size='11' fill='#222' font-weight='bold'>③ 関数だが比例・反比例ではない例：</text><text x='22' y='96' font-size='10' fill='#222'>縦4cm・横xcmの長方形の周 → y = 2x + 8</text><text x='22' y='116' font-size='10' fill='#222'>（x=0 で y=8 なので比例ではない）</text></svg><p><strong>【合言葉】</strong> 式を作って $y=ax$ か $y=\\dfrac{a}{x}$ の形か確認！</p></div>",
+          "hint_html": "<p>p.126 基本の問題 2・3・4 の3つの代表パターンを並べて整理しておこう。</p>",
+          "answer_html": "<p><strong>板書確認：</strong> 直径 $x\\text{cm}$ の円の周の長さは $y=\\pi x$ となり、比例定数は円周率 $\\pi$ である。</p>"
+        },
+        "scene-practice": {
+          "problem_html": "<p><strong>【練習】</strong> 次の問いに答えなさい。</p><p>(1) 縦が $4\\text{cm}$、横が $x\\text{cm}$ の長方形の周の長さを $y\\text{cm}$ とするとき、$y$ を $x$ の式で表しなさい。</p><p>(2) 直径が $x\\text{cm}$ の円の周の長さを $y\\text{cm}$ とするとき、$y$ を $x$ の式で表し、比例定数をいいなさい。</p><p>(3) $1200\\text{m}$ の道のりを分速 $x\\text{m}$ で歩くときにかかる時間 $y$ 分を、$x$ の式で表しなさい。</p>",
+          "hint_html": "<p>(1) 長方形の周の長さは $(\\text{縦}+\\text{横})\\times 2$ だよ。</p>",
+          "answer_html": "<p>(1) <strong>$y=2x+8$</strong>（または $y=8+2x$） (2) <strong>$y=\\pi x$</strong>、比例定数：<strong>$\\pi$</strong> (3) <strong>$y=\\dfrac{1200}{x}$</strong></p>"
         }
       }
     }

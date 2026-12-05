@@ -3,41 +3,73 @@
   "grade": 1,
   "unit": "1章 正負の数",
   "title": "正の数・負の数",
+  "subtitle": "0より小さい数の表し方と、数直線を使った数の大小・絶対値を理解する",
   "total_hours": 3,
+  "stage_type": "jxg",
   "lessons": [
     {
       "hour": 1,
-      "pages": "p.19～21",
-      "topic": "小さい数から大きい数をひくには？（正の数・負の数）",
+      "pages": "p.19〜21",
+      "topic": "小さい数から大きい数をひくには？（0より小さい数）",
       "scenes": {
+        "scene-explore": {
+          "problem_html": "<p><strong>【課題】</strong> 1月の予想最低気温（那覇 $14^\\circ\\text{C}$、青森 $0^\\circ\\text{C}$、札幌 $-2^\\circ\\text{C}$、釧路 $-3^\\circ\\text{C}$）を調べよう。</p><p>もっとも高い那覇（$14^\\circ\\text{C}$）と、もっとも低い釧路（$-3^\\circ\\text{C}$）の気温の差は何度でしょうか。</p>",
+          "hint_html": "<p>$0^\\circ\\text{C}$ をさかい目にして、$0^\\circ\\text{C}$ より上（$14^\\circ\\text{C}$ 分）と、$0^\\circ\\text{C}$ より下（$3^\\circ\\text{C}$ 分）を合わせて考えよう。</p>",
+          "answer_html": "<p><strong>答え：</strong> $14 + 3 = 17$ より、<strong>$17^\\circ\\text{C}$</strong></p><p>釧路の $-3^\\circ\\text{C}$ は、$0^\\circ\\text{C}$ より $3^\\circ\\text{C}$ 低い気温を表している。</p>"
+        },
         "scene-note": {
-          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 正負の数の必要性と意味をよう</p><p><strong>【単元】</strong> 1章 正負の数 ／ 小さい数から大きい数をひくには？（教科書 p.19～21）</p><ul><li>ひき算の九九表を完成させるためには、どんな数が必要であるかを考える。</li><li>0より小さい数を身のまわりから探し、気温を例にして「－」のついた数がどんなことを表しているかを考える。</li><li>＋、－の符号や正の数、負の数の意味を知る。</li></ul><p><strong>【用語・記号】</strong> －、マイナス、＋、プラス、正の符号、負の符号、正の数、負の数</p></div>",
-          "hint_html": "<p>教科書 p.19～21 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
-          "answer_html": "<p><strong>学習目標：</strong>正負の数の必要性と意味を理解する。</p>"
+          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> $0$ より小さい数の表し方を知ろう。</p><svg viewBox='0 0 200 130' width='200' height='130' style='display:block;margin:6px auto;'><line x1='70' y1='15' x2='70' y2='115' stroke='#222' stroke-width='2'/><line x1='55' y1='65' x2='85' y2='65' stroke='#222' stroke-width='2'/><text x='32' y='69' font-size='12' fill='#222'>0℃</text><line x1='70' y1='25' x2='70' y2='65' stroke='#d32f2f' stroke-width='6'/><circle cx='70' cy='25' r='4' fill='#d32f2f'/><text x='92' y='30' font-size='12' fill='#d32f2f' font-weight='bold'>+14℃（14℃高い）</text><line x1='70' y1='65' x2='70' y2='95' stroke='#1976d2' stroke-width='6'/><circle cx='70' cy='95' r='4' fill='#1976d2'/><text x='92' y='99' font-size='12' fill='#1976d2' font-weight='bold'>-3℃（3℃低い）</text><text x='18' y='122' font-size='11' fill='#222'>那覇と釧路の差：14 + 3 = 17℃</text></svg><p><strong>【合言葉】</strong> $0$ より小さい数は「$-$」をつけて表す。</p></div>",
+          "hint_html": "<p>赤（$0^\\circ\\text{C}$ より高い）と青（$0^\\circ\\text{C}$ より低い）の2色で色分けして写そう。</p>",
+          "answer_html": "<p><strong>板書確認：</strong> $0$ を基準にすると、小さい数から大きい数をひく計算（$4-5=-1$ など）もできるようになる。</p>"
+        },
+        "scene-practice": {
+          "problem_html": "<p><strong>【練習】</strong> 次の気温は、$0^\\circ\\text{C}$ より何$^\\circ\\text{C}$ 高い、または低い気温を表していますか。</p><p>(1) $-2^\\circ\\text{C}$  (2) $-5.5^\\circ\\text{C}$  (3) $0^\\circ\\text{C}$ と $-4^\\circ\\text{C}$ の気温の差</p>",
+          "hint_html": "<p>(1)(2) 「$-$」のあとの数字を見て、「$0^\\circ\\text{C}$ より 〇$^\\circ\\text{C}$ 低い」と答えよう。</p>",
+          "answer_html": "<p>(1) $0^\\circ\\text{C}$ より $2^\\circ\\text{C}$ 低い気温</p><p>(2) $0^\\circ\\text{C}$ より $5.5^\\circ\\text{C}$ 低い気温</p><p>(3) $4^\\circ\\text{C}$ の差</p>"
         }
       }
     },
     {
       "hour": 2,
-      "pages": "p.22～24",
-      "topic": "１　符号のついた数（正の数・負の数）",
+      "pages": "p.22〜24",
+      "topic": "１ 符号のついた数（正の数・負の数と基準とのちがい）",
       "scenes": {
         "scene-note": {
-          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 反対の性質をもつ量や基準とのちがいを、正負の数を用いて表すことがよう</p><p><strong>【単元】</strong> 1章 正負の数 ／ １　符号のついた数（教科書 p.22～24）</p><ul><li>反対の性質をもつ量や基準とのちがいを、正負の数を使って表す。</li><li>正負の数で表された数量の意味を読みとる。</li></ul></div>",
-          "hint_html": "<p>教科書 p.22～24 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
-          "answer_html": "<p><strong>学習目標：</strong>反対の性質をもつ量や基準とのちがいを、正負の数を用いて表すことができる。</p>"
+          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 符号 $+$、$-$ を使って反対の量を表そう。</p><svg viewBox='0 0 200 130' width='200' height='130' style='display:block;margin:6px auto;'><rect x='8' y='12' width='82' height='44' rx='4' fill='none' stroke='#1976d2' stroke-width='1.5'/><text x='49' y='28' font-size='11' text-anchor='middle' fill='#1976d2' font-weight='bold'>負の整数</text><text x='49' y='46' font-size='11' text-anchor='middle' fill='#1976d2'>-3, -2, -1</text><text x='98' y='38' font-size='12' text-anchor='middle' fill='#222' font-weight='bold'>0</text><rect x='106' y='12' width='86' height='44' rx='4' fill='none' stroke='#d32f2f' stroke-width='1.5'/><text x='149' y='28' font-size='11' text-anchor='middle' fill='#d32f2f' font-weight='bold'>正の整数(自然数)</text><text x='149' y='46' font-size='11' text-anchor='middle' fill='#d32f2f'>+1, +2, +3</text><line x1='15' y1='86' x2='185' y2='86' stroke='#222' stroke-width='1.5'/><circle cx='100' cy='86' r='3.5' fill='#222'/><text x='100' y='77' font-size='10' text-anchor='middle' fill='#222'>基準(0)</text><text x='45' y='105' font-size='11' text-anchor='middle' fill='#1976d2' font-weight='bold'>← -57m(海面下)</text><text x='150' y='105' font-size='11' text-anchor='middle' fill='#d32f2f' font-weight='bold'>+41m(標高) →</text></svg><p><strong>【合言葉】</strong> $0$ は正でも負でもない。自然数は正の整数。</p></div>",
+          "hint_html": "<p>「自然数＝正の整数」であることと、$0$ がどちらにも入らないことを赤・青で区別しよう。</p>",
+          "answer_html": "<p><strong>板書確認：</strong> 基準より増えた・遅い・高いは $+$、減った・早い・低いは $-$ で表す。</p>"
+        },
+        "scene-practice": {
+          "problem_html": "<p><strong>【練習】</strong> 次の数量を、正の符号 $+$、負の符号 $-$ をつけて表しなさい。</p><p>(1) 海面より $3776\\text{m}$ 高い富士山の標高</p><p>(2) 海面より $9780\\text{m}$ 深い海溝の水深</p><p>(3) 去年の人数 $142$ 人を基準にした、今年の $131$ 人のちがい</p>",
+          "hint_html": "<p>(3) 去年より何人減ったかを考えて、減った分には「$-$」をつけよう。</p>",
+          "answer_html": "<p>(1) <strong>$+3776\\text{m}$</strong> (2) <strong>$-9780\\text{m}$</strong> (3) <strong>$-11$ 人</strong>（$11$ 人減った）</p>"
+        },
+        "scene-explain": {
+          "problem_html": "<p><strong>【説明しよう】</strong> 次の 6 つの数から、<strong>自然数</strong>をすべて選び、なぜ他の数は自然数ではないのかを説明しよう。</p><p>$$-4,\\quad +6,\\quad 0,\\quad +2.5,\\quad -\\frac{1}{3},\\quad 9$$</p>",
+          "hint_html": "<p>自然数とは「正の整数」のこと。$0$ や小数・分数・負の数は入るかな？</p>",
+          "answer_html": "<p><strong>自然数：</strong> <strong>$+6,\\ 9$</strong></p><p><strong>説明例：</strong> 自然数は「正の整数」のことなので、負の数（$-4,\\ -\\frac{1}{3}$）、正でも負でもない $0$、小数（$+2.5$）は自然数ではありません。</p>"
         }
       }
     },
     {
       "hour": 3,
-      "pages": "p.25～27",
-      "topic": "２　数の大小（正の数・負の数）",
+      "pages": "p.25〜27",
+      "topic": "２ 数の大小と絶対値",
       "scenes": {
+        "scene-manipulate": {
+          "problem_html": "<p><strong>【観察】</strong> 数直線上で、原点 $0$ からの距離が $3$ である点を左右に探そう。</p><p>また、$-1$ と $-3$、$-11$ と $-15$ のどちらが数直線の<strong>右側</strong>にあるか比べよう。</p>",
+          "hint_html": "<p>$0$ から左へ進むほど数は小さくなる。$-15$ は $-11$ よりさらに左にあるね。</p>",
+          "answer_html": "<p>・原点からの距離（絶対値）が $3$ の数は <strong>$+3$ と $-3$</strong>。</p><p>・$-1$ は $-3$ より右にあるので $-3 \\lt -1$。$-15$ は $-11$ より左にあるので $-15 \\lt -11$。</p>"
+        },
         "scene-note": {
-          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 正負の数を数直線上に表すことができる。また、数直線を使って正負の数の大小を考え、その関係を不等号を使って表すことがよう</p><p><strong>【単元】</strong> 1章 正負の数 ／ ２　数の大小（教科書 p.25～27）</p><ul><li>算数で学習した数直線を負の数の範囲にひろげる。</li><li>正負の数を数直線上に表す。</li><li>数直線を使って正負の数の大小を考え、その関係を不等号を使って表す。</li></ul><p><strong>【用語・記号】</strong> 原点、正の方向、負の方向</p></div>",
-          "hint_html": "<p>教科書 p.25～27 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
-          "answer_html": "<p><strong>学習目標：</strong>正負の数を数直線上に表すことができる。また、数直線を使って正負の数の大小を考え、その関係を不等号を使って表すことができる。</p>"
+          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 数直線と絶対値で数の大小を比べよう。</p><svg viewBox='0 0 200 130' width='200' height='130' style='display:block;margin:6px auto;'><text x='35' y='20' font-size='10' fill='#1976d2' font-weight='bold'>← 小さい（負の方向）</text><text x='115' y='20' font-size='10' fill='#d32f2f' font-weight='bold'>大きい（正の方向）→</text><line x1='12' y1='58' x2='188' y2='58' stroke='#222' stroke-width='1.5'/><polygon points='188,58 181,54 181,62' fill='#222'/><line x1='100' y1='52' x2='100' y2='64' stroke='#222' stroke-width='2'/><text x='100' y='76' font-size='11' text-anchor='middle' fill='#222' font-weight='bold'>0(原点)</text><circle cx='46' cy='58' r='4' fill='#1976d2'/><text x='46' y='76' font-size='11' text-anchor='middle' fill='#1976d2' font-weight='bold'>-3</text><circle cx='154' cy='58' r='4' fill='#d32f2f'/><text x='154' y='76' font-size='11' text-anchor='middle' fill='#d32f2f' font-weight='bold'>+3</text><path d='M 46,52 Q 73,34 100,52' fill='none' stroke='#1976d2' stroke-width='1.5' stroke-dasharray='3,2'/><text x='73' y='39' font-size='10' text-anchor='middle' fill='#1976d2'>絶対値 3</text><path d='M 100,52 Q 127,34 154,52' fill='none' stroke='#d32f2f' stroke-width='1.5' stroke-dasharray='3,2'/><text x='127' y='39' font-size='10' text-anchor='middle' fill='#d32f2f'>絶対値 3</text><text x='100' y='100' font-size='11' text-anchor='middle' fill='#222'>例：-3 &lt; 0 &lt; +2 ／ -15 &lt; -11</text></svg><p><strong>【合言葉】</strong> 右ほど大。負の数は絶対値が大ほど小。</p></div>",
+          "hint_html": "<p>原点 $0$ からの距離（絶対値）を点線の山で描き、不等号の向きをそろえて写そう。</p>",
+          "answer_html": "<p><strong>板書確認：</strong> 3つの数の大小は、小さい順（$-3 \\lt -2 \\lt +4$）か大きい順（$+4 \\gt -2 \\gt -3$）に不等号の向きをそろえる。</p>"
+        },
+        "scene-practice": {
+          "problem_html": "<p><strong>【練習】</strong> 次の問いに答えなさい。</p><p>(1) $-10$ の絶対値をいいなさい。</p><p>(2) 絶対値が $7$ である数をすべていいなさい。</p><p>(3) $-3,\\ +4,\\ -2$ の大小を、不等号を使って表しなさい。</p>",
+          "hint_html": "<p>(2) 原点から右に $7$ と左に $7$ の2つあるよ。(3) 小さい順に左から並べよう。</p>",
+          "answer_html": "<p>(1) <strong>$10$</strong> (2) <strong>$+7,\\ -7$</strong> (3) <strong>$-3 \\lt -2 \\lt +4$</strong>（または $+4 \\gt -2 \\gt -3$）</p>"
         }
       }
     }

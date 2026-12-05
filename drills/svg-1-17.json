@@ -2,30 +2,42 @@
   "unit_id": "svg-1-17",
   "grade": 1,
   "unit": "4章 比例と反比例",
-  "title": "座標軸・座標",
+  "title": "比例の表・式と座標",
+  "subtitle": "負の数にひろげた比例の性質と式の求め方、および座標軸と点の座標の読み方を理解する",
   "total_hours": 2,
+  "stage_type": "jxg",
   "lessons": [
     {
       "hour": 1,
-      "pages": "p.127",
-      "topic": "負の数の世界へひろげてみよう（座標軸・座標）",
+      "pages": "p.127〜129",
+      "topic": "負の数にひろげた比例の性質と比例の式の求め方",
       "scenes": {
         "scene-note": {
-          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> xの変域や比例定数を負の数にひろげても、比例の性質が成り立つことをよう</p><p><strong>【単元】</strong> 4章 比例と反比例 ／ 負の数の世界へひろげてみよう（教科書 p.127）</p><ul><li>算数で学習した比例の性質やグラフの特徴を振り返る。</li><li>xの変域や比例定数のとりうる範囲を負の数にひろげても、比例の性質が成り立つかどうかを調べる。</li></ul></div>",
-          "hint_html": "<p>教科書 p.127 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
-          "answer_html": "<p><strong>学習目標：</strong>xの変域や比例定数を負の数にひろげても、比例の性質が成り立つことを理解する。</p>"
+          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 負の数の比例の性質と式の求め方を学ぼう。</p><svg viewBox='0 0 200 130' width='200' height='130' style='display:block;margin:6px auto;'><text x='12' y='22' font-size='10' fill='#222' font-weight='bold'>負の変域・負の比例定数でも同じ性質が成り立つ：</text><text x='16' y='40' font-size='10' fill='#1976d2' font-weight='bold'>・x が 2倍, 3倍… になると y も 2倍, 3倍… になる</text><line x1='10' y1='50' x2='190' y2='50' stroke='#222' stroke-width='1' stroke-dasharray='3,2'/><text x='12' y='68' font-size='11' fill='#d32f2f' font-weight='bold'>例：y は x に比例し、x = 2 のとき y = -6</text><text x='20' y='88' font-size='11' fill='#222'>y = ax に x = 2, y = -6 を代入すると</text><text x='20' y='108' font-size='11' fill='#222'>-6 = 2a → a = -3 </text><text x='130' y='108' font-size='12' fill='#d32f2f' font-weight='bold'>答：y = -3x</text></svg><p><strong>【合言葉】</strong> 「$y$ は $x$ に比例」と見たらまず $y=ax$ とおく！</p></div>",
+          "hint_html": "<p>比例定数 $a$ が負の数（例：$y=-2x$）であっても、$x$ が $2$ 倍・$3$ 倍になると $y$ も $2$ 倍・$3$ 倍になることを押さえよう。</p>",
+          "answer_html": "<p><strong>板書確認：</strong> $a=\\dfrac{y}{x}$ の関係から、$a=\\dfrac{-6}{2}=-3$ と直接比例定数を求めてもよい。</p>"
+        },
+        "scene-practice": {
+          "problem_html": "<p><strong>【練習】</strong> $y$ は $x$ に比例するとき、次のそれぞれの場合について、$y$ を $x$ の式で表しなさい。</p><p>(1) $x=2$ のとき $y=-8$  (2) $x=3$ のとき $y=15$  (3) $x=-8$ のとき $y=4$</p>",
+          "hint_html": "<p>(3) $4 = -8a$ を解くと、$a = -\\dfrac{4}{8} = -\\dfrac{1}{2}$ になるよ。</p>",
+          "answer_html": "<p>(1) <strong>$y=-4x$</strong> (2) <strong>$y=5x$</strong> (3) <strong>$y=-\\dfrac{1}{2}x$</strong></p>"
         }
       }
     },
     {
       "hour": 2,
-      "pages": "p.128～129",
-      "topic": "１　比例の表と式（座標軸・座標）",
+      "pages": "p.130〜131",
+      "topic": "座標軸と点の座標の読み方・とり方",
       "scenes": {
         "scene-note": {
-          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> yがxに比例するとき、1組のx、yの値から、比例の式を求めることがよう</p><p><strong>【単元】</strong> 4章 比例と反比例 ／ １　比例の表と式（教科書 p.128～129）</p><ul><li>xの変域や比例定数が負の数の場合をふくめた比例の式を考える。</li></ul></div>",
-          "hint_html": "<p>教科書 p.128～129 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
-          "answer_html": "<p><strong>学習目標：</strong>yがxに比例するとき、1組のx、yの値から、比例の式を求めることができる。</p>"
+          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 「座標」を使って平面上の点の位置を表そう。</p><svg viewBox='0 0 200 130' width='200' height='130' style='display:block;margin:6px auto;'><line x1='20' y1='75' x2='175' y2='75' stroke='#222' stroke-width='1.5'/><polygon points='175,75 169,72 169,78' fill='#222'/><text x='182' y='78' font-size='10' fill='#222' font-weight='bold'>x軸</text><line x1='85' y1='115' x2='85' y2='14' stroke='#222' stroke-width='1.5'/><polygon points='85,14 82,20 88,20' fill='#222'/><text x='85' y='10' font-size='10' text-anchor='middle' fill='#222' font-weight='bold'>y軸</text><text x='76' y='87' font-size='10' fill='#222'>O(0,0)</text><line x1='135' y1='75' x2='135' y2='35' stroke='#d32f2f' stroke-width='1.5' stroke-dasharray='3,2'/><line x1='85' y1='35' x2='135' y2='35' stroke='#1976d2' stroke-width='1.5' stroke-dasharray='3,2'/><circle cx='135' cy='35' r='3.5' fill='#222'/><text x='142' y='30' font-size='11' fill='#222' font-weight='bold'>P(4, 3)</text><text x='135' y='87' font-size='10' text-anchor='middle' fill='#d32f2f' font-weight='bold'>x座標</text><text x='70' y='38' font-size='10' text-anchor='end' fill='#1976d2' font-weight='bold'>y座標</text></svg><p><strong>【合言葉】</strong> 座標は $(x\\text{座標},\\ y\\text{座標})$ で「横 $\\rightarrow$ 縦」の順！</p></div>",
+          "hint_html": "<p>横の数直線を $x$ 軸、縦の数直線を $y$ 軸、交点 $O(0,0)$ を原点と呼ぶことを図とともに写そう。</p>",
+          "answer_html": "<p><strong>板書確認：</strong> $x$ 軸上の点は $y$ 座標が $0$（例：$(4,0)$）、$y$ 軸上の点は $x$ 座標が $0$（例：$(0,-2)$）になる。</p>"
+        },
+        "scene-practice": {
+          "problem_html": "<p><strong>【練習】</strong> 次の点の座標を答えなさい。</p><p>(1) 原点 $O$ から右へ $3$、上へ $2$ 進んだ点 $A$</p><p>(2) 原点 $O$ から左へ $2$、上へ $3$ 進んだ点 $B$</p><p>(3) 原点 $O$ から左へ $4$、下へ $3$ 進んだ点 $C$</p><p>(4) 原点 $O$ から左へ $3$ 進んだ $x$ 軸上の点 $F$</p>",
+          "hint_html": "<p>右・上はプラス、左・下はマイナスで表すよ。</p>",
+          "answer_html": "<p>(1) <strong>$A(3,\\ 2)$</strong> (2) <strong>$B(-2,\\ 3)$</strong> (3) <strong>$C(-4,\\ -3)$</strong> (4) <strong>$F(-3,\\ 0)$</strong></p>"
         }
       }
     }

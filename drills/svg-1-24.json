@@ -3,29 +3,41 @@
   "grade": 1,
   "unit": "5章 平面図形",
   "title": "垂直二等分線の作図",
+  "subtitle": "交わる2つの円の対称性を利用して、線分の垂直二等分線の作図手順と性質を理解する",
   "total_hours": 2,
+  "stage_type": "jxg",
   "lessons": [
     {
       "hour": 1,
-      "pages": "p.169",
-      "topic": "正六角形を正確にかくには？（垂直二等分線の作図）",
+      "pages": "p.171・175〜176",
+      "topic": "交わる2つの円の性質と垂直二等分線の作図",
       "scenes": {
         "scene-note": {
-          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 作図における定規とコンパスの役割と使い方を理解し、簡単な作図がよう</p><p><strong>【単元】</strong> 5章 平面図形 ／ 正六角形を正確にかくには？（教科書 p.169）</p><ul><li>定規とコンパスを使って正六角形をかき、それがかけるわけを説明する。</li><li>作図における定規とコンパスの役割と使い方を知り、簡単な作図をする。</li></ul><p><strong>【用語・記号】</strong> 弧ＡＢ、弧の記号、弦</p></div>",
-          "hint_html": "<p>教科書 p.169 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
-          "answer_html": "<p><strong>学習目標：</strong>作図における定規とコンパスの役割と使い方を理解し、簡単な作図ができる。</p>"
+          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 「垂直二等分線」の作図手順を覚えよう。</p><svg viewBox='0 0 200 130' width='200' height='130' style='display:block;margin:6px auto;'><line x1='35' y1='65' x2='165' y2='65' stroke='#222' stroke-width='2'/><circle cx='35' cy='65' r='3' fill='#222'/><text x='25' y='69' font-size='10' fill='#222'>A</text><circle cx='165' cy='65' r='3' fill='#222'/><text x='174' y='69' font-size='10' fill='#222'>B</text><path d='M 85 18 A 70 70 0 0 1 85 112' fill='none' stroke='#1976d2' stroke-width='1.5'/><path d='M 115 18 A 70 70 0 0 0 115 112' fill='none' stroke='#1976d2' stroke-width='1.5'/><line x1='100' y1='12' x2='100' y2='118' stroke='#d32f2f' stroke-width='2'/><text x='107' y='26' font-size='10' fill='#d32f2f' font-weight='bold'>P</text><text x='107' y='108' font-size='10' fill='#d32f2f' font-weight='bold'>Q</text><text x='100' y='127' font-size='10' text-anchor='middle' fill='#222' font-weight='bold'>① A, Bから等しい半径の弧(青) → ② 交点P, Qを結ぶ(赤)</text></svg><p><strong>【合言葉】</strong> 両端 $A,\\ B$ から同じ半径で上下にバツ印！</p></div>",
+          "hint_html": "<p>コンパスの開き具合は「線分 $AB$ の半分より大きく」とって、$A$ と $B$ で同じ半径のまま交点 $P,\\ Q$ をつくるよ。</p>",
+          "answer_html": "<p><strong>板書確認：</strong> 四角形 $APBQ$ は $4$ 辺がすべて等しい「ひし形」になり、対角線 $PQ$ と $AB$ は垂直に交わり互いを2等分する。</p>"
+        },
+        "scene-practice": {
+          "problem_html": "<p><strong>【練習】</strong> 線分 $AB$ の垂直二等分線の作図について、次の問いに答えなさい。</p><p>(1) 点 $A,\\ B$ を中心とする2つの円（弧）をかくとき、コンパスの半径はどのようにとる必要がありますか。</p><p>(2) 線分 $AB$ の垂直二等分線と線分 $AB$ との交点は、線分 $AB$ のどんな点になりますか。</p>",
+          "hint_html": "<p>(1) 2つの円が交わるようにするには、$AB$ の半分より大きくし、同じ半径にする必要があるね。</p>",
+          "answer_html": "<p>(1) <strong>2つの円の半径を等しくし、線分 $AB$ の半分より大きくとる</strong> (2) <strong>線分 $AB$ の中点</strong></p>"
         }
       }
     },
     {
       "hour": 2,
-      "pages": "p.171～178",
-      "topic": "２　基本の作図（垂直二等分線の作図）",
+      "pages": "p.176",
+      "topic": "垂直二等分線の性質（2点から等距離にある点）",
       "scenes": {
         "scene-note": {
-          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 基本的な作図の方法を考えるために、交わる2つの円の性質をよう</p><p><strong>【単元】</strong> 5章 平面図形 ／ ２　基本の作図（教科書 p.171～178）</p><ul><li>基本的な作図の方法を考えるために、交わる2つの円の性質について調べる。</li></ul></div>",
-          "hint_html": "<p>教科書 p.171～178 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
-          "answer_html": "<p><strong>学習目標：</strong>基本的な作図の方法を考えるために、交わる2つの円の性質を理解する。</p>"
+          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 「2点から等距離にある点」の性質を使おう。</p><svg viewBox='0 0 200 130' width='200' height='130' style='display:block;margin:6px auto;'><line x1='35' y1='85' x2='165' y2='85' stroke='#222' stroke-width='2'/><text x='25' y='89' font-size='10' fill='#222'>A</text><text x='174' y='89' font-size='10' fill='#222'>B</text><line x1='100' y1='14' x2='100' y2='105' stroke='#d32f2f' stroke-width='2'/><circle cx='100' cy='34' r='3.5' fill='#1976d2'/><text x='108' y='36' font-size='10' fill='#1976d2' font-weight='bold'>P</text><line x1='35' y1='85' x2='100' y2='34' stroke='#1976d2' stroke-width='1.5' stroke-dasharray='3,2'/><line x1='165' y1='85' x2='100' y2='34' stroke='#1976d2' stroke-width='1.5' stroke-dasharray='3,2'/><text x='56' y='54' font-size='10' fill='#1976d2' font-weight='bold'>PA = PB</text><text x='100' y='122' font-size='10' text-anchor='middle' fill='#d32f2f' font-weight='bold'>2点 A, B から距離が等しい点 ＝ ABの垂直二等分線上</text></svg><p><strong>【合言葉】</strong> 「2点から等しい距離」と見たら垂直二等分線！</p></div>",
+          "hint_html": "<p>直線上にあって2点 $A,\\ B$ からの距離が等しい点（p.176 問7）は、線分 $AB$ の垂直二等分線と直線 $l$ の交点として求められるよ。</p>",
+          "answer_html": "<p><strong>板書確認：</strong> 三角形の $3$ つの頂点から等しい距離にある点（外心）は、$2$ 辺の垂直二等分線の交点として作図できる。</p>"
+        },
+        "scene-practice": {
+          "problem_html": "<p><strong>【練習】</strong> 次の点を作図によって求めるとき、どの基本の作図を利用すればよいか答えなさい。</p><p>(1) 線分 $AB$ の中点 $M$</p><p>(2) 直線 $l$ 上にあって、2点 $A,\\ B$ からの距離が等しい点 $P$</p>",
+          "hint_html": "<p>どちらも「線分 $AB$ を垂直に2等分する線」がカギになるね。</p>",
+          "answer_html": "<p>(1) <strong>線分 $AB$ の垂直二等分線</strong>をひき、線分 $AB$ との交点をとる。</p><p>(2) <strong>線分 $AB$ の垂直二等分線</strong>をひき、直線 $l$ との交点をとる。</p>"
         }
       }
     }

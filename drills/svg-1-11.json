@@ -2,78 +2,115 @@
   "unit_id": "svg-1-11",
   "grade": 1,
   "unit": "2章 文字と式",
-  "title": "項と係数",
+  "title": "項と係数・1次式の計算",
+  "subtitle": "1次式の項と係数の意味を理解し、同類項の加減や分配法則による計算を身につける",
   "total_hours": 6,
+  "stage_type": "jxg",
   "lessons": [
     {
       "hour": 1,
-      "pages": "p.76～81",
-      "topic": "１　1次式の計算（項と係数）",
+      "pages": "p.75〜76",
+      "topic": "項と係数・1次式（ゆうまさん・りおさんの式）",
       "scenes": {
+        "scene-explore": {
+          "problem_html": "<p><strong>【課題】</strong> 正方形を $x$ 個つなげた棒の本数を、ゆうまさんは $x+(x+1)+x$、りおさんは $4x-(x-1)$ と表しました。</p><p>この 2 つの式が、はるきさんの式 $1+3x$ と同じになる理由を、図のまとまり方で説明しよう。</p>",
+          "hint_html": "<p>ゆうまさんは「上の横棒 $x$ 本 ＋ 縦棒 $(x+1)$ 本 ＋ 下の横棒 $x$ 本」、りおさんは「正方形 $x$ 個分の $4x$ 本 − 重なった縦棒 $(x-1)$ 本」と数えているよ。</p>",
+          "answer_html": "<p>どちらも計算して簡単にするといずれも <strong>$3x+1$（$1+3x$）</strong> になり、同じ数量を表している。</p>"
+        },
         "scene-note": {
-          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 項と係数の意味を理解し、文字の部分が同じ項を1つの項にまとめることがよう</p><p><strong>【単元】</strong> 2章 文字と式 ／ １　1次式の計算（教科書 p.76～81）</p><ul><li>項と係数の意味を知る。</li><li>文字の部分が同じ項を1つの項にまとめて簡単にする。</li></ul><p><strong>【用語・記号】</strong> 項、係数</p></div>",
-          "hint_html": "<p>教科書 p.76～81 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
-          "answer_html": "<p><strong>学習目標：</strong>項と係数の意味を理解し、文字の部分が同じ項を1つの項にまとめることができる。</p>"
+          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 1次式の「項」と「係数」の意味を知ろう。</p><svg viewBox='0 0 200 130' width='200' height='130' style='display:block;margin:6px auto;'><text x='100' y='28' font-size='14' text-anchor='middle' fill='#222' font-weight='bold'>式： x  -  3y  +  5</text><rect x='46' y='38' width='30' height='22' rx='3' fill='none' stroke='#d32f2f' stroke-width='1.5'/><text x='61' y='53' font-size='11' text-anchor='middle' fill='#d32f2f' font-weight='bold'>x</text><rect x='84' y='38' width='36' height='22' rx='3' fill='none' stroke='#1976d2' stroke-width='1.5'/><text x='102' y='53' font-size='11' text-anchor='middle' fill='#1976d2' font-weight='bold'>-3y</text><rect x='128' y='38' width='30' height='22' rx='3' fill='none' stroke='#222' stroke-width='1.5'/><text x='143' y='53' font-size='11' text-anchor='middle' fill='#222' font-weight='bold'>+5</text><text x='14' y='82' font-size='11' fill='#d32f2f' font-weight='bold'>・x の係数は 1（1x の 1 が隠れている）</text><text x='14' y='102' font-size='11' fill='#1976d2' font-weight='bold'>・y の係数は -3（数の部分）</text><text x='14' y='120' font-size='10' fill='#222'>※文字が1つだけの項（1次の項）の式 → 1次式</text></svg><p><strong>【合言葉】</strong> 係数は「文字の前にある数の部分」！</p></div>",
+          "hint_html": "<p>符号の前で区切って $3$ つの項に分け、$x$ の係数が $1$ であることを赤で強調して写そう。</p>",
+          "answer_html": "<p><strong>板書確認：</strong> $-\\dfrac{b}{4}$ は $-\\dfrac{1}{4}b$ のことなので、$b$ の係数は $-\\dfrac{1}{4}$ になる。</p>"
+        },
+        "scene-practice": {
+          "problem_html": "<p><strong>【練習】</strong> 次の式の項と、文字をふくむ項の係数をいいなさい。</p><p>(1) $7x-2y$  (2) $-x + \\dfrac{2}{3}y + 5$  (3) $5a - \\dfrac{b}{4} - \\dfrac{1}{3}$</p>",
+          "hint_html": "<p>(2) $-x = -1\\times x$ なので、$x$ の係数は $-1$ だよ。</p>",
+          "answer_html": "<p>(1) 項：$7x,\\ -2y$ ／ 係数：$x$ は <strong>$7$</strong>、$y$ は <strong>$-2$</strong></p><p>(2) 項：$-x,\\ \\dfrac{2}{3}y,\\ 5$ ／ 係数：$x$ は <strong>$-1$</strong>、$y$ は <strong>$\\dfrac{2}{3}$</strong></p><p>(3) 項：$5a,\\ -\\dfrac{b}{4},\\ -\\dfrac{1}{3}$ ／ 係数：$a$ は <strong>$5$</strong>、$b$ は <strong>$-\\dfrac{1}{4}$</strong></p>"
         }
       }
     },
     {
       "hour": 2,
-      "pages": "p.76～81",
-      "topic": "１　1次式の計算（項と係数）",
+      "pages": "p.77",
+      "topic": "同類項をまとめる計算",
       "scenes": {
         "scene-note": {
-          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 1次式の加法や減法の計算がよう</p><p><strong>【単元】</strong> 2章 文字と式 ／ １　1次式の計算（教科書 p.76～81）</p><ul><li>1次式の加法や減法の計算をする。</li></ul></div>",
-          "hint_html": "<p>教科書 p.76～81 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
-          "answer_html": "<p><strong>学習目標：</strong>1次式の加法や減法の計算ができる。</p>"
+          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 文字の部分が同じ項を1つにまとめよう。</p><svg viewBox='0 0 200 130' width='200' height='130' style='display:block;margin:6px auto;'><text x='14' y='24' font-size='11' fill='#222'>7x + 3 - 5x - 6</text><text x='14' y='48' font-size='11' fill='#d32f2f' font-weight='bold'>= 7x - 5x</text><text x='72' y='48' font-size='11' fill='#1976d2' font-weight='bold'> + 3 - 6 ← 同じ仲間を集める</text><text x='14' y='74' font-size='11' fill='#222'>= (7 - 5)x + (3 - 6)</text><text x='14' y='100' font-size='13' fill='#222' font-weight='bold'>= 2x - 3</text><text x='14' y='120' font-size='10' fill='#d32f2f'>※ 2x と -3 はこれ以上まとめられない！</text></svg><p><strong>【合言葉】</strong> 文字は文字どうし、数は数どうしで計算！</p></div>",
+          "hint_html": "<p>文字の部分が同じ項（同類項）は係数どうしをたしひきしてまとめ、数の項と混ぜないよう注意しよう。</p>",
+          "answer_html": "<p><strong>板書確認：</strong> $5y - y = (5-1)y = 4y$ のように、$-y$ の係数 $-1$ を忘れないようにする。</p>"
+        },
+        "scene-practice": {
+          "problem_html": "<p><strong>【練習】</strong> 次の計算をしなさい。</p><p>(1) $-9a+6a$  (2) $5y-y$  (3) $8x+6-3x-3$  (4) $a+5-7a-5$</p>",
+          "hint_html": "<p>(4) $a-7a = -6a$、$+5-5 = 0$ になるよ。</p>",
+          "answer_html": "<p>(1) <strong>$-3a$</strong> (2) <strong>$4y$</strong> (3) <strong>$5x+3$</strong> (4) <strong>$-6a$</strong></p>"
         }
       }
     },
     {
       "hour": 3,
-      "pages": "p.76～81",
-      "topic": "１　1次式の計算（項と係数）",
+      "pages": "p.78",
+      "topic": "1次式の加法と減法",
       "scenes": {
         "scene-note": {
-          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 1次式と数の乗法の計算がよう</p><p><strong>【単元】</strong> 2章 文字と式 ／ １　1次式の計算（教科書 p.76～81）</p><ul><li>1次式と数の乗法の計算をする。</li></ul></div>",
-          "hint_html": "<p>教科書 p.76～81 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
-          "answer_html": "<p><strong>学習目標：</strong>1次式と数の乗法の計算ができる。</p>"
+          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> かっこのある1次式のたし算・ひき算をしよう。</p><svg viewBox='0 0 200 130' width='200' height='130' style='display:block;margin:6px auto;'><text x='12' y='22' font-size='11' fill='#1976d2' font-weight='bold'>・加法：そのままかっこを外す</text><text x='18' y='40' font-size='11' fill='#222'>(3a+2) + (6a-5) = 3a+2+6a-5 = 9a-3</text><line x1='10' y1='52' x2='190' y2='52' stroke='#222' stroke-width='1' stroke-dasharray='3,2'/><text x='12' y='72' font-size='11' fill='#d32f2f' font-weight='bold'>・減法：ひく式のすべての項の符号を変える</text><text x='18' y='92' font-size='11' fill='#222'>(a+7) - (5a-3)</text><text x='18' y='112' font-size='11' fill='#d32f2f' font-weight='bold'>= a + 7 - 5a + 3 = -4a + 10</text></svg><p><strong>【合言葉】</strong> ひき算は「後ろの符号を全部チェンジ」！</p></div>",
+          "hint_html": "<p>$- (5a-3)$ で、後ろの $-3$ も $+3$ に変わることを赤で強調して写そう。</p>",
+          "answer_html": "<p><strong>板書確認：</strong> りおさんの式 $4x-(x-1)$ も $4x-x+1 = 3x+1$ と計算できる。</p>"
+        },
+        "scene-practice": {
+          "problem_html": "<p><strong>【練習】</strong> 次の計算をしなさい。</p><p>(1) $(5x-9)+(x-9)$  (2) $(6x-3)-(4x+5)$  (3) $(5a-4)-(4-3a)$</p>",
+          "hint_html": "<p>(2) $-4x-5$ に、(3) $-4+3a$ に符号を変えてかっこを外そう。</p>",
+          "answer_html": "<p>(1) <strong>$6x-18$</strong> (2) <strong>$2x-8$</strong> (3) <strong>$8a-8$</strong></p>"
         }
       }
     },
     {
       "hour": 4,
-      "pages": "p.76～81",
-      "topic": "１　1次式の計算（項と係数）",
+      "pages": "p.79〜80",
+      "topic": "1次式と数の乗法・除法（単項式・分配法則）",
       "scenes": {
         "scene-note": {
-          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 1次式と数の除法の計算ができる。また、分配法則を使って、1次式のいろいろな計算がよう</p><p><strong>【単元】</strong> 2章 文字と式 ／ １　1次式の計算（教科書 p.76～81）</p><ul><li>1次式と数の除法を乗法になおして計算する。</li><li>分配法則を使って、1次式のいろいろな計算をする。</li></ul></div>",
-          "hint_html": "<p>教科書 p.76～81 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
-          "answer_html": "<p><strong>学習目標：</strong>1次式と数の除法の計算ができる。また、分配法則を使って、1次式のいろいろな計算ができる。</p>"
+          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 1次式と数のかけ算・わり算をしよう。</p><svg viewBox='0 0 200 130' width='200' height='130' style='display:block;margin:6px auto;'><text x='12' y='22' font-size='11' fill='#222' font-weight='bold'>① 単項式：2a×6 = 12a ／ 8x÷2 = 8x×1/2 = 4x</text><line x1='10' y1='32' x2='190' y2='32' stroke='#222' stroke-width='1' stroke-dasharray='3,2'/><text x='12' y='52' font-size='11' fill='#d32f2f' font-weight='bold'>② 分配法則：かっこ内のすべての項にかける</text><text x='18' y='72' font-size='11' fill='#222'>(3x - 5) × (-2) = -6x + 10</text><text x='12' y='96' font-size='11' fill='#1976d2' font-weight='bold'>③ 除法：逆数をかける（または分数でわる）</text><text x='18' y='116' font-size='11' fill='#222'>(12a + 6) ÷ 3 = (12a+6)×1/3 = 4a + 2</text></svg><p><strong>【合言葉】</strong> 分配法則は「後ろの項にもかけ忘れない」！</p></div>",
+          "hint_html": "<p>$(3x-5)\\times(-2)$ で、$-5\\times(-2)=+10$ と符号が変わることに注意しよう。</p>",
+          "answer_html": "<p><strong>板書確認：</strong> $-(4a-5)$ は $(-1)\\times(4a-5) = -4a+5$ となる。</p>"
+        },
+        "scene-practice": {
+          "problem_html": "<p><strong>【練習】</strong> 次の計算をしなさい。</p><p>(1) $4x\\div\\dfrac{2}{3}$  (2) $(2x-5)\\times(-3)$  (3) $-(6a-9)$  (4) $(16a-8)\\div(-8)$</p>",
+          "hint_html": "<p>(1) $4x\\times\\dfrac{3}{2}$ に、(4) $(16a-8)\\times\\left(-\\dfrac{1}{8}\\right)$ になおそう。</p>",
+          "answer_html": "<p>(1) <strong>$6x$</strong> (2) <strong>$-6x+15$</strong> (3) <strong>$-6a+9$</strong> (4) <strong>$-2a+1$</strong></p>"
         }
       }
     },
     {
       "hour": 5,
-      "pages": "p.82",
-      "topic": "基本の問題（項と係数）",
+      "pages": "p.81",
+      "topic": "分数の形の1次式と数の乗法・かっこをはずす計算",
       "scenes": {
         "scene-note": {
-          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 基本の問題の確認と演習</p><p><strong>【単元】</strong> 2章 文字と式 ／ 基本の問題（教科書 p.82）</p><ul><li>基本の問題の要点を確認する</li></ul></div>",
-          "hint_html": "<p>教科書 p.82 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
-          "answer_html": "<p><strong>学習目標：</strong>基本の問題の確認と演習</p>"
+          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 分数の約分とかっこをはずす計算をしよう。</p><svg viewBox='0 0 200 130' width='200' height='130' style='display:block;margin:6px auto;'><text x='12' y='22' font-size='11' fill='#1976d2' font-weight='bold'>① 分数は先に約分し、分子にかっこをつける！</text><text x='18' y='42' font-size='11' fill='#222'>(2x+1)/3 × 6 = (2x+1) × 2 = 4x + 2</text><line x1='10' y1='54' x2='190' y2='54' stroke='#222' stroke-width='1' stroke-dasharray='3,2'/><text x='12' y='74' font-size='11' fill='#d32f2f' font-weight='bold'>② かっこをはずして同類項をまとめる</text><text x='18' y='94' font-size='11' fill='#222'>2(x+3) - 3(2x-1)</text><text x='18' y='114' font-size='11' fill='#d32f2f' font-weight='bold'>= 2x + 6 - 6x + 3 = -4x + 9</text></svg><p><strong>【合言葉】</strong> 約分したら分子に「かっこ」をつける！</p></div>",
+          "hint_html": "<p>約分したあと $2x+1\\times 2$ としてしまうミスを防ぐため、$(2x+1)\\times 2$ とかっこをつける手順を写そう。</p>",
+          "answer_html": "<p><strong>板書確認：</strong> $-3(2x-1) = -6x+3$ の符号変化を丁寧に書く。</p>"
+        },
+        "scene-practice": {
+          "problem_html": "<p><strong>【練習】</strong> 次の計算をしなさい。</p><p>(1) $\\dfrac{2x+3}{5}\\times 10$  (2) $\\dfrac{5a-3}{3}\\times(-15)$  (3) $6(x+2)-5(2x-3)$</p>",
+          "hint_html": "<p>(1) $(2x+3)\\times 2$、(2) $(5a-3)\\times(-5)$ になるよ。</p>",
+          "answer_html": "<p>(1) <strong>$4x+6$</strong> (2) <strong>$-25a+15$</strong> (3) $6x+12-10x+15=$ <strong>$-4x+27$</strong></p>"
         }
       }
     },
     {
       "hour": 6,
-      "pages": "p.83～84",
-      "topic": "棒の本数を求めてみよう（項と係数）",
+      "pages": "p.82",
+      "topic": "2節 文字式の計算 基本の問題",
       "scenes": {
         "scene-note": {
-          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 文字を用いた式を活用して、立方体をつなげた棒の本数を求める式を考え、その求め方を説明よう</p><p><strong>【単元】</strong> 2章 文字と式 ／ 棒の本数を求めてみよう（教科書 p.83～84）</p><ul><li>立方体をつなげた棒の本数を求める式を考え、その求め方を説明する。</li><li>複数の考え方をもとにした式を比べて、どのようなことがいえるかを話し合う。</li></ul></div>",
-          "hint_html": "<p>教科書 p.83～84 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
-          "answer_html": "<p><strong>学習目標：</strong>文字を用いた式を活用して、立方体をつなげた棒の本数を求める式を考え、その求め方を説明することができる。</p>"
+          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 1次式の計算の総仕上げをしよう。</p><svg viewBox='0 0 200 130' width='200' height='130' style='display:block;margin:6px auto;'><text x='12' y='26' font-size='11' fill='#222'>例：5(4x - 2) - 2(5x - 4)</text><text x='12' y='52' font-size='11' fill='#d32f2f' font-weight='bold'>= 20x - 10 - 10x + 8 ← 分配法則</text><text x='12' y='78' font-size='11' fill='#1976d2' font-weight='bold'>= 20x - 10x - 10 + 8 ← 仲間を集める</text><text x='12' y='106' font-size='13' fill='#222' font-weight='bold'>= 10x - 2</text></svg><p><strong>【合言葉】</strong> かっこを外す $\\rightarrow$ 並べる $\\rightarrow$ まとめる！</p></div>",
+          "hint_html": "<p>途中の $1$ 行を省かず「かっこを外す行」を必ず書くことで符号ミスをゼロにしよう。</p>",
+          "answer_html": "<p><strong>板書確認：</strong> 江戸時代の数学書では文字の代わりに「甲・乙」などの漢字を使っていた（p.82 数学のまど）。</p>"
+        },
+        "scene-practice": {
+          "problem_html": "<p><strong>【練習】</strong> 次の計算をしなさい。</p><p>(1) $x-6-2x+8$  (2) $(15x+9)\\div(-3)$  (3) $2(a-1)-3(a+4)$</p>",
+          "hint_html": "<p>(3) $2a-2-3a-12$ になるね。</p>",
+          "answer_html": "<p>(1) <strong>$-x+2$</strong> (2) <strong>$-5x-3$</strong> (3) <strong>$-a-14$</strong></p>"
         }
       }
     }

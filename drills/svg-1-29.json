@@ -2,30 +2,42 @@
   "unit_id": "svg-1-29",
   "grade": 1,
   "unit": "5章 平面図形",
-  "title": "おうぎ形と中心角",
+  "title": "おうぎ形の弧の長さと面積・5章まとめ",
+  "subtitle": "おうぎ形の弧の長さと面積が中心角に比例することと、公式 l = 2πr × a/360, S = πr^2 × a/360 を理解する",
   "total_hours": 2,
+  "stage_type": "jxg",
   "lessons": [
     {
       "hour": 1,
-      "pages": "p.184～185",
-      "topic": "１　おうぎ形（おうぎ形と中心角）",
+      "pages": "p.183〜185",
+      "topic": "おうぎ形の弧の長さと面積の公式",
       "scenes": {
         "scene-note": {
-          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> おうぎ形の弧の長さや面積を求めることがよう</p><p><strong>【単元】</strong> 5章 平面図形 ／ １　おうぎ形（教科書 p.184～185）</p><ul><li>おうぎ形の弧の長さや面積の求め方を、中心角に比例することをもとにして考える。</li><li>おうぎ形の弧の長さや面積を求める。</li></ul></div>",
-          "hint_html": "<p>教科書 p.184～185 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
-          "answer_html": "<p><strong>学習目標：</strong>おうぎ形の弧の長さや面積を求めることができる。</p>"
+          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 「おうぎ形」の弧の長さと面積を求めよう。</p><svg viewBox='0 0 200 130' width='200' height='130' style='display:block;margin:6px auto;'><path d='M 48 75 L 92 75 A 44 44 0 0 0 70 37 Z' fill='none' stroke='#222' stroke-width='2'/><path d='M 92 75 A 44 44 0 0 0 70 37' fill='none' stroke='#d32f2f' stroke-width='3'/><text x='70' y='87' font-size='10' text-anchor='middle' fill='#222'>r</text><text x='64' y='68' font-size='9' fill='#1976d2' font-weight='bold'>a°</text><text x='92' y='48' font-size='11' fill='#d32f2f' font-weight='bold'>l</text><text x='71' y='62' font-size='10' fill='#1976d2' font-weight='bold'>S</text><text x='104' y='34' font-size='10' fill='#d32f2f' font-weight='bold'>弧：l = 2πr × a/360</text><text x='104' y='58' font-size='10' fill='#1976d2' font-weight='bold'>面積：S = πr² × a/360</text><text x='100' y='114' font-size='10' text-anchor='middle' fill='#222' font-weight='bold'>※弧の長さや面積は「中心角 a°」に比例する！</text></svg><p><strong>【合言葉】</strong> 円全体の公式に「$\\dfrac{\\text{中心角}}{360}$」をかける！</p></div>",
+          "hint_html": "<p>1つの円では、おうぎ形の弧の長さや面積は中心角に比例する（中心角が $2$ 倍、$3$ 倍になると弧や面積も $2$ 倍、$3$ 倍になる）ことを写そう。</p>",
+          "answer_html": "<p><strong>板書確認：</strong> 計算するときは、先に $\\dfrac{a}{360}$ を約分してから $2\\pi r$ や $\\pi r^2$ をかけると計算がずっと楽になる。</p>"
+        },
+        "scene-practice": {
+          "problem_html": "<p><strong>【練習】</strong> 次のおうぎ形の弧の長さ $l$ と面積 $S$ を、$\\pi$ を使って求めなさい。</p><p>(1) 半径が $6\\text{cm}$、中心角が $50^\\circ$</p><p>(2) 半径が $4\\text{cm}$、中心角が $45^\\circ$</p><p>(3) 半径が $10\\text{cm}$、中心角が $72^\\circ$</p>",
+          "hint_html": "<p>(2) $\\dfrac{45}{360} = \\dfrac{1}{8}$、(3) $\\dfrac{72}{360} = \\dfrac{1}{5}$ と先に約分しよう。</p>",
+          "answer_html": "<p>(1) $l=$ <strong>$\\dfrac{5}{3}\\pi\\text{cm}$</strong>、$S=$ <strong>$5\\pi\\text{cm}^2$</strong> (2) $l=$ <strong>$\\pi\\text{cm}$</strong>、$S=$ <strong>$2\\pi\\text{cm}^2$</strong> (3) $l=$ <strong>$4\\pi\\text{cm}$</strong>、$S=$ <strong>$20\\pi\\text{cm}^2$</strong></p>"
         }
       }
     },
     {
       "hour": 2,
-      "pages": "p.188",
-      "topic": "章の問題Ａ（おうぎ形と中心角）",
+      "pages": "p.186〜188",
+      "topic": "5章 平面図形 章の問題 A（総まとめ）",
       "scenes": {
         "scene-note": {
-          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 章の問題Ａの確認と演習</p><p><strong>【単元】</strong> 5章 平面図形 ／ 章の問題Ａ（教科書 p.188）</p><ul><li>章の問題Ａの要点を確認する</li></ul></div>",
-          "hint_html": "<p>教科書 p.188 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
-          "answer_html": "<p><strong>学習目標：</strong>章の問題Ａの確認と演習</p>"
+          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 5章「平面図形」の重要パターンを確認しよう。</p><svg viewBox='0 0 200 130' width='200' height='130' style='display:block;margin:6px auto;'><text x='12' y='24' font-size='11' fill='#d32f2f' font-weight='bold'>① 180°の二等分線：∠ACD + ∠BCD = 180°</text><text x='22' y='42' font-size='11' fill='#222'>→ 二等分線 CE, CF の間の角 ∠ECF = 90°</text><text x='12' y='66' font-size='11' fill='#1976d2' font-weight='bold'>② 正方形の作図：両端で 90°（垂線）を作り</text><text x='22' y='84' font-size='11' fill='#222'>コンパスで 1辺 AB の長さをとって結ぶ</text><text x='12' y='110' font-size='11' fill='#222' font-weight='bold'>③ おうぎ形(r=4, 135°)：135/360 = 3/8 をかける</text></svg><p><strong>【合言葉】</strong> 直線 $180^\\circ$ の隣り合う角の二等分線は必ず $90^\\circ$！</p></div>",
+          "hint_html": "<p>章の問題 A（p.188）の3番・4番・5番の重要ポイントを1枚にまとめておこう。</p>",
+          "answer_html": "<p><strong>板書確認：</strong> 半径 $4\\text{cm}$・中心角 $135^\\circ$ のおうぎ形は、$135/360 = 3/8$ なので、弧は $8\\pi\\times\\dfrac{3}{8}=3\\pi\\text{cm}$、面積は $16\\pi\\times\\dfrac{3}{8}=6\\pi\\text{cm}^2$ となる。</p>"
+        },
+        "scene-practice": {
+          "problem_html": "<p><strong>【練習】</strong> 次の問いに答えなさい。</p><p>(1) 直線 $AB$ 上の点 $C$ から半直線 $CD$ をひき、$\\angle ACD$ の二等分線 $CE$ と $\\angle BCD$ の二等分線 $CF$ を作図しました。$\\angle ECF$ は何度になりますか。</p><p>(2) 半径が $4\\text{cm}$、中心角が $135^\\circ$ のおうぎ形の弧の長さと面積を求めなさい。</p>",
+          "hint_html": "<p>(1) $\\angle ACD + \\angle BCD = 180^\\circ$ の半分になるね。</p>",
+          "answer_html": "<p>(1) <strong>$90^\\circ$</strong> (2) 弧の長さ：<strong>$3\\pi\\text{cm}$</strong>、面積：<strong>$6\\pi\\text{cm}^2$</strong></p>"
         }
       }
     }

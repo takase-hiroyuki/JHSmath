@@ -2,18 +2,25 @@
   "unit_id": "svg-1-22",
   "grade": 1,
   "unit": "5章 平面図形",
-  "title": "回転移動",
+  "title": "回転移動（点対称移動）",
+  "subtitle": "回転移動の性質（回転の中心からの距離と回転角が等しい）と180°回転の点対称移動を理解する",
   "total_hours": 1,
+  "stage_type": "jxg",
   "lessons": [
     {
       "hour": 1,
-      "pages": "p.160～167",
-      "topic": "１　図形の移動（回転移動）",
+      "pages": "p.162〜164",
+      "topic": "回転移動の性質と点対称移動（180°回転）",
       "scenes": {
         "scene-note": {
-          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 対称移動の意味とその性質をよう</p><p><strong>【単元】</strong> 5章 平面図形 ／ １　図形の移動（教科書 p.160～167）</p><ul><li>正六角形の模様の中の2つの図形の関係を移動の見方で観察し、対称移動について知る。</li><li>対称移動の性質をもとにして、ある図形を対称移動させた図形をかく。</li><li>線対称な図形を対称移動の見方で捉える。</li></ul><p><strong>【用語・記号】</strong> 対称移動、対称の軸、垂線、⊥、中点、垂直二等分線</p></div>",
-          "hint_html": "<p>教科書 p.160～167 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
-          "answer_html": "<p><strong>学習目標：</strong>対称移動の意味とその性質を理解する。</p>"
+          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 「回転移動」の性質と「点対称移動」を知ろう。</p><svg viewBox='0 0 200 130' width='200' height='130' style='display:block;margin:6px auto;'><circle cx='45' cy='95' r='3.5' fill='#d32f2f'/><text x='36' y='108' font-size='10' fill='#d32f2f' font-weight='bold'>O(回転の中心)</text><polygon points='115,65 85,88 135,95' fill='none' stroke='#222' stroke-width='2'/><text x='118' y='62' font-size='10' fill='#222'>A</text><polygon points='62,25 52,55 82,35' fill='none' stroke='#1976d2' stroke-width='2'/><text x='56' y='21' font-size='10' fill='#1976d2'>A'</text><line x1='45' y1='95' x2='115' y2='65' stroke='#222' stroke-width='1' stroke-dasharray='3,2'/><line x1='45' y1='95' x2='62' y2='25' stroke='#222' stroke-width='1' stroke-dasharray='3,2'/><path d='M 85 78 A 42 42 0 0 0 53 53' fill='none' stroke='#d32f2f' stroke-width='1.5'/><text x='132' y='28' font-size='10' fill='#1976d2' font-weight='bold'>① OA = OA'</text><text x='132' y='44' font-size='10' fill='#d32f2f' font-weight='bold'>② ∠AOA' = ∠BOB'</text><text x='100' y='123' font-size='10' text-anchor='middle' fill='#222' font-weight='bold'>※180°の回転移動 ＝ 点対称移動（OはAA'の中点）</text></svg><p><strong>【合言葉】</strong> 回転の中心から「等距離・同じ回転角」！</p></div>",
+          "hint_html": "<p>点 $A$ が動いたあとは回転の中心 $O$ を中心とする円の一部（弧）になること、$180^\\circ$ 回転を「点対称移動」ということも写そう。</p>",
+          "answer_html": "<p><strong>板書確認：</strong> 平行四辺形は、対角線の交点を中心として $180^\\circ$ 回転移動させるともとの図形に重なる（点対称な図形）。</p>"
+        },
+        "scene-practice": {
+          "problem_html": "<p><strong>【練習】</strong> $\\triangle ABC$ を、点 $O$ を中心として反時計回りに $60^\\circ$ だけ回転移動させた図形を $\\triangle A'B'C'$ とするとき、次の問いに答えなさい。</p><p>(1) 線分 $OA$ と長さが等しい線分はどれですか。</p><p>(2) $\\angle AOA'$ と $\\angle BOB'$ の大きさはそれぞれ何度ですか。</p><p>(3) 点 $A$ が動いたあとは、どんな図形になりますか。</p>",
+          "hint_html": "<p>(3) 中心が $O$ で、中心角が $60^\\circ$ の円の一部だね。</p>",
+          "answer_html": "<p>(1) <strong>線分 $OA'$</strong> (2) <strong>ともに $60^\\circ$</strong> (3) <strong>点 $O$ を中心とする半径 $OA$ の円周の一部（中心角 $60^\\circ$ の弧）</strong></p>"
         }
       }
     }

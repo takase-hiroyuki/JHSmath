@@ -2,30 +2,42 @@
   "unit_id": "svg-1-25",
   "grade": 1,
   "unit": "5章 平面図形",
-  "title": "角の二等分線の作図",
+  "title": "角の二等分線の作図と75°の作図",
+  "subtitle": "角の二等分線の作図手順と性質（2辺から等距離）、および90°・60°をもとにした75°の作図を理解する",
   "total_hours": 2,
+  "stage_type": "jxg",
   "lessons": [
     {
       "hour": 1,
-      "pages": "p.171～178",
-      "topic": "２　基本の作図（角の二等分線の作図）",
+      "pages": "p.177〜178",
+      "topic": "角の二等分線の作図と性質（2辺から等距離）",
       "scenes": {
         "scene-note": {
-          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 垂線を作図する方法を理解し、作図よう</p><p><strong>【単元】</strong> 5章 平面図形 ／ ２　基本の作図（教科書 p.171～178）</p><ul><li>垂線を作図する方法を、線対称な図形の性質をもとにして考える。</li><li>点と直線との距離、平行な2直線の距離の意味を知る。</li></ul></div>",
-          "hint_html": "<p>教科書 p.171～178 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
-          "answer_html": "<p><strong>学習目標：</strong>垂線を作図する方法を理解し、作図することができる。</p>"
+          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 「角の二等分線」の作図手順と性質を覚えよう。</p><svg viewBox='0 0 200 130' width='200' height='130' style='display:block;margin:6px auto;'><polyline points='150,25 35,95 165,95' fill='none' stroke='#222' stroke-width='2'/><text x='24' y='98' font-size='10' fill='#222'>O</text><text x='155' y='24' font-size='10' fill='#222'>A</text><text x='172' y='98' font-size='10' fill='#222'>B</text><path d='M 78 69 A 50 50 0 0 1 85 95' fill='none' stroke='#1976d2' stroke-width='1.5'/><text x='68' y='64' font-size='10' fill='#1976d2'>C</text><text x='85' y='107' font-size='10' fill='#1976d2'>D</text><path d='M 118 45 A 45 45 0 0 1 132 72' fill='none' stroke='#1976d2' stroke-width='1.5'/><path d='M 108 62 A 45 45 0 0 1 136 56' fill='none' stroke='#1976d2' stroke-width='1.5'/><line x1='35' y1='95' x2='155' y2='48' stroke='#d32f2f' stroke-width='2'/><text x='128' y='52' font-size='10' fill='#d32f2f' font-weight='bold'>E</text><text x='100' y='124' font-size='10' text-anchor='middle' fill='#222' font-weight='bold'>① O中心でC,Dをとる → ② C,Dから等半径でE → ③ 半直線OE</text></svg><p><strong>【合言葉】</strong> 「2辺から等しい距離」と見たら角の二等分線！</p></div>",
+          "hint_html": "<p>角の二等分線上の点 $P$ から角の2辺 $OA,\\ OB$ までの距離（垂線の長さ）が等しくなる性質も一緒に写そう。</p>",
+          "answer_html": "<p><strong>板書確認：</strong> $\\angle AOE = \\angle BOE = \\dfrac{1}{2}\\angle AOB$ となる。</p>"
+        },
+        "scene-practice": {
+          "problem_html": "<p><strong>【練習】</strong> $\\angle AOB = 70^\\circ$ の二等分線 $OE$ を作図したとき、次の問いに答えなさい。</p><p>(1) $\\angle AOE$ の大きさは何度ですか。</p><p>(2) 半直線 $OE$ 上に点 $P$ をとり、$P$ から辺 $OA$ にひいた垂線の長さが $3\\text{cm}$ のとき、$P$ から辺 $OB$ までの距離は何 $\\text{cm}$ ですか。</p>",
+          "hint_html": "<p>(2) 角の二等分線上の点から角の2辺までの距離は等しいね。</p>",
+          "answer_html": "<p>(1) <strong>$35^\\circ$</strong> (2) <strong>$3\\text{cm}$</strong></p>"
         }
       }
     },
     {
       "hour": 2,
-      "pages": "p.171～178",
-      "topic": "２　基本の作図（角の二等分線の作図）",
+      "pages": "p.180〜182",
+      "topic": "いろいろな角の作図（60°・90°・45°・75°の作り方）",
       "scenes": {
         "scene-note": {
-          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 線分の垂直二等分線を作図する方法を理解し、作図よう</p><p><strong>【単元】</strong> 5章 平面図形 ／ ２　基本の作図（教科書 p.171～178）</p><ul><li>線分の垂直二等分線を作図する方法を、線対称な図形の性質をもとにして考える。</li><li>2点から等距離にある点は、線分の垂直二等分線上にあることを知る。</li></ul></div>",
-          "hint_html": "<p>教科書 p.171～178 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
-          "answer_html": "<p><strong>学習目標：</strong>線分の垂直二等分線を作図する方法を理解し、作図することができる。</p>"
+          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> $90^\\circ$ と $60^\\circ$ を組み合わせて $75^\\circ$ を作図しよう。</p><svg viewBox='0 0 200 130' width='200' height='130' style='display:block;margin:6px auto;'><text x='12' y='22' font-size='11' fill='#222' font-weight='bold'>基本の角：正三角形 → 60° ／ 垂線 → 90°</text><text x='12' y='44' font-size='11' fill='#1976d2' font-weight='bold'>角の二等分線：90°÷2 = 45° ／ 60°÷2 = 30° ／ 15°</text><line x1='10' y1='56' x2='190' y2='56' stroke='#222' stroke-width='1' stroke-dasharray='3,2'/><text x='12' y='76' font-size='11' fill='#d32f2f' font-weight='bold'>75° の作図方法（3パターン）：</text><text x='20' y='96' font-size='10' fill='#222'>① 45° + 30° = 75°（90°の半分 + 60°の半分）</text><text x='20' y='114' font-size='10' fill='#222'>② 60° + 15° = 75° ／ ③ (180° - 30°) ÷ 2 = 75°</text></svg><p><strong>【合言葉】</strong> 作図できる角は「$60^\\circ$・$90^\\circ$ の和・差・半分」！</p></div>",
+          "hint_html": "<p>正三角形の1つの角が $60^\\circ$ になることを使って $60^\\circ$ を作図し、二等分線で $30^\\circ,\\ 15^\\circ$ を作れることを写そう。</p>",
+          "answer_html": "<p><strong>板書確認：</strong> 同じ考え方で $105^\\circ$（$60^\\circ+45^\\circ$）や $135^\\circ$（$90^\\circ+45^\\circ$）も作図できる。</p>"
+        },
+        "scene-practice": {
+          "problem_html": "<p><strong>【練習】</strong> 定規とコンパスだけを使って作図できる角の大きさを、次のア〜エからすべて選びなさい。</p><p>ア：$15^\\circ$  イ：$20^\\circ$  ウ：$105^\\circ$  エ：$135^\\circ$</p>",
+          "hint_html": "<p>$60^\\circ$ や $90^\\circ$ を半分にしたり、たしたりひいたりして作れる角度を探そう（$15^\\circ$ の倍数になるよ）。</p>",
+          "answer_html": "<p><strong>ア、ウ、エ</strong>（ア：$60^\\circ\\div 4$、ウ：$60^\\circ+45^\\circ$、エ：$90^\\circ+45^\\circ$）</p>"
         }
       }
     }

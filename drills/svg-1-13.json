@@ -3,53 +3,80 @@
   "grade": 1,
   "unit": "3章 方程式",
   "title": "方程式と等式の性質",
+  "subtitle": "方程式とその解の意味を理解し、等式の性質を使って方程式を解く",
   "total_hours": 4,
+  "stage_type": "jxg",
   "lessons": [
     {
       "hour": 1,
-      "pages": "p.91～93",
-      "topic": "りんごの個数を求めてみよう（方程式と等式の性質）",
+      "pages": "p.91〜94",
+      "topic": "方程式とその解（りんごの個数を求める式）",
       "scenes": {
+        "scene-explore": {
+          "problem_html": "<p><strong>【課題】</strong> $1$ 個 $400\\text{g}$ のりんごを、重さ $2\\text{kg}$（$2000\\text{g}$）のかごに入れたところ、全体の重さが $18\\text{kg}$（$18000\\text{g}$）になりました。</p><p>りんごの個数を $x$ 個として等式をつくり、$x=30, 35, 40, 45$ のうち左辺と右辺が等しくなる値を探しましょう。</p>",
+          "hint_html": "<p>単位を $\\text{g}$ にそろえると $400x + 2000 = 18000$ になるよ。$x=40$ を代入して計算してみよう。</p>",
+          "answer_html": "<p>等式：<strong>$400x+2000=18000$</strong></p><p>$x=40$ のとき左辺は $400\\times 40+2000 = 18000$ となり、右辺と等しくなる（<strong>$40$ 個</strong>）。</p>"
+        },
         "scene-note": {
-          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 数量を求める問題を、既習の内容を活用して解決することを通して、方程式の必要性をよう</p><p><strong>【単元】</strong> 3章 方程式 ／ りんごの個数を求めてみよう（教科書 p.91～93）</p><ul><li>収穫したりんごの個数が何個あるかを、式や図を使って求める。</li></ul></div>",
-          "hint_html": "<p>教科書 p.91～93 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
-          "answer_html": "<p><strong>学習目標：</strong>数量を求める問題を、既習の内容を活用して解決することを通して、方程式の必要性を理解する。</p>"
+          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 「方程式」と「解」の意味を知ろう。</p><svg viewBox='0 0 200 130' width='200' height='130' style='display:block;margin:6px auto;'><rect x='14' y='14' width='172' height='36' rx='4' fill='none' stroke='#222' stroke-width='1.5'/><text x='100' y='37' font-size='13' text-anchor='middle' fill='#222' font-weight='bold'>400x + 2000 = 18000</text><text x='14' y='72' font-size='11' fill='#d32f2f' font-weight='bold'>・方程式：文字の値によって成り立つ等式</text><text x='14' y='96' font-size='11' fill='#1976d2' font-weight='bold'>・解：方程式を成り立たせる文字の値</text><text x='14' y='118' font-size='10' fill='#222'>例：2x + 1 = 7 の解は x = 3（2×3+1 = 7）</text></svg><p><strong>【合言葉】</strong> 左辺 $=$ 右辺 にする文字の値が「解」！</p></div>",
+          "hint_html": "<p>方程式を成り立たせる値を「解」、その解を求めることを「方程式を解く」というよ。</p>",
+          "answer_html": "<p><strong>板書確認：</strong> 方程式の解を確かめるときは、左辺と右辺それぞれに値を代入して等しくなるか調べる。</p>"
+        },
+        "scene-practice": {
+          "problem_html": "<p><strong>【練習】</strong> 次の問いに答えなさい。</p><p>(1) $-1,\\ 0,\\ 1,\\ 2$ のうち、方程式 $3x+5=8$ の解はどれですか。</p><p>(2) 次の方程式のうち、$-4$ が解であるものをすべて選びなさい。</p><p>ア：$2x-8=1$  イ：$3x+8=x$  ウ：$2(1-x)=x+2$</p>",
+          "hint_html": "<p>(2) イの左辺は $3\\times(-4)+8 = -4$、右辺も $-4$ になるね。</p>",
+          "answer_html": "<p>(1) <strong>$1$</strong> (2) <strong>イ</strong>（$-4 = -4$ で成り立つ）</p>"
         }
       }
     },
     {
       "hour": 2,
-      "pages": "p.94～97",
-      "topic": "１　方程式とその解（方程式と等式の性質）",
+      "pages": "p.95〜96",
+      "topic": "てんびんのつり合いと等式の性質",
       "scenes": {
         "scene-note": {
-          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 方程式とその解の意味を理解し、文字に値を代入して方程式の解を求めることがよう</p><p><strong>【単元】</strong> 3章 方程式 ／ １　方程式とその解（教科書 p.94～97）</p><ul><li>方程式とその解の意味を知る。</li><li>方程式の中の文字に値を代入して、解であるかどうかを確かめる。</li></ul><p><strong>【用語・記号】</strong> 方程式、（方程式の）解</p></div>",
-          "hint_html": "<p>教科書 p.94～97 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
-          "answer_html": "<p><strong>学習目標：</strong>方程式とその解の意味を理解し、文字に値を代入して方程式の解を求めることができる。</p>"
+          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> てんびんのつり合いから等式の性質を知ろう。</p><svg viewBox='0 0 200 130' width='200' height='130' style='display:block;margin:6px auto;'><line x1='30' y1='42' x2='170' y2='42' stroke='#222' stroke-width='2.5'/><polygon points='100,42 93,54 107,54' fill='#222'/><circle cx='50' cy='33' r='7' fill='none' stroke='#d32f2f' stroke-width='2'/><circle cx='66' cy='33' r='7' fill='none' stroke='#d32f2f' stroke-width='2'/><rect x='76' y='27' width='10' height='12' fill='none' stroke='#1976d2' stroke-width='1.5'/><text x='140' y='36' font-size='11' text-anchor='middle' fill='#222'>1g × 7個</text><text x='14' y='74' font-size='10' fill='#222' font-weight='bold'>A = B ならば、両辺に同じ操作をしても等しい：</text><text x='18' y='92' font-size='10' fill='#1976d2' font-weight='bold'>① A+C = B+C ② A-C = B-C（同じ数をたす・ひく）</text><text x='18' y='110' font-size='10' fill='#d32f2f' font-weight='bold'>③ AC = BC   ④ A/C = B/C（同じ数をかける・わる）</text><text x='18' y='125' font-size='9' fill='#222'>※④は C≠0 ／ ⑤ 両辺の入れかえ B = A も成り立つ</text></svg><p><strong>【合言葉】</strong> 両辺に「同じこと」をすればつり合いは保てる！</p></div>",
+          "hint_html": "<p>てんびんの両皿から同じ重さを取り除いたり（$-C$）、半分にしたり（$\\div C$）するイメージで写そう。</p>",
+          "answer_html": "<p><strong>板書確認：</strong> 方程式を解くゴールは、等式の性質を使って $x = \\square$ の形に変形すること。</p>"
+        },
+        "scene-practice": {
+          "problem_html": "<p><strong>【練習】</strong> 方程式 $2x+1=7$ をてんびんの操作で解くとき、(1)(2)の変形では等式の性質①〜④のどれを使っていますか。</p><p>(1) $2x+1=7 \\rightarrow 2x+1-1 = 7-1$（$2x=6$）</p><p>(2) $2x=6 \\rightarrow \\dfrac{2x}{2} = \\dfrac{6}{2}$（$x=3$）</p>",
+          "hint_html": "<p>(1) 両辺から同じ数 $1$ をひいているね。(2) 両辺を同じ数 $2$ でわっているね。</p>",
+          "answer_html": "<p>(1) <strong>②（両辺から同じ数をひく）</strong> (2) <strong>④（両辺を同じ数でわる）</strong></p>"
         }
       }
     },
     {
       "hour": 3,
-      "pages": "p.94～97",
-      "topic": "１　方程式とその解（方程式と等式の性質）",
+      "pages": "p.97",
+      "topic": "等式の性質①②を使った方程式の解き方",
       "scenes": {
         "scene-note": {
-          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 等式の性質を使って、方程式を解くことがよう</p><p><strong>【単元】</strong> 3章 方程式 ／ １　方程式とその解（教科書 p.94～97）</p><ul><li>方程式を解く方法を、てんびんの操作と結びつけて考える。</li><li>等式の性質を使って方程式を解く。</li></ul><p><strong>【用語・記号】</strong> 方程式を解く、等式の性質</p></div>",
-          "hint_html": "<p>教科書 p.94～97 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
-          "answer_html": "<p><strong>学習目標：</strong>等式の性質を使って、方程式を解くことができる。</p>"
+          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 等式の性質①・②で $x+a=b$ を解こう。</p><svg viewBox='0 0 200 130' width='200' height='130' style='display:block;margin:6px auto;'><text x='12' y='24' font-size='11' fill='#1976d2' font-weight='bold'>・両辺から同じ数をひく（性質②）</text><text x='20' y='44' font-size='11' fill='#222'>x + 9 = 4</text><text x='20' y='62' font-size='11' fill='#1976d2' font-weight='bold'>x + 9 - 9 = 4 - 9 → x = -5</text><line x1='10' y1='74' x2='190' y2='74' stroke='#222' stroke-width='1' stroke-dasharray='3,2'/><text x='12' y='92' font-size='11' fill='#d32f2f' font-weight='bold'>・両辺に同じ数をたす（性質①）</text><text x='20' y='112' font-size='11' fill='#222'>x - 3 = -5 → x - 3 + 3 = -5 + 3 → x = -2</text></svg><p><strong>【合言葉】</strong> 左辺のじゃまな数を $0$ にして消す！</p></div>",
+          "hint_html": "<p>$+9$ を消すには $-9$、$-3$ を消すには $+3$ を両辺に同じように行うことを色分けして写そう。</p>",
+          "answer_html": "<p><strong>板書確認：</strong> 方程式の途中式では「$=$」を縦にそろえて書くと見やすくミスが減る。</p>"
+        },
+        "scene-practice": {
+          "problem_html": "<p><strong>【練習】</strong> 等式の性質を使って、次の方程式を解きなさい。</p><p>(1) $x+4=12$  (2) $10+x=7$  (3) $y-7=6$  (4) $x-3=-5$</p>",
+          "hint_html": "<p>(2) 両辺から $10$ をひこう。(3) 両辺に $7$ をたそう。</p>",
+          "answer_html": "<p>(1) <strong>$x=8$</strong> (2) <strong>$x=-3$</strong> (3) <strong>$y=13$</strong> (4) <strong>$x=-2$</strong></p>"
         }
       }
     },
     {
       "hour": 4,
-      "pages": "p.98～99",
-      "topic": "２　方程式の解き方（方程式と等式の性質）",
+      "pages": "p.97",
+      "topic": "等式の性質③④を使った方程式の解き方",
       "scenes": {
         "scene-note": {
-          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 移項の意味を理解し、移項の考えを使って方程式を解くことがよう</p><p><strong>【単元】</strong> 3章 方程式 ／ ２　方程式の解き方（教科書 p.98～99）</p><ul><li>等式の性質を使って方程式を解く過程を振り返って、移項の考えを見いだす。</li><li>移項の考えを使って方程式を解く。</li><li>移項の考えを使って方程式を解く手順を確認する。</li></ul><p><strong>【用語・記号】</strong> 移項</p></div>",
-          "hint_html": "<p>教科書 p.98～99 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
-          "answer_html": "<p><strong>学習目標：</strong>移項の意味を理解し、移項の考えを使って方程式を解くことができる。</p>"
+          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 等式の性質③・④で $ax=b$ を解こう。</p><svg viewBox='0 0 200 130' width='200' height='130' style='display:block;margin:6px auto;'><text x='12' y='24' font-size='11' fill='#1976d2' font-weight='bold'>・両辺を x の係数でわる（性質④）</text><text x='20' y='44' font-size='11' fill='#222'>-6x = 3 → (-6x)/(-6) = 3/(-6) → x = -1/2</text><line x1='10' y1='58' x2='190' y2='58' stroke='#222' stroke-width='1' stroke-dasharray='3,2'/><text x='12' y='78' font-size='11' fill='#d32f2f' font-weight='bold'>・分数の係数は逆数をかける（性質③）</text><text x='20' y='98' font-size='11' fill='#222'>(2/3)x = 6 → (2/3)x × 3/2 = 6 × 3/2</text><text x='20' y='118' font-size='12' fill='#d32f2f' font-weight='bold'>→ x = 9</text></svg><p><strong>【合言葉】</strong> $x$ の係数を $1$ にする数をかける・わる！</p></div>",
+          "hint_html": "<p>$-6x=3$ で両辺を $-6$ でわるとき、答えの符号がマイナスになり約分して $-\\dfrac{1}{2}$ になることに注意しよう。</p>",
+          "answer_html": "<p><strong>板書確認：</strong> $3x=6$ を解くときに $3x=6\\div 3=2$ のように横に続けて書かず、必ず行を改めて $x=2$ と書く。</p>"
+        },
+        "scene-practice": {
+          "problem_html": "<p><strong>【練習】</strong> 等式の性質を使って、次の方程式を解きなさい。</p><p>(1) $2x=-16$  (2) $-6x=3$  (3) $\\dfrac{1}{4}x=5$  (4) $\\dfrac{2}{3}x=6$</p>",
+          "hint_html": "<p>(3) 両辺に $4$ をかけよう。(4) 両辺に $\\dfrac{3}{2}$ をかけよう。</p>",
+          "answer_html": "<p>(1) <strong>$x=-8$</strong> (2) <strong>$x=-\\dfrac{1}{2}$</strong> (3) <strong>$x=20$</strong> (4) <strong>$x=9$</strong></p>"
         }
       }
     }

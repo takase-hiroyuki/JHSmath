@@ -3,29 +3,41 @@
   "grade": 1,
   "unit": "2章 文字と式",
   "title": "代入と式の値",
+  "subtitle": "文字に負の数や2種類の数を代入して、式の値を正確に求める",
   "total_hours": 2,
+  "stage_type": "jxg",
   "lessons": [
     {
       "hour": 1,
-      "pages": "p.74",
-      "topic": "基本の問題（代入と式の値）",
+      "pages": "p.73",
+      "topic": "代入と式の値（負の数の代入と符号・累乗）",
       "scenes": {
         "scene-note": {
-          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 基本の問題の確認と演習</p><p><strong>【単元】</strong> 2章 文字と式 ／ 基本の問題（教科書 p.74）</p><ul><li>基本の問題の要点を確認する</li></ul></div>",
-          "hint_html": "<p>教科書 p.74 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
-          "answer_html": "<p><strong>学習目標：</strong>基本の問題の確認と演習</p>"
+          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 負の数を代入して式の値を求めよう。</p><svg viewBox='0 0 200 130' width='200' height='130' style='display:block;margin:6px auto;'><text x='12' y='24' font-size='11' fill='#222' font-weight='bold'>例：x = -3 のとき、5 - 4x の値</text><text x='18' y='46' font-size='11' fill='#d32f2f' font-weight='bold'>= 5 - 4 × (-3) ← 負の数はかっこをつける！</text><text x='18' y='66' font-size='11' fill='#222'>= 5 + 12 = 17</text><line x1='10' y1='78' x2='190' y2='78' stroke='#222' stroke-width='1' stroke-dasharray='3,2'/><text x='12' y='98' font-size='11' fill='#1976d2' font-weight='bold'>a = -5 のとき：-a = -(-5) = +5</text><text x='12' y='118' font-size='11' fill='#d32f2f' font-weight='bold'>a² = (-5)² = 25 ／ -a² = -(-5)² = -25</text></svg><p><strong>【合言葉】</strong> 負の数の代入は「かっこ」をつけて変身！</p></div>",
+          "hint_html": "<p>省略されていた「$\\times$」を復活させ、負の数をかっこで囲んで代入する手順を写そう。</p>",
+          "answer_html": "<p><strong>板書確認：</strong> $-a$ は「$a$ の符号を変えた数」なので、$a=-5$ なら $-a=+5$ になる。</p>"
+        },
+        "scene-practice": {
+          "problem_html": "<p><strong>【練習】</strong> 次の式の値を求めなさい。</p><p>(1) $x=-4$ のとき、$5x+2$ と $3-2x$ の値</p><p>(2) $a=-5$ のとき、$-a$、$a^2$、$-a^2$ の値</p>",
+          "hint_html": "<p>(1) $3-2\\times(-4) = 3+8$ になるよ。(2) $-a^2$ は「$-(a^2)$」の意味だね。</p>",
+          "answer_html": "<p>(1) $5x+2=$ <strong>$-18$</strong>、$3-2x=$ <strong>$11$</strong> (2) $-a=$ <strong>$5$</strong>、$a^2=$ <strong>$25$</strong>、$-a^2=$ <strong>$-25$</strong></p>"
         }
       }
     },
     {
       "hour": 2,
-      "pages": "p.75",
-      "topic": "棒の本数を求める式は？（代入と式の値）",
+      "pages": "p.74",
+      "topic": "2種類の文字への代入と1節 基本の問題",
       "scenes": {
         "scene-note": {
-          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 棒の本数を求める式から、その求め方を読みとって、図を使って説明よう</p><p><strong>【単元】</strong> 2章 文字と式 ／ 棒の本数を求める式は？（教科書 p.75）</p><ul><li>棒の本数を求める式を読みとって、その求め方を、図を使って説明する。</li></ul></div>",
-          "hint_html": "<p>教科書 p.75 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
-          "answer_html": "<p><strong>学習目標：</strong>棒の本数を求める式から、その求め方を読みとって、図を使って説明することができる。</p>"
+          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 2つの文字に数を代入して計算しよう。</p><svg viewBox='0 0 200 130' width='200' height='130' style='display:block;margin:6px auto;'><text x='14' y='24' font-size='11' fill='#222' font-weight='bold'>例：x = 2, y = -4 のとき、3x + 2y の値</text><text x='14' y='48' font-size='11' fill='#222'>= 3 × </text><text x='52' y='48' font-size='11' fill='#d32f2f' font-weight='bold'>2</text><text x='62' y='48' font-size='11' fill='#222'> + 2 × </text><text x='102' y='48' font-size='11' fill='#1976d2' font-weight='bold'>(-4)</text><text x='14' y='72' font-size='11' fill='#222'>= 6 - 8 = -2</text><line x1='10' y1='84' x2='190' y2='84' stroke='#222' stroke-width='1' stroke-dasharray='3,2'/><text x='14' y='106' font-size='10' fill='#d32f2f' font-weight='bold'>注意：x の2倍と y の和 → 2x + y</text><text x='14' y='122' font-size='10' fill='#1976d2' font-weight='bold'>   x と y の和の2倍 → 2(x + y)</text></svg><p><strong>【合言葉】</strong> どの文字にどの数を入れるか指さし確認！</p></div>",
+          "hint_html": "<p>p.74 基本の問題 3 の「$2x+y$」と「$2(x+y)$」の日本語のちがいも一緒にメモしておこう。</p>",
+          "answer_html": "<p><strong>板書確認：</strong> 分数 $\\dfrac{18}{a}$ に $a=-6$ を代入するときは、$18\\div(-6)=-3$ と計算する。</p>"
+        },
+        "scene-practice": {
+          "problem_html": "<p><strong>【練習】</strong> $x=-3,\\ y=5$ のとき、次の式の値を求めなさい。</p><p>(1) $2x+5y$  (2) $-x-3y$  (3) $x^2+3y$</p>",
+          "hint_html": "<p>(2) $-x = -(-3) = +3$、(3) $x^2 = (-3)^2 = +9$ になるよ。</p>",
+          "answer_html": "<p>(1) $-6+25=$ <strong>$19$</strong> (2) $3-15=$ <strong>$-12$</strong> (3) $9+15=$ <strong>$24$</strong></p>"
         }
       }
     }

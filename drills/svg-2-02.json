@@ -2,78 +2,110 @@
   "unit_id": "svg-2-02",
   "grade": 2,
   "unit": "1章 式の計算",
-  "title": "同類項",
+  "title": "同類項と多項式の加減・数との乗除",
+  "subtitle": "同類項をまとめる計算、多項式の加法・減法、数との乗法・除法、および分数を含む多項式の計算を身につける",
   "total_hours": 6,
+  "stage_type": "jxg",
   "lessons": [
     {
       "hour": 1,
-      "pages": "p.14～18",
-      "topic": "１　多項式の計算（同類項）",
+      "pages": "p.15",
+      "topic": "同類項をまとめる計算",
       "scenes": {
         "scene-note": {
-          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 同類項の意味を理解し、同類項をまとめる計算や、多項式の加法や減法の計算がよう</p><p><strong>【単元】</strong> 1章 式の計算 ／ １　多項式の計算（教科書 p.14～18）</p><ul><li>1年で学習した同類項をまとめる計算を振り返って、2つの文字をふくむ計算について考える。</li><li>同類項の意味を知る。</li><li>同類項をまとめる計算や多項式の加法や減法の計算をする。</li></ul><p><strong>【用語・記号】</strong> 同類項</p></div>",
-          "hint_html": "<p>教科書 p.14～18 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
-          "answer_html": "<p><strong>学習目標：</strong>同類項の意味を理解し、同類項をまとめる計算や、多項式の加法や減法の計算ができる。</p>"
+          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 「同類項」を見つけて1つの項にまとめよう。</p><svg viewBox='0 0 200 130' width='200' height='130' style='display:block;margin:6px auto;'><text x='12' y='22' font-size='11' fill='#222' font-weight='bold'>同類項：文字の部分がまったく同じである項</text><text x='14' y='48' font-size='11' fill='#222'>4x² + 2x - 5x + 6x²</text><text x='14' y='72' font-size='11' fill='#d32f2f' font-weight='bold'>= 4x² + 6x²</text><text x='86' y='72' font-size='11' fill='#1976d2' font-weight='bold'> + 2x - 5x ← 仲間を集める</text><text x='14' y='98' font-size='13' fill='#222' font-weight='bold'>= 10x² - 3x</text><text x='14' y='118' font-size='10' fill='#d32f2f' font-weight='bold'>※ x² の項と x の項は次数がちがうのでまとめられない！</text></svg><p><strong>【合言葉】</strong> 同じ文字でも「$x^2$ と $x$」は別グループ！</p></div>",
+          "hint_html": "<p>$x^2$ の項どうし、$x$ の項どうしで計算し、$10x^2-3x$ をそれ以上まとめて $7x^2$ などにしないよう注意しよう。</p>",
+          "answer_html": "<p><strong>板書確認：</strong> 文字が2種類ある $4ab - 2a - ab + 2a$ では、$-2a+2a=0$ となり $3ab$ だけが残る。</p>"
+        },
+        "scene-practice": {
+          "problem_html": "<p><strong>【練習】</strong> 次の計算をしなさい。</p><p>(1) $4x+7y+2x-5y$  (2) $5x^2+2x-4x-3x^2$  (3) $a^2-5a-a-3a^2+3$</p>",
+          "hint_html": "<p>(3) $a^2-3a^2 = -2a^2$、$-5a-a = -6a$、数の項 $+3$ はそのまま残すよ。</p>",
+          "answer_html": "<p>(1) <strong>$6x+2y$</strong> (2) <strong>$2x^2-2x$</strong> (3) <strong>$-2a^2-6a+3$</strong></p>"
         }
       }
     },
     {
       "hour": 2,
-      "pages": "p.14～18",
-      "topic": "１　多項式の計算（同類項）",
+      "pages": "p.16",
+      "topic": "多項式の加法と減法（ひく式の各項の符号を変える）",
       "scenes": {
         "scene-note": {
-          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 多項式と数の乗法や除法の計算がよう</p><p><strong>【単元】</strong> 1章 式の計算 ／ １　多項式の計算（教科書 p.14～18）</p><ul><li>1年で学習した多項式と数の乗法の計算を振り返って、2つの文字をふくむ計算について考える。</li><li>多項式と数の乗法や除法の計算をする。</li></ul></div>",
-          "hint_html": "<p>教科書 p.14～18 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
-          "answer_html": "<p><strong>学習目標：</strong>多項式と数の乗法や除法の計算ができる。</p>"
+          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 多項式の加法・減法と筆算のコツを覚えよう。</p><svg viewBox='0 0 200 130' width='200' height='130' style='display:block;margin:6px auto;'><text x='12' y='22' font-size='11' fill='#1976d2' font-weight='bold'>・加法：(3x+4y) + (2x-5y) = 5x - y</text><line x1='10' y1='32' x2='190' y2='32' stroke='#222' stroke-width='1' stroke-dasharray='3,2'/><text x='12' y='52' font-size='11' fill='#d32f2f' font-weight='bold'>・減法：ひくほうの式のすべての項の符号を変える</text><text x='18' y='74' font-size='11' fill='#222'>(3x + 4y) - (2x - 5y)</text><text x='18' y='96' font-size='11' fill='#d32f2f' font-weight='bold'>= 3x + 4y - 2x + 5y ← 後ろの符号を全部チェンジ</text><text x='18' y='118' font-size='12' fill='#222' font-weight='bold'>= x + 9y</text></svg><p><strong>【合言葉】</strong> 多項式のひき算は「符号を変えてたし算」にする！</p></div>",
+          "hint_html": "<p>筆算で計算するときも、ひき算の符号をすべて変えて加法に直してから上下にたすと符号ミスを防げるよ。</p>",
+          "answer_html": "<p><strong>板書確認：</strong> 「$A$ から $B$ をひいた差」は $A - (B)$ のように後ろの式にかっこをつけてから符号を変える。</p>"
+        },
+        "scene-practice": {
+          "problem_html": "<p><strong>【練習】</strong> 次の計算をしなさい。</p><p>(1) $(-5x-9-3y)+(6+5x-8y)$</p><p>(2) $(a^2-3a+4)-(2a^2+5-a)$</p><p>(3) $a+4b$ から $4a-2b$ をひいた差を求めなさい。</p>",
+          "hint_html": "<p>(2) $-2a^2-5+a$ と符号を変えて同類項をまとめよう。</p>",
+          "answer_html": "<p>(1) <strong>$-11y-3$</strong> (2) <strong>$-a^2-2a-1$</strong> (3) $(a+4b)-(4a-2b) =$ <strong>$-3a+6b$</strong></p>"
         }
       }
     },
     {
       "hour": 3,
-      "pages": "p.14～18",
-      "topic": "１　多項式の計算（同類項）",
+      "pages": "p.17",
+      "topic": "多項式と数の乗法・除法",
       "scenes": {
         "scene-note": {
-          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> いろいろな多項式の計算がよう</p><p><strong>【単元】</strong> 1章 式の計算 ／ １　多項式の計算（教科書 p.14～18）</p><ul><li>いろいろな多項式の計算をする。</li></ul></div>",
-          "hint_html": "<p>教科書 p.14～18 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
-          "answer_html": "<p><strong>学習目標：</strong>いろいろな多項式の計算ができる。</p>"
+          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 多項式と数のかけ算・わり算をしよう。</p><svg viewBox='0 0 200 130' width='200' height='130' style='display:block;margin:6px auto;'><text x='12' y='24' font-size='11' fill='#d32f2f' font-weight='bold'>① 乗法（分配法則）：すべての項に数をかける</text><text x='20' y='46' font-size='11' fill='#222'>-5(3x - y + 2) = -15x + 5y - 10</text><line x1='10' y1='60' x2='190' y2='60' stroke='#222' stroke-width='1' stroke-dasharray='3,2'/><text x='12' y='82' font-size='11' fill='#1976d2' font-weight='bold'>② 除法：わる数の逆数をかける</text><text x='20' y='104' font-size='11' fill='#222'>(6a - 9b) ÷ 3 = (6a - 9b) × 1/3</text><text x='20' y='122' font-size='12' fill='#1976d2' font-weight='bold'>= 2a - 3b</text></svg><p><strong>【合言葉】</strong> わり算は「逆数のかけ算」に変えて分配！</p></div>",
+          "hint_html": "<p>$-5(3x-y+2)$ のようにかっこの前が負の数のときは、かっこ内のすべての項の符号が変わることを写そう。</p>",
+          "answer_html": "<p><strong>板書確認：</strong> $(-4x-6y+10)\\times\\left(-\\dfrac{1}{2}\\right) = 2x+3y-5$ となる。</p>"
+        },
+        "scene-practice": {
+          "problem_html": "<p><strong>【練習】</strong> 次の計算をしなさい。</p><p>(1) $-3(2a-4b-3)$  (2) $6\\left(\\dfrac{a}{3}-\\dfrac{b}{2}\\right)$  (3) $(15x^2-5x+30)\\div(-5)$</p>",
+          "hint_html": "<p>(3) $(15x^2-5x+30)\\times\\left(-\\dfrac{1}{5}\\right)$ と考えて各項を $-5$ でわろう。</p>",
+          "answer_html": "<p>(1) <strong>$-6a+12b+9$</strong> (2) <strong>$2a-3b$</strong> (3) <strong>$-3x^2+x-6$</strong></p>"
         }
       }
     },
     {
       "hour": 4,
-      "pages": "p.19～21",
-      "topic": "２　単項式の乗法と除法（同類項）",
+      "pages": "p.18",
+      "topic": "かっこをはずして同類項をまとめる計算",
       "scenes": {
         "scene-note": {
-          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 単項式どうしの乗法や除法の計算がよう</p><p><strong>【単元】</strong> 1章 式の計算 ／ ２　単項式の乗法と除法（教科書 p.19～21）</p><ul><li>単項式の乗法や除法の計算方法を、面積図を使って考える。</li><li>単項式どうしの乗法や除法の計算をする。</li></ul></div>",
-          "hint_html": "<p>教科書 p.19～21 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
-          "answer_html": "<p><strong>学習目標：</strong>単項式どうしの乗法や除法の計算ができる。</p>"
+          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 2つのかっこをはずして整理する計算をしよう。</p><svg viewBox='0 0 200 130' width='200' height='130' style='display:block;margin:6px auto;'><text x='14' y='24' font-size='12' fill='#222' font-weight='bold'>4(2x - y) - 3(2x - 5y)</text><text x='14' y='50' font-size='11' fill='#d32f2f' font-weight='bold'>= 8x - 4y - 6x + 15y ← ① かっこをはずす</text><text x='14' y='76' font-size='11' fill='#1976d2' font-weight='bold'>= 8x - 6x - 4y + 15y ← ② 同類項を並べる</text><text x='14' y='104' font-size='13' fill='#222' font-weight='bold'>= 2x + 11y      ← ③ 同類項をまとめる</text></svg><p><strong>【合言葉】</strong> $-3(2x-5y)$ の後ろは $+15y$ になる！</p></div>",
+          "hint_html": "<p>暗算で一気に答えを出そうとせず、かっこをはずした行を必ず1行書いて符号ミスを防ごう。</p>",
+          "answer_html": "<p><strong>板書確認：</strong> 「$2x-4y$ の $3$ 倍から $x+3y$ の $4$ 倍をひいた差」は $3(2x-4y)-4(x+3y)$ と式を立てる。</p>"
+        },
+        "scene-practice": {
+          "problem_html": "<p><strong>【練習】</strong> 次の計算をしなさい。</p><p>(1) $3(3x-y)-5(2x-y)$</p><p>(2) $3(x^2+4x-2)-2(6x-1)$</p><p>(3) $2x-4y$ の $3$ 倍から、$x+3y$ の $4$ 倍をひいた差を求めなさい。</p>",
+          "hint_html": "<p>(2) $+12x$ と $-12x$ が打ち消し合って消えるよ。</p>",
+          "answer_html": "<p>(1) <strong>$-x+2y$</strong> (2) <strong>$3x^2-4$</strong> (3) $3(2x-4y)-4(x+3y) =$ <strong>$2x-24y$</strong></p>"
         }
       }
     },
     {
       "hour": 5,
-      "pages": "p.19～21",
-      "topic": "２　単項式の乗法と除法（同類項）",
+      "pages": "p.18",
+      "topic": "分数の形の多項式の加法と減法（通分とかっこ）",
       "scenes": {
         "scene-note": {
-          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 単項式どうしの乗法と除法の混じった計算ができる。また、式の値をくふうして求めることがよう</p><p><strong>【単元】</strong> 1章 式の計算 ／ ２　単項式の乗法と除法（教科書 p.19～21）</p><ul><li>単項式どうしの乗法と除法の混じった式を計算する。</li><li>式の値をくふうして求める方法を考え、その方法で式の値を求める。</li></ul></div>",
-          "hint_html": "<p>教科書 p.19～21 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
-          "answer_html": "<p><strong>学習目標：</strong>単項式どうしの乗法と除法の混じった計算ができる。また、式の値をくふうして求めることができる。</p>"
+          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 分数の形の多項式の計算をマスターしよう。</p><svg viewBox='0 0 200 130' width='200' height='130' style='display:block;margin:6px auto;'><text x='14' y='22' font-size='11' fill='#222' font-weight='bold'>例：(3x - y)/2 - (x - 4y)/4</text><text x='14' y='46' font-size='11' fill='#1976d2' font-weight='bold'>= {2(3x - y) - (x - 4y)} / 4 ← ① 通分＆分子にかっこ</text><text x='14' y='70' font-size='11' fill='#d32f2f' font-weight='bold'>= (6x - 2y - x + 4y) / 4  ← ② 分子のかっこを外す</text><text x='14' y='96' font-size='12' fill='#222' font-weight='bold'>= (5x + 2y) / 4 （または 5/4 x + 1/2 y）</text><text x='14' y='118' font-size='10' fill='#d32f2f' font-weight='bold'>※方程式ではないので、分母をはらって消してはいけない！</text></svg><p><strong>【合言葉】</strong> 式の計算は「分母を残して通分」、分子には「かっこ」！</p></div>",
+          "hint_html": "<p>方程式（$=$ がある式）と混同して分母を $4$ 倍して消してしまわないよう、「1つの分数に通分して分子にかっこをつける」手順を写そう。</p>",
+          "answer_html": "<p><strong>板書確認：</strong> $\\dfrac{5x+2y}{4}$ と $\\dfrac{5}{4}x+\\dfrac{1}{2}y$ はどちらも正解だが、通分して1つの分数にまとめると約分ミスが減る。</p>"
+        },
+        "scene-practice": {
+          "problem_html": "<p><strong>【練習】</strong> 次の計算をしなさい。</p><p>(1) $\\dfrac{2a+b}{3}-\\dfrac{a-2b}{6}$  (2) $\\dfrac{x-y}{5}+\\dfrac{2x+y}{3}$  (3) $x-2y-\\dfrac{x-6y}{3}$</p>",
+          "hint_html": "<p>(1) 分母を $6$ に通分すると $\\dfrac{2(2a+b)-(a-2b)}{6}$ になるよ。(3) $x-2y$ を $\\dfrac{3(x-2y)}{3}$ にしよう。</p>",
+          "answer_html": "<p>(1) <strong>$\\dfrac{3a+4b}{6}$</strong>（または $\\dfrac{1}{2}a+\\dfrac{2}{3}b$） (2) <strong>$\\dfrac{13x+2y}{15}$</strong> (3) $\\dfrac{3x-6y-x+6y}{3} =$ <strong>$\\dfrac{2}{3}x$</strong></p>"
         }
       }
     },
     {
       "hour": 6,
-      "pages": "p.22",
-      "topic": "基本の問題（同類項）",
+      "pages": "p.18",
+      "topic": "分数の形の多項式の習熟（通分法と係数分離法）",
       "scenes": {
         "scene-note": {
-          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 基本の問題の確認と演習</p><p><strong>【単元】</strong> 1章 式の計算 ／ 基本の問題（教科書 p.22）</p><ul><li>基本の問題の要点を確認する</li></ul></div>",
-          "hint_html": "<p>教科書 p.22 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
-          "answer_html": "<p><strong>学習目標：</strong>基本の問題の確認と演習</p>"
+          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 2通りの計算方法を比べて使い分けよう。</p><svg viewBox='0 0 200 130' width='200' height='130' style='display:block;margin:6px auto;'><text x='12' y='22' font-size='11' fill='#1976d2' font-weight='bold'>方法A：通分して1つの分数にまとめる</text><text x='20' y='42' font-size='10' fill='#222'>(x+y)/4 + (x-3y)/10 = {5(x+y) + 2(x-3y)} / 20</text><text x='20' y='60' font-size='11' fill='#1976d2' font-weight='bold'>= (7x - y) / 20</text><line x1='10' y1='72' x2='190' y2='72' stroke='#222' stroke-width='1' stroke-dasharray='3,2'/><text x='12' y='92' font-size='11' fill='#d32f2f' font-weight='bold'>方法B：(分数) × (多項式) に分けて計算</text><text x='20' y='112' font-size='10' fill='#222'>= 1/4(x+y) + 1/10(x-3y) = (7/20)x - (1/20)y</text></svg><p><strong>【合言葉】</strong> どちらの方法でも分子の符号ミスに要注意！</p></div>",
+          "hint_html": "<p>自分の得意なほう（通分して1つの分数にする方法A、または項ごとに分ける方法B）で確実に計算できるよう練習しよう。</p>",
+          "answer_html": "<p><strong>板書確認：</strong> 最後に分子と分母がすべて同じ数でわれるときは約分を忘れないようにする。</p>"
+        },
+        "scene-practice": {
+          "problem_html": "<p><strong>【練習】</strong> 次の計算をしなさい。</p><p>(1) $\\dfrac{x+y}{4}+\\dfrac{x-3y}{10}$  (2) $\\dfrac{x-5y}{2}-\\dfrac{3x-11y}{6}$</p>",
+          "hint_html": "<p>(2) 分母を $6$ に通分すると、分子は $3(x-5y)-(3x-11y)$ になるね。</p>",
+          "answer_html": "<p>(1) <strong>$\\dfrac{7x-y}{20}$</strong>（または $\\dfrac{7}{20}x-\\dfrac{1}{20}y$） (2) $\\dfrac{-4y}{6} =$ <strong>$-\\dfrac{2}{3}y$</strong></p>"
         }
       }
     }
