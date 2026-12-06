@@ -11,9 +11,14 @@
       "topic": "はしごはどこまで届くかな？（特別な直角三角形の辺の比）",
       "scenes": {
         "scene-note": {
-          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 三平方の定理を利用して、具体的な場面で求めたい長さを求める方法を考えることがよう</p><p><strong>【単元】</strong> 7章 三平方の定理 ／ はしごはどこまで届くかな？（教科書 p.195）</p><ul><li>はしご車のはしごが届く高さの求め方を考える。</li></ul></div>",
-          "hint_html": "<p>教科書 p.195 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
-          "answer_html": "<p><strong>学習目標：</strong>三平方の定理を利用して、具体的な場面で求めたい長さを求める方法を考えることができる。</p>"
+          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 身のまわりの場面から直角三角形を見いだし、三平方の定理を使って長さを求める見通しをもとう。</p><p><strong>【単元】</strong> 7章 三平方の定理 ／ はしごはどこまで届くかな？（教科書 p.195）</p><svg viewBox='0 0 260 115' width='260' height='115' style='display:block;margin:6px auto;'><rect x='145' y='18' width='80' height='80' fill='#f8fafc' stroke='#334155' stroke-width='1.5'/><line x1='38' y1='86' x2='145' y2='28' stroke='#d32f2f' stroke-width='2.2'/><line x1='38' y1='86' x2='145' y2='86' stroke='#0f172a' stroke-width='1.8'/><line x1='145' y1='28' x2='145' y2='98' stroke='#0f172a' stroke-width='1.8'/><line x1='26' y1='98' x2='236' y2='98' stroke='#64748b' stroke-width='1.5'/><text x='86' y='52' font-size='11' fill='#d32f2f' font-weight='bold'>40m</text><text x='90' y='81' font-size='11' text-anchor='middle' fill='#0f172a'>20m</text><text x='22' y='94' font-size='10.5' fill='#334155'>支点(2m)</text><text x='185' y='62' font-size='11' text-anchor='middle' fill='#0f172a'>地上からの高さ?</text></svg><ul><li>はしごの先端からビル壁面への垂線の足をC、地上への垂線の足をDとすると、直角三角形 $\\triangle\\mathrm{ABC}$ ができる。</li><li>地上からの高さ $\\mathrm{AD}$ は、直角三角形の辺 $\\mathrm{AC}$ と支点の高さ $\\mathrm{CD}=2\\text{m}$ の和として求められる。</li></ul></div>",
+          "hint_html": "<p>はしごの長さ（$40\\text{m}$）と支点からビルまでの水平距離（$20\\text{m}$）が直角三角形のどの辺にあたるか確認しよう。</p>",
+          "answer_html": "<p><strong>板書確認：</strong> 現実の場面を直角三角形におきかえて辺の長さを求め、最後に地上からの高さ（$2\\text{m}$）を足すことで高さを求められる。</p>"
+        },
+        "scene-explore": {
+          "problem_html": "<p><strong>【課題】</strong> はしごの支点からはしごの先端までが $40\\text{m}$、支点からビルまでが $20\\text{m}$、地上から支点までが $2\\text{m}$ のとき、はしごの先端は地上から何 $\\text{m}$ の高さまで届くでしょうか。</p>",
+          "hint_html": "<p>まず $\\triangle\\mathrm{ABC}$ で $\\mathrm{AC}$ の長さを求め、そのあと $2\\text{m}$ を足そう。</p>",
+          "answer_html": "<p><strong>見通し：</strong> $\\mathrm{AC}=\\sqrt{40^2-20^2}=20\\sqrt{3}\\text{m}$ なので、地上からは $(20\\sqrt{3}+2)\\text{m}$（$\\sqrt{3}=1.73$ として約 $36.6\\text{m}$）。</p>"
         }
       }
     },
@@ -23,9 +28,14 @@
       "topic": "１　三平方の定理の利用（特別な直角三角形の辺の比）",
       "scenes": {
         "scene-note": {
-          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 三平方の定理を利用して、正方形の対角線や正三角形の高さなどを求めることがよう</p><p><strong>【単元】</strong> 7章 三平方の定理 ／ １　三平方の定理の利用（教科書 p.196～202）</p><ul><li>三平方の定理を利用して、正方形の対角線や正三角形の高さなどを求める。</li><li>特別な直角三角形の3辺の比を確認する。</li><li>三平方の定理を利用して、具体的な場面で求めたい長さを求める。</li></ul></div>",
-          "hint_html": "<p>教科書 p.196～202 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
-          "answer_html": "<p><strong>学習目標：</strong>三平方の定理を利用して、正方形の対角線や正三角形の高さなどを求めることができる。</p>"
+          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 特別な直角三角形の3辺の比を理解し、正方形の対角線や正三角形の高さを求めよう。</p><p><strong>【単元】</strong> 7章 三平方の定理 ／ １ 三平方の定理の利用（教科書 p.196～197）</p><svg viewBox='0 0 260 112' width='260' height='112' style='display:block;margin:6px auto;'><polygon points='18,86 78,86 78,26' fill='#eff6ff' stroke='#0f172a' stroke-width='1.8'/><text x='48' y='101' font-size='10.5' text-anchor='middle' fill='#0f172a'>45°: 1</text><text x='83' y='58' font-size='10.5' fill='#0f172a'>1</text><text x='34' y='54' font-size='11' fill='#d32f2f' font-weight='bold'>√2</text><polygon points='118,86 168,86 118,24' fill='#f0fdf4' stroke='#0f172a' stroke-width='1.8'/><text x='143' y='101' font-size='10.5' text-anchor='middle' fill='#0f172a'>30°・60°: 1</text><text x='104' y='58' font-size='10.5' fill='#0f172a'>√3</text><text x='148' y='54' font-size='11' fill='#d32f2f' font-weight='bold'>2</text><text x='215' y='48' font-size='10.5' text-anchor='middle' fill='#0f172a' font-weight='bold'>正三角形(1辺a)</text><text x='215' y='67' font-size='10.5' text-anchor='middle' fill='#1976d2'>高さ: (√3/2)a</text><text x='215' y='86' font-size='10.5' text-anchor='middle' fill='#d32f2f'>面積: (√3/4)a²</text></svg><ul><li>角が $45^\\circ, 45^\\circ, 90^\\circ$ の直角三角形の3辺の比は $1 : 1 : \\sqrt{2}$。</li><li>角が $30^\\circ, 60^\\circ, 90^\\circ$ の直角三角形の3辺の比は $1 : 2 : \\sqrt{3}$。</li><li>1辺が $a$ の正三角形の高さは $\\frac{\\sqrt{3}}{2}a$、面積は $S=\\frac{\\sqrt{3}}{4}a^2$。</li></ul></div>",
+          "hint_html": "<p>角の大きさ（$45^\\circ$ か $30^\\circ, 60^\\circ$ か）を見て、どの辺が比の $1, 2, \\sqrt{2}, \\sqrt{3}$ に対応するか確かめよう。</p>",
+          "answer_html": "<p><strong>板書確認：</strong> 特別な直角三角形の辺の比を使うと、対角線や高さ、面積を簡潔に求められる。</p>"
+        },
+        "scene-practice": {
+          "problem_html": "<p><strong>【練習】</strong> (1) 1辺が $3\\text{cm}$ の正方形の対角線の長さを求めよう。 (2) 1辺が $4\\text{cm}$ の正三角形の高さを求めよう。</p>",
+          "hint_html": "<p>(1) $45^\\circ, 45^\\circ, 90^\\circ$ の辺の比 $1:1:\\sqrt{2}$ を使う。 (2) 頂点から底辺に垂線をひくと $30^\\circ, 60^\\circ, 90^\\circ$ の直角三角形ができる。</p>",
+          "answer_html": "<p>(1) <strong>$3\\sqrt{2}\\text{cm}$</strong> (2) 底辺の半分が $2\\text{cm}$ なので高さは <strong>$2\\sqrt{3}\\text{cm}$</strong></p>"
         }
       }
     },
@@ -35,9 +45,14 @@
       "topic": "１　三平方の定理の利用（特別な直角三角形の辺の比）",
       "scenes": {
         "scene-note": {
-          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 三平方の定理を利用して、平面図形のいろいろな長さを求めることがよう</p><p><strong>【単元】</strong> 7章 三平方の定理 ／ １　三平方の定理の利用（教科書 p.196～202）</p><ul><li>三平方の定理を利用して、2点間の距離や円における線分の長さを求める。</li></ul></div>",
-          "hint_html": "<p>教科書 p.196～202 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
-          "answer_html": "<p><strong>学習目標：</strong>三平方の定理を利用して、平面図形のいろいろな長さを求めることができる。</p>"
+          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 座標平面上の2点間の距離や円の弦・接線の長さを、直角三角形をつくって求めよう。</p><p><strong>【単元】</strong> 7章 三平方の定理 ／ １ 三平方の定理の利用（教科書 p.198～200）</p><svg viewBox='0 0 260 112' width='260' height='112' style='display:block;margin:6px auto;'><line x1='24' y1='88' x2='96' y2='28' stroke='#d32f2f' stroke-width='2'/><line x1='24' y1='88' x2='96' y2='88' stroke='#0f172a' stroke-width='1.5'/><line x1='96' y1='28' x2='96' y2='88' stroke='#0f172a' stroke-width='1.5'/><text x='60' y='103' font-size='10.5' text-anchor='middle' fill='#0f172a'>Δx</text><text x='104' y='62' font-size='10.5' fill='#0f172a'>Δy</text><circle cx='182' cy='56' r='34' fill='none' stroke='#1976d2' stroke-width='1.6'/><line x1='152' y1='68' x2='212' y2='68' stroke='#d32f2f' stroke-width='1.8'/><line x1='182' y1='56' x2='182' y2='68' stroke='#0f172a' stroke-width='1.5'/><line x1='182' y1='56' x2='152' y2='68' stroke='#0f172a' stroke-width='1.4' stroke-dasharray='3,2'/><text x='182' y='102' font-size='10.5' text-anchor='middle' fill='#334155'>中心から弦への垂線は弦を二等分</text></svg><ul><li>座標平面上の2点間の距離は、座標軸に平行な2辺をもつ直角三角形をつくって求める。</li><li>円の中心から弦にひいた垂線は弦を垂直に二等分する。また、接線は接点を通る半径と垂直である。</li></ul></div>",
+          "hint_html": "<p>座標では $x$ 座標の差と $y$ 座標の差を、円では半径・中心からの距離・弦の半分の長さを直角三角形の辺としてとらえよう。</p>",
+          "answer_html": "<p><strong>板書確認：</strong> 平面図形や座標でも、求めたい線分を斜辺または1辺とする直角三角形を見いだすことで長さを求められる。</p>"
+        },
+        "scene-practice": {
+          "problem_html": "<p><strong>【練習】</strong> (1) 2点 $\\mathrm{A}(5, 4),\\ \\mathrm{B}(-1, -3)$ の間の距離を求めよう。 (2) 半径が $7\\text{cm}$ の円 $\\mathrm{O}$ で、中心 $\\mathrm{O}$ からの距離が $2\\text{cm}$ である弦 $\\mathrm{AB}$ の長さを求めよう。</p>",
+          "hint_html": "<p>(1) 横の差は $5-(-1)=6$、縦の差は $4-(-3)=7$。 (2) 垂線の足を $\\mathrm{H}$ とすると $\\triangle\\mathrm{OAH}$ で $\\mathrm{AH}$ を求め、2倍しよう。</p>",
+          "answer_html": "<p>(1) $\\sqrt{6^2+7^2}=$ <strong>$\\sqrt{85}$</strong> (2) $\\mathrm{AH}=\\sqrt{7^2-2^2}=3\\sqrt{5}$ より $\\mathrm{AB}=$ <strong>$6\\sqrt{5}\\text{cm}$</strong></p>"
         }
       }
     },
@@ -47,9 +62,14 @@
       "topic": "１　三平方の定理の利用（特別な直角三角形の辺の比）",
       "scenes": {
         "scene-note": {
-          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 三平方の定理を利用して、空間図形のいろいろな長さを求めることがよう</p><p><strong>【単元】</strong> 7章 三平方の定理 ／ １　三平方の定理の利用（教科書 p.196～202）</p><ul><li>三平方の定理を利用して、直方体の対角線の長さや、円錐、角錐の高さを求める。</li></ul></div>",
-          "hint_html": "<p>教科書 p.196～202 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
-          "answer_html": "<p><strong>学習目標：</strong>三平方の定理を利用して、空間図形のいろいろな長さを求めることができる。</p>"
+          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 直方体や円錐・角錐などの空間図形から直角三角形を見いだし、対角線や高さ・体積を求めよう。</p><p><strong>【単元】</strong> 7章 三平方の定理 ／ １ 三平方の定理の利用（教科書 p.201～202）</p><svg viewBox='0 0 260 112' width='260' height='112' style='display:block;margin:6px auto;'><polygon points='22,42 72,42 94,26 44,26' fill='none' stroke='#334155' stroke-width='1.4'/><polygon points='22,42 72,42 72,88 22,88' fill='none' stroke='#334155' stroke-width='1.4'/><line x1='72' y1='88' x2='94' y2='72' stroke='#334155' stroke-width='1.4'/><line x1='94' y1='26' x2='94' y2='72' stroke='#334155' stroke-width='1.4'/><line x1='22' y1='42' x2='94' y2='72' stroke='#d32f2f' stroke-width='2'/><line x1='22' y1='88' x2='94' y2='72' stroke='#1976d2' stroke-width='1.5' stroke-dasharray='3,2'/><text x='172' y='44' font-size='10.5' text-anchor='middle' fill='#0f172a' font-weight='bold'>直方体の対角線 (a,b,c)</text><text x='172' y='63' font-size='11' text-anchor='middle' fill='#d32f2f' font-weight='bold'>d = √(a² + b² + c²)</text><text x='172' y='84' font-size='10.5' text-anchor='middle' fill='#334155'>円錐・角錐は高さ h を直角三角形で求める</text></svg><ul><li>縦 $a$、横 $b$、高さ $c$ の直方体の対角線の長さは $\\sqrt{a^2+b^2+c^2}$。</li><li>円錐や正四角錐では、頂点から底面にひいた垂線（高さ）を1辺とする直角三角形を見つけて高さを求める。</li></ul></div>",
+          "hint_html": "<p>空間図形でも、立体を平面で切った断面や底面の対角線・半径を使って直角三角形をつくろう。</p>",
+          "answer_html": "<p><strong>板書確認：</strong> 空間図形の長さや体積も、直角三角形を見つけて三平方の定理を2段階などで適用することで求められる。</p>"
+        },
+        "scene-practice": {
+          "problem_html": "<p><strong>【練習】</strong> (1) $\\mathrm{GH}=2\\text{cm},\\ \\mathrm{FG}=4\\text{cm},\\ \\mathrm{BF}=3\\text{cm}$ の直方体の対角線 $\\mathrm{BH}$ の長さを求めよう。 (2) 底面の半径が $3\\text{cm}$、母線の長さが $5\\text{cm}$ の円錐の体積を求めよう。</p>",
+          "hint_html": "<p>(1) $\\sqrt{4^2+2^2+3^2}$ を計算しよう。 (2) 高さ $h=\\sqrt{5^2-3^2}=4\\text{cm}$ を求めてから $\\frac{1}{3}\\pi r^2 h$ に代入しよう。</p>",
+          "answer_html": "<p>(1) <strong>$\\sqrt{29}\\text{cm}$</strong> (2) $\\frac{1}{3}\\times\\pi\\times 3^2\\times 4=$ <strong>$12\\pi\\text{cm}^3$</strong></p>"
         }
       }
     }

@@ -11,9 +11,14 @@
       "topic": "3つの正方形の面積の関係は？（三平方の定理）",
       "scenes": {
         "scene-note": {
-          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 直角三角形の各辺を1辺とする3つの正方形の面積の間に成り立つ関係を見いだすことがよう</p><p><strong>【単元】</strong> 7章 三平方の定理 ／ 3つの正方形の面積の関係は？（教科書 p.187～189）</p><ul><li>直角三角形の直角をはさむ2辺をそれぞれ1辺とする正方形を分割して、斜辺を1辺とする正方形に重ねる。</li><li>方眼を使って直角三角形と各辺を1辺とする3つの正方形をかき、それらの面積の間の関係を調べる。</li></ul></div>",
-          "hint_html": "<p>教科書 p.187～189 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
-          "answer_html": "<p><strong>学習目標：</strong>直角三角形の各辺を1辺とする3つの正方形の面積の間に成り立つ関係を見いだすことができる。</p>"
+          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 直角三角形の各辺を1辺とする3つの正方形の面積の間に成り立つ関係を見いだそう。</p><p><strong>【単元】</strong> 7章 三平方の定理 ／ 3つの正方形の面積の関係は？（教科書 p.187～189）</p><svg viewBox='0 0 260 120' width='260' height='120' style='display:block;margin:6px auto;'><rect x='14' y='44' width='44' height='44' fill='none' stroke='#1976d2' stroke-width='1.8'/><text x='36' y='70' font-size='13' text-anchor='middle' fill='#1976d2' font-weight='bold'>P</text><rect x='58' y='26' width='18' height='18' fill='none' stroke='#0d9488' stroke-width='1.8'/><text x='67' y='39' font-size='11' text-anchor='middle' fill='#0d9488' font-weight='bold'>Q</text><polygon points='58,44 76,44 58,26' fill='#f1f5f9' stroke='#334155' stroke-width='1.5'/><polygon points='58,44 10,8' fill='none' stroke='#d32f2f' stroke-width='1.8'/><rect x='10' y='8' width='66' height='66' transform='rotate(-36.87 58 44)' fill='none' stroke='#d32f2f' stroke-width='1.8'/><text x='34' y='24' font-size='13' text-anchor='middle' fill='#d32f2f' font-weight='bold'>R</text><text x='165' y='42' font-size='12' text-anchor='middle' fill='#0f172a' font-weight='bold'>直角三角形の3辺の正方形</text><text x='165' y='64' font-size='12' text-anchor='middle' fill='#d32f2f' font-weight='bold'>P + Q = R</text><text x='165' y='86' font-size='11' text-anchor='middle' fill='#334155'>斜辺の正方形 ＝ 2辺の正方形の和</text></svg><ul><li>（ア）〜（オ）を切りはなして（カ）の上に並べると、小さい2つの正方形の面積の和は大きい正方形の面積と等しくなる。</li><li>方眼上の直角三角形 $\\triangle\\mathrm{ABC}$ で、辺 $\\mathrm{BC}, \\mathrm{CA}, \\mathrm{AB}$ を1辺とする正方形の面積 $P, Q, R$ を調べて表にまとめる。</li></ul></div>",
+          "hint_html": "<p>方眼の1目盛り（$1\\text{cm}$）をもとに、正方形の面積を数えたり斜めに傾いた正方形を囲んで求めたりしよう。</p>",
+          "answer_html": "<p><strong>板書確認：</strong> 直角三角形の直角をはさむ2辺を1辺とする正方形の面積の和 $P+Q$ は、斜辺を1辺とする正方形の面積 $R$ と等しい。</p>"
+        },
+        "scene-explore": {
+          "problem_html": "<p><strong>【課題】</strong> 直角三角形 $\\triangle\\mathrm{ABC}$ の3辺 $\\mathrm{BC}, \\mathrm{CA}, \\mathrm{AB}$ を1辺とする正方形の面積をそれぞれ $P, Q, R$ とするとき、$P, Q, R$ の間にどのような関係があるか調べよう。</p>",
+          "hint_html": "<p>いくつかの異なる直角三角形で $P, Q, R$ を求め、$P+Q$ と $R$ を比べてみよう。</p>",
+          "answer_html": "<p><strong>予想：</strong> どの直角三角形でも $P + Q = R$ が成り立つ。</p>"
         }
       }
     },
@@ -23,9 +28,14 @@
       "topic": "１　三平方の定理（三平方の定理）",
       "scenes": {
         "scene-note": {
-          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 三平方の定理の意味を理解し、それが証明できることを知る</p><p><strong>【単元】</strong> 7章 三平方の定理 ／ １　三平方の定理（教科書 p.190～191）</p><ul><li>直角三角形の3辺の長さの間に成り立つ関係を証明する。</li><li>三平方の定理を確認する。</li><li>三平方の定理を利用して、直角三角形の辺の長さを求める。</li></ul><p><strong>【用語・記号】</strong> 三平方の定理</p></div>",
-          "hint_html": "<p>教科書 p.190～191 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
-          "answer_html": "<p><strong>学習目標：</strong>三平方の定理の意味を理解し、それが証明できることを知る。</p>"
+          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 三平方の定理（$a^2+b^2=c^2$）の意味と証明を理解し、直角三角形の辺の長さを求めよう。</p><p><strong>【単元】</strong> 7章 三平方の定理 ／ １ 三平方の定理（教科書 p.190～191）</p><svg viewBox='0 0 260 115' width='260' height='115' style='display:block;margin:6px auto;'><polygon points='25,92 105,92 105,32' fill='#eff6ff' stroke='#0f172a' stroke-width='2'/><polyline points='97,92 97,84 105,84' fill='none' stroke='#0f172a' stroke-width='1.5'/><text x='65' y='107' font-size='12' text-anchor='middle' fill='#0f172a' font-weight='bold'>a</text><text x='114' y='65' font-size='12' fill='#0f172a' font-weight='bold'>b</text><text x='58' y='56' font-size='12' fill='#d32f2f' font-weight='bold'>c</text><text x='182' y='44' font-size='13' text-anchor='middle' fill='#0f172a' font-weight='bold'>三平方の定理</text><text x='182' y='68' font-size='14' text-anchor='middle' fill='#d32f2f' font-weight='bold'>a² + b² = c²</text><text x='182' y='90' font-size='10.5' text-anchor='middle' fill='#334155'>c は斜辺（直角の向かいの辺）</text></svg><ul><li>$P=BC^2, Q=CA^2, R=AB^2$ より、$P+Q=R$ は $BC^2+CA^2=AB^2$（$a^2+b^2=c^2$）と表せる。</li><li>外側に1辺 $a+b$ の正方形をつくる図では、$c^2=(a+b)^2-4\\times\\frac{1}{2}ab=a^2+b^2$ と証明できる。</li><li>辺の長さを求めるときは、$x&gt;0$ に注意して平方根をとる。</li></ul></div>",
+          "hint_html": "<p>どれが斜辺（$90^\\circ$ の角の向かいの辺、$c$ にあたる辺）かを最初に確かめよう。</p>",
+          "answer_html": "<p><strong>板書確認：</strong> 直角三角形の2辺がわかれば、三平方の定理 $a^2+b^2=c^2$ と $x&gt;0$ から残りの1辺の長さを求められる。</p>"
+        },
+        "scene-practice": {
+          "problem_html": "<p><strong>【練習】</strong> $\\angle\\mathrm{C}=90^\\circ$ の直角三角形 $\\mathrm{ABC}$ で、次の辺の長さを求めよう。</p><p>(1) $\\mathrm{BC}=8\\text{cm},\\ \\mathrm{CA}=6\\text{cm}$ のとき $\\mathrm{AB}$ の長さ</p><p>(2) $\\mathrm{AB}=4\\text{cm},\\ \\mathrm{CA}=2\\text{cm}$ のとき $\\mathrm{BC}$ の長さ</p>",
+          "hint_html": "<p>(1) $\\mathrm{AB}$ が斜辺。 (2) $\\mathrm{AB}=4\\text{cm}$ が斜辺なので $2^2+x^2=4^2$ を解こう。</p>",
+          "answer_html": "<p>(1) $8^2+6^2=100$、$x&gt;0$ より <strong>$10\\text{cm}$</strong> (2) $2^2+x^2=16 \\implies x^2=12$、$x&gt;0$ より <strong>$2\\sqrt{3}\\text{cm}$</strong></p>"
         }
       }
     },
@@ -35,9 +45,14 @@
       "topic": "２　三平方の定理の逆（三平方の定理）",
       "scenes": {
         "scene-note": {
-          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 三平方の定理の逆が成り立つことを知る</p><p><strong>【単元】</strong> 7章 三平方の定理 ／ ２　三平方の定理の逆（教科書 p.192～193）</p><ul><li>三平方の定理の逆が成り立つかどうかを考える。</li><li>三平方の定理の逆を確認する。</li><li>三平方の定理の逆を利用して、三角形が直角三角形であるかどうかを考える。</li></ul></div>",
-          "hint_html": "<p>教科書 p.192～193 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
-          "answer_html": "<p><strong>学習目標：</strong>三平方の定理の逆が成り立つことを知る。</p>"
+          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 三平方の定理の逆を理解し、3辺の長さから三角形が直角三角形かどうかを調べよう。</p><p><strong>【単元】</strong> 7章 三平方の定理 ／ ２ 三平方の定理の逆（教科書 p.192～193）</p><svg viewBox='0 0 260 115' width='260' height='115' style='display:block;margin:6px auto;'><polygon points='22,90 92,90 92,38' fill='#f8fafc' stroke='#0f172a' stroke-width='2'/><text x='57' y='105' font-size='11' text-anchor='middle' fill='#0f172a'>a（最も短い・他方）</text><text x='110' y='66' font-size='11' fill='#0f172a'>b</text><text x='50' y='58' font-size='12' fill='#d32f2f' font-weight='bold'>c（最長）</text><text x='186' y='40' font-size='12' text-anchor='middle' fill='#0f172a' font-weight='bold'>三平方の定理の逆</text><text x='186' y='62' font-size='12.5' text-anchor='middle' fill='#1976d2' font-weight='bold'>a² + b² = c² ならば</text><text x='186' y='82' font-size='12' text-anchor='middle' fill='#d32f2f' font-weight='bold'>長さ c の辺を斜辺とする</text><text x='186' y='99' font-size='12' text-anchor='middle' fill='#d32f2f' font-weight='bold'>直角三角形である</text></svg><ul><li>3辺の長さ $a, b, c$ で、いちばん長い辺の長さを $c$ とする。</li><li>$a^2+b^2$ と $c^2$ を別々に計算して等しければ、長さ $c$ の辺を斜辺とする直角三角形といえる。</li></ul></div>",
+          "hint_html": "<p>3つの数のうち、いちばん大きい数（最長の辺）を $c$ におき、$a^2+b^2$ と $c^2$ の値をそれぞれ計算しよう。</p>",
+          "answer_html": "<p><strong>板書確認：</strong> $a^2+b^2 = c^2$ が成り立つとき、$\triangle\\mathrm{ABC} \\equiv \\triangle\\mathrm{DEF}$ から $\\angle\\mathrm{C}=90^\\circ$ の直角三角形になる。</p>"
+        },
+        "scene-explain": {
+          "problem_html": "<p><strong>【説明しよう】</strong> 3辺の長さが $5\\text{cm},\\ 12\\text{cm},\\ 13\\text{cm}$ である三角形は直角三角形であるといえますか。理由もあわせて説明しよう。</p>",
+          "hint_html": "<p>いちばん長い辺は $13\\text{cm}$。$5^2+12^2$ と $13^2$ を比べてみよう。</p>",
+          "answer_html": "<p><strong>答え：</strong> <strong>直角三角形であるといえる。</strong>（$5^2+12^2=25+144=169$、$13^2=169$ より $5^2+12^2=13^2$ が成り立つため）</p>"
         }
       }
     },
@@ -47,9 +62,14 @@
       "topic": "基本の問題（三平方の定理）",
       "scenes": {
         "scene-note": {
-          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 基本の問題の確認と演習</p><p><strong>【単元】</strong> 7章 三平方の定理 ／ 基本の問題（教科書 p.194）</p><ul><li>基本の問題の要点を確認する</li></ul></div>",
-          "hint_html": "<p>教科書 p.194 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
-          "answer_html": "<p><strong>学習目標：</strong>基本の問題の確認と演習</p>"
+          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 三平方の定理とその逆を使って基本問題を解き、身のまわりの場面への活用をふり返ろう。</p><p><strong>【単元】</strong> 7章 三平方の定理 ／ 基本の問題（教科書 p.194）</p><svg viewBox='0 0 260 112' width='260' height='112' style='display:block;margin:6px auto;'><polygon points='28,90 108,90 28,30' fill='#eff6ff' stroke='#0f172a' stroke-width='2'/><polyline points='28,82 36,82 36,90' fill='none' stroke='#0f172a' stroke-width='1.5'/><text x='68' y='104' font-size='11' text-anchor='middle' fill='#0f172a'>30m</text><text x='14' y='62' font-size='11' fill='#0f172a'>40m</text><text x='74' y='54' font-size='11' fill='#d32f2f' font-weight='bold'>50m</text><text x='184' y='44' font-size='11.5' text-anchor='middle' fill='#0f172a' font-weight='bold'>数学のまど（巻尺の直角）</text><text x='184' y='66' font-size='11' text-anchor='middle' fill='#334155'>30² + 40² = 900 + 1600 = 2500</text><text x='184' y='84' font-size='11' text-anchor='middle' fill='#d32f2f' font-weight='bold'>50² = 2500 → 直角ができる</text></svg><ul><li>直角三角形の辺を求める問題では、斜辺の位置を確認して $a^2+b^2=c^2$ にあてはめる。</li><li>直角三角形の判定では、最長辺の2乗 $c^2$ と他の2辺の2乗の和 $a^2+b^2$ を比較する。</li><li>サッカーコートの巻尺（$30\\text{m}, 40\\text{m}, 50\\text{m}$）では $30^2+40^2=50^2$ となるため直角がつくれる。</li></ul></div>",
+          "hint_html": "<p>辺の長さを求めるときは $x&gt;0$、直角三角形を確かめるときは最長辺を $c$ とすることを忘れずに確認しよう。</p>",
+          "answer_html": "<p><strong>板書確認：</strong> 三平方の定理（辺を求める）と逆（直角三角形を確かめる）の使い分けを整理しよう。</p>"
+        },
+        "scene-practice": {
+          "problem_html": "<p><strong>【基本の問題】</strong> 次の長さを3辺とする三角形のうち、直角三角形をすべて選ぼう。</p><p>(1) $5\\text{cm},\\ 7\\text{cm},\\ 9\\text{cm}$ (2) $\\sqrt{2}\\text{cm},\\ \\sqrt{3}\\text{cm},\\ \\sqrt{5}\\text{cm}$ (3) $0.6\\text{m},\\ 0.8\\text{m},\\ 1\\text{m}$ (4) $1\\text{cm},\\ 2\\text{cm},\\ \\sqrt{3}\\text{cm}$</p>",
+          "hint_html": "<p>(4) いちばん長い辺は $2\\text{cm}$。$1^2+(\\sqrt{3})^2$ と $2^2$ を比べてみよう。</p>",
+          "answer_html": "<p><strong>答え：</strong> <strong>(2), (3), (4)</strong>（(2) $(\\sqrt{2})^2+(\\sqrt{3})^2=5=(\\sqrt{5})^2$、 (3) $0.6^2+0.8^2=1=1^2$、 (4) $1^2+(\\sqrt{3})^2=4=2^2$）</p>"
         }
       }
     }
