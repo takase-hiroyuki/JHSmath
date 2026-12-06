@@ -18,7 +18,11 @@
           "answer_html": "<p>・③：$x-y$ ・④：$-x+2y$ ・⑤：$2x-3y$ ・⑥：$-3x+5y$</p><p>・⑦：すべてたすと $x$ が消えて <strong>$4y$</strong>（ラッキーナンバーの $4$ 倍）になる。</p>"
         },
         "scene-note": {
+<<<<<<< HEAD
           "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 「単項式」と「多項式」の区別と「項」を知ろう。</p><svg viewBox='0 0 200 130' width='200' height='130' style='display:block;margin:6px auto;'><text x='12' y='24' font-size='11' fill='#1976d2' font-weight='bold'>・単項式：乗法だけでつくられた式（1つの数・文字も）</text><text x='22' y='44' font-size='11' fill='#222'>例：-3x,  xy,  2πr,  a²,  -5</text><line x1='10' y1='56' x2='190' y2='56' stroke='#222' stroke-width='1' stroke-dasharray='3,2'/><text x='12' y='76' font-size='11' fill='#d32f2f' font-weight='bold'>・多項式：単項式の和の形で表された式</text><text x='22' y='96' font-size='11' fill='#222'>3x² - 2x - 5 ＝ 3x² + (-2x) + (-5)</text><text x='22' y='116' font-size='11' fill='#d32f2f' font-weight='bold'>→ 多項式の項：3x²,  -2x,  -5（3つの項）</text></svg><p><strong>【合言葉】</strong> $+,-$ でつながっていれば多項式、符号の前で区切るのが「項」！</p></div>",
+=======
+          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 「単項式」と「多項式」の区別と「項」を知ろう。</p><p style='margin:3px 0;'>・単項式：乗法だけでつくられた式（1つの数・文字も）</p><p style='margin:3px 0;'>例：-3x,  xy,  2πr,  a²,  -5</p><p style='margin:3px 0;'>・多項式：単項式の和の形で表された式</p><p style='margin:3px 0;'>3x² - 2x - 5 ＝ 3x² + (-2x) + (-5)</p><p style='margin:3px 0;'>→ 多項式の項：3x²,  -2x,  -5（3つの項）</p><p><strong>【合言葉】</strong> $+,-$ でつながっていれば多項式、符号の前で区切るのが「項」！</p></div>",
+>>>>>>> 4aa6c08 (Update scene-note and drill assets)
           "hint_html": "<p>多項式の項を答えるときは、$-2x$ や $-5$ のようにマイナスの符号も含めて答えることを写そう。</p>",
           "answer_html": "<p><strong>板書確認：</strong> 1つの文字 $y$ や 1つの数 $-5$ も「単項式」の仲間である。</p>"
         },
@@ -35,7 +39,11 @@
       "topic": "単項式・多項式の次数（何次式か）",
       "scenes": {
         "scene-note": {
+<<<<<<< HEAD
           "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 単項式と多項式の「次数」の求め方を覚えよう。</p><svg viewBox='0 0 200 130' width='200' height='130' style='display:block;margin:6px auto;'><text x='12' y='22' font-size='11' fill='#1976d2' font-weight='bold'>① 単項式の次数 ＝ かけられている文字の個数</text><text x='22' y='42' font-size='11' fill='#222'>-4x²y ＝ -4 × x × x × y（文字が3個 → 次数 3）</text><line x1='10' y1='54' x2='190' y2='54' stroke='#222' stroke-width='1' stroke-dasharray='3,2'/><text x='12' y='74' font-size='11' fill='#d32f2f' font-weight='bold'>② 多項式の次数 ＝ 各項の次数のうち最大のもの</text><text x='22' y='94' font-size='11' fill='#222'>x³ + 4x² - 5x → 次数(3, 2, 1)の最大は 3</text><text x='22' y='116' font-size='11' fill='#d32f2f' font-weight='bold'>→ この式は「3次式」（次数2なら「2次式」）</text></svg><p><strong>【合言葉】</strong> 多項式の次数は「足し算せず、一番大きい次数を選ぶ」！</p></div>",
+=======
+          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 単項式と多項式の「次数」の求め方を覚えよう。</p><p style='margin:3px 0;'>① 単項式の次数 ＝ かけられている文字の個数</p><p style='margin:3px 0;'>-4x²y ＝ $-4 \\times x \\times x \\times y$（文字が3個 → 次数 3）</p><p style='margin:3px 0;'>② 多項式の次数 ＝ 各項の次数のうち最大のもの</p><p style='margin:3px 0;'>x³ + 4x² - 5x → 次数(3, 2, 1)の最大は 3</p><p style='margin:3px 0;'>→ この式は「3次式」（次数2なら「2次式」）</p><p><strong>【合言葉】</strong> 多項式の次数は「足し算せず、一番大きい次数を選ぶ」！</p></div>",
+>>>>>>> 4aa6c08 (Update scene-note and drill assets)
           "hint_html": "<p>多項式 $x^3+4x^2-5x$ の次数を $3+2+1=6$ と足してしまう誤答に気をつけ、各項の次数の最大値を選ぶことを写そう。</p>",
           "answer_html": "<p><strong>板書確認：</strong> 文字を含まない数だけの項（定数項）の次数は $0$ と考える。</p>"
         },

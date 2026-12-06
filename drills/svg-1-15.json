@@ -18,7 +18,11 @@
           "answer_html": "<p>$3x = 240 \\rightarrow x = 80$（答え：<strong>$80\\text{mL}$</strong>）</p>"
         },
         "scene-note": {
+<<<<<<< HEAD
           "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 比例式の性質を使って $x$ の値を求めよう。</p><svg viewBox='0 0 200 130' width='200' height='130' style='display:block;margin:6px auto;'><text x='100' y='34' font-size='15' text-anchor='middle' fill='#222' font-weight='bold'>a  :  b  =  m  :  n</text><path d='M 78 40 Q 100 54 122 40' fill='none' stroke='#1976d2' stroke-width='2'/><text x='100' y='62' font-size='10' text-anchor='middle' fill='#1976d2' font-weight='bold'>内側どうしの積 bm</text><path d='M 46 20 Q 100 2 154 20' fill='none' stroke='#d32f2f' stroke-width='2'/><text x='100' y='12' font-size='10' text-anchor='middle' fill='#d32f2f' font-weight='bold'>外側どうしの積 an</text><text x='100' y='84' font-size='12' text-anchor='middle' fill='#222' font-weight='bold'>a : b = m : n ならば an = bm</text><text x='14' y='108' font-size='11' fill='#222'>例：x : 10 = 3 : 2 → 2x = 30 → x = 15</text></svg><p><strong>【合言葉】</strong> 外側どうし $=$ 内側どうし で方程式に変身！</p></div>",
+=======
+          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 比例式の性質を使って $x$ の値を求めよう。</p><svg viewBox='0 0 200 130' width='200' height='130' style='display:block;margin:6px auto;'><foreignObject x='-20.0' y='19.8' width='240' height='24' style='overflow:visible;'><div xmlns='http://www.w3.org/1999/xhtml' style='font-size:15px;line-height:1.2;color:#222;font-weight:bold;text-align:center;white-space:nowrap;'>$a  :  b  =  m  :  n$</div></foreignObject><path d='M 78 40 Q 100 54 122 40' fill='none' stroke='#1976d2' stroke-width='2'/><foreignObject x='-20.0' y='52.5' width='240' height='24' style='overflow:visible;'><div xmlns='http://www.w3.org/1999/xhtml' style='font-size:10px;line-height:1.2;color:#1976d2;font-weight:bold;text-align:center;white-space:nowrap;'>内側どうしの積 $bm$</div></foreignObject><path d='M 46 20 Q 100 2 154 20' fill='none' stroke='#d32f2f' stroke-width='2'/><foreignObject x='-20.0' y='2.5' width='240' height='24' style='overflow:visible;'><div xmlns='http://www.w3.org/1999/xhtml' style='font-size:10px;line-height:1.2;color:#d32f2f;font-weight:bold;text-align:center;white-space:nowrap;'>外側どうしの積 $an$</div></foreignObject><foreignObject x='-20.0' y='72.6' width='240' height='24' style='overflow:visible;'><div xmlns='http://www.w3.org/1999/xhtml' style='font-size:12px;line-height:1.2;color:#222;font-weight:bold;text-align:center;white-space:nowrap;'>$a : b = m : n$ ならば $an = bm$</div></foreignObject><foreignObject x='14.0' y='97.5' width='240' height='24' style='overflow:visible;'><div xmlns='http://www.w3.org/1999/xhtml' style='font-size:11px;line-height:1.2;color:#222;font-weight:normal;text-align:left;white-space:nowrap;'>例：$x : 10 = 3 : 2$ → $2x = 30$ → $x = 15$</div></foreignObject></svg><p><strong>【合言葉】</strong> 外側どうし $=$ 内側どうし で方程式に変身！</p></div>",
+>>>>>>> 4aa6c08 (Update scene-note and drill assets)
           "hint_html": "<p>外側（赤）と内側（青）を線で結んでかけ合わせる「比例式の性質」の図を写そう。</p>",
           "answer_html": "<p><strong>板書確認：</strong> $(x-6)$ のように多項式が比に入っているときは、$6(x-6)=8\\times 18$ のようにかっこをつけてかける。</p>"
         },
@@ -35,7 +39,11 @@
       "topic": "比例式の利用（全体と部分の比・地図の縮尺・重さ）",
       "scenes": {
         "scene-note": {
+<<<<<<< HEAD
           "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 比例式を使って身近な数量を求めよう。</p><svg viewBox='0 0 200 130' width='200' height='130' style='display:block;margin:6px auto;'><text x='12' y='22' font-size='11' fill='#d32f2f' font-weight='bold'>① 地図の縮尺：2cm が実際は 10km</text><text x='22' y='42' font-size='11' fill='#222'>7.2cm の距離 x km → 2 : 10 = 7.2 : x</text><text x='22' y='60' font-size='11' fill='#d32f2f' font-weight='bold'>2x = 72 → x = 36（36km）</text><line x1='10' y1='72' x2='190' y2='72' stroke='#222' stroke-width='1' stroke-dasharray='3,2'/><text x='12' y='92' font-size='11' fill='#1976d2' font-weight='bold'>② 全体と部分：牛乳と紅茶 3:5 で計1200mL</text><text x='22' y='112' font-size='11' fill='#222'>牛乳 x mL → x : 1200 = 3 : (3+5)</text></svg><p><strong>【合言葉】</strong> 比の左右で「比べる順番（単位）」をそろえる！</p></div>",
+=======
+          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 比例式を使って身近な数量を求めよう。</p><p style='margin:3px 0;'>① 地図の縮尺：2cm が実際は 10km</p><p style='margin:3px 0;'>7.2cm の距離 x km → 2 : $10 = 7.2$ : x</p><p style='margin:3px 0;'>2x = 72 → $x = 36$（36km）</p><p style='margin:3px 0;'>② 全体と部分：牛乳と紅茶 3:5 で計1200mL</p><p style='margin:3px 0;'>牛乳 x mL → x : $1200 = 3$ : ($3+5$)</p><p><strong>【合言葉】</strong> 比の左右で「比べる順番（単位）」をそろえる！</p></div>",
+>>>>>>> 4aa6c08 (Update scene-note and drill assets)
           "hint_html": "<p>全体が $1200\\text{mL}$ のときは、比のほうも全体の割合 $(3+5=8)$ にして対応させることがポイントだよ。</p>",
           "answer_html": "<p><strong>板書確認：</strong> $x:1200 = 3:8 \\rightarrow 8x = 3600 \\rightarrow x = 450\\text{mL}$ と求められる。</p>"
         },
@@ -52,7 +60,11 @@
       "topic": "3章 方程式 章の問題 A（総まとめ）",
       "scenes": {
         "scene-note": {
+<<<<<<< HEAD
           "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 3章「方程式」の重要パターンを確認しよう。</p><svg viewBox='0 0 200 130' width='200' height='130' style='display:block;margin:6px auto;'><text x='12' y='24' font-size='11' fill='#d32f2f' font-weight='bold'>① 符号ミス注意：2 - 4(x-1) = 2x - 18</text><text x='22' y='42' font-size='11' fill='#222'>→ 2 - 4x + 4 = 2x - 18 → -6x = -24 → x = 4</text><text x='12' y='66' font-size='11' fill='#1976d2' font-weight='bold'>② 比例式：4 : 5 = (x-3) : (5+x)</text><text x='22' y='84' font-size='11' fill='#222'>→ 4(5+x) = 5(x-3) → 20+4x = 5x-15 → x = 35</text><text x='12' y='110' font-size='10' fill='#222' font-weight='bold'>③ 過不足：8x + 40 = 5(x+60) + 10 → x = 90</text></svg><p><strong>【合言葉】</strong> かっこ・分母・比例式を確実に解こう！</p></div>",
+=======
+          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 3章「方程式」の重要パターンを確認しよう。</p><p style='margin:3px 0;'>① 符号ミス注意：$2 - 4$($x-1$) = 2x - 18</p><p style='margin:3px 0;'>→ 2 - 4x + 4 = 2x - 18 → -6x = -24 → $x = 4$</p><p style='margin:3px 0;'>② 比例式：4 : $5 = (x-3)$ : ($5+x$)</p><p style='margin:3px 0;'>→ 4($5+x$) = 5($x-3$) → 20+4x = 5x-15 → $x = 35$</p><p style='margin:3px 0;'>③ 過不足：8x + $40 = 5$($x+60$) + 10 → $x = 90$</p><p><strong>【合言葉】</strong> かっこ・分母・比例式を確実に解こう！</p></div>",
+>>>>>>> 4aa6c08 (Update scene-note and drill assets)
           "hint_html": "<p>章の問題 A（p.114）の4番・5番・6番の代表パターンを1枚にまとめておこう。</p>",
           "answer_html": "<p><strong>板書確認：</strong> 6番は安いノート $1$ 冊 $90$ 円、持っている金額は $8\\times 90 + 40 = 760$ 円になる。</p>"
         },

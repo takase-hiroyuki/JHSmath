@@ -13,7 +13,11 @@
       "topic": "同類項をまとめる計算",
       "scenes": {
         "scene-note": {
+<<<<<<< HEAD
           "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 「同類項」を見つけて1つの項にまとめよう。</p><svg viewBox='0 0 200 130' width='200' height='130' style='display:block;margin:6px auto;'><text x='12' y='22' font-size='11' fill='#222' font-weight='bold'>同類項：文字の部分がまったく同じである項</text><text x='14' y='48' font-size='11' fill='#222'>4x² + 2x - 5x + 6x²</text><text x='14' y='72' font-size='11' fill='#d32f2f' font-weight='bold'>= 4x² + 6x²</text><text x='86' y='72' font-size='11' fill='#1976d2' font-weight='bold'> + 2x - 5x ← 仲間を集める</text><text x='14' y='98' font-size='13' fill='#222' font-weight='bold'>= 10x² - 3x</text><text x='14' y='118' font-size='10' fill='#d32f2f' font-weight='bold'>※ x² の項と x の項は次数がちがうのでまとめられない！</text></svg><p><strong>【合言葉】</strong> 同じ文字でも「$x^2$ と $x$」は別グループ！</p></div>",
+=======
+          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 「同類項」を見つけて1つの項にまとめよう。</p><p style='margin:3px 0;'>同類項：文字の部分がまったく同じである項</p><p style='margin:3px 0;'>4x² + 2x - 5x + 6x²</p><p style='margin:3px 0;'>= 4x² + 6x²</p><p style='margin:3px 0;'>+ 2x - 5x ← 仲間を集める</p><p style='margin:3px 0;'>= 10x² - 3x</p><p style='margin:3px 0;'>※ x² の項と x の項は次数がちがうのでまとめられない！</p><p><strong>【合言葉】</strong> 同じ文字でも「$x^2$ と $x$」は別グループ！</p></div>",
+>>>>>>> 4aa6c08 (Update scene-note and drill assets)
           "hint_html": "<p>$x^2$ の項どうし、$x$ の項どうしで計算し、$10x^2-3x$ をそれ以上まとめて $7x^2$ などにしないよう注意しよう。</p>",
           "answer_html": "<p><strong>板書確認：</strong> 文字が2種類ある $4ab - 2a - ab + 2a$ では、$-2a+2a=0$ となり $3ab$ だけが残る。</p>"
         },
@@ -30,7 +34,11 @@
       "topic": "多項式の加法と減法（ひく式の各項の符号を変える）",
       "scenes": {
         "scene-note": {
+<<<<<<< HEAD
           "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 多項式の加法・減法と筆算のコツを覚えよう。</p><svg viewBox='0 0 200 130' width='200' height='130' style='display:block;margin:6px auto;'><text x='12' y='22' font-size='11' fill='#1976d2' font-weight='bold'>・加法：(3x+4y) + (2x-5y) = 5x - y</text><line x1='10' y1='32' x2='190' y2='32' stroke='#222' stroke-width='1' stroke-dasharray='3,2'/><text x='12' y='52' font-size='11' fill='#d32f2f' font-weight='bold'>・減法：ひくほうの式のすべての項の符号を変える</text><text x='18' y='74' font-size='11' fill='#222'>(3x + 4y) - (2x - 5y)</text><text x='18' y='96' font-size='11' fill='#d32f2f' font-weight='bold'>= 3x + 4y - 2x + 5y ← 後ろの符号を全部チェンジ</text><text x='18' y='118' font-size='12' fill='#222' font-weight='bold'>= x + 9y</text></svg><p><strong>【合言葉】</strong> 多項式のひき算は「符号を変えてたし算」にする！</p></div>",
+=======
+          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 多項式の加法・減法と筆算のコツを覚えよう。</p><p style='margin:3px 0;'>・加法：(3x+4y) + (2x-5y) = 5x - y</p><p style='margin:3px 0;'>・減法：ひくほうの式のすべての項の符号を変える</p><p style='margin:3px 0;'>(3x + 4y) - (2x - 5y)</p><p style='margin:3px 0;'>= 3x + 4y - 2x + 5y ← 後ろの符号を全部チェンジ</p><p style='margin:3px 0;'>= x + 9y</p><p><strong>【合言葉】</strong> 多項式のひき算は「符号を変えてたし算」にする！</p></div>",
+>>>>>>> 4aa6c08 (Update scene-note and drill assets)
           "hint_html": "<p>筆算で計算するときも、ひき算の符号をすべて変えて加法に直してから上下にたすと符号ミスを防げるよ。</p>",
           "answer_html": "<p><strong>板書確認：</strong> 「$A$ から $B$ をひいた差」は $A - (B)$ のように後ろの式にかっこをつけてから符号を変える。</p>"
         },
@@ -47,7 +55,11 @@
       "topic": "多項式と数の乗法・除法",
       "scenes": {
         "scene-note": {
+<<<<<<< HEAD
           "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 多項式と数のかけ算・わり算をしよう。</p><svg viewBox='0 0 200 130' width='200' height='130' style='display:block;margin:6px auto;'><text x='12' y='24' font-size='11' fill='#d32f2f' font-weight='bold'>① 乗法（分配法則）：すべての項に数をかける</text><text x='20' y='46' font-size='11' fill='#222'>-5(3x - y + 2) = -15x + 5y - 10</text><line x1='10' y1='60' x2='190' y2='60' stroke='#222' stroke-width='1' stroke-dasharray='3,2'/><text x='12' y='82' font-size='11' fill='#1976d2' font-weight='bold'>② 除法：わる数の逆数をかける</text><text x='20' y='104' font-size='11' fill='#222'>(6a - 9b) ÷ 3 = (6a - 9b) × 1/3</text><text x='20' y='122' font-size='12' fill='#1976d2' font-weight='bold'>= 2a - 3b</text></svg><p><strong>【合言葉】</strong> わり算は「逆数のかけ算」に変えて分配！</p></div>",
+=======
+          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 多項式と数のかけ算・わり算をしよう。</p><p style='margin:3px 0;'>① 乗法（分配法則）：すべての項に数をかける</p><p style='margin:3px 0;'>-5(3x - $y + 2$) = -15x + 5y - 10</p><p style='margin:3px 0;'>② 除法：わる数の逆数をかける</p><p style='margin:3px 0;'>(6a - 9b) ÷ $3 = (6a - 9b) \\times 1/3$</p><p style='margin:3px 0;'>= 2a - 3b</p><p><strong>【合言葉】</strong> わり算は「逆数のかけ算」に変えて分配！</p></div>",
+>>>>>>> 4aa6c08 (Update scene-note and drill assets)
           "hint_html": "<p>$-5(3x-y+2)$ のようにかっこの前が負の数のときは、かっこ内のすべての項の符号が変わることを写そう。</p>",
           "answer_html": "<p><strong>板書確認：</strong> $(-4x-6y+10)\\times\\left(-\\dfrac{1}{2}\\right) = 2x+3y-5$ となる。</p>"
         },
@@ -64,7 +76,11 @@
       "topic": "かっこをはずして同類項をまとめる計算",
       "scenes": {
         "scene-note": {
+<<<<<<< HEAD
           "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 2つのかっこをはずして整理する計算をしよう。</p><svg viewBox='0 0 200 130' width='200' height='130' style='display:block;margin:6px auto;'><text x='14' y='24' font-size='12' fill='#222' font-weight='bold'>4(2x - y) - 3(2x - 5y)</text><text x='14' y='50' font-size='11' fill='#d32f2f' font-weight='bold'>= 8x - 4y - 6x + 15y ← ① かっこをはずす</text><text x='14' y='76' font-size='11' fill='#1976d2' font-weight='bold'>= 8x - 6x - 4y + 15y ← ② 同類項を並べる</text><text x='14' y='104' font-size='13' fill='#222' font-weight='bold'>= 2x + 11y      ← ③ 同類項をまとめる</text></svg><p><strong>【合言葉】</strong> $-3(2x-5y)$ の後ろは $+15y$ になる！</p></div>",
+=======
+          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 2つのかっこをはずして整理する計算をしよう。</p><p style='margin:3px 0;'>4(2x - y) - 3(2x - 5y)</p><p style='margin:3px 0;'>= 8x - 4y - 6x + 15y ← ① かっこをはずす</p><p style='margin:3px 0;'>= 8x - 6x - 4y + 15y ← ② 同類項を並べる</p><p style='margin:3px 0;'>= 2x + 11y      ← ③ 同類項をまとめる</p><p><strong>【合言葉】</strong> $-3(2x-5y)$ の後ろは $+15y$ になる！</p></div>",
+>>>>>>> 4aa6c08 (Update scene-note and drill assets)
           "hint_html": "<p>暗算で一気に答えを出そうとせず、かっこをはずした行を必ず1行書いて符号ミスを防ごう。</p>",
           "answer_html": "<p><strong>板書確認：</strong> 「$2x-4y$ の $3$ 倍から $x+3y$ の $4$ 倍をひいた差」は $3(2x-4y)-4(x+3y)$ と式を立てる。</p>"
         },
@@ -81,7 +97,11 @@
       "topic": "分数の形の多項式の加法と減法（通分とかっこ）",
       "scenes": {
         "scene-note": {
+<<<<<<< HEAD
           "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 分数の形の多項式の計算をマスターしよう。</p><svg viewBox='0 0 200 130' width='200' height='130' style='display:block;margin:6px auto;'><text x='14' y='22' font-size='11' fill='#222' font-weight='bold'>例：(3x - y)/2 - (x - 4y)/4</text><text x='14' y='46' font-size='11' fill='#1976d2' font-weight='bold'>= {2(3x - y) - (x - 4y)} / 4 ← ① 通分＆分子にかっこ</text><text x='14' y='70' font-size='11' fill='#d32f2f' font-weight='bold'>= (6x - 2y - x + 4y) / 4  ← ② 分子のかっこを外す</text><text x='14' y='96' font-size='12' fill='#222' font-weight='bold'>= (5x + 2y) / 4 （または 5/4 x + 1/2 y）</text><text x='14' y='118' font-size='10' fill='#d32f2f' font-weight='bold'>※方程式ではないので、分母をはらって消してはいけない！</text></svg><p><strong>【合言葉】</strong> 式の計算は「分母を残して通分」、分子には「かっこ」！</p></div>",
+=======
+          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 分数の形の多項式の計算をマスターしよう。</p><p style='margin:3px 0;'>例：(3x - y)/$2 - (x - 4y)/4$</p><p style='margin:3px 0;'>= {2(3x - y) - (x - 4y)} / 4 ← ① 通分＆分子にかっこ</p><p style='margin:3px 0;'>= (6x - 2y - x + 4y) / 4  ← ② 分子のかっこを外す</p><p style='margin:3px 0;'>= (5x + 2y) / 4 （または $5/4$ $x + 1/2$ y）</p><p style='margin:3px 0;'>※方程式ではないので、分母をはらって消してはいけない！</p><p><strong>【合言葉】</strong> 式の計算は「分母を残して通分」、分子には「かっこ」！</p></div>",
+>>>>>>> 4aa6c08 (Update scene-note and drill assets)
           "hint_html": "<p>方程式（$=$ がある式）と混同して分母を $4$ 倍して消してしまわないよう、「1つの分数に通分して分子にかっこをつける」手順を写そう。</p>",
           "answer_html": "<p><strong>板書確認：</strong> $\\dfrac{5x+2y}{4}$ と $\\dfrac{5}{4}x+\\dfrac{1}{2}y$ はどちらも正解だが、通分して1つの分数にまとめると約分ミスが減る。</p>"
         },
@@ -98,7 +118,11 @@
       "topic": "分数の形の多項式の習熟（通分法と係数分離法）",
       "scenes": {
         "scene-note": {
+<<<<<<< HEAD
           "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 2通りの計算方法を比べて使い分けよう。</p><svg viewBox='0 0 200 130' width='200' height='130' style='display:block;margin:6px auto;'><text x='12' y='22' font-size='11' fill='#1976d2' font-weight='bold'>方法A：通分して1つの分数にまとめる</text><text x='20' y='42' font-size='10' fill='#222'>(x+y)/4 + (x-3y)/10 = {5(x+y) + 2(x-3y)} / 20</text><text x='20' y='60' font-size='11' fill='#1976d2' font-weight='bold'>= (7x - y) / 20</text><line x1='10' y1='72' x2='190' y2='72' stroke='#222' stroke-width='1' stroke-dasharray='3,2'/><text x='12' y='92' font-size='11' fill='#d32f2f' font-weight='bold'>方法B：(分数) × (多項式) に分けて計算</text><text x='20' y='112' font-size='10' fill='#222'>= 1/4(x+y) + 1/10(x-3y) = (7/20)x - (1/20)y</text></svg><p><strong>【合言葉】</strong> どちらの方法でも分子の符号ミスに要注意！</p></div>",
+=======
+          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 2通りの計算方法を比べて使い分けよう。</p><p style='margin:3px 0;'>方法A：通分して1つの分数にまとめる</p><p style='margin:3px 0;'>($x+y$)/$4 + (x-3y)/10$ = {5($x+y$) + 2(x-3y)} / 20</p><p style='margin:3px 0;'>= (7x - y) / 20</p><p style='margin:3px 0;'>方法B：(分数) × (多項式) に分けて計算</p><p style='margin:3px 0;'>= $1/4$($x+y$) + $1/10$(x-3y) = ($7/20$)x - ($1/20$)y</p><p><strong>【合言葉】</strong> どちらの方法でも分子の符号ミスに要注意！</p></div>",
+>>>>>>> 4aa6c08 (Update scene-note and drill assets)
           "hint_html": "<p>自分の得意なほう（通分して1つの分数にする方法A、または項ごとに分ける方法B）で確実に計算できるよう練習しよう。</p>",
           "answer_html": "<p><strong>板書確認：</strong> 最後に分子と分母がすべて同じ数でわれるときは約分を忘れないようにする。</p>"
         },

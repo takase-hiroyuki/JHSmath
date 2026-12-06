@@ -3,14 +3,23 @@
   "grade": 1,
   "unit": "1章 正負の数",
   "title": "正の数・負の数",
+<<<<<<< HEAD
   "subtitle": "0より小さい数の表し方と、数直線を使った数の大小・絶対値を理解する",
   "total_hours": 3,
+=======
+  "subtitle": "0より小さい数の意味と、反対の性質や基準との違いを表す正負の数の使い方を理解する",
+  "total_hours": 2,
+>>>>>>> 4aa6c08 (Update scene-note and drill assets)
   "stage_type": "jxg",
   "lessons": [
     {
       "hour": 1,
       "pages": "p.19〜21",
+<<<<<<< HEAD
       "topic": "小さい数から大きい数をひくには？（0より小さい数）",
+=======
+      "topic": "0より小さい数と正の符号・負の符号",
+>>>>>>> 4aa6c08 (Update scene-note and drill assets)
       "scenes": {
         "scene-explore": {
           "problem_html": "<p><strong>【課題】</strong> 1月の予想最低気温（那覇 $14^\\circ\\text{C}$、青森 $0^\\circ\\text{C}$、札幌 $-2^\\circ\\text{C}$、釧路 $-3^\\circ\\text{C}$）を調べよう。</p><p>もっとも高い那覇（$14^\\circ\\text{C}$）と、もっとも低い釧路（$-3^\\circ\\text{C}$）の気温の差は何度でしょうか。</p>",
@@ -18,6 +27,7 @@
           "answer_html": "<p><strong>答え：</strong> $14 + 3 = 17$ より、<strong>$17^\\circ\\text{C}$</strong></p><p>釧路の $-3^\\circ\\text{C}$ は、$0^\\circ\\text{C}$ より $3^\\circ\\text{C}$ 低い気温を表している。</p>"
         },
         "scene-note": {
+<<<<<<< HEAD
           "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> $0$ より小さい数の表し方を知ろう。</p><svg viewBox='0 0 200 130' width='200' height='130' style='display:block;margin:6px auto;'><line x1='70' y1='15' x2='70' y2='115' stroke='#222' stroke-width='2'/><line x1='55' y1='65' x2='85' y2='65' stroke='#222' stroke-width='2'/><text x='32' y='69' font-size='12' fill='#222'>0℃</text><line x1='70' y1='25' x2='70' y2='65' stroke='#d32f2f' stroke-width='6'/><circle cx='70' cy='25' r='4' fill='#d32f2f'/><text x='92' y='30' font-size='12' fill='#d32f2f' font-weight='bold'>+14℃（14℃高い）</text><line x1='70' y1='65' x2='70' y2='95' stroke='#1976d2' stroke-width='6'/><circle cx='70' cy='95' r='4' fill='#1976d2'/><text x='92' y='99' font-size='12' fill='#1976d2' font-weight='bold'>-3℃（3℃低い）</text><text x='18' y='122' font-size='11' fill='#222'>那覇と釧路の差：14 + 3 = 17℃</text></svg><p><strong>【合言葉】</strong> $0$ より小さい数は「$-$」をつけて表す。</p></div>",
           "hint_html": "<p>赤（$0^\\circ\\text{C}$ より高い）と青（$0^\\circ\\text{C}$ より低い）の2色で色分けして写そう。</p>",
           "answer_html": "<p><strong>板書確認：</strong> $0$ を基準にすると、小さい数から大きい数をひく計算（$4-5=-1$ など）もできるようになる。</p>"
@@ -26,12 +36,23 @@
           "problem_html": "<p><strong>【練習】</strong> 次の気温は、$0^\\circ\\text{C}$ より何$^\\circ\\text{C}$ 高い、または低い気温を表していますか。</p><p>(1) $-2^\\circ\\text{C}$  (2) $-5.5^\\circ\\text{C}$  (3) $0^\\circ\\text{C}$ と $-4^\\circ\\text{C}$ の気温の差</p>",
           "hint_html": "<p>(1)(2) 「$-$」のあとの数字を見て、「$0^\\circ\\text{C}$ より 〇$^\\circ\\text{C}$ 低い」と答えよう。</p>",
           "answer_html": "<p>(1) $0^\\circ\\text{C}$ より $2^\\circ\\text{C}$ 低い気温</p><p>(2) $0^\\circ\\text{C}$ より $5.5^\\circ\\text{C}$ 低い気温</p><p>(3) $4^\\circ\\text{C}$ の差</p>"
+=======
+          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 「正の数」と「負の数」の表し方を知ろう。</p><p style='margin:3px 0;'>・0より大きい数：正の数（＋をつけて表す）</p><p style='margin:3px 0;'>・0より小さい数：負の数（－をつけて表す）</p><p style='margin:3px 0;'>例：0℃より3℃高い → +3℃ ／ 5℃低い → -5℃</p><p style='margin:3px 0;'>※0は正の数でも負の数でもない</p><p style='margin:3px 0;'>※自然数 ＝ 正の整数（+1, +2, +3, …）</p><p><strong>【合言葉】</strong> 反対の性質の量は「＋」と「－」で逆向きに表す！</p></div>",
+          "hint_html": "<p>教科書 p.19〜21 を参照し、正の符号（$+$）・負の符号（$-$）の意味と、$0$ はどちらでもないことを写そう。</p>",
+          "answer_html": "<p><strong>板書確認：</strong> 「$3$ 少ない」を「$-3$ 多い」と表すように、反対の意味のことばを符号の逆転で言い換えることができる。</p>"
+        },
+        "scene-practice": {
+          "problem_html": "<p><strong>【練習】</strong> 次の数量を、正または負の符号をつけて表しなさい。</p><p>(1) $0$ より $7$ 小さい数  (2) 収入が $3000$ 円増えたこと（増加を正とする）  (3) 基準より $4$ 多いこと</p>",
+          "hint_html": "<p>(1) $0$ より小さい数は負の数になるよ。(3) 基準より多いときは「＋」をつけよう。</p>",
+          "answer_html": "<p>(1) <strong>$-7$</strong> (2) <strong>$+3000$ 円</strong>（または $+3000$） (3) <strong>$+4$</strong></p>"
+>>>>>>> 4aa6c08 (Update scene-note and drill assets)
         }
       }
     },
     {
       "hour": 2,
       "pages": "p.22〜24",
+<<<<<<< HEAD
       "topic": "１ 符号のついた数（正の数・負の数と基準とのちがい）",
       "scenes": {
         "scene-note": {
@@ -70,6 +91,19 @@
           "problem_html": "<p><strong>【練習】</strong> 次の問いに答えなさい。</p><p>(1) $-10$ の絶対値をいいなさい。</p><p>(2) 絶対値が $7$ である数をすべていいなさい。</p><p>(3) $-3,\\ +4,\\ -2$ の大小を、不等号を使って表しなさい。</p>",
           "hint_html": "<p>(2) 原点から右に $7$ と左に $7$ の2つあるよ。(3) 小さい順に左から並べよう。</p>",
           "answer_html": "<p>(1) <strong>$10$</strong> (2) <strong>$+7,\\ -7$</strong> (3) <strong>$-3 \\lt -2 \\lt +4$</strong>（または $+4 \\gt -2 \\gt -3$）</p>"
+=======
+      "topic": "基準との違いと正負の数の利用",
+      "scenes": {
+        "scene-note": {
+          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 「基準」を決めて、数量を正負の数で表そう。</p><p style='margin:3px 0;'>基準（例：70点）を 0 とすると</p><p style='margin:3px 0;'>・82点 → +12点 ・55点 → -15点</p><p style='margin:3px 0;'>「基準からの差」がわかっているとき：</p><p style='margin:3px 0;'>実際の値 ＝ 基準の値 ＋ 差（符号つき）</p><p style='margin:3px 0;'>例：基準 70点、差 -15点 → $70 + (-15) = 55$点</p><p><strong>【合言葉】</strong> まず「何を $0（基準）$ にしたか」を確認する！</p></div>",
+          "hint_html": "<p>教科書 p.22〜24 を参照し、基準との差から実際の数量を求める考え方を写そう。</p>",
+          "answer_html": "<p><strong>板書確認：</strong> 基準をどこに設定するかによって、同じ数量でも表す正負の数は変わる。</p>"
+        },
+        "scene-practice": {
+          "problem_html": "<p><strong>【練習】</strong> あるテストの合格点を $60$ 点とし、$60$ 点との差を正負の数で表します。</p><p>(1) $74$ 点はいくらと表しますか。</p><p>(2) $-13$ と表される得点は何点ですか。</p>",
+          "hint_html": "<p>(1) $60$ 点より何点高いか考えよう。(2) $60$ 点より $13$ 点低い得点だね。</p>",
+          "answer_html": "<p>(1) <strong>$+14$</strong> (2) <strong>$47$ 点</strong></p>"
+>>>>>>> 4aa6c08 (Update scene-note and drill assets)
         }
       }
     }

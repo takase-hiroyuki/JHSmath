@@ -11,9 +11,9 @@
       "topic": "３　特別な平行四辺形（特別な平行四辺形（長方形・ひし形・正方形））",
       "scenes": {
         "scene-note": {
-          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 長方形やひし形の対角線の性質を証明することができる。また、その性質の逆が正しくないことを、反例をあげて示すことがよう</p><p><strong>【単元】</strong> 5章 三角形と四角形 ／ ３　特別な平行四辺形（教科書 p.148～150）</p><ul><li>長方形やひし形の対角線の性質を証明する。</li><li>長方形の対角線の性質をもとにして、直角三角形の斜辺の中点の性質を証明する。</li><li>長方形やひし形の対角線の性質について、その逆が正しいかどうかを調べる。</li></ul></div>",
-          "hint_html": "<p>教科書 p.148～150 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
-          "answer_html": "<p><strong>学習目標：</strong>長方形やひし形の対角線の性質を証明することができる。また、その性質の逆が正しくないことを、反例をあげて示すことができる。</p>"
+          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 長方形・ひし形・正方形の対角線の性質と、直角三角形の斜辺の中点の性質を証明しよう。</p><p style='margin:3px 0;'>・長方形の対角線：長さが等しい（$AC = BD$）</p><p style='margin:3px 0;'>・ひし形の対角線：垂直に交わる（AC ⊥ BD）</p><p style='margin:3px 0;'>・正方形の対角線：長さが等しく、垂直に交わる</p><p style='margin:3px 0;'>直角三角形の斜辺の中点（p.149 例1）：</p><p style='margin:3px 0;'>長方形の対角線より、斜辺の中点から3つの頂点までの</p><p style='margin:3px 0;'>距離はすべて等しい（$AM = BM = CM$）</p><p><strong>【合言葉】</strong> 長方形は「等しい」、ひし形は「垂直」、正方形は「両方」の対角線！</p></div>",
+          "hint_html": "<p>教科書 p.148〜150 を参照し、長方形・ひし形・正方形の対角線の性質と、直角三角形の斜辺の中点の性質、およびその逆の反例を写そう。</p>",
+          "answer_html": "<p><strong>板書確認：</strong> 「対角線の長さが等しい四角形は長方形である」は、等脚台形などの反例があるため正しくない。</p>"
         }
       }
     },
@@ -23,9 +23,9 @@
       "topic": "２つの正三角形の性質は？（特別な平行四辺形（長方形・ひし形・正方形））",
       "scenes": {
         "scene-note": {
-          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 既習の内容を活用して、図形の性質を見いだし証明したり、問題の条件を変えて統合的・発展的に考えたりよう</p><p><strong>【単元】</strong> 5章 三角形と四角形 ／ ２つの正三角形の性質は？（教科書 p.151～152）</p><ul><li>1点を共有する2つの正三角形の頂点について成り立つ性質を予想し、その性質を証明する。</li><li>一方の正三角形を回転させても、同じ性質が成り立つことを証明する。</li></ul></div>",
-          "hint_html": "<p>教科書 p.151～152 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
-          "answer_html": "<p><strong>学習目標：</strong>既習の内容を活用して、図形の性質を見いだし証明したり、問題の条件を変えて統合的・発展的に考えたりすることができる。</p>"
+          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 1点を共有する2つの正三角形の性質を証明し、図形を回転させた場合も統合的に考えよう。</p><p style='margin:3px 0;'>2つの正三角形 △ABC と △CDE（p.151〜152）：</p><p style='margin:3px 0;'>正三角形の定義・性質より $AC = BC$, $CD = CE$</p><p style='margin:3px 0;'>間の角 ∠ACD = ∠BCE（60° + 共通な角、または 60° - 共通角）</p><p style='margin:3px 0;'>⇒ 2組の辺とその間の角が等しく △ACD ≡ △BCE</p><p style='margin:3px 0;'>⇒ 対応する辺として $AD = BE$ が導ける</p><p style='margin:3px 0;'>※一方の正三角形を回転させても同じ合同条件が成り立つ</p><p><strong>【合言葉】</strong> 正三角形の「等しい2辺」と「60°の角」を組み合わせて合同へ！</p></div>",
+          "hint_html": "<p>教科書 p.151〜152 を参照し、2つの正三角形の辺と $60^{\\circ}$ の角から $\\triangle ACD \\equiv \\triangle BCE$ を導き、$AD = BE$ を証明する流れを写そう。</p>",
+          "answer_html": "<p><strong>板書確認：</strong> $\\triangle CDE$ を点 $C$ を中心に回転させても、$AC=BC$、$CD=CE$ かつ $\\angle ACD = \\angle BCE$ が成り立つため同様に $AD = BE$ が証明できる。</p>"
         }
       }
     },
@@ -35,9 +35,9 @@
       "topic": "４　平行線と面積（特別な平行四辺形（長方形・ひし形・正方形））",
       "scenes": {
         "scene-note": {
-          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 平行線の性質を利用して、図形を等積変形よう</p><p><strong>【単元】</strong> 5章 三角形と四角形 ／ ４　平行線と面積（教科書 p.153～154）</p><ul><li>台形に対角線をひいた図の中にある面積の等しい三角形を見つける。</li><li>底辺を共有し、その辺に平行な直線上に頂点をもつ三角形の面積は等しい理由を考える。</li><li>多角形を、面積を変えずに変形する方法を考える。</li></ul></div>",
-          "hint_html": "<p>教科書 p.153～154 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
-          "answer_html": "<p><strong>学習目標：</strong>平行線の性質を利用して、図形を等積変形することができる。</p>"
+          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 平行線の性質を利用して、面積を変えずに図形を変形（等積変形）しよう。</p><p style='margin:3px 0;'>平行線と面積の性質（p.153）：</p><p style='margin:3px 0;'>底辺 BC を共有し、BC に平行な直線 ℓ 上に頂点 A, A' を</p><p style='margin:3px 0;'>もつ三角形は、底辺と高さが等しく △ABC = △A'BC</p><p style='margin:3px 0;'>等積変形のやり方（四角形 → 三角形：p.154）：</p><p style='margin:3px 0;'>① 対角線 AC をひき、点 D を通り AC に平行な直線をひく</p><p style='margin:3px 0;'>② 辺 BC の延長との交点を E とすると △ABE = 四角形ABCD</p><p><strong>【合言葉】</strong> 「底辺共通＋平行線上の頂点」なら三角形の面積は等しい！</p></div>",
+          "hint_html": "<p>教科書 p.153〜154 を参照し、平行線と三角形の面積の関係、および対角線に平行な直線をひいて多角形を等積変形する手順を写そう。</p>",
+          "answer_html": "<p><strong>板書確認：</strong> $AD // BC$ の台形 $ABCD$ では、$\\triangle ABC = \\triangle DBC$ や $\\triangle ABD = \\triangle ACD$、さらに $\\triangle ABO = \\triangle DCO$ が成り立つ。</p>"
         }
       }
     }

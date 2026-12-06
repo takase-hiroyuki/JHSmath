@@ -13,7 +13,11 @@
       "topic": "代入と式の値（負の数の代入と符号・累乗）",
       "scenes": {
         "scene-note": {
+<<<<<<< HEAD
           "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 負の数を代入して式の値を求めよう。</p><svg viewBox='0 0 200 130' width='200' height='130' style='display:block;margin:6px auto;'><text x='12' y='24' font-size='11' fill='#222' font-weight='bold'>例：x = -3 のとき、5 - 4x の値</text><text x='18' y='46' font-size='11' fill='#d32f2f' font-weight='bold'>= 5 - 4 × (-3) ← 負の数はかっこをつける！</text><text x='18' y='66' font-size='11' fill='#222'>= 5 + 12 = 17</text><line x1='10' y1='78' x2='190' y2='78' stroke='#222' stroke-width='1' stroke-dasharray='3,2'/><text x='12' y='98' font-size='11' fill='#1976d2' font-weight='bold'>a = -5 のとき：-a = -(-5) = +5</text><text x='12' y='118' font-size='11' fill='#d32f2f' font-weight='bold'>a² = (-5)² = 25 ／ -a² = -(-5)² = -25</text></svg><p><strong>【合言葉】</strong> 負の数の代入は「かっこ」をつけて変身！</p></div>",
+=======
+          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 負の数を代入して式の値を求めよう。</p><p style='margin:3px 0;'>例：$x = -3$ のとき、5 - 4x の値</p><p style='margin:3px 0;'>= $5 - 4 \\times (-3)$ ← 負の数はかっこをつける！</p><p style='margin:3px 0;'>= $5 + 12 = 17$</p><p style='margin:3px 0;'>$a = -5$ のとき：-a = -(-5) = +5</p><p style='margin:3px 0;'>$a² = (-5)$² = 25 ／ -a² = -(-5)² = -25</p><p><strong>【合言葉】</strong> 負の数の代入は「かっこ」をつけて変身！</p></div>",
+>>>>>>> 4aa6c08 (Update scene-note and drill assets)
           "hint_html": "<p>省略されていた「$\\times$」を復活させ、負の数をかっこで囲んで代入する手順を写そう。</p>",
           "answer_html": "<p><strong>板書確認：</strong> $-a$ は「$a$ の符号を変えた数」なので、$a=-5$ なら $-a=+5$ になる。</p>"
         },
@@ -30,7 +34,11 @@
       "topic": "2種類の文字への代入と1節 基本の問題",
       "scenes": {
         "scene-note": {
+<<<<<<< HEAD
           "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 2つの文字に数を代入して計算しよう。</p><svg viewBox='0 0 200 130' width='200' height='130' style='display:block;margin:6px auto;'><text x='14' y='24' font-size='11' fill='#222' font-weight='bold'>例：x = 2, y = -4 のとき、3x + 2y の値</text><text x='14' y='48' font-size='11' fill='#222'>= 3 × </text><text x='52' y='48' font-size='11' fill='#d32f2f' font-weight='bold'>2</text><text x='62' y='48' font-size='11' fill='#222'> + 2 × </text><text x='102' y='48' font-size='11' fill='#1976d2' font-weight='bold'>(-4)</text><text x='14' y='72' font-size='11' fill='#222'>= 6 - 8 = -2</text><line x1='10' y1='84' x2='190' y2='84' stroke='#222' stroke-width='1' stroke-dasharray='3,2'/><text x='14' y='106' font-size='10' fill='#d32f2f' font-weight='bold'>注意：x の2倍と y の和 → 2x + y</text><text x='14' y='122' font-size='10' fill='#1976d2' font-weight='bold'>   x と y の和の2倍 → 2(x + y)</text></svg><p><strong>【合言葉】</strong> どの文字にどの数を入れるか指さし確認！</p></div>",
+=======
+          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 2つの文字に数を代入して計算しよう。</p><p style='margin:3px 0;'>例：$x = 2$, $y = -4$ のとき、3x + 2y の値</p><p style='margin:3px 0;'>= 3 ×</p><p style='margin:3px 0;'>2</p><p style='margin:3px 0;'>+ 2 ×</p><p style='margin:3px 0;'>(-4)</p><p style='margin:3px 0;'>= $6 - 8 = -2$</p><p style='margin:3px 0;'>注意：x の2倍と y の和 → 2x + y</p><p style='margin:3px 0;'>x と y の和の2倍 → 2($x + y$)</p><p><strong>【合言葉】</strong> どの文字にどの数を入れるか指さし確認！</p></div>",
+>>>>>>> 4aa6c08 (Update scene-note and drill assets)
           "hint_html": "<p>p.74 基本の問題 3 の「$2x+y$」と「$2(x+y)$」の日本語のちがいも一緒にメモしておこう。</p>",
           "answer_html": "<p><strong>板書確認：</strong> 分数 $\\dfrac{18}{a}$ に $a=-6$ を代入するときは、$18\\div(-6)=-3$ と計算する。</p>"
         },

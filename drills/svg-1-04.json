@@ -2,18 +2,25 @@
   "unit_id": "svg-1-04",
   "grade": 1,
   "unit": "1章 正負の数",
-  "title": "数直線・原点",
+  "title": "数直線・原点と数の大小",
+  "subtitle": "原点・正の方向・負の方向を理解し、数直線を使って正負の数の大小を不等号で表す",
   "total_hours": 1,
+  "stage_type": "jxg",
   "lessons": [
     {
       "hour": 1,
-      "pages": "p.25～27",
-      "topic": "２　数の大小（数直線・原点）",
+      "pages": "p.25〜26",
+      "topic": "数直線・原点と数の大小",
       "scenes": {
         "scene-note": {
-          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 絶対値の意味を理解し、絶対値をもとにして正負の数の大小を考え、その関係を不等号を使って表すことがよう</p><p><strong>【単元】</strong> 1章 正負の数 ／ ２　数の大小（教科書 p.25～27）</p><ul><li>絶対値をもとにして正負の数の大小を考え、不等号を使って表す。</li></ul><p><strong>【用語・記号】</strong> 絶対値</p></div>",
-          "hint_html": "<p>教科書 p.25～27 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
-          "answer_html": "<p><strong>学習目標：</strong>絶対値の意味を理解し、絶対値をもとにして正負の数の大小を考え、その関係を不等号を使って表すことができる。</p>"
+          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 数直線を使って、正の数・負の数の大小を比べよう。</p><svg viewBox='0 0 240 110' width='240' height='110' style='display:block;margin:6px auto;'><line x1='20' y1='52' x2='220' y2='52' stroke='#222' stroke-width='1.5'/><polygon points='220,52 213,48 213,56' fill='#222'/><line x1='120' y1='46' x2='120' y2='58' stroke='#222' stroke-width='1.5'/><line x1='60' y1='48' x2='60' y2='56' stroke='#1976d2' stroke-width='1.5'/><line x1='160' y1='48' x2='160' y2='56' stroke='#d32f2f' stroke-width='1.5'/><circle cx='60' cy='52' r='3.5' fill='#1976d2'/><circle cx='160' cy='52' r='3.5' fill='#d32f2f'/><foreignObject x='12' y='14' width='95' height='22'><div xmlns='http://www.w3.org/1999/xhtml' style='font-size:8.5px;color:#1976d2;font-weight:bold;'>← 小さい（負の方向）</div></foreignObject><foreignObject x='132' y='14' width='98' height='22'><div xmlns='http://www.w3.org/1999/xhtml' style='font-size:8.5px;color:#d32f2f;font-weight:bold;text-align:right;'>大きい（正の方向）→</div></foreignObject><foreignObject x='44' y='60' width='32' height='20'><div xmlns='http://www.w3.org/1999/xhtml' style='font-size:9px;color:#1976d2;text-align:center;'>$-3$</div></foreignObject><foreignObject x='98' y='60' width='44' height='20'><div xmlns='http://www.w3.org/1999/xhtml' style='font-size:8.5px;color:#222;text-align:center;'>$0$（原点）</div></foreignObject><foreignObject x='144' y='60' width='32' height='20'><div xmlns='http://www.w3.org/1999/xhtml' style='font-size:9px;color:#d32f2f;text-align:center;'>$+2$</div></foreignObject><foreignObject x='16' y='84' width='208' height='22'><div xmlns='http://www.w3.org/1999/xhtml' style='font-size:8.5px;color:#222;text-align:center;'>例：$-3 &lt; 0 &lt; +2$（右にある数ほど大きい）</div></foreignObject></svg><p><strong>【合言葉】</strong> 数直線では「右ほど大きく、左ほど小さい」！</p></div>",
+          "hint_html": "<p>教科書 p.25〜26 を参照し、原点 $0$ の位置と、右ほど大きく左ほど小さい大小関係を写そう。</p>",
+          "answer_html": "<p><strong>板書確認：</strong> 正の数は $0$ より大きく、負の数は $0$ より小さい。よって「負の数 $< 0 <$ 正の数」となる。</p>"
+        },
+        "scene-practice": {
+          "problem_html": "<p><strong>【練習】</strong> 次の問いに答えなさい。</p><p>(1) 数直線上で、$0$ が対応している点を何といいますか。</p><p>(2) $-3,\\ +4,\\ -2$ の大小を、不等号を使って小さいほうから順に表しなさい。</p>",
+          "hint_html": "<p>(2) 数直線上で一番左にある数から順に「$&lt;$」でつなごう。</p>",
+          "answer_html": "<p>(1) <strong>原点</strong> (2) <strong>$-3 &lt; -2 &lt; +4$</strong></p>"
         }
       }
     }

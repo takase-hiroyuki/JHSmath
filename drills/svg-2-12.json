@@ -11,9 +11,9 @@
       "topic": "図形の合同を調べるには？（合同な図形）",
       "scenes": {
         "scene-note": {
-          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 平面図形の合同の意味と合同な図形の性質をよう</p><p><strong>【単元】</strong> 4章 平行と合同 ／ 図形の合同を調べるには？（教科書 p.111）</p><ul><li>三角形が合同になる条件を考える。</li><li>平面図形の合同の意味と表し方を知る。</li><li>合同な図形の性質を確認する。</li></ul><p><strong>【用語・記号】</strong> 合同、≡</p></div>",
-          "hint_html": "<p>教科書 p.111 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
-          "answer_html": "<p><strong>学習目標：</strong>平面図形の合同の意味と合同な図形の性質を理解する。</p>"
+          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 「合同」な図形の意味と、記号 $\\equiv$・対応する辺や角の性質を知ろう。</p><p style='margin:3px 0;'>・合同：ぴったり重ね合わせることができる図形</p><p style='margin:3px 0;'>・記号 ≡ ：△ABC ≡ △A'B'C'（対応頂点を同じ順に書く）</p><p style='margin:3px 0;'>合同な図形の性質：対応する線分や角はそれぞれ等しい</p><p style='margin:3px 0;'>辺：$AB = A$'B', $BC = B$'C', $CA = C$'A'</p><p style='margin:3px 0;'>角：∠A = ∠A', ∠B = ∠B', ∠C = ∠C'</p><p style='margin:3px 0;'>※裏返して重ね合わせる場合も「合同」</p><p><strong>【合言葉】</strong> 合同記号は「対応する頂点を同じ順」、対応する辺と角は等しい！</p></div>",
+          "hint_html": "<p>教科書 p.111〜112 を参照し、合同の記号 $\\equiv$ を書くときの頂点の並べ順と、対応する辺・角がそれぞれ等しいことを写そう。</p>",
+          "answer_html": "<p><strong>板書確認：</strong> $\\triangle ABC \\equiv \\triangle DEF$ のとき、対応する頂点は $A$ と $D$、$B$ と $E$、$C$ と $F$ なので $AB = DE$、$\\angle B = \\angle E$ などがいえる。</p>"
         }
       }
     },
@@ -23,9 +23,9 @@
       "topic": "２　三角形の合同条件（合同な図形）",
       "scenes": {
         "scene-note": {
-          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 三角形の合同条件をよう</p><p><strong>【単元】</strong> 4章 平行と合同 ／ ２　三角形の合同条件（教科書 p.113～115）</p><ul><li>ある三角形と合同な三角形をかくためには、何がわかればよいかを考える。</li><li>三角形の合同条件を確認する。</li></ul></div>",
-          "hint_html": "<p>教科書 p.113～115 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
-          "answer_html": "<p><strong>学習目標：</strong>三角形の合同条件を理解する。</p>"
+          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 2つの三角形が合同になる「3つの条件」を覚えよう。</p><p style='margin:3px 0;'>① 3組の辺がそれぞれ等しい</p><p style='margin:3px 0;'>② 2組の辺とその間の角がそれぞれ等しい</p><p style='margin:3px 0;'>③ 1組の辺とその両端の角がそれぞれ等しい</p><p style='margin:3px 0;'>※「2辺と1角」は角が「2辺の間」でないと1通りに決まらない！</p><p style='margin:3px 0;'>重ね合わせなくても条件を満たせば合同と判断できる</p><p><strong>【合言葉】</strong> 合同条件は「3辺」「2辺と間」「1辺と両端」！</p></div>",
+          "hint_html": "<p>教科書 p.113〜115 を参照し、三角形の合同条件①〜③と、角の位置が「2辺の間」や「1辺の両端」である大切さを写そう。</p>",
+          "answer_html": "<p><strong>板書確認：</strong> 4cm、6cm、30° のとき、30° が2辺の間でなければ三角形は2通りでき、2辺の間に決めると1通りに決まる。</p>"
         }
       }
     }

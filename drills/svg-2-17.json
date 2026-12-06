@@ -11,9 +11,9 @@
       "topic": "３　直角三角形の合同（直角三角形の合同（斜辺））",
       "scenes": {
         "scene-note": {
-          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 直角三角形の合同条件を利用して、図形の性質を証明よう</p><p><strong>【単元】</strong> 5章 三角形と四角形 ／ ３　直角三角形の合同（教科書 p.136～138）</p><ul><li>直角三角形の合同条件を利用して、図形の性質を証明する。</li><li>証明を振り返って、さらにわかることを考え、説明する。</li></ul></div>",
-          "hint_html": "<p>教科書 p.136～138 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
-          "answer_html": "<p><strong>学習目標：</strong>直角三角形の合同条件を利用して、図形の性質を証明することができる。</p>"
+          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 直角三角形の合同条件を利用して、図形の性質を証明しよう。</p><p style='margin:3px 0;'>証明のポイント（p.137 例1：角の二等分線の性質）</p><p style='margin:3px 0;'>① ∠PHX = ∠$PKY = 90$°（垂線による直角）</p><p style='margin:3px 0;'>② 斜辺 OP は共通（$OP = OP$）</p><p style='margin:3px 0;'>③ ∠POH = ∠POK（仮定：角の二等分線）</p><p style='margin:3px 0;'>⇒ 斜辺と1つの鋭角がそれぞれ等しい → △POH ≡ △POK</p><p style='margin:3px 0;'>⇒ 対応する辺として $PH = PK$ が導ける（証明の振り返り）</p><p><strong>【合言葉】</strong> 直角（90°）と共通な斜辺を見つけて、直角三角形の合同へ！</p></div>",
+          "hint_html": "<p>教科書 p.136〜138 を参照し、垂線による直角・共通な斜辺・仮定から直角三角形の合同条件にあてはめて証明する流れを写そう。</p>",
+          "answer_html": "<p><strong>板書確認：</strong> 直角三角形の合同を示すときは、まず2つの三角形が直角三角形であること（$90^{\\circ}$）と「斜辺が等しいこと」を明記する。</p>"
         }
       }
     },
@@ -23,9 +23,9 @@
       "topic": "基本の問題（直角三角形の合同（斜辺））",
       "scenes": {
         "scene-note": {
-          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 基本の問題の確認と演習</p><p><strong>【単元】</strong> 5章 三角形と四角形 ／ 基本の問題（教科書 p.138）</p><ul><li>基本の問題の要点を確認する</li></ul></div>",
-          "hint_html": "<p>教科書 p.138 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
-          "answer_html": "<p><strong>学習目標：</strong>基本の問題の確認と演習</p>"
+          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 1節「三角形」の基本の問題（二等辺三角形・正三角形・直角三角形）を解こう。</p><p style='margin:3px 0;'>・二等辺三角形の底角：2つの底角は等しい</p><p style='margin:3px 0;'>・二等辺三角形になる条件：2つの角が等しい</p><p style='margin:3px 0;'>・正三角形：3つの角が等しく、すべて 60°</p><p style='margin:3px 0;'>・直角三角形の合同条件：</p><p style='margin:3px 0;'>① 斜辺と1つの鋭角 ② 斜辺と他の1辺</p><p style='margin:3px 0;'>※図の等しい辺・角に印をつけて根拠を確認しよう</p><p><strong>【合言葉】</strong> 二等辺三角形・正三角形・直角三角形の性質と条件を総点検！</p></div>",
+          "hint_html": "<p>教科書 p.138 基本の問題を参照し、角度計算と合同条件の判定・証明の根拠を整理しよう。</p>",
+          "answer_html": "<p><strong>板書確認：</strong> 1節の証明では、二等辺三角形の性質・条件と直角三角形の合同条件（斜辺と1鋭角、斜辺と他の1辺）を根拠として用いる。</p>"
         }
       }
     }

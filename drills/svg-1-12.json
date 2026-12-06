@@ -18,7 +18,11 @@
           "answer_html": "<p><strong>答え：</strong> <strong>$(4+8x)$ 本</strong>（または $8x+4$ 本）</p><p>$10$ 個つなげると $4+8\\times 10 = 84$ 本、$20$ 個つなげると $4+8\\times 20 = 164$ 本必要。</p>"
         },
         "scene-note": {
+<<<<<<< HEAD
           "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 立方体をつなげた棒の本数を文字式で表そう。</p><svg viewBox='0 0 200 130' width='200' height='130' style='display:block;margin:6px auto;'><rect x='14' y='24' width='34' height='34' fill='none' stroke='#d32f2f' stroke-width='2.5'/><text x='31' y='74' font-size='10' text-anchor='middle' fill='#d32f2f' font-weight='bold'>左端4本</text><rect x='48' y='24' width='38' height='34' fill='none' stroke='#1976d2' stroke-width='2'/><rect x='86' y='24' width='38' height='34' fill='none' stroke='#1976d2' stroke-width='2'/><text x='86' y='74' font-size='10' text-anchor='middle' fill='#1976d2' font-weight='bold'>8本 × x個（奥行き含む）</text><text x='145' y='45' font-size='11' fill='#222'>… x個</text><text x='100' y='104' font-size='12' text-anchor='middle' fill='#222' font-weight='bold'>1段の本棚：(4 + 8x) 本</text><text x='100' y='122' font-size='10' text-anchor='middle' fill='#222'>※2段にした本棚は (7 + 13x) 本</text></svg><p><strong>【合言葉】</strong> 正方形のときと同じ「まとまり」に着目！</p></div>",
+=======
+          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 立方体をつなげた棒の本数を文字式で表そう。</p><div style='border:1.5px solid #1976d2;border-radius:6px;padding:8px 10px;margin:8px 0;'><p style='margin:3px 0;'>左端4本</p><p style='margin:3px 0;'>8本 × x個（奥行き含む）</p><p style='margin:3px 0;'>… x個</p><p style='margin:3px 0;'>1段の本棚：(4 + 8x) 本</p><p style='margin:3px 0;'>※2段にした本棚は (7 + 13x) 本</p></div><p><strong>【合言葉】</strong> 正方形のときと同じ「まとまり」に着目！</p></div>",
+>>>>>>> 4aa6c08 (Update scene-note and drill assets)
           "hint_html": "<p>左端の枠 $4$ 本（赤）と、$1$ 列増えるごとに増える $8$ 本（青）の構造を写そう。</p>",
           "answer_html": "<p><strong>板書確認：</strong> ゆうまさんの「$12x - 4(x-1)$」を計算しても $12x-4x+4 = 8x+4$ となり一致する。</p>"
         },
@@ -35,7 +39,11 @@
       "topic": "数の表し方（倍数・偶数・奇数・続いた整数）",
       "scenes": {
         "scene-note": {
+<<<<<<< HEAD
           "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 整数や倍数・偶数・奇数を文字式で表そう。</p><svg viewBox='0 0 200 130' width='200' height='130' style='display:block;margin:6px auto;'><text x='14' y='24' font-size='11' fill='#222' font-weight='bold'>n を整数とするとき：</text><text x='20' y='48' font-size='11' fill='#1976d2' font-weight='bold'>・3の倍数：3n（…, -3, 0, 3, 6, …）</text><text x='20' y='72' font-size='11' fill='#1976d2' font-weight='bold'>・偶数（2の倍数）：2n</text><text x='20' y='96' font-size='11' fill='#d32f2f' font-weight='bold'>・奇数：2n + 1（または 2n - 1）</text><text x='20' y='118' font-size='10' fill='#222'>・続いた2つの整数：n, n+1（和は 2n+1 → 奇数）</text></svg><p><strong>【合言葉】</strong> 偶数は $2n$、奇数は $2n+1$！</p></div>",
+=======
+          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 整数や倍数・偶数・奇数を文字式で表そう。</p><p style='margin:3px 0;'>n を整数とするとき：</p><p style='margin:3px 0;'>・3の倍数：3n（…, -3, 0, 3, 6, …）</p><p style='margin:3px 0;'>・偶数（2の倍数）：2n</p><p style='margin:3px 0;'>・奇数：2n + 1（または 2n - 1）</p><p style='margin:3px 0;'>・続いた2つの整数：n, $n+1$（和は 2n+1 → 奇数）</p><p><strong>【合言葉】</strong> 偶数は $2n$、奇数は $2n+1$！</p></div>",
+>>>>>>> 4aa6c08 (Update scene-note and drill assets)
           "hint_html": "<p>負の整数や $0$ を含めて、$3\\times(\\text{整数})$ の形で表せる数を $3$ の倍数ということも押さえよう。</p>",
           "answer_html": "<p><strong>板書確認：</strong> 続いた $2$ つの整数の和 $n+(n+1)=2n+1$ は、いつでも奇数になる。</p>"
         },
@@ -52,7 +60,11 @@
       "topic": "数量の間の関係の表し方（等式と不等式）",
       "scenes": {
         "scene-note": {
+<<<<<<< HEAD
           "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 数量の大小関係を「等式・不等式」で表そう。</p><svg viewBox='0 0 200 130' width='200' height='130' style='display:block;margin:6px auto;'><text x='12' y='22' font-size='11' fill='#222' font-weight='bold'>・等式（＝）：150x + 500 = 800（左辺 ＝ 右辺）</text><line x1='10' y1='32' x2='190' y2='32' stroke='#222' stroke-width='1' stroke-dasharray='3,2'/><text x='12' y='52' font-size='11' fill='#d32f2f' font-weight='bold'>・より大きい / 未満（その数を含まない）</text><text x='22' y='70' font-size='11' fill='#222'>a は b より大きい：a &gt; b ／ a は b 未満：a &lt; b</text><text x='12' y='94' font-size='11' fill='#1976d2' font-weight='bold'>・以上 / 以下（その数も含む ＝ つき）</text><text x='22' y='114' font-size='11' fill='#222'>a は b 以上：a ≧ b ／ a は b 以下：a ≦ b</text></svg><p><strong>【合言葉】</strong> 「以上・以下」は下に「$=$」がつく！</p></div>",
+=======
+          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 数量の大小関係を「等式・不等式」で表そう。</p><p style='margin:3px 0;'>・等式（＝）：150x + $500 = 800$（左辺 ＝ 右辺）</p><p style='margin:3px 0;'>・より大きい / 未満（その数を含まない）</p><p style='margin:3px 0;'>a は b より大きい：$a > b$ ／ a は b 未満：$a < b$</p><p style='margin:3px 0;'>・以上 / 以下（その数も含む ＝ つき）</p><p style='margin:3px 0;'>a は b 以上：a ≧ b ／ a は b 以下：a ≦ b</p><p><strong>【合言葉】</strong> 「以上・以下」は下に「$=$」がつく！</p></div>",
+>>>>>>> 4aa6c08 (Update scene-note and drill assets)
           "hint_html": "<p>「未満（$\\lt$）」と「以下（$\\leqq$）」のちがいを赤と青で区別して写そう。</p>",
           "answer_html": "<p><strong>板書確認：</strong> 等号や不等号の左側を「左辺」、右側を「右辺」、あわせて「両辺」という。</p>"
         },
@@ -69,7 +81,11 @@
       "topic": "2章 文字と式 章の問題 A（総まとめ）",
       "scenes": {
         "scene-note": {
+<<<<<<< HEAD
           "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 2章「文字と式」の重要パターンを確認しよう。</p><svg viewBox='0 0 200 130' width='200' height='130' style='display:block;margin:6px auto;'><text x='12' y='24' font-size='11' fill='#d32f2f' font-weight='bold'>① 係数：-3/4 a + b/5 → aは -3/4, bは 1/5</text><text x='12' y='48' font-size='11' fill='#1976d2' font-weight='bold'>② 分数の約分：(2a-7)/4 × (-16) = -8a + 28</text><text x='12' y='72' font-size='11' fill='#222' font-weight='bold'>③ 不等式：x に y² を加えると -5 以上</text><text x='22' y='90' font-size='11' fill='#222'>→ x + y² ≧ -5</text><text x='12' y='114' font-size='10' fill='#d32f2f'>④ 半円の周の長さ ＝ 2r + πr（直径 + 弧）</text></svg><p><strong>【合言葉】</strong> 係数・約分・不等号の向きを最終チェック！</p></div>",
+=======
+          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 2章「文字と式」の重要パターンを確認しよう。</p><p style='margin:3px 0;'>① 係数：$-3/4$ $a + b/5$ → $aは -3/4$, bは $1/5$</p><p style='margin:3px 0;'>② 分数の約分：(2a-7)/$4 \\times (-16)$ = -8a + 28</p><p style='margin:3px 0;'>③ 不等式：x に y² を加えると -5 以上</p><p style='margin:3px 0;'>→ $x + y²$ ≧ -5</p><p style='margin:3px 0;'>④ 半円の周の長さ ＝ 2r + πr（直径 + 弧）</p><p><strong>【合言葉】</strong> 係数・約分・不等号の向きを最終チェック！</p></div>",
+>>>>>>> 4aa6c08 (Update scene-note and drill assets)
           "hint_html": "<p>章の問題 A（p.88）の代表的な4問のポイントを1枚にまとめておこう。</p>",
           "answer_html": "<p><strong>板書確認：</strong> 半円の周の長さは「弧の長さ $\\pi r$」だけでなく「直径 $2r$」も足すことを忘れない。</p>"
         },

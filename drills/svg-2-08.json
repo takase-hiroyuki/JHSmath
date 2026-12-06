@@ -2,66 +2,98 @@
   "unit_id": "svg-2-08",
   "grade": 2,
   "unit": "3章 1次関数",
-  "title": "2元1次方程式と連立方程式のグラフ",
+  "title": "2元1次方程式のグラフと1次関数の利用",
+  "subtitle": "2元1次方程式のグラフのかき方、連立方程式の解とグラフの交点、および1次関数の文章題・図形への利用を身につける",
   "total_hours": 5,
+  "stage_type": "jxg",
   "lessons": [
     {
       "hour": 1,
-      "pages": "p.83～84",
-      "topic": "飲み物はいつまで冷たく保てる？（2元1次方程式と連立方程式のグラフ）",
+      "pages": "p.75〜79",
+      "topic": "2元1次方程式 ax + by = c のグラフ（yについて解く・座標軸との交点・軸に平行な直線）",
       "scenes": {
         "scene-note": {
-          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 具体的な事象の中の2つの数量の間の関係を１次関数とみなして、問題を解決する方法を説明よう</p><p><strong>【単元】</strong> 3章 1次関数 ／ 飲み物はいつまで冷たく保てる？（教科書 p.83～84）</p><ul><li>飲み物がいつまで冷たく保てるかを、測定した時間と温度をもとにして予想し、その方法を説明する。</li></ul></div>",
-          "hint_html": "<p>教科書 p.83～84 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
-          "answer_html": "<p><strong>学習目標：</strong>具体的な事象の中の2つの数量の間の関係を１次関数とみなして、問題を解決する方法を説明することができる。</p>"
+          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 2元1次方程式 $ax + by = c$ のグラフをかこう。</p><p style='margin:3px 0;'>方法1：y について解く → 3x - 4y = 12 ⇒ y = ($3/4$)$x - 3$</p><p style='margin:3px 0;'>方法2：$x=0$ と $y=0$ を代入して座標軸との2交点を結ぶ</p><p style='margin:3px 0;'>2x - 3y = -12 → (0, 4) と (-6, 0) を通る直線</p><p style='margin:3px 0;'>特別な直線（$a = 0$ や $b = 0$ のとき）：</p><p style='margin:3px 0;'>・$y = 3$ (2y=6)：点(0,3)を通り x軸に平行な横線</p><p style='margin:3px 0;'>・$x = 2$：点(2,0)を通り y軸に平行な縦線</p><p><strong>【合言葉】</strong> 「$y=k$ は横線（$x$ 軸平行）」「$x=h$ は縦線（$y$ 軸平行）」！</p></div>",
+          "hint_html": "<p>教科書 p.76〜79 を参照し、$y$ について解く方法、$x=0,\\ y=0$ の2交点を求める方法、および $x$ 軸・$y$ 軸に平行な直線の特徴を写そう。</p>",
+          "answer_html": "<p><strong>板書確認：</strong> 方程式 $x-2y=4$ のグラフ上の点かどうかは、座標を代入して左辺が $4$ になるかで確かめる（$B(5.2,\\ 0.6)$ は $5.2 - 1.2 = 4$ なのでグラフ上の点）。</p>"
+        },
+        "scene-practice": {
+          "problem_html": "<p><strong>【練習】</strong> 次の問いに答えなさい。</p><p>(1) 方程式 $3x-4y=12$ を $y$ について解き、そのグラフの傾きと切片を答えなさい。</p><p>(2) 方程式 $2x-3y=-12$ のグラフと、$x$ 軸、$y$ 軸との交点の座標をそれぞれ求めなさい。</p><p>(3) 方程式 $-3y+3=0$ と $2x=-4$ のグラフは、それぞれどちらの軸に平行な直線ですか。</p>",
+          "hint_html": "<p>(2) $x$ 軸との交点は $y=0$ を、$y$ 軸との交点は $x=0$ を代入しよう。</p>",
+          "answer_html": "<p>(1) $y = \\dfrac{3}{4}x - 3$（傾き：<strong>$\\dfrac{3}{4}$</strong>、切片：<strong>$-3$</strong>）</p><p>(2) $x$ 軸との交点：<strong>$(-6,\\ 0)$</strong>、$y$ 軸との交点：<strong>$(0,\\ 4)$</strong></p><p>(3) $-3y+3=0$（$y=1$）：<strong>$x$ 軸に平行</strong> ／ $2x=-4$（$x=-2$）：<strong>$y$ 軸に平行</strong></p>"
         }
       }
     },
     {
       "hour": 2,
-      "pages": "p.85",
-      "topic": "１　１次関数とみなすこと（2元1次方程式と連立方程式のグラフ）",
+      "pages": "p.80〜82",
+      "topic": "連立方程式の解とグラフの交点（解がない場合を含む）",
       "scenes": {
         "scene-note": {
-          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 具体的な事象の中の2つの数量の間の関係を１次関数とみなして、問題を解決よう</p><p><strong>【単元】</strong> 3章 1次関数 ／ １　１次関数とみなすこと（教科書 p.85）</p><ul><li>具体的な事象の中の2つの数量の間の関係を1次関数とみなして、問題を解決する。</li></ul></div>",
-          "hint_html": "<p>教科書 p.85 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
-          "answer_html": "<p><strong>学習目標：</strong>具体的な事象の中の2つの数量の間の関係を１次関数とみなして、問題を解決することができる。</p>"
+          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 連立方程式の解と「2直線の交点」の関係を知ろう。</p><div style='border:1.5px solid #1976d2;border-radius:6px;padding:8px 10px;margin:8px 0;'><p style='margin:3px 0;'>連立方程式の解 ＝ 2つの直線の交点の座標</p><p style='margin:3px 0;'>・交点の座標の求め方：2直線の式を連立して解く</p><p style='margin:3px 0;'>・x軸との交点：y = 0 を代入して x を求める</p><p style='margin:3px 0;'>※2直線が「平行」で交わらないとき、連立方程式は解なし！</p></div><p><strong>【合言葉】</strong> 「交点の座標」と聞かれたら、迷わず「連立方程式」！</p></div>",
+          "hint_html": "<p>教科書 p.80〜82 を参照し、連立方程式の解がグラフの交点の座標と一致すること、また p.75 の $\\begin{cases} x-2y=4 \\\\ -3x+6y=6 \\end{cases}$ は2直線が平行（どちらも傾き $\\dfrac{1}{2}$）になるため交点（解）がないことを写そう。</p>",
+          "answer_html": "<p><strong>板書確認：</strong> 直線 $y=2x-3$ と $x$ 軸との交点 $A$ は、$y=0$ を代入して $0=2x-3 \\rightarrow x=\\dfrac{3}{2}$ より $A\\left(\\dfrac{3}{2},\\ 0\\right)$ となる。</p>"
+        },
+        "scene-practice": {
+          "problem_html": "<p><strong>【練習】</strong> 次の問いに答えなさい。</p><p>(1) 連立方程式 $\\begin{cases} 2x+y=1 \\\\ x-y=-4 \\end{cases}$ の解（2直線の交点の座標）を求めなさい。</p><p>(2) 直線 $y=2x-3$ が $x$ 軸と交わる点 $A$ の座標を求めなさい。</p><p>(3) 連立方程式 $\\begin{cases} x-2y=4 \\\\ -3x+6y=6 \\end{cases}$ に解がない理由を、グラフの特徴から説明しなさい。</p>",
+          "hint_html": "<p>(3) どちらも $y=\\dots$ の形に直して傾きを比べてみよう。</p>",
+          "answer_html": "<p>(1) $x=-1,\\ y=3$（交点 <strong>$(-1,\\ 3)$</strong>） (2) <strong>$\\left(\\dfrac{3}{2},\\ 0\\right)$</strong></p><p>(3) <strong>$2$ つの直線がともに傾き $\\dfrac{1}{2}$ で平行になり、交点をもたないため。</strong></p>"
         }
       }
     },
     {
       "hour": 3,
-      "pages": "p.86～87",
-      "topic": "２　１次関数のグラフの利用（2元1次方程式と連立方程式のグラフ）",
+      "pages": "p.83〜87",
+      "topic": "1次関数とみなすこと・ダイヤグラム（グラフの利用）",
       "scenes": {
+        "scene-explore": {
+          "problem_html": "<p><strong>【課題】</strong> 保冷バッグに入れた飲み物の温度は、$20$ 分後 $5.2^\\circ\\text{C}$、$30$ 分後 $5.8^\\circ\\text{C}$、$40$ 分後 $6.5^\\circ\\text{C}$、$50$ 分後 $7.0^\\circ\\text{C}$、$60$ 分後 $7.6^\\circ\\text{C}$ でした。この変化を1次関数とみなして、$10^\\circ\\text{C}$ になるまでの時間を予想しましょう。</p>",
+          "hint_html": "<p>$10$ 分ごとに約 $0.6^\\circ\\text{C}$ ずつ上がっているので、$y = 0.06x + 4$ とみなすことができるよ。</p>",
+          "answer_html": "<p>$y = 0.06x + 4$ に $y=10$ を代入すると $10 = 0.06x + 4 \\rightarrow x = 100$ より、<strong>約 $100$ 分後（約 $1$ 時間 $40$ 分後）</strong>と予想できる。</p>"
+        },
         "scene-note": {
-          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 具体的な事象の中の2つの数量の間の関係を1次関数とみなして、そのグラフを利用して問題を解決よう</p><p><strong>【単元】</strong> 3章 1次関数 ／ ２　１次関数のグラフの利用（教科書 p.86～87）</p><ul><li>具体的な事象の中の2つの数量の間の関係を1次関数とみなして、そのグラフを利用して問題を解決する。</li></ul></div>",
-          "hint_html": "<p>教科書 p.86～87 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
-          "answer_html": "<p><strong>学習目標：</strong>具体的な事象の中の2つの数量の間の関係を1次関数とみなして、そのグラフを利用して問題を解決することができる。</p>"
+          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 身のまわりの変化を1次関数とみなして解決しよう。</p><svg viewBox='0 0 200 130' width='200' height='130' style='display:block;margin:6px auto;'><foreignObject x='12.0' y='10.5' width='240' height='24' style='overflow:visible;'><div xmlns='http://www.w3.org/1999/xhtml' style='font-size:10px;line-height:1.2;color:#1976d2;font-weight:bold;text-align:left;white-space:nowrap;'>① 変化の割合がほぼ一定・点がほぼ一直線 → $1$次関数とみなす</div></foreignObject><line x1='22' y1='86' x2='182' y2='86' stroke='#222' stroke-width='1.5'/><line x1='22' y1='86' x2='22' y2='30' stroke='#222' stroke-width='1.5'/><polyline points='22,86 62,62 92,62 152,32' fill='none' stroke='#d32f2f' stroke-width='2'/><foreignObject x='-43.0' y='47.5' width='240' height='24' style='overflow:visible;'><div xmlns='http://www.w3.org/1999/xhtml' style='font-size:9px;line-height:1.2;color:#d32f2f;font-weight:bold;text-align:center;white-space:nowrap;'>停止(水平)</div></foreignObject><foreignObject x='42.0' y='58.4' width='240' height='24' style='overflow:visible;'><div xmlns='http://www.w3.org/1999/xhtml' style='font-size:8px;line-height:1.2;color:#222;font-weight:normal;text-align:left;white-space:nowrap;'>行き</div></foreignObject><foreignObject x='130.0' y='44.4' width='240' height='24' style='overflow:visible;'><div xmlns='http://www.w3.org/1999/xhtml' style='font-size:8px;line-height:1.2;color:#222;font-weight:normal;text-align:left;white-space:nowrap;'>再出発</div></foreignObject><foreignObject x='-20.0' y='94.5' width='240' height='24' style='overflow:visible;'><div xmlns='http://www.w3.org/1999/xhtml' style='font-size:10px;line-height:1.2;color:#222;font-weight:bold;text-align:center;white-space:nowrap;'>② ダイヤグラム：水平線＝停止中、傾き＝速さ</div></foreignObject><foreignObject x='-20.0' y='111.5' width='240' height='24' style='overflow:visible;'><div xmlns='http://www.w3.org/1999/xhtml' style='font-size:10px;line-height:1.2;color:#1976d2;font-weight:bold;text-align:center;white-space:nowrap;'>・$2$つのグラフの交点 ＝ 出会う（追いつく）時刻と場所</div></foreignObject></svg><p><strong>【合言葉】</strong> 移動グラフの「水平線は休憩（停止）」「交点は出会い」！</p></div>",
+          "hint_html": "<p>教科書 p.83〜87 を参照し、進み方のグラフでは「速さ＝傾き」「停止中＝横軸に平行な線分」「すれ違いや追いつき＝グラフの交点」を表すことを写そう。</p>",
+          "answer_html": "<p><strong>板書確認：</strong> p.87 問1では、最初の $5$ 分で $400\\text{m}$ 進むので分速 $80\\text{m}$、$2$ 分間買い物で停止したあと $6$ 分間で残り $600\\text{m}$ 進むので分速 $100\\text{m}$ となる。</p>"
+        },
+        "scene-practice": {
+          "problem_html": "<p><strong>【練習】</strong> はるきさんは $9$ 時に家を出発し、$9$ 時 $5$ 分に $400\\text{m}$ はなれた店に着きました。店で $2$ 分間買い物をしたあと再び歩き出し、$9$ 時 $13$ 分に家から $1000\\text{m}$ の駅に到着しました。</p><p>(1) 家を出発してから店に着くまでの分速は何 $\\text{m}$ ですか。</p><p>(2) 買い物をしたあと、駅に到着するまでの分速は何 $\\text{m}$ ですか。</p>",
+          "hint_html": "<p>(2) 店を出発したのは $9$ 時 $7$ 分なので、駅までかかった時間は $13 - 7 = 6$ 分間だね。</p>",
+          "answer_html": "<p>(1) $400\\div 5 =$ <strong>分速 $80\\text{m}$</strong> (2) $(1000-400)\\div 6 =$ <strong>分速 $100\\text{m}$</strong></p>"
         }
       }
     },
     {
       "hour": 4,
       "pages": "p.88",
-      "topic": "３　１次関数と図形（2元1次方程式と連立方程式のグラフ）",
+      "topic": "1次関数と図形（動点と三角形の面積の変化）",
       "scenes": {
         "scene-note": {
-          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 図形の辺上を動く点によってできる図形の面積の変化を、1次関数の式やグラフで表すことがよう</p><p><strong>【単元】</strong> 3章 1次関数 ／ ３　１次関数と図形（教科書 p.88）</p><ul><li>図形の辺上を動く点によってできる図形について、面積の変化を調べる。</li></ul></div>",
-          "hint_html": "<p>教科書 p.88 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
-          "answer_html": "<p><strong>学習目標：</strong>図形の辺上を動く点によってできる図形の面積の変化を、1次関数の式やグラフで表すことができる。</p>"
+          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 辺上を動く点 $P$ と三角形の面積の変化を式にしよう。</p><svg viewBox='0 0 200 130' width='200' height='130' style='display:block;margin:6px auto;'><foreignObject x='12.0' y='8.5' width='240' height='24' style='overflow:visible;'><div xmlns='http://www.w3.org/1999/xhtml' style='font-size:10px;line-height:1.2;color:#222;font-weight:bold;text-align:left;white-space:nowrap;'>長方形$ABCD$ ($AB=3\\,\\mathrm{cm}, AD=4\\,\\mathrm{cm}$) で $P$ が $A$→$B$→$C$→$D$ と動く：</div></foreignObject><foreignObject x='14.0' y='28.5' width='240' height='24' style='overflow:visible;'><div xmlns='http://www.w3.org/1999/xhtml' style='font-size:10px;line-height:1.2;color:#1976d2;font-weight:bold;text-align:left;white-space:nowrap;'>① 辺$AB$上 ($0 \\leqq  x \\leqq  3$)：底辺$4$, 高さ$x$ → $y = 2x$</div></foreignObject><foreignObject x='14.0' y='46.5' width='240' height='24' style='overflow:visible;'><div xmlns='http://www.w3.org/1999/xhtml' style='font-size:10px;line-height:1.2;color:#d32f2f;font-weight:bold;text-align:left;white-space:nowrap;'>② 辺$BC$上 ($3 \\leqq  x \\leqq  7$)：底辺$4$, 高さ$3$ → $y = 6$ (一定)</div></foreignObject><foreignObject x='14.0' y='64.5' width='240' height='24' style='overflow:visible;'><div xmlns='http://www.w3.org/1999/xhtml' style='font-size:10px;line-height:1.2;color:#222;font-weight:bold;text-align:left;white-space:nowrap;'>③ 辺$CD$上 ($7 \\leqq  x \\leqq  10$)：高さ $10-x$ → $y = -2x + 20$</div></foreignObject><polyline points='30,118 66,94 114,94 150,118' fill='none' stroke='#d32f2f' stroke-width='2'/><line x1='24' y1='118' x2='164' y2='118' stroke='#222' stroke-width='1'/><foreignObject x='-30.0' y='81.5' width='240' height='24' style='overflow:visible;'><div xmlns='http://www.w3.org/1999/xhtml' style='font-size:9px;line-height:1.2;color:#d32f2f;font-weight:bold;text-align:center;white-space:nowrap;'>台形のグラフ（増加 → 一定 → 減少）</div></foreignObject></svg><p><strong>【合言葉】</strong> 辺が切り替わる角ごとに「$x$ の変域」を $3$ つに分ける！</p></div>",
+          "hint_html": "<p>教科書 p.88 を参照し、点 $P$ が辺 $CD$ 上にあるときの高さ $PD$ は「道のりの合計 $3+4+3=10\\text{cm}$ から動いた長さ $x\\text{cm}$ をひいた $(10-x)\\text{cm}$」になることを写そう。</p>",
+          "answer_html": "<p><strong>板書確認：</strong> 辺 $CD$ 上のときの面積は $y = \\dfrac{1}{2}\\times 4\\times(10-x) = -2x+20$ となる。</p>"
+        },
+        "scene-practice": {
+          "problem_html": "<p><strong>【練習】</strong> 縦 $3\\text{cm}$、横 $4\\text{cm}$ の長方形 $ABCD$ で、点 $P$ は $A$ を出発して辺上を $B,\\ C$ を通って $D$ まで動きます。$P$ が $A$ から $x\\text{cm}$ 動いたときの $\\triangle APD$ の面積を $y\\text{cm}^2$ とするとき、次の変域ごとに $y$ を $x$ の式で表しなさい。</p><p>(1) 点 $P$ が辺 $AB$ 上にあるとき（$0 \\le x \\le 3$）</p><p>(2) 点 $P$ が辺 $BC$ 上にあるとき（$3 \\le x \\le 7$）</p><p>(3) 点 $P$ が辺 $CD$ 上にあるとき（$7 \\le x \\le 10$）</p>",
+          "hint_html": "<p>(3) 底辺は $AD=4\\text{cm}$、高さは $PD = 10-x\\text{cm}$ だよ。</p>",
+          "answer_html": "<p>(1) <strong>$y = 2x$</strong> (2) <strong>$y = 6$</strong> (3) <strong>$y = -2x + 20$</strong></p>"
         }
       }
     },
     {
       "hour": 5,
-      "pages": "p.92",
-      "topic": "章の問題Ａ（2元1次方程式と連立方程式のグラフ）",
+      "pages": "p.92〜94",
+      "topic": "3章 1次関数 章の問題 A（総まとめ）",
       "scenes": {
         "scene-note": {
-          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 章の問題Ａの確認と演習</p><p><strong>【単元】</strong> 3章 1次関数 ／ 章の問題Ａ（教科書 p.92）</p><ul><li>章の問題Ａの要点を確認する</li></ul></div>",
-          "hint_html": "<p>教科書 p.92 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
-          "answer_html": "<p><strong>学習目標：</strong>章の問題Ａの確認と演習</p>"
+          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 3章「1次関数」の総仕上げをしよう。</p><p style='margin:3px 0;'>① 変域：y = -3x + 5 (-3 ≦ x ≦ 2) → -1 ≦ y ≦ 14</p><p style='margin:3px 0;'>② 平行条件：y = -3x - 5 に平行で (-1, 5) を通る</p><p style='margin:3px 0;'>→ $a = -3$ を代入：$5 = -3 \\times (-1) + b$ → y = -3x + 2</p><p style='margin:3px 0;'>③ 交点：2直線 y = -2x + 5 と $y = x - 1$ の交点</p><p style='margin:3px 0;'>→ -2x + $5 = x - 1$ → $x = 2$, $y = 1$ → (2, 1)</p><p style='margin:3px 0;'>④ 追いつき：グラフの交点（10時35分, 4500m地点）</p><p><strong>【合言葉】</strong> 「傾き・切片・変域・式の決定・交点」を自在に使いこなそう！</p></div>",
+          "hint_html": "<p>章の問題 A（p.92）の1番・3番・5番・6番の代表パターンを1枚にまとめておこう。</p>",
+          "answer_html": "<p><strong>板書確認：</strong> p.92 6番では、弟は $25$ 分で $5000\\text{m}$（分速 $200\\text{m}$）、その後 $25$ 分間で $2000\\text{m}$（分速 $80\\text{m}$）進み、$10$ 時 $20$ 分に分速 $300\\text{m}$ で出発した姉は $15$ 分後の $10$ 時 $35$ 分に $4500\\text{m}$ 地点で追いつく。</p>"
+        },
+        "scene-practice": {
+          "problem_html": "<p><strong>【練習】</strong> 次の問いに答えなさい。</p><p>(1) 1次関数 $y=-3x+5$ で、$x$ の変域が $-3 \\le x \\le 2$ のときの $y$ の変域を求めなさい。</p><p>(2) グラフが直線 $y=-3x-5$ に平行で、点 $(-1,\\ 5)$ を通る1次関数の式を求めなさい。</p><p>(3) 2つの直線 $y=-2x+5$ と $y=x-1$ の交点の座標を求めなさい。</p>",
+          "hint_html": "<p>(3) $-2x+5 = x-1$ を解いて $x$ 座標を先に求めよう。</p>",
+          "answer_html": "<p>(1) <strong>$-1 \\le y \\le 14$</strong> (2) <strong>$y = -3x + 2$</strong> (3) <strong>$(2,\\ 1)$</strong></p>"
         }
       }
     }

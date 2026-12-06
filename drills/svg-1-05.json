@@ -3,17 +3,24 @@
   "grade": 1,
   "unit": "1章 正負の数",
   "title": "絶対値",
+  "subtitle": "数直線上の原点との距離である絶対値の意味と、絶対値を用いた負の数の大小を理解する",
   "total_hours": 1,
+  "stage_type": "jxg",
   "lessons": [
     {
       "hour": 1,
-      "pages": "p.29",
-      "topic": "正負の数のたし算はどうなるのかな？（絶対値）",
+      "pages": "p.27",
+      "topic": "絶対値の意味と負の数の大小",
       "scenes": {
         "scene-note": {
-          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 東西への移動をもとにして、正負の数の加法の意味を考えることがよう</p><p><strong>【単元】</strong> 1章 正負の数 ／ 正負の数のたし算はどうなるのかな？（教科書 p.29）</p><ul><li>東西への移動をもとにして、正負の数で、2つの数のたし算を考える。</li><li>加法の意味を知る。</li></ul><p><strong>【用語・記号】</strong> 加法</p></div>",
-          "hint_html": "<p>教科書 p.29 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
-          "answer_html": "<p><strong>学習目標：</strong>東西への移動をもとにして、正負の数の加法の意味を考えることができる。</p>"
+          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 「絶対値」の意味を知り、負の数の大小を比べよう。</p><svg viewBox='0 0 200 130' width='200' height='130' style='display:block;margin:6px auto;'><line x1='12' y1='62' x2='188' y2='62' stroke='#222' stroke-width='1.5'/><polygon points='188,62 181,58 181,66' fill='#222'/><line x1='100' y1='55' x2='100' y2='69' stroke='#222' stroke-width='2'/><foreignObject x='-20.0' y='72.5' width='240' height='24' style='overflow:visible;'><div xmlns='http://www.w3.org/1999/xhtml' style='font-size:10px;line-height:1.2;color:#222;font-weight:bold;text-align:center;white-space:nowrap;'>$0$(原点)</div></foreignObject><circle cx='46' cy='62' r='3.5' fill='#1976d2'/><foreignObject x='-74.0' y='70.5' width='240' height='24' style='overflow:visible;'><div xmlns='http://www.w3.org/1999/xhtml' style='font-size:10px;line-height:1.2;color:#1976d2;font-weight:bold;text-align:center;white-space:nowrap;'>$-3$</div></foreignObject><circle cx='154' cy='62' r='3.5' fill='#d32f2f'/><foreignObject x='34.0' y='70.5' width='240' height='24' style='overflow:visible;'><div xmlns='http://www.w3.org/1999/xhtml' style='font-size:10px;line-height:1.2;color:#d32f2f;font-weight:bold;text-align:center;white-space:nowrap;'>$+3$</div></foreignObject><path d='M 46,56 Q 73,34 100,56' fill='none' stroke='#1976d2' stroke-width='1.5' stroke-dasharray='3,2'/><foreignObject x='-47.0' y='28.5' width='240' height='24' style='overflow:visible;'><div xmlns='http://www.w3.org/1999/xhtml' style='font-size:10px;line-height:1.2;color:#1976d2;font-weight:bold;text-align:center;white-space:nowrap;'>距離 $3$</div></foreignObject><path d='M 100,56 Q 127,34 154,56' fill='none' stroke='#d32f2f' stroke-width='1.5' stroke-dasharray='3,2'/><foreignObject x='7.0' y='28.5' width='240' height='24' style='overflow:visible;'><div xmlns='http://www.w3.org/1999/xhtml' style='font-size:10px;line-height:1.2;color:#d32f2f;font-weight:bold;text-align:center;white-space:nowrap;'>距離 $3$</div></foreignObject><foreignObject x='-20.0' y='95.5' width='240' height='24' style='overflow:visible;'><div xmlns='http://www.w3.org/1999/xhtml' style='font-size:10px;line-height:1.2;color:#d32f2f;font-weight:bold;text-align:center;white-space:nowrap;'>負の数は、絶対値が大きいほど小さい</div></foreignObject><foreignObject x='-20.0' y='111.5' width='240' height='24' style='overflow:visible;'><div xmlns='http://www.w3.org/1999/xhtml' style='font-size:10px;line-height:1.2;color:#222;font-weight:normal;text-align:center;white-space:nowrap;'>例：$-15$ と $-11$ → $15 &gt; 11$ だから $-15 &lt; -11$</div></foreignObject></svg><p><strong>【合言葉】</strong> 絶対値は「原点 $0$ からの距離」、$0$ の絶対値は $0$！</p></div>",
+          "hint_html": "<p>教科書 p.27 を参照し、$+3$ と $-3$ の絶対値がどちらも $3$ になることと、負の数の大小関係を写そう。</p>",
+          "answer_html": "<p><strong>板書確認：</strong> 絶対値が $7$ である数は、原点から右に $7$ 離れた $+7$ と左に $7$ 離れた $-7$ の $2$ つある。</p>"
+        },
+        "scene-practice": {
+          "problem_html": "<p><strong>【練習】</strong> 次の問いに答えなさい。</p><p>(1) $-10$ の絶対値をいいなさい。</p><p>(2) 絶対値が $7$ である数をすべていいなさい。</p><p>(3) $-0.8$ と $-0.12$ の大小を、不等号を使って表しなさい。</p>",
+          "hint_html": "<p>(3) 絶対値を比べると $0.8 &gt; 0.12$ だから、負の数ではどちらが小さいかな。</p>",
+          "answer_html": "<p>(1) <strong>$10$</strong> (2) <strong>$+7,\\ -7$</strong>（または $7,\\ -7$） (3) <strong>$-0.8 &lt; -0.12$</strong></p>"
         }
       }
     }

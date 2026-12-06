@@ -2,102 +2,149 @@
   "unit_id": "svg-2-06",
   "grade": 2,
   "unit": "3章 1次関数",
-  "title": "1次関数の傾きと切片",
+  "title": "1次関数の傾きと切片・変化の割合",
+  "subtitle": "1次関数 y=ax+b の意味、変化の割合、およびグラフの傾きと切片の特徴・かき方を理解する",
   "total_hours": 8,
+  "stage_type": "jxg",
   "lessons": [
     {
       "hour": 1,
-      "pages": "p.57～59",
-      "topic": "80℃になるまでの時間は？（1次関数の傾きと切片）",
+      "pages": "p.57〜60",
+      "topic": "1次関数の意味（y = ax + b）",
       "scenes": {
+        "scene-explore": {
+          "problem_html": "<p><strong>【課題】</strong> $20^\\circ\\text{C}$ の水を熱すると、$1$ 分ごとに温度が $8^\\circ\\text{C}$ ずつ上がります。熱し始めてから $x$ 分後の水の温度を $y^\\circ\\text{C}$ として、$y$ を $x$ の式で表し、$80^\\circ\\text{C}$ になるのが何分後か求めましょう。</p>",
+          "hint_html": "<p>はじめの温度 $20^\\circ\\text{C}$ に、$x$ 分間で上がる温度 $8x^\\circ\\text{C}$ をたすと $y = 8x + 20$ になるよ。</p>",
+          "answer_html": "<p>式：<strong>$y = 8x + 20$</strong> ／ $80 = 8x + 20$ より、$80^\\circ\\text{C}$ になるのは <strong>$7.5$ 分後（$7$ 分 $30$ 秒後）</strong></p>"
+        },
         "scene-note": {
-          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 具体的な事象の中の2つの数量の間の関係を調べ、一定の割合で変化していることを見いだす</p><p><strong>【単元】</strong> 3章 1次関数 ／ 80℃になるまでの時間は？（教科書 p.57～59）</p><ul><li>水が80℃になるまでの時間を調べるために、水の温度の上がり方を、表やグラフを用いて調べる。</li></ul></div>",
-          "hint_html": "<p>教科書 p.57～59 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
-          "answer_html": "<p><strong>学習目標：</strong>具体的な事象の中の2つの数量の間の関係を調べ、一定の割合で変化していることを見いだす。</p>"
+          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 「1次関数」の式 $y = ax + b$ の意味を知ろう。</p><div style='border:1.5px solid #1976d2;border-radius:6px;padding:8px 10px;margin:8px 0;'><p style='margin:3px 0;'>y = ax + b（a, b は定数）</p><p style='margin:3px 0;'>・y が x の関数で、y が x の1次式で表される関係</p><p style='margin:3px 0;'>・b = 0 のとき y = ax（比例は1次関数の特別な場合）</p><p style='margin:3px 0;'>・反比例 y = a/x や面積 y = x² は1次関数ではない</p></div><p><strong>【合言葉】</strong> 「最初の値 $b$ ＋ 増える分 $ax$」が $1$ 次関数の基本！</p></div>",
+          "hint_html": "<p>教科書 p.57〜60 を参照し、$1$ 次関数 $y=ax+b$ の定義と、比例 $y=ax$ は $b=0$ の特別な場合であることを写そう。</p>",
+          "answer_html": "<p><strong>板書確認：</strong> 1分あたり $15^\\circ\\text{C}$ ずつ上がるときは $y=15x+20$ となる。</p>"
+        },
+        "scene-practice": {
+          "problem_html": "<p><strong>【練習】</strong> やかんに $20^\\circ\\text{C}$ の水を入れ、一定の割合で熱したところ、$4$ 分後に $80^\\circ\\text{C}$ になりました。</p><p>(1) 水の温度は $1$ 分ごとに何 $^\\circ\\text{C}$ ずつ上がりますか。</p><p>(2) 熱し始めてから $x$ 分後の水の温度を $y^\\circ\\text{C}$ として、$y$ を $x$ の式で表しなさい。</p>",
+          "hint_html": "<p>(1) $4$ 分間で $80 - 20 = 60^\\circ\\text{C}$ 上がったね。</p>",
+          "answer_html": "<p>(1) <strong>$15^\\circ\\text{C}$</strong> (2) <strong>$y = 15x + 20$</strong></p>"
         }
       }
     },
     {
       "hour": 2,
-      "pages": "p.60～61",
-      "topic": "１　１次関数（1次関数の傾きと切片）",
+      "pages": "p.61",
+      "topic": "1次関数になるかどうかの判別",
       "scenes": {
         "scene-note": {
-          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 1次関数の意味を理解し、y＝ax＋bの式に表すことがよう</p><p><strong>【単元】</strong> 3章 1次関数 ／ １　１次関数（教科書 p.60～61）</p><ul><li>1次関数の意味を知る。</li><li>yをxの式で表して、yはxの1次関数　であるかどうかを調べる。</li><li>比例や反比例は、1次関数であるといえるかどうかを考える。</li></ul><p><strong>【用語・記号】</strong> yはxの1次関数である</p></div>",
-          "hint_html": "<p>教科書 p.60～61 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
-          "answer_html": "<p><strong>学習目標：</strong>1次関数の意味を理解し、y＝ax＋bの式に表すことができる。</p>"
+          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 数量の関係を式に表して「1次関数か」見分けよう。</p><p style='margin:3px 0;'>例1：深さ3cmの水そうに毎分2cmずつ水を入れる</p><p style='margin:3px 0;'>→ y = 2x + 3（$a=2$, $b=3$ の1次関数 ○）</p><p style='margin:3px 0;'>例2：16cmの線香が毎分0.5cmずつ短くなる</p><p style='margin:3px 0;'>→ $y = 16 - 0$.5x = -0.5x + 16（1次関数 ○）</p><p style='margin:3px 0;'>・正方形の周 y = 4x → 比例であり1次関数でもある ○</p><p style='margin:3px 0;'>・面積24cm²の長方形 $y = 24/x$ → 反比例で1次関数 ×</p><p><strong>【合言葉】</strong> 式を作って「$y=ax+b$」の形に整理できるか確かめる！</p></div>",
+          "hint_html": "<p>教科書 p.61 を参照し、減っていく数量（$y=-0.5x+16$）や比例（$y=4x$）も $1$ 次関数であることを写そう。</p>",
+          "answer_html": "<p><strong>板書確認：</strong> $1\\text{m}$ あたり $25\\text{g}$ の針金 $1000\\text{g}$ から $x\\text{m}$ 使った残りは $y = -25x + 1000$ と表せる。</p>"
+        },
+        "scene-practice": {
+          "problem_html": "<p><strong>【練習】</strong> 次の(1)〜(3)で、$y$ を $x$ の式で表し、$y$ が $x$ の1次関数であるものをすべて選びなさい。</p><p>(1) $1\\text{m}$ あたり $25\\text{g}$ の針金 $1000\\text{g}$ から $x\\text{m}$ 使った残りの重さ $y\\text{g}$</p><p>(2) $1$ 辺が $x\\text{cm}$ の正方形の周の長さ $y\\text{cm}$</p><p>(3) 面積が $24\\text{cm}^2$ の長方形の縦が $x\\text{cm}$ のときの横の長さ $y\\text{cm}$</p>",
+          "hint_html": "<p>それぞれ $y=\\dots$ の式を作ったあと、$y=ax+b$ の形になっているものを選ぼう。</p>",
+          "answer_html": "<p>式：(1) $y=-25x+1000$ (2) $y=4x$ (3) $y=\\dfrac{24}{x}$</p><p>1次関数であるもの：<strong>(1)、(2)</strong></p>"
         }
       }
     },
     {
       "hour": 3,
-      "pages": "p.62",
-      "topic": "1次関数の性質を調べてみよう（1次関数の傾きと切片）",
+      "pages": "p.62〜64",
+      "topic": "1次関数の変化の割合",
       "scenes": {
         "scene-note": {
-          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 1次関数y＝ax＋bでは、変化の割合は一定で、aに等しいことをよう</p><p><strong>【単元】</strong> 3章 1次関数 ／ 1次関数の性質を調べてみよう（教科書 p.62）</p><ul><li>1次関数の値の変化を調べ、比例との共通点やちがいについて話し合う。</li><li>1次関数の変化の割合について調べる。</li><li>具体的な事象において、1次関数の変化の割合が何を意味しているかを読みとる。</li><li>反比例の変化の割合について調べる。</li></ul><p><strong>【用語・記号】</strong> 変化の割合</p></div>",
-          "hint_html": "<p>教科書 p.62 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
-          "answer_html": "<p><strong>学習目標：</strong>1次関数y＝ax＋bでは、変化の割合は一定で、aに等しいことを理解する。</p>"
+          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 「変化の割合」の公式と1次関数の特徴を覚えよう。</p><div style='border:1.5px solid #1976d2;border-radius:6px;padding:8px 10px;margin:8px 0;'><p style='margin:3px 0;'>変化の割合 ＝ (yの増加量) ÷ (xの増加量)</p><p style='margin:3px 0;'>※1次関数 y = ax + b では一定で「a」に等しい！</p><p style='margin:3px 0;'>・(yの増加量) ＝ a × (xの増加量)</p><p style='margin:3px 0;'>例：y = -3x - 2 で x が 4 から 6 まで増加</p><p style='margin:3px 0;'>xの増加量 = 6 - 4 = 2 → yの増加量 = -3 × 2 = -6</p><p style='margin:3px 0;'>※反比例 y = 24/x は変化の割合が一定ではない！</p></div><p><strong>【合言葉】</strong> 増加量は「（あとの値）$-$（はじめの値）」で求める！</p></div>",
+          "hint_html": "<p>教科書 p.62〜64 を参照し、$1$ 次関数ではどこからどこまで増えても変化の割合が常に $a$ に等しくなることを写そう。</p>",
+          "answer_html": "<p><strong>板書確認：</strong> 反比例 $y=\\dfrac{24}{x}$ では、$x$ が $2\\to 6$ のとき変化の割合は $-2$、$4\\to 8$ のときは $-\\dfrac{3}{4}$ と変化する。</p>"
+        },
+        "scene-practice": {
+          "problem_html": "<p><strong>【練習】</strong> 次の問いに答えなさい。</p><p>(1) 1次関数 $y=-3x-2$ で、$x$ の値が $-6$ から $-2$ まで増加したときの $x$ の増加量、$y$ の増加量、および変化の割合をそれぞれ求めなさい。</p><p>(2) 1次関数 $y=3x+5$ で、$x$ の増加量が $4$ のときの $y$ の増加量を求めなさい。</p>",
+          "hint_html": "<p>(1) $x$ の増加量は $-2 - (-6) = 4$ になるよ。$y$ の増加量は $a\\times(x\\text{の増加量})$ で求められるね。</p>",
+          "answer_html": "<p>(1) $x$ の増加量：<strong>$4$</strong>、$y$ の増加量：<strong>$-12$</strong>、変化の割合：<strong>$-3$</strong></p><p>(2) $3\\times 4 =$ <strong>$12$</strong></p>"
         }
       }
     },
     {
       "hour": 4,
-      "pages": "p.65～70",
-      "topic": "２　１次関数のグラフ（1次関数の傾きと切片）",
+      "pages": "p.65〜66",
+      "topic": "1次関数のグラフと切片（平行移動）",
       "scenes": {
         "scene-note": {
-          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 1次関数のグラフは、その式をみたす点の集合で、1つの直線であることを理解する。また、1次関数のグラフの切片の意味をよう</p><p><strong>【単元】</strong> 3章 1次関数 ／ ２　１次関数のグラフ（教科書 p.65～70）</p><ul><li>1次関数のグラフがどのようになるかを、点を細かくとって調べる。</li><li>1次関数y＝ax＋bのグラフと比例y＝axのグラフの関係について調べる。</li></ul><p><strong>【用語・記号】</strong> 切片</p></div>",
-          "hint_html": "<p>教科書 p.65～70 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
-          "answer_html": "<p><strong>学習目標：</strong>1次関数のグラフは、その式をみたす点の集合で、1つの直線であることを理解する。また、1次関数のグラフの切片の意味を理解する。</p>"
+          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 1次関数のグラフと「切片」の意味を知ろう。</p><svg viewBox='0 0 200 130' width='200' height='130' style='display:block;margin:6px auto;'><line x1='20' y1='96' x2='150' y2='96' stroke='#222' stroke-width='1'/><line x1='56' y1='114' x2='56' y2='14' stroke='#222' stroke-width='1'/><foreignObject x='46.0' y='98.5' width='240' height='24' style='overflow:visible;'><div xmlns='http://www.w3.org/1999/xhtml' style='font-size:9px;line-height:1.2;color:#222;font-weight:normal;text-align:left;white-space:nowrap;'>$O$</div></foreignObject><line x1='30' y1='116' x2='130' y2='36' stroke='#1976d2' stroke-width='1.5'/><foreignObject x='115.0' y='53.5' width='240' height='24' style='overflow:visible;'><div xmlns='http://www.w3.org/1999/xhtml' style='font-size:9px;line-height:1.2;color:#1976d2;font-weight:normal;text-align:left;white-space:nowrap;'>$y = ax$</div></foreignObject><line x1='30' y1='86' x2='130' y2='6' stroke='#d32f2f' stroke-width='2'/><foreignObject x='115.0' y='15.5' width='240' height='24' style='overflow:visible;'><div xmlns='http://www.w3.org/1999/xhtml' style='font-size:9px;line-height:1.2;color:#d32f2f;font-weight:bold;text-align:left;white-space:nowrap;'>$y = ax + b$</div></foreignObject><line x1='56' y1='96' x2='56' y2='66' stroke='#d32f2f' stroke-width='1.5' stroke-dasharray='3,2'/><circle cx='56' cy='66' r='3' fill='#d32f2f'/><foreignObject x='28.0' y='55.5' width='240' height='24' style='overflow:visible;'><div xmlns='http://www.w3.org/1999/xhtml' style='font-size:9px;line-height:1.2;color:#d32f2f;font-weight:bold;text-align:left;white-space:nowrap;'>$(0, b)$</div></foreignObject><foreignObject x='145.0' y='34.5' width='240' height='24' style='overflow:visible;'><div xmlns='http://www.w3.org/1999/xhtml' style='font-size:10px;line-height:1.2;color:#222;font-weight:bold;text-align:left;white-space:nowrap;'>$y$軸の正の</div></foreignObject><foreignObject x='145.0' y='48.5' width='240' height='24' style='overflow:visible;'><div xmlns='http://www.w3.org/1999/xhtml' style='font-size:10px;line-height:1.2;color:#222;font-weight:bold;text-align:left;white-space:nowrap;'>方向に $b$</div></foreignObject><foreignObject x='145.0' y='62.5' width='240' height='24' style='overflow:visible;'><div xmlns='http://www.w3.org/1999/xhtml' style='font-size:10px;line-height:1.2;color:#222;font-weight:bold;text-align:left;white-space:nowrap;'>平行移動</div></foreignObject><foreignObject x='-20.0' y='115.5' width='240' height='24' style='overflow:visible;'><div xmlns='http://www.w3.org/1999/xhtml' style='font-size:10px;line-height:1.2;color:#d32f2f;font-weight:bold;text-align:center;white-space:nowrap;'>$y$軸との交点 $(0, b)$ の $y$座標 $b$ ＝「切片」</div></foreignObject></svg><p><strong>【合言葉】</strong> $b$ がプラスなら上へ、マイナスなら下へ平行移動！</p></div>",
+          "hint_html": "<p>教科書 p.65〜66 を参照し、$y=ax+b$ のグラフは $y=ax$ を $y$ 軸方向に $b$ だけ平行移動した直線で、$y$ 軸との交点 $(0, b)$ の $b$ を切片と呼ぶことを写そう。</p>",
+          "answer_html": "<p><strong>板書確認：</strong> $y=2x-3$ のグラフは、$y=2x$ のグラフを $y$ 軸の負の方向に $3$ だけ平行移動した直線になる。</p>"
+        },
+        "scene-practice": {
+          "problem_html": "<p><strong>【練習】</strong> 次の問いに答えなさい。</p><p>(1) 1次関数 $y=2x+4$ のグラフについて、$y$ 軸と交わる点の座標と切片をそれぞれいいなさい。</p><p>(2) 1次関数 $y=2x-3$ のグラフは、比例 $y=2x$ のグラフをどのように移動させた直線ですか。</p>",
+          "hint_html": "<p>(1) $x=0$ を代入したときの $y$ の値が切片だよ。</p>",
+          "answer_html": "<p>(1) $y$ 軸との交点：<strong>$(0,\\ 4)$</strong>、切片：<strong>$4$</strong></p><p>(2) <strong>$y$ 軸の負の方向に $3$ だけ平行移動させた直線</strong>（$y$ 軸の正の方向に $-3$ でも可）</p>"
         }
       }
     },
     {
       "hour": 5,
-      "pages": "p.65～70",
-      "topic": "２　１次関数のグラフ（1次関数の傾きと切片）",
+      "pages": "p.67〜68",
+      "topic": "グラフの傾き a と増減（a > 0, a < 0）",
       "scenes": {
         "scene-note": {
-          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 1次関数のグラフの傾きの意味をよう</p><p><strong>【単元】</strong> 3章 1次関数 ／ ２　１次関数のグラフ（教科書 p.65～70）</p><ul><li>1次関数の変化の割合は、グラフではどのようなことを表しているかを調べる。</li><li>1次関数について、グラフの傾きと切片をいう。</li><li>1次関数の増減とグラフの特徴についてまとめる。</li></ul><p><strong>【用語・記号】</strong> 傾き</p></div>",
-          "hint_html": "<p>教科書 p.65～70 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
-          "answer_html": "<p><strong>学習目標：</strong>1次関数のグラフの傾きの意味を理解する。</p>"
+          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 1次関数のグラフの「傾き $a$」と増減を覚えよう。</p><svg viewBox='0 0 200 130' width='200' height='130' style='display:block;margin:6px auto;'><foreignObject x='-70.0' y='7.6' width='240' height='24' style='overflow:visible;'><div xmlns='http://www.w3.org/1999/xhtml' style='font-size:11px;line-height:1.2;color:#d32f2f;font-weight:bold;text-align:center;white-space:nowrap;'>$a &gt; 0$（右上がり）</div></foreignObject><line x1='20' y1='82' x2='82' y2='28' stroke='#d32f2f' stroke-width='2'/><polyline points='44,61 64,61 64,44' fill='none' stroke='#222' stroke-width='1.2'/><foreignObject x='-66.0' y='64.5' width='240' height='24' style='overflow:visible;'><div xmlns='http://www.w3.org/1999/xhtml' style='font-size:9px;line-height:1.2;color:#222;font-weight:normal;text-align:center;white-space:nowrap;'>右へ$1$</div></foreignObject><foreignObject x='78.0' y='47.5' width='240' height='24' style='overflow:visible;'><div xmlns='http://www.w3.org/1999/xhtml' style='font-size:9px;line-height:1.2;color:#d32f2f;font-weight:bold;text-align:left;white-space:nowrap;'>上へ$a$</div></foreignObject><foreignObject x='-70.0' y='87.5' width='240' height='24' style='overflow:visible;'><div xmlns='http://www.w3.org/1999/xhtml' style='font-size:9px;line-height:1.2;color:#222;font-weight:normal;text-align:center;white-space:nowrap;'>$x$増加 → $y$も増加</div></foreignObject><line x1='100' y1='10' x2='100' y2='102' stroke='#222' stroke-width='1' stroke-dasharray='3,2'/><foreignObject x='30.0' y='7.6' width='240' height='24' style='overflow:visible;'><div xmlns='http://www.w3.org/1999/xhtml' style='font-size:11px;line-height:1.2;color:#1976d2;font-weight:bold;text-align:center;white-space:nowrap;'>$a &lt; 0$（右下がり）</div></foreignObject><line x1='118' y1='28' x2='182' y2='82' stroke='#1976d2' stroke-width='2'/><polyline points='136,44 156,44 156,61' fill='none' stroke='#222' stroke-width='1.2'/><foreignObject x='26.0' y='29.5' width='240' height='24' style='overflow:visible;'><div xmlns='http://www.w3.org/1999/xhtml' style='font-size:9px;line-height:1.2;color:#222;font-weight:normal;text-align:center;white-space:nowrap;'>右へ$1$</div></foreignObject><foreignObject x='172.0' y='47.5' width='240' height='24' style='overflow:visible;'><div xmlns='http://www.w3.org/1999/xhtml' style='font-size:9px;line-height:1.2;color:#1976d2;font-weight:bold;text-align:left;white-space:nowrap;'>下へ$|a|$</div></foreignObject><foreignObject x='30.0' y='87.5' width='240' height='24' style='overflow:visible;'><div xmlns='http://www.w3.org/1999/xhtml' style='font-size:9px;line-height:1.2;color:#222;font-weight:normal;text-align:center;white-space:nowrap;'>$x$増加 → $y$は減少</div></foreignObject><foreignObject x='-20.0' y='110.5' width='240' height='24' style='overflow:visible;'><div xmlns='http://www.w3.org/1999/xhtml' style='font-size:10px;line-height:1.2;color:#222;font-weight:bold;text-align:center;white-space:nowrap;'>傾き $a$ ＝ 変化の割合（右へ$1$進むときの$y$の増加量）</div></foreignObject></svg><p><strong>【合言葉】</strong> $a$ がプラスなら右上がり、マイナスなら右下がり！</p></div>",
+          "hint_html": "<p>教科書 p.67〜68 を参照し、$a>0$ と $a<0$ のグラフの傾き方と $x,\\ y$ の増減の向きを対比して写そう。</p>",
+          "answer_html": "<p><strong>板書確認：</strong> $y=-4x$ のように定数項がない場合、傾きは $-4$、切片は $0$（原点を通る直線）である。</p>"
+        },
+        "scene-practice": {
+          "problem_html": "<p><strong>【練習】</strong> 次の1次関数について、グラフの傾きと切片をそれぞれいいなさい。</p><p>(1) $y = -2x - 1$  (2) $y = x - 2$  (3) $y = -4x$  (4) $y = \\dfrac{3}{2}x - 6$</p>",
+          "hint_html": "<p>$y = ax + b$ の $a$ が傾き、$b$ が切片だよ。(2) の $x$ の係数は $1$ だね。</p>",
+          "answer_html": "<p>(1) 傾き：<strong>$-2$</strong>、切片：<strong>$-1$</strong> (2) 傾き：<strong>$1$</strong>、切片：<strong>$-2$</strong></p><p>(3) 傾き：<strong>$-4$</strong>、切片：<strong>$0$</strong> (4) 傾き：<strong>$\\dfrac{3}{2}$</strong>、切片：<strong>$-6$</strong></p>"
         }
       }
     },
     {
       "hour": 6,
-      "pages": "p.65～70",
-      "topic": "２　１次関数のグラフ（1次関数の傾きと切片）",
+      "pages": "p.69",
+      "topic": "切片と傾きを使った1次関数のグラフのかき方",
       "scenes": {
         "scene-note": {
-          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 1次関数のグラフを、切片と傾きをもとにかくことができる。また、1次関数について、グラフをもとにxの変域に対応するyの変域を求めることがよう</p><p><strong>【単元】</strong> 3章 1次関数 ／ ２　１次関数のグラフ（教科書 p.65～70）</p><ul><li>1次関数のグラフを、切片と傾きをもとにかく。</li><li>1次関数の表、式、グラフの関係についてまとめる。</li><li>1次関数について、グラフを使ってxの変域に対応するyの変域を求める。</li></ul></div>",
-          "hint_html": "<p>教科書 p.65～70 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
-          "answer_html": "<p><strong>学習目標：</strong>1次関数のグラフを、切片と傾きをもとにかくことができる。また、1次関数について、グラフをもとにxの変域に対応するyの変域を求めることができる。</p>"
+          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 切片と傾きを使って直線を手早くかこう。</p><p style='margin:3px 0;'>手順①：まず y軸上に切片の点 (0, b) をとる</p><p style='margin:3px 0;'>手順②：そこから傾き a に従って次の点をとる</p><p style='margin:3px 0;'>・y = -2x + 1 → (0,1)から右へ1, 下へ2 の点 (1,-1)</p><p style='margin:3px 0;'>・y = ($1/2$)$x + 1$ → (0,1)から右へ2, 上へ1 の点 (2,2)</p><p style='margin:3px 0;'>分数 $a = q/p$ の傾きは「右へp、上(下)へq」で整数点！</p><p style='margin:3px 0;'>手順③：2点を定規で結び、端までまっすぐ伸ばす</p><p><strong>【合言葉】</strong> 傾きが分数のときは「分母だけ右、分子だけ上下」！</p></div>",
+          "hint_html": "<p>教科書 p.69 を参照し、傾きが $-\\dfrac{1}{3}$ のような分数のときは「右へ $3$、下へ $1$」進むと方眼の交点（格子点）を正確にとれることを写そう。</p>",
+          "answer_html": "<p><strong>板書確認：</strong> 表・式・グラフでは、「$x=0$ のときの $y$ の値 ＝ 切片 $b$」「$x$ が $1$ 増加したときの $y$ の増加量 ＝ 変化の割合 ＝ 傾き $a$」がすべて一致する。</p>"
+        },
+        "scene-practice": {
+          "problem_html": "<p><strong>【練習】</strong> 次の1次関数のグラフをかくとき、切片の点 $(0,\\ b)$ に加えて通る整数の座標の点を1つ答えなさい。</p><p>(1) $y = 2x - 1$（切片 $(0,\\ -1)$ から右へ $1$ 進む点）</p><p>(2) $y = -\\dfrac{1}{3}x - 3$（切片 $(0,\\ -3)$ から右へ $3$ 進む点）</p>",
+          "hint_html": "<p>(2) 右へ $3$ 進むと、$y$ 座標は $1$ だけ下がるね。</p>",
+          "answer_html": "<p>(1) <strong>$(1,\\ 1)$</strong> (2) <strong>$(3,\\ -4)$</strong>（左へ $3$ なら $(-3,\\ -2)$ も可）</p>"
         }
       }
     },
     {
       "hour": 7,
-      "pages": "p.71～73",
-      "topic": "３　１次関数の式を求める方法（1次関数の傾きと切片）",
+      "pages": "p.69",
+      "topic": "表・式・グラフの相互関係と総合練習",
       "scenes": {
         "scene-note": {
-          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> グラフの傾きと切片を読みとって、1次関数の式を求めることがよう</p><p><strong>【単元】</strong> 3章 1次関数 ／ ３　１次関数の式を求める方法（教科書 p.71～73）</p><ul><li>グラフの傾きと切片を読みとって、1次関数の式を求める。</li></ul></div>",
-          "hint_html": "<p>教科書 p.71～73 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
-          "answer_html": "<p><strong>学習目標：</strong>グラフの傾きと切片を読みとって、1次関数の式を求めることができる。</p>"
+          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 「表・式・グラフ」の3つのつながりを整理しよう。</p><div style='border:1.5px solid #1976d2;border-radius:6px;padding:8px 10px;margin:8px 0;'><p style='margin:3px 0;'>式 y=ax+b</p><p style='margin:3px 0;'>表 と グラフでの意味</p><p style='margin:3px 0;'>a</p><p style='margin:3px 0;'>変化の割合（xが1増えたときのy増加量）</p><p style='margin:3px 0;'>グラフの傾き</p><p style='margin:3px 0;'>b</p><p style='margin:3px 0;'>x = 0 のときの y の値</p><p style='margin:3px 0;'>グラフの切片（y軸との交点）</p></div><p><strong>【合言葉】</strong> 「変化の割合 ＝ 傾き ＝ $a$」「$x=0$ の値 ＝ 切片 ＝ $b$」！</p></div>",
+          "hint_html": "<p>教科書 p.69 下段のまとめの図をもとに、式 $y=ax+b$ の $a$ と $b$ が表やグラフのどこに現れるかを1枚にまとめよう。</p>",
+          "answer_html": "<p><strong>板書確認：</strong> グラフ上の点であるかどうかは、その点の $x,\\ y$ 座標を式に代入して等式が成り立つかで判定できる。</p>"
+        },
+        "scene-practice": {
+          "problem_html": "<p><strong>【練習】</strong> 1次関数 $y=2x+3$ のグラフ上の点 $A(4,\\ \\square)$、$B(-5,\\ \\square)$ について、$\\square$ にあてはまる数をそれぞれ求めなさい。</p>",
+          "hint_html": "<p>$x=4$ と $x=-5$ をそれぞれ $y=2x+3$ に代入しよう。</p>",
+          "answer_html": "<p>・点 $A$：$2\\times 4 + 3 =$ <strong>$11$</strong> ・点 $B$：$2\\times(-5) + 3 =$ <strong>$-7$</strong></p>"
         }
       }
     },
     {
       "hour": 8,
-      "pages": "p.71～73",
-      "topic": "３　１次関数の式を求める方法（1次関数の傾きと切片）",
+      "pages": "p.69",
+      "topic": "1次関数のグラフの習熟（傾き・切片の読み取りと比較）",
       "scenes": {
         "scene-note": {
-          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> グラフの傾きと通る1点から、1次関数の式を求めることがよう</p><p><strong>【単元】</strong> 3章 1次関数 ／ ３　１次関数の式を求める方法（教科書 p.71～73）</p><ul><li>グラフの傾きとグラフが通る1点の座標から、1次関数の式を求める。</li></ul></div>",
-          "hint_html": "<p>教科書 p.71～73 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
-          "answer_html": "<p><strong>学習目標：</strong>グラフの傾きと通る1点から、1次関数の式を求めることができる。</p>"
+          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 複数の直線を見比べて式を特定しよう。</p><p style='margin:3px 0;'>① まず y軸との交点（切片 b）の大小を比べる</p><p style='margin:3px 0;'>② 次に 傾き a の急さ（右上がり・右下がり）を見る</p><p style='margin:3px 0;'>・y = 3x + 2 と $y = x + 3$ の比較：</p><p style='margin:3px 0;'>$y = x + 3$ のほうが切片が上($3 > 2$)で、</p><p style='margin:3px 0;'>傾きはゆるやか($1 < 3$)になる！</p><p style='margin:3px 0;'>※傾き a が同じなら、2つの直線は「平行」になる</p><p><strong>【合言葉】</strong> 「切片の高さ」と「傾きの急さ」の2段階でチェック！</p></div>",
+          "hint_html": "<p>教科書 p.68 問5のように、$y=3x+2$ と比べて切片が上にあるか下にあるか、傾きが急かゆるやかかを見比べるコツを写そう。</p>",
+          "answer_html": "<p><strong>板書確認：</strong> 2つの直線が平行であるとき、傾き（変化の割合）$a$ は等しくなる。</p>"
+        },
+        "scene-practice": {
+          "problem_html": "<p><strong>【練習】</strong> 直線 $y=3x+2$ と比べて、切片が $1$ だけ大きく、傾きが $1$ である1次関数の式を答えなさい。</p>",
+          "hint_html": "<p>$y=3x+2$ の切片は $2$ なので、それより $1$ だけ大きい切片は $3$ になるね。</p>",
+          "answer_html": "<p><strong>$y = x + 3$</strong></p>"
         }
       }
     }

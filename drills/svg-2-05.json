@@ -13,7 +13,11 @@
       "topic": "代入法（一方の式を他方の式に代入して解く）",
       "scenes": {
         "scene-note": {
+<<<<<<< HEAD
           "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 「代入法」で文字を消去して解こう。</p><svg viewBox='0 0 200 130' width='200' height='130' style='display:block;margin:6px auto;'><text x='14' y='22' font-size='11' fill='#222' font-weight='bold'>⎧ 2x + 5y = 1  … ①</text><text x='14' y='40' font-size='11' fill='#d32f2f' font-weight='bold'>⎩ x = 3y + 6   … ② （「x = 〜」や「y = 〜」の形）</text><text x='14' y='64' font-size='11' fill='#1976d2' font-weight='bold'>②を①の x に代入（かっこをつける！）：</text><text x='20' y='84' font-size='11' fill='#222'>2(3y + 6) + 5y = 1 → 6y + 12 + 5y = 1</text><text x='20' y='104' font-size='11' fill='#222'>11y = -11 → y = -1</text><text x='20' y='122' font-size='11' fill='#d32f2f' font-weight='bold'>②に代入：x = 3×(-1) + 6 = 3（x=3, y=-1）</text></svg><p><strong>【合言葉】</strong> 代入するときは必ず「かっこ $(\\ \\ )$」をつける！</p></div>",
+=======
+          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 「代入法」で文字を消去して解こう。</p><p style='margin:3px 0;'>⎧ 2x + 5y = 1  … ①</p><p style='margin:3px 0;'>⎩ x = 3y + 6   … ② （「x = 〜」や「y = 〜」の形）</p><p style='margin:3px 0;'>②を①の x に代入（かっこをつける！）：</p><p style='margin:3px 0;'>2(3y + 6) + 5y = 1 → 6y + 12 + 5y = 1</p><p style='margin:3px 0;'>11y = -11 → $y = -1$</p><p style='margin:3px 0;'>②に代入：$x = 3 \\times (-1) + 6 = 3$（$x=3$, $y=-1$）</p><p><strong>【合言葉】</strong> 代入するときは必ず「かっこ $(\\ \\ )$」をつける！</p></div>",
+>>>>>>> 4aa6c08 (Update scene-note and drill assets)
           "hint_html": "<p>加減法も代入法も「文字を1つ消去して、文字が1つの方程式をつくる」という目的は同じであることを写そう。</p>",
           "answer_html": "<p><strong>板書確認：</strong> $\\begin{cases} y=4x+1 \\\\ y=-2x+7 \\end{cases}$ のように両方「$y=$」のときは、$4x+1=-2x+7$ と右辺どうしを $=$ で結べる。</p>"
         },
@@ -30,7 +34,11 @@
       "topic": "かっこ・分数・小数と A = B = C の形の連立方程式",
       "scenes": {
         "scene-note": {
+<<<<<<< HEAD
           "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 複雑な連立方程式を基本の形に直して解こう。</p><svg viewBox='0 0 200 130' width='200' height='130' style='display:block;margin:6px auto;'><text x='12' y='22' font-size='11' fill='#1976d2' font-weight='bold'>① かっこ：分配法則でかっこを外して整理する</text><text x='12' y='44' font-size='11' fill='#d32f2f' font-weight='bold'>② 分数・小数：両辺に公倍数や 10 をかけて整数に</text><text x='20' y='62' font-size='10' fill='#222'>(1/2)x - (1/3)y = 2 → 両辺 ×6 → 3x - 2y = 12</text><line x1='10' y1='74' x2='190' y2='74' stroke='#222' stroke-width='1' stroke-dasharray='3,2'/><text x='12' y='94' font-size='11' fill='#222' font-weight='bold'>③ A = B = C の形：2つの式を組み合わせて作る</text><text x='20' y='114' font-size='11' fill='#d32f2f' font-weight='bold'>4x + y = 3x - y = 7 → ⎧ 4x + y = 7, ⎩ 3x - y = 7</text></svg><p><strong>【合言葉】</strong> $A=B=C$ は「一番簡単な $C$（定数）」とそれぞれ結ぶ！</p></div>",
+=======
+          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 複雑な連立方程式を基本の形に直して解こう。</p><p style='margin:3px 0;'>① かっこ：分配法則でかっこを外して整理する</p><p style='margin:3px 0;'>② 分数・小数：両辺に公倍数や 10 をかけて整数に</p><p style='margin:3px 0;'>($1/2$)x - ($1/3$)$y = 2$ → 両辺 ×6 → 3x - 2y = 12</p><p style='margin:3px 0;'>③ $A = B = C$ の形：2つの式を組み合わせて作る</p><p style='margin:3px 0;'>4x + y = 3x - $y = 7$ → ⎧ 4x + $y = 7$, ⎩ 3x - $y = 7$</p><p><strong>【合言葉】</strong> $A=B=C$ は「一番簡単な $C$（定数）」とそれぞれ結ぶ！</p></div>",
+>>>>>>> 4aa6c08 (Update scene-note and drill assets)
           "hint_html": "<p>$A=B=C$ の形の連立方程式では、数字だけの項（例：$7$）がある場合は、残りの2つの式をそれぞれ $7$ と $=$ で結ぶと計算が最も簡単になるよ。</p>",
           "answer_html": "<p><strong>板書確認：</strong> 分母をはらうときや小数を消すときは、右辺の定数項にも同じ数をかけ忘れないように注意する。</p>"
         },
@@ -52,7 +60,11 @@
           "answer_html": "<p>連立方程式：<strong>$\\begin{cases} x+y=10 \\\\ 150x+250y=2000 \\end{cases}$</strong></p><p>解：$x=5,\\ y=5$（答え：<strong>プリン $5$ 個、ケーキ $5$ 個</strong>）</p>"
         },
         "scene-note": {
+<<<<<<< HEAD
           "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 2つの数量を $x,\\ y$ において連立方程式をつくろう。</p><svg viewBox='0 0 200 130' width='200' height='130' style='display:block;margin:6px auto;'><text x='12' y='20' font-size='10' fill='#d32f2f' font-weight='bold'>① 何を x, y で表すか決める（単位も書く！）</text><text x='12' y='40' font-size='10' fill='#1976d2' font-weight='bold'>② 2つの数量関係を見つけて連立方程式をつくる</text><text x='20' y='58' font-size='10' fill='#222'>チョコ4個+クッキー8個=1600円 → 4x + 8y = 1600</text><text x='20' y='74' font-size='10' fill='#222'>チョコ5個+クッキー5個=1400円 → 5x + 5y = 1400</text><text x='12' y='94' font-size='10' fill='#222' font-weight='bold'>③ 連立方程式を解く → x = 160, y = 120</text><text x='12' y='114' font-size='10' fill='#d32f2f' font-weight='bold'>④ 解が問題に適しているか確かめて答えとする</text></svg><p><strong>【合言葉】</strong> 「条件が $2$ つある」から「式も $2$ つ」作れる！</p></div>",
+=======
+          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 2つの数量を $x,\\ y$ において連立方程式をつくろう。</p><p style='margin:3px 0;'>① 何を x, y で表すか決める（単位も書く！）</p><p style='margin:3px 0;'>② 2つの数量関係を見つけて連立方程式をつくる</p><p style='margin:3px 0;'>チョコ4個+クッキー8個=1600円 → 4x + 8y = 1600</p><p style='margin:3px 0;'>チョコ5個+クッキー5個=1400円 → 5x + 5y = 1400</p><p style='margin:3px 0;'>③ 連立方程式を解く → $x = 160$, $y = 120$</p><p style='margin:3px 0;'>④ 解が問題に適しているか確かめて答えとする</p><p><strong>【合言葉】</strong> 「条件が $2$ つある」から「式も $2$ つ」作れる！</p></div>",
+>>>>>>> 4aa6c08 (Update scene-note and drill assets)
           "hint_html": "<p>1年生の1次方程式では片方を $(10-x)$ と表した問題も、2つの文字 $x,\\ y$ を使うとそのまま素直に2本の式で表せるよさを写そう。</p>",
           "answer_html": "<p><strong>板書確認：</strong> もし $11$ 個で $2000$ 円のように解が整数にならなかった場合は「問題に適していない（買い方はない）」と答える。</p>"
         },
@@ -69,7 +81,11 @@
       "topic": "連立方程式の利用②（速さ・時間・道のりと割合の増減）",
       "scenes": {
         "scene-note": {
+<<<<<<< HEAD
           "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 「速さ」と「割合」の連立方程式を立てよう。</p><svg viewBox='0 0 200 130' width='200' height='130' style='display:block;margin:6px auto;'><text x='12' y='22' font-size='11' fill='#1976d2' font-weight='bold'>① 速さ（道のり x m, y m／時間 = 道のり÷速さ）：</text><text x='20' y='42' font-size='11' fill='#222'>⎧ x + y = 1200 （全体の道のり 1200m）</text><text x='20' y='60' font-size='11' fill='#222'>⎩ x/50 + y/80 = 18（かかった時間 18分）</text><line x1='10' y1='70' x2='190' y2='70' stroke='#222' stroke-width='1' stroke-dasharray='3,2'/><text x='12' y='90' font-size='11' fill='#d32f2f' font-weight='bold'>② 割合の増減（先月の人数 x 人, y 人）：</text><text x='20' y='110' font-size='11' fill='#222'>⎧ x + y = 130 （先月の合計 130人）</text><text x='20' y='126' font-size='11' fill='#d32f2f' font-weight='bold'>⎩ (15/100)x + (10/100)y = 16（増えた人数 16人）</text></svg><p><strong>【合言葉】</strong> 割合の式は「増減分だけ」で式をつくると計算が楽！</p></div>",
+=======
+          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 「速さ」と「割合」の連立方程式を立てよう。</p><p style='margin:3px 0;'>① 速さ（道のり x m, y m／時間 = 道のり÷速さ）：</p><p style='margin:3px 0;'>⎧ $x + y = 1200$ （全体の道のり 1200m）</p><p style='margin:3px 0;'>⎩ $x/50 + y/80 = 18$（かかった時間 18分）</p><p style='margin:3px 0;'>② 割合の増減（先月の人数 x 人, y 人）：</p><p style='margin:3px 0;'>⎧ $x + y = 130$ （先月の合計 130人）</p><p style='margin:3px 0;'>⎩ ($15/100$)x + ($10/100$)$y = 16$（増えた人数 16人）</p><p><strong>【合言葉】</strong> 割合の式は「増減分だけ」で式をつくると計算が楽！</p></div>",
+>>>>>>> 4aa6c08 (Update scene-note and drill assets)
           "hint_html": "<p>先月 $130$ 人から $16$ 人増えた問題では、$1.15x+1.10y=146$ よりも増えた分だけの $\\dfrac{15}{100}x+\\dfrac{10}{100}y=16$ のほうが計算がずっと簡単になるよ。</p>",
           "answer_html": "<p><strong>板書確認：</strong> 例2は $x=400,\\ y=800$（歩いた道のり $400\\text{m}$、走った道のり $800\\text{m}$）、例3は $x=60,\\ y=70$（1年生 $60$ 人、2年生 $70$ 人）になる。</p>"
         },
@@ -86,7 +102,11 @@
       "topic": "2章 連立方程式 章の問題 A（総まとめ）",
       "scenes": {
         "scene-note": {
+<<<<<<< HEAD
           "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 2章「連立方程式」の総仕上げをしよう。</p><svg viewBox='0 0 200 130' width='200' height='130' style='display:block;margin:6px auto;'><text x='12' y='24' font-size='11' fill='#1976d2' font-weight='bold'>① 4週間(28日)で 500円と 100円を1枚ずつ計10000円：</text><text x='22' y='42' font-size='10' fill='#222'>⎧ x + y = 28,  ⎩ 500x + 100y = 10000 → x=18, y=10</text><text x='12' y='66' font-size='11' fill='#d32f2f' font-weight='bold'>② 大人 x 円(中学生 y 円より150円高い)、計2500円：</text><text x='22' y='84' font-size='10' fill='#222'>⎧ x = y + 150,  ⎩ 4x + 6y = 2500 → 大人340円, 中学生190円</text><text x='12' y='110' font-size='10' fill='#222' font-weight='bold'>③ A = B = C 形：x - y = 5x + y = 3 → x=1, y=-2</text></svg><p><strong>【合言葉】</strong> 「4週間 $= 28$ 日」など隠れた条件を見落とさない！</p></div>",
+=======
+          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 2章「連立方程式」の総仕上げをしよう。</p><p style='margin:3px 0;'>① 4週間(28日)で 500円と 100円を1枚ずつ計10000円：</p><p style='margin:3px 0;'>⎧ $x + y = 28$,  ⎩ 500x + 100y = 10000 → $x=18$, $y=10$</p><p style='margin:3px 0;'>② 大人 x 円(中学生 y 円より150円高い)、計2500円：</p><p style='margin:3px 0;'>⎧ $x = y + 150$,  ⎩ 4x + 6y = 2500 → 大人340円, 中学生190円</p><p style='margin:3px 0;'>③ $A = B = C$ 形：$x - y$ = 5x + $y = 3$ → $x=1$, $y=-2$</p><p><strong>【合言葉】</strong> 「4週間 $= 28$ 日」など隠れた条件を見落とさない！</p></div>",
+>>>>>>> 4aa6c08 (Update scene-note and drill assets)
           "hint_html": "<p>章の問題 A（p.54）の2番(6)・3番・4番の代表パターンを1枚にまとめておこう。</p>",
           "answer_html": "<p><strong>板書確認：</strong> 問題の単位（週間 $\\rightarrow$ 日、$\\text{km}$ と $\\text{m}$、時間と分など）がそろっているかを式を立てる前に必ず確認する。</p>"
         },

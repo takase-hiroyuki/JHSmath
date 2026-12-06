@@ -18,7 +18,11 @@
           "answer_html": "<p>等式：<strong>$3x+2y=21$</strong></p><p>$0$ 以上の整数の解の組：<strong>$(x, y) = (1, 9),\\ (3, 6),\\ (5, 3),\\ (7, 0)$</strong></p>"
         },
         "scene-note": {
+<<<<<<< HEAD
           "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 「2元1次方程式」とその「解」の意味を知ろう。</p><svg viewBox='0 0 200 130' width='200' height='130' style='display:block;margin:6px auto;'><rect x='22' y='14' width='156' height='36' rx='4' fill='none' stroke='#d32f2f' stroke-width='2'/><text x='100' y='37' font-size='14' text-anchor='middle' fill='#d32f2f' font-weight='bold'>3x + 2y = 21</text><text x='14' y='72' font-size='11' fill='#222' font-weight='bold'>・2元1次方程式：2つの文字を含む1次方程式</text><text x='14' y='94' font-size='11' fill='#1976d2' font-weight='bold'>・解：方程式を成り立たせる文字の値の組 (x, y)</text><text x='14' y='116' font-size='10' fill='#222'>※1つだけだと解は無数にある（例：x=3, y=6 など）</text></svg><p><strong>【合言葉】</strong> 文字が $2$ つだから「$2$ 元」、解は「$x$ と $y$ のペア」！</p></div>",
+=======
+          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 「2元1次方程式」とその「解」の意味を知ろう。</p><div style='border:1.5px solid #1976d2;border-radius:6px;padding:8px 10px;margin:8px 0;'><p style='margin:3px 0;'>3x + 2y = 21</p><p style='margin:3px 0;'>・2元1次方程式：2つの文字を含む1次方程式</p><p style='margin:3px 0;'>・解：方程式を成り立たせる文字の値の組 (x, y)</p><p style='margin:3px 0;'>※1つだけだと解は無数にある（例：x=3, y=6 など）</p></div><p><strong>【合言葉】</strong> 文字が $2$ つだから「$2$ 元」、解は「$x$ と $y$ のペア」！</p></div>",
+>>>>>>> 4aa6c08 (Update scene-note and drill assets)
           "hint_html": "<p>1年で学んだ $3x+1=5x$ のように文字が1つの方程式を「1元1次方程式」、文字が2つの方程式を「2元1次方程式」と呼ぶことを写そう。</p>",
           "answer_html": "<p><strong>板書確認：</strong> 2元1次方程式の解は、文字に負の数や小数などの制限がなければ無数に存在する。</p>"
         },
@@ -35,7 +39,11 @@
       "topic": "連立方程式とその解の意味",
       "scenes": {
         "scene-note": {
+<<<<<<< HEAD
           "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 「連立方程式」とその「解」の意味を知ろう。</p><svg viewBox='0 0 200 130' width='200' height='130' style='display:block;margin:6px auto;'><text x='24' y='34' font-size='14' fill='#222' font-weight='bold'>⎧ 3x + 2y = 21  … ①</text><text x='24' y='56' font-size='14' fill='#222' font-weight='bold'>⎩ x + y = 9       … ②</text><text x='14' y='82' font-size='11' fill='#1976d2' font-weight='bold'>・連立方程式：2つ以上の方程式を組み合わせた式</text><text x='14' y='104' font-size='11' fill='#d32f2f' font-weight='bold'>・連立方程式の解：どちらの式も成り立たせる組</text><text x='24' y='122' font-size='11' fill='#d32f2f' font-weight='bold'>→ 共通の解は「x = 3, y = 6」の1組だけ！</text></svg><p><strong>【合言葉】</strong> 両方の式に代入して「両方とも成り立つ」のが解！</p></div>",
+=======
+          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 「連立方程式」とその「解」の意味を知ろう。</p><p style='margin:3px 0;'>⎧ 3x + 2y = 21  … ①</p><p style='margin:3px 0;'>⎩ $x + y = 9$       … ②</p><p style='margin:3px 0;'>・連立方程式：2つ以上の方程式を組み合わせた式</p><p style='margin:3px 0;'>・連立方程式の解：どちらの式も成り立たせる組</p><p style='margin:3px 0;'>→ 共通の解は「$x = 3$, $y = 6$」の1組だけ！</p><p><strong>【合言葉】</strong> 両方の式に代入して「両方とも成り立つ」のが解！</p></div>",
+>>>>>>> 4aa6c08 (Update scene-note and drill assets)
           "hint_html": "<p>2つの式を中かっこ $\\{$ でつないだ形が連立方程式であり、その解を「連立方程式を解く」ことで求めることを写そう。</p>",
           "answer_html": "<p><strong>板書確認：</strong> 連立方程式の解は $x=3,\\ y=6$ のように書く。</p>"
         },
@@ -52,7 +60,11 @@
       "topic": "文字を消去する考え方（係数の絶対値が等しい加減法①）",
       "scenes": {
         "scene-note": {
+<<<<<<< HEAD
           "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 2つの式をひいて文字を「消去」しよう。</p><svg viewBox='0 0 200 130' width='200' height='130' style='display:block;margin:6px auto;'><text x='14' y='20' font-size='10' fill='#222' font-weight='bold'>りんご x 円、オレンジ y 円（2x+5y=600, 2x+3y=480）</text><text x='28' y='44' font-size='12' fill='#222'>    2x + 5y = 600</text><text x='16' y='64' font-size='12' fill='#d32f2f' font-weight='bold'>-)  2x + 3y = 480</text><line x1='24' y1='70' x2='155' y2='70' stroke='#222' stroke-width='1.5'/><text x='56' y='88' font-size='12' fill='#d32f2f' font-weight='bold'>2y = 120 → y = 60（x を消去！）</text><text x='14' y='112' font-size='11' fill='#1976d2' font-weight='bold'>y = 60 を②に代入 → 2x + 180 = 480 → x = 150</text></svg><p><strong>【合言葉】</strong> 同じ符号の項は「ひき算（$-$）」で消去する！</p></div>",
+=======
+          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 2つの式をひいて文字を「消去」しよう。</p><p style='margin:3px 0;'>りんご x 円、オレンジ y 円（2x+5y=600, 2x+3y=480）</p><p style='margin:3px 0;'>2x + 5y = 600</p><p style='margin:3px 0;'>-)  2x + 3y = 480</p><p style='margin:3px 0;'>2y = 120 → $y = 60$（x を消去！）</p><p style='margin:3px 0;'>$y = 60$ を②に代入 → 2x + $180 = 480$ → $x = 150$</p><p><strong>【合言葉】</strong> 同じ符号の項は「ひき算（$-$）」で消去する！</p></div>",
+>>>>>>> 4aa6c08 (Update scene-note and drill assets)
           "hint_html": "<p>$2x$ と $2x$ のように係数と符号がまったく同じときは、左辺どうし・右辺どうしをひくと $2x-2x=0$ となり $x$ を消去できるよ。</p>",
           "answer_html": "<p><strong>板書確認：</strong> 1つの文字の値が求まったら、もとの簡単なほうの式に代入してもう1つの文字の値を求める。</p>"
         },
@@ -69,7 +81,11 @@
       "topic": "係数の絶対値が等しい加減法②（符号が逆ならたす）",
       "scenes": {
         "scene-note": {
+<<<<<<< HEAD
           "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 符号が逆のときは2つの式を「たして」消去しよう。</p><svg viewBox='0 0 200 130' width='200' height='130' style='display:block;margin:6px auto;'><text x='28' y='26' font-size='12' fill='#222'>    3x - 2y = 4</text><text x='16' y='48' font-size='12' fill='#1976d2' font-weight='bold'>+)  5x + 2y = 12</text><line x1='24' y1='54' x2='155' y2='54' stroke='#222' stroke-width='1.5'/><text x='28' y='74' font-size='12' fill='#1976d2' font-weight='bold'>8x      = 16 → x = 2（y を消去！）</text><line x1='10' y1='86' x2='190' y2='86' stroke='#222' stroke-width='1' stroke-dasharray='3,2'/><text x='14' y='106' font-size='11' fill='#d32f2f' font-weight='bold'>・同符号（+2y と +2y）→ ひく（-）</text><text x='14' y='124' font-size='11' fill='#1976d2' font-weight='bold'>・異符号（-2y と +2y）→ たす（+）</text></svg><p><strong>【合言葉】</strong> 同符号なら「ひく」、異符号なら「たす」！</p></div>",
+=======
+          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 符号が逆のときは2つの式を「たして」消去しよう。</p><p style='margin:3px 0;'>3x - 2y = 4</p><p style='margin:3px 0;'>+)  5x + 2y = 12</p><p style='margin:3px 0;'>8x      = 16 → $x = 2$（y を消去！）</p><p style='margin:3px 0;'>・同符号（+2y と +2y）→ ひく（-）</p><p style='margin:3px 0;'>・異符号（-2y と +2y）→ たす（+）</p><p><strong>【合言葉】</strong> 同符号なら「ひく」、異符号なら「たす」！</p></div>",
+>>>>>>> 4aa6c08 (Update scene-note and drill assets)
           "hint_html": "<p>$-2y$ と $+2y$ のように絶対値が同じで符号が反対のときは、2つの式をたすと $-2y+2y=0$ となり $y$ を消去できるよ。</p>",
           "answer_html": "<p><strong>板書確認：</strong> ひき算で符号ミスをしやすい人は、下の式の符号をすべて変えて「たし算」にして計算してもよい。</p>"
         },
@@ -86,7 +102,11 @@
       "topic": "一方の式を何倍かして係数をそろえる加減法",
       "scenes": {
         "scene-note": {
+<<<<<<< HEAD
           "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 片方の式を何倍かして係数をそろえよう。</p><svg viewBox='0 0 200 130' width='200' height='130' style='display:block;margin:6px auto;'><text x='14' y='20' font-size='11' fill='#222' font-weight='bold'>例：⎧ x + 2y = 4  … ① （①の両辺を 4倍 する）</text><text x='36' y='38' font-size='11' fill='#222' font-weight='bold'>⎩ 4x + 3y = 1 … ②</text><text x='14' y='62' font-size='12' fill='#d32f2f' font-weight='bold'>①×4：  4x + 8y = 16  ← 右辺の 4 も忘れず ×4！</text><text x='14' y='82' font-size='12' fill='#222'>②  ：-) 4x + 3y = 1</text><line x1='45' y1='88' x2='160' y2='88' stroke='#222' stroke-width='1.5'/><text x='64' y='106' font-size='12' fill='#1976d2' font-weight='bold'>5y = 15 → y = 3,  x = -2</text></svg><p><strong>【合言葉】</strong> 両辺を何倍かするときは「右辺の定数」も忘れずにかける！</p></div>",
+=======
+          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 片方の式を何倍かして係数をそろえよう。</p><p style='margin:3px 0;'>例：⎧ x + 2y = 4  … ① （①の両辺を 4倍 する）</p><p style='margin:3px 0;'>⎩ 4x + 3y = 1 … ②</p><p style='margin:3px 0;'>①×4：  4x + 8y = 16  ← 右辺の 4 も忘れず ×4！</p><p style='margin:3px 0;'>②  ：-) 4x + 3y = 1</p><p style='margin:3px 0;'>5y = 15 → $y = 3$,  $x = -2$</p><p><strong>【合言葉】</strong> 両辺を何倍かするときは「右辺の定数」も忘れずにかける！</p></div>",
+>>>>>>> 4aa6c08 (Update scene-note and drill assets)
           "hint_html": "<p>どちらかの文字の係数の絶対値をそろえて、加えたりひいたりして消去する解き方を「加減法」と呼ぶことを写そう。</p>",
           "answer_html": "<p><strong>板書確認：</strong> $x+2y=4$ の左辺だけ4倍して右辺の $4$ をかけ忘れるミスが最も多いので注意する。</p>"
         },
@@ -103,7 +123,11 @@
       "topic": "両方の式を何倍かして係数をそろえる加減法",
       "scenes": {
         "scene-note": {
+<<<<<<< HEAD
           "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 2つの式の両方を何倍かして係数をそろえよう。</p><svg viewBox='0 0 200 130' width='200' height='130' style='display:block;margin:6px auto;'><text x='14' y='20' font-size='11' fill='#222' font-weight='bold'>例：⎧ 3x - 4y = -15 … ①（最小公倍数 6 でそろえる）</text><text x='36' y='38' font-size='11' fill='#222' font-weight='bold'>⎩ 2x + 3y = 7   … ②</text><text x='14' y='62' font-size='12' fill='#1976d2' font-weight='bold'>①×2：  6x - 8y = -30</text><text x='14' y='82' font-size='12' fill='#d32f2f' font-weight='bold'>②×3：-)6x + 9y = 21</text><line x1='45' y1='88' x2='165' y2='88' stroke='#222' stroke-width='1.5'/><text x='48' y='108' font-size='12' fill='#222' font-weight='bold'>-17y = -51 → y = 3,  x = -1</text></svg><p><strong>【合言葉】</strong> 係数の「最小公倍数」にそろえて消去する！</p></div>",
+=======
+          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 2つの式の両方を何倍かして係数をそろえよう。</p><p style='margin:3px 0;'>例：⎧ 3x - 4y = -15 … ①（最小公倍数 6 でそろえる）</p><p style='margin:3px 0;'>⎩ 2x + 3y = 7   … ②</p><p style='margin:3px 0;'>①×2：  6x - 8y = -30</p><p style='margin:3px 0;'>②×3：-)6x + 9y = 21</p><p style='margin:3px 0;'>-17y = -51 → $y = 3$,  $x = -1$</p><p><strong>【合言葉】</strong> 係数の「最小公倍数」にそろえて消去する！</p></div>",
+>>>>>>> 4aa6c08 (Update scene-note and drill assets)
           "hint_html": "<p>$x$ を消去するなら $3$ と $2$ の最小公倍数 $6$ に、$y$ を消去するなら $4$ と $3$ の最小公倍数 $12$ にそろえることを写そう。</p>",
           "answer_html": "<p><strong>板書確認：</strong> $y$ を消去する場合は、①$\\times 3$ と ②$\\times 4$ を「たす」ことで $-12y+12y=0$ となり符号ミスを減らせる。</p>"
         },
@@ -120,7 +144,11 @@
       "topic": "加減法の総練習（並べ替えが必要な連立方程式）",
       "scenes": {
         "scene-note": {
+<<<<<<< HEAD
           "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 項を移項して形をそろえてから加減法を使おう。</p><svg viewBox='0 0 200 130' width='200' height='130' style='display:block;margin:6px auto;'><text x='14' y='24' font-size='11' fill='#222' font-weight='bold'>⎧ 3x - 7y - 1 = 0 → ⎧ 3x - 7y = 1  … ①</text><text x='14' y='46' font-size='11' fill='#222' font-weight='bold'>⎩ 2x + 3y + 7 = 0 → ⎩ 2x + 3y = -7 … ②</text><line x1='10' y1='58' x2='190' y2='58' stroke='#222' stroke-width='1' stroke-dasharray='3,2'/><text x='14' y='78' font-size='11' fill='#d32f2f' font-weight='bold'>①×2：  6x - 14y = 2</text><text x='14' y='98' font-size='11' fill='#1976d2' font-weight='bold'>②×3：-)6x + 9y  = -21</text><text x='36' y='120' font-size='12' fill='#222' font-weight='bold'>-23y = 23 → y = -1,  x = -2</text></svg><p><strong>【合言葉】</strong> まず「$ax+by=c$」の形に縦をそろえる！</p></div>",
+=======
+          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 項を移項して形をそろえてから加減法を使おう。</p><p style='margin:3px 0;'>⎧ 3x - 7y - $1 = 0$ → ⎧ 3x - 7y = 1  … ①</p><p style='margin:3px 0;'>⎩ 2x + 3y + $7 = 0$ → ⎩ 2x + 3y = -7 … ②</p><p style='margin:3px 0;'>①×2：  6x - 14y = 2</p><p style='margin:3px 0;'>②×3：-)6x + 9y  = -21</p><p style='margin:3px 0;'>-23y = 23 → $y = -1$,  $x = -2$</p><p><strong>【合言葉】</strong> まず「$ax+by=c$」の形に縦をそろえる！</p></div>",
+>>>>>>> 4aa6c08 (Update scene-note and drill assets)
           "hint_html": "<p>定数項が左辺にあるときは、右辺に移項して $x$ の項・$y$ の項・$=$・定数項の縦の位置をそろえてから加減法を使おう。</p>",
           "answer_html": "<p><strong>板書確認：</strong> 解が求まったら、もとの2つの式に代入して暗算で検算するとケアレスミスを防げる。</p>"
         },
