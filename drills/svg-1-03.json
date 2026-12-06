@@ -13,7 +13,7 @@
       "topic": "0より小さい数と正の符号・負の符号",
       "scenes": {
         "scene-note": {
-          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 「正の数」と「負の数」の表し方を知ろう。</p><p style='margin:3px 0;'>・0より大きい数：正の数（＋をつけて表す）</p><p style='margin:3px 0;'>・0より小さい数：負の数（－をつけて表す）</p><p style='margin:3px 0;'>例：0℃より3℃高い → +3℃ ／ 5℃低い → -5℃</p><p style='margin:3px 0;'>※0は正の数でも負の数でもない</p><p style='margin:3px 0;'>※自然数 ＝ 正の整数（+1, +2, +3, …）</p><p><strong>【合言葉】</strong> 反対の性質の量は「＋」と「－」で逆向きに表す！</p></div>",
+          "problem_html": "<div class='note-sample'>\n<p><strong>【めあて】</strong> 「正の数」と「負の数」の表し方を知ろう。</p>\n<p style='margin:3px 0;'>・$0$ より大きい数：正の数（$+$ をつけて表す）</p>\n<p style='margin:3px 0;'>・$0$ より小さい数：負の数（$-$ をつけて表す）</p>\n<p style='margin:3px 0;'>例：$0^\\circ\\text{C}$ より $3^\\circ\\text{C}$ 高い → $+3^\\circ\\text{C}$ ／ $5^\\circ\\text{C}$ 低い → $-5^\\circ\\text{C}$</p>\n<p style='margin:3px 0;'>※ $0$ は正の数でも負の数でもない</p>\n<p style='margin:3px 0;'>※ 自然数 ＝ 正の整数（$+1,\\ +2,\\ +3,\\ \\dots$）</p>\n<p><strong>【合言葉】</strong> 反対の性質の量は「$+$」と「$-$」で逆向きに表す！</p>\n</div>",
           "hint_html": "<p>教科書 p.19〜21 を参照し、正の符号（$+$）・負の符号（$-$）の意味と、$0$ はどちらでもないことを写そう。</p>",
           "answer_html": "<p><strong>板書確認：</strong> 「$3$ 少ない」を「$-3$ 多い」と表すように、反対の意味のことばを符号の逆転で言い換えることができる。</p>"
         },
@@ -30,7 +30,7 @@
       "topic": "基準との違いと正負の数の利用",
       "scenes": {
         "scene-note": {
-          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 「基準」を決めて、数量を正負の数で表そう。</p><p style='margin:3px 0;'>基準（例：70点）を 0 とすると</p><p style='margin:3px 0;'>・82点 → +12点 ・55点 → -15点</p><p style='margin:3px 0;'>「基準からの差」がわかっているとき：</p><p style='margin:3px 0;'>実際の値 ＝ 基準の値 ＋ 差（符号つき）</p><p style='margin:3px 0;'>例：基準 70点、差 -15点 → $70 + (-15) = 55$点</p><p><strong>【合言葉】</strong> まず「何を $0（基準）$ にしたか」を確認する！</p></div>",
+          "problem_html": "<div class='note-sample'>\n<p><strong>【めあて】</strong> 「基準」を決めて、数量を正負の数で表そう。</p>\n<p style='margin:3px 0;'>基準（例：$70$ 点）を $0$ とすると</p>\n<p style='margin:3px 0;'>・$82$ 点 → $+12$ 点 ・$55$ 点 → $-15$ 点</p>\n<p style='margin:3px 0;'>「基準からの差」がわかっているとき：</p>\n<p style='margin:3px 0;'>実際の値 ＝ 基準の値 ＋ 差（符号つき）</p>\n<p style='margin:3px 0;'>例：基準 $70$ 点、差 $-15$ 点 → $70 + (-15) = 55$ 点</p>\n<p><strong>【合言葉】</strong> まず「何を $0$（基準）にしたか」を確認する！</p>\n</div>",
           "hint_html": "<p>教科書 p.22〜24 を参照し、基準との差から実際の数量を求める考え方を写そう。</p>",
           "answer_html": "<p><strong>板書確認：</strong> 基準をどこに設定するかによって、同じ数量でも表す正負の数は変わる。</p>"
         },

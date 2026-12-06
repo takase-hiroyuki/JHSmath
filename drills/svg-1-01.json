@@ -13,7 +13,7 @@
       "topic": "整数と素数の意味",
       "scenes": {
         "scene-note": {
-          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 「素数」と「自然数」の意味を知ろう。</p><p style='margin:3px 0;'>・自然数：正の整数（1, 2, 3, 4, …）</p><p style='margin:3px 0;'>・素数：1より大きい自然数のうち、1と</p><p style='margin:3px 0;'>その数自身以外に約数がない数</p><p style='margin:3px 0;'>素数の例：2, 3, 5, 7, 11, 13, …</p><p style='margin:3px 0;'>※1は素数ではない／2は唯一の偶数の素数！</p><p><strong>【合言葉】</strong> 約数が「$1$ と自分だけ」の数が素数、$1$ は素数じゃない！</p></div>",
+          "problem_html": "<div class='note-sample'>\n<p><strong>【めあて】</strong> 「素数」と「自然数」の意味を知ろう。</p>\n<p style='margin:3px 0;'>・自然数：正の整数（$1,\\ 2,\\ 3,\\ 4,\\ \\dots$）</p>\n<p style='margin:3px 0;'>・素数：$1$ より大きい自然数のうち、$1$ とその数自身以外に約数がない数（約数がちょうど $2$ 個ある自然数）</p>\n<p style='margin:3px 0;'>素数の例：$2,\\ 3,\\ 5,\\ 7,\\ 11,\\ 13,\\ \\dots$</p>\n<p style='margin:3px 0;'>※ $1$ は素数ではない（約数が $1$ 個しかないため）</p>\n<p style='margin:3px 0;'>※ $2$ はただ $1$ つの偶数の素数（$4$ 以上の偶数はすべて $2$ でわれるため）</p>\n<p><strong>【合言葉】</strong> 約数が「$1$ とその数自身だけ」の数が素数です。 $1$ は素数ではありません。</p>\n</div>",
           "hint_html": "<p>教科書 p.11〜13 を参照し、素数の定義と、$1$ が素数ではないこと、$2$ が唯一の偶数の素数であることを写そう。</p>",
           "answer_html": "<p><strong>板書確認：</strong> $2$ 以外の偶数はすべて $2$ でわれる（約数に $2$ をもつ）ため、素数にはならない。</p>"
         },
@@ -30,7 +30,7 @@
       "topic": "素因数分解のやり方",
       "scenes": {
         "scene-note": {
-          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 自然数を「素数の積」で表そう。</p><p style='margin:3px 0;'>自然数を素数だけの積で表すこと＝素因数分解</p><p style='margin:3px 0;'>2 ) 60</p><p style='margin:3px 0;'>2 ) 30</p><p style='margin:3px 0;'>3 ) 15</p><p style='margin:3px 0;'>5  ← 商が素数になったらストップ！</p><p style='margin:3px 0;'>$60 = 2^2$ × $3 \\times 5$</p><p><strong>【合言葉】</strong> 素数でわり続けて、商が「素数」になったら終わり！</p></div>",
+          "problem_html": "<div class='note-sample'>\n<p><strong>【めあて】</strong> 自然数を「素数の積」で表そう。</p>\n<p style='margin:3px 0;'>自然数を素数だけの積で表すこと＝素因数分解</p>\n<div style='margin:6px 0 6px 12px;line-height:1.7;'>\n  <p style='margin:0;'><span style='display:inline-block;border-bottom:1.5px solid #333;padding:0 12px 1px 4px;'>$2$ ）$60$</span></p>\n  <p style='margin:0;'><span style='display:inline-block;border-bottom:1.5px solid #333;padding:0 12px 1px 4px;'>$2$ ）$30$</span></p>\n  <p style='margin:0;'><span style='display:inline-block;border-bottom:1.5px solid #333;padding:0 12px 1px 4px;'>$3$ ）$15$</span></p>\n  <p style='margin:0;padding-left:2.4em;'>$5$ ← 商が素数になったらストップ！</p>\n</div>\n<p style='margin:3px 0;'>$60 = 2^2 \\times 3 \\times 5$</p>\n<p><strong>【合言葉】</strong> 素数でわり続けて、商が「素数」になったら終わり！</p>\n</div>",
           "hint_html": "<p>教科書 p.14〜15 を参照し、すだれ算（わり算の筆算を逆にした形）で素数でわっていく手順を写そう。</p>",
           "answer_html": "<p><strong>板書確認：</strong> どの素数からわっていっても、最後に並ぶ素数の積（指数で表した形）は必ず同じになる。</p>"
         },
@@ -47,7 +47,7 @@
       "topic": "素因数分解の利用（ある数の2乗になる工夫）",
       "scenes": {
         "scene-note": {
-          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 素因数分解を使って「整数の2乗」を作ろう。</p><p style='margin:3px 0;'>例：72 にできるだけ小さい自然数をかけて</p><p style='margin:3px 0;'>ある整数の2乗にするには？</p><p style='margin:3px 0;'>$72 = 2^3$ × $3^2$ = $($2 \\times 3$)^2$ × 2</p><p style='margin:3px 0;'>→ 指数が「偶数」になれば $(… )^2$ の形になる！</p><p style='margin:3px 0;'>$2^3$ を $2^4$ にするため、かける数は「2」</p><p><strong>【合言葉】</strong> 「ある数の $2$ 乗」は、素因数の指数をすべて「偶数」に！</p></div>",
+          "problem_html": "<div class='note-sample'>\n<p><strong>【めあて】</strong> 素因数分解を使って「ある整数の $2$ 乗」を作ろう。</p>\n<p style='margin:3px 0;'>例題：$72$ にできるだけ小さい自然数をかけて、ある整数の $2$ 乗にするには、どんな数をかければよいか。</p>\n<p style='margin:3px 0;'>① まず $72$ を素因数分解する：$72 = 2^3 \\times 3^2$</p>\n<p style='margin:3px 0;'>② 同じ数のペア（$2$ 乗）を作る：$72 = (2^2 \\times 3^2) \\times 2 = (2 \\times 3)^2 \\times 2$</p>\n<p style='margin:3px 0;'>→ すべての素因数の指数が「偶数」になれば $(\\dots)^2$ の形になる！</p>\n<p style='margin:3px 0;'>③ 指数が奇数である $2^3$ を $2^4$ にするため、かける数は <strong>$2$</strong></p>\n<p style='margin:3px 0;'>（確かめ：$72 \\times 2 = 2^4 \\times 3^2 = (2^2 \\times 3)^2 = 12^2 = 144$）</p>\n<p><strong>【合言葉】</strong> 「ある数の $2$ 乗」は、素因数の指数をすべて「偶数」にそろえる！</p>\n</div>",
           "hint_html": "<p>教科書 p.17〜18 を参照し、素因数分解したときの各項の指数が偶数になると整数の2乗になる仕組みを写そう。</p>",
           "answer_html": "<p><strong>板書確認：</strong> $72\\times 2 = 144 = 12^2$ となり、$12$ の $2$ 乗になることが確かめられる。</p>"
         },

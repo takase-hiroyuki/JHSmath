@@ -30,7 +30,7 @@
       "topic": "正負の数の減法（ひく数の符号を変えてたす）",
       "scenes": {
         "scene-note": {
-          "problem_html": "<div class=\"note-sample\"><p><strong>【めあて】</strong> 正負の数の「ひき算（減法）」を計算しよう。</p><div style=\"border:1.5px solid #d32f2f;border-radius:6px;padding:8px 10px;margin:8px 0;\"><p style=\"color:#d32f2f;font-weight:bold;margin:0 0 6px;\">減法は「ひく数の符号を変えて加える」</p><p style=\"margin:3px 0;\">例1：$(+2) - (+5) = (+2) + (-5) = -3$</p><p style=\"color:#1976d2;margin:3px 0;\">例2：$(-7) - (-3) = (-7) + (+3) = -4$</p><p style=\"margin:6px 0 0;font-size:0.95em;\">※正負の数では、いつでもひき算の答え（差）が求められる</p></div><p><strong>【合言葉】</strong> 「$-$」（ひく数）は「$+$」（符号を変えた数）に変わる！</p></div>",
+          "problem_html": "<div class=\"note-sample\">\n<p><strong>【めあて】</strong> 正負の数の「ひき算（減法）」を計算しよう。</p>\n<div style=\"border:1.5px solid #d32f2f;border-radius:6px;padding:8px 10px;margin:8px 0;\">\n<p style=\"color:#d32f2f;font-weight:bold;margin:0 0 6px;\">減法は「ひく数の符号を変えて加える」</p>\n<p style=\"margin:3px 0;\">例1：$(+2) - (+5) = (+2) + (-5) = -3$</p>\n<p style=\"color:#1976d2;margin:3px 0;\">例2：$(-7) - (-3) = (-7) + (+3) = -4$</p>\n<p style=\"margin:6px 0 0;font-size:0.95em;\">※正負の数では、いつでもひき算の答え（差）が求められる</p>\n</div><p><strong>【合言葉】</strong> 「$-$」（ひく数）は「$+$」（符号を変えた数）に変わる</p>\n</div>",
           "hint_html": "<p>教科書 p.34〜36 を参照し、ひく数の符号を変えて加法に直してから計算する手順を写そう。</p>",
           "answer_html": "<p><strong>板書確認：</strong> $(-7)-(-12) = (-7)+(+12) = +5$ のように、負の数をひくと大きくなる。</p>"
         },
@@ -47,7 +47,7 @@
       "topic": "加減の混じった計算と項の和の形",
       "scenes": {
         "scene-note": {
-          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 正負の数の加法と減法が混じった式の計算方法を知ろう。</p><p><strong style='color:#1976d2;'>① 加法だけの式（項を並べた式）に直す</strong><br>$(+7) - (+8) + (-5) - (-3) = (+7) + (-8) + (-5) + (+3)$</p><p><strong style='color:#d32f2f;'>② 正の項・負の項をそれぞれまとめて計算する</strong><br>$= 7 - 8 - 5 + 3 = (7 + 3) - (8 + 5) = 10 - 13 = -3$</p><p><strong>【合言葉】</strong> 「ひき算をたし算に直してかっこを外し、正どうし・負どうしをまとめる」！</p></div>",
+          "problem_html": "<div class='note-sample'>\n<p><strong>【めあて】</strong> 正負の数の加法と減法が混じった式の計算方法を知ろう。</p>\n<p><strong style='color:#1976d2;'>① 加法だけの式（項を並べた式）に直す</strong><br>$(+7) - (+8) + (-5) - (-3) = (+7) + (-8) + (-5) + (+3)$</p>\n<p><strong style='color:#d32f2f;'>② 正の項・負の項をそれぞれまとめて計算する</strong><br>$= 7 - 8 - 5 + 3 = (7 + 3) - (8 + 5) = 10 - 13 = -3$</p>\n<p><strong>【合言葉】</strong> 「ひき算をたし算に直してかっこを外し、正どうし・負どうしをまとめる」</p>\n</div>",
           "hint_html": "<p>教科書 p.37〜39 を参照し、かっこのない式を項の和とみて正の項・負の項をまとめて計算する流れを写そう。</p>",
           "answer_html": "<p><strong>板書確認：</strong> $-(-2)$ は $+2$ に直してから計算すると符号ミスがなくなる。</p>"
         },
@@ -64,7 +64,7 @@
       "topic": "1章 1節 基本の問題（加法・減法の総仕上げ）",
       "scenes": {
         "scene-note": {
-          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 1節「正負の数の加法・減法」の基本の問題を解こう。</p><p><strong style='color:#1976d2;'>① 同符号の加法：</strong> $(-6) + (-9) = -(6 + 9) = -15$<br><strong style='color:#d32f2f;'>② 異符号の加法：</strong> $(+5) + (-12) = -(12 - 5) = -7$<br><strong>③ 減法は符号を変えて加法に：</strong> $(-4) - (-10) = (-4) + (+10) = +6$</p><p><strong>【合言葉】</strong> 符号のミスを防ぐため「符号を決めてから絶対値を計算」！</p></div>",
+          "problem_html": "<div class='note-sample'>\n<p><strong>【めあて】</strong> 1節「正負の数の加法・減法」の基本の問題を解こう。</p>\n<p><strong style='color:#1976d2;'>① 同符号の加法：</strong> $(-6) + (-9) = -(6 + 9) = -15$<br><strong style='color:#d32f2f;'>② 異符号の加法：</strong> $(+5) + (-12) = -(12 - 5) = -7$<br><strong>③ 減法は符号を変えて加法に：</strong> $(-4) - (-10) = (-4) + (+10) = +6$</p>\n<p><strong>【合言葉】</strong> 符号のミスを防ぐため「符号を決めてから絶対値を計算」</p>\n</div>",
           "hint_html": "<p>教科書 p.40〜41 の基本の問題を振り返り、符号の変換と通分を落ち着いて確認しよう。</p>",
           "answer_html": "<p><strong>板書確認：</strong> 整数に負の数を加えると元の数より小さくなるため、「数を加えると必ず大きくなる」とはいえない。</p>"
         },

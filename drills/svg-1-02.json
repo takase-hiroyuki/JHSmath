@@ -13,7 +13,7 @@
       "topic": "累乗と指数の表し方・計算",
       "scenes": {
         "scene-note": {
-          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 「累乗」と「指数」の意味と計算を知ろう。</p><p style='margin:3px 0;'>2</p><p style='margin:3px 0;'>3  ← 指数（かけた個数）</p><p style='margin:3px 0;'>= $2 \\times 2 \\times 2 = 8$</p><p style='margin:3px 0;'>・同じ数をいくつかかけた積：累乗（るいじょう）</p><p style='margin:3px 0;'>・2乗を「平方」、3乗を「立方」ともいう</p><p style='margin:3px 0;'>例：$5^2$ = 25（5の平方）、$2^3$ = 8（2の立方）</p><p><strong>【合言葉】</strong> $2^3$ は「$2\\times 3 = 6$」ではなく「$2\\times 2\\times 2 = 8$」！</p></div>",
+          "problem_html": "<div class='note-sample'>\n<p><strong>【めあて】</strong> 「累乗」と「指数」の意味と計算を知ろう。</p>\n<p style='margin:3px 0;font-size:1.15em;'>$2^3$ <span style='font-size:0.85em;'>← 右上の小さな「$3$」が <strong>指数</strong>（かけた個数）</span></p>\n<p style='margin:3px 0;'>$2^3 = 2 \\times 2 \\times 2 = 8$</p>\n<p style='margin:3px 0;'>・同じ数をいくつかかけた積：累乗（るいじょう）</p>\n<p style='margin:3px 0;'>・$2$ 乗を「平方」、$3$ 乗を「立方」ともいう</p>\n<p style='margin:3px 0;'>例：$5^2 = 25$（$5$ の平方）、$2^3 = 8$（$2$ の立方）</p>\n<p><strong>【合言葉】</strong> $2^3$ は「$2 \\times 3 = 6$」ではなく「$2 \\times 2 \\times 2 = 8$」！</p>\n</div>",
           "hint_html": "<p>教科書 p.16 を参照し、指数の位置と意味、および「平方（2乗）」「立方（3乗）」の読み方を写そう。</p>",
           "answer_html": "<p><strong>板書確認：</strong> 指数は右上に小さく書き、その数を何個かけ合わせるかを表す。</p>"
         },
