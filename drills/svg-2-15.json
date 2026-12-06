@@ -23,7 +23,7 @@
       "topic": "１　二等辺三角形の性質（二等辺三角形（頂角・底辺・底角））",
       "scenes": {
         "scene-note": {
-          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 「二等辺三角形の2つの底角は等しい」ことを証明し、角を求めよう。</p><p style='margin:3px 0;'>二等辺三角形の性質（底角の定理）：</p><p style='margin:3px 0;'>二等辺三角形の2つの底角は等しい</p><p style='margin:3px 0;'>証明のアイデア（頂角の二等分線をひく）：</p><p style='margin:3px 0;'>2辺と間の角が等しい → 2つの三角形が合同</p><p style='margin:3px 0;'>→ 対応する角として底角が等しいことがいえる</p><p style='margin:3px 0;'>※証明された性質を「定理」という</p><p><strong>【合言葉】</strong> 二等辺三角形なら「底角が等しい」、頂角の二等分線で合同へ！</p></div>",
+          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 「二等辺三角形の2つの底角は等しい」ことを証明し、角を求めよう。</p><p style='margin:3px 0;'>二等辺三角形の性質（底角の定理）：</p><p style='margin:3px 0;'>二等辺三角形の2つの底角は等しい</p><p style='margin:3px 0;'>証明のアイデア（頂角の二等分線をひく）：</p><p style='margin:3px 0;'>2辺と間の角が等しい → 2つの三角形が合同</p><p style='margin:3px 0;'>→ 対応する角として底角が等しいことがいえる</p><p style='margin:3px 0;'>※用語の意味をはっきり述べたものを「<strong>定義</strong>」、証明された性質を「<strong>定理</strong>」という</p><p><strong>【合言葉】</strong> 二等辺三角形なら「底角が等しい」、頂角の二等分線で合同へ！</p></div>",
           "hint_html": "<p>教科書 p.128〜132 を参照し、二等辺三角形の底角が等しいことの証明の流れと「定理」の意味を写そう。</p>",
           "answer_html": "<p><strong>板書確認：</strong> 頂角が $40^{\\circ}$ の二等辺三角形では、2つの底角はそれぞれ $(180^{\\circ}-40^{\\circ})\\div 2 = 70^{\\circ}$ となる。</p>"
         }

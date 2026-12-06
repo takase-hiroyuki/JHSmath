@@ -13,7 +13,7 @@
       "topic": "2元1次方程式 ax + by = c のグラフ（yについて解く・座標軸との交点・軸に平行な直線）",
       "scenes": {
         "scene-note": {
-          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 2元1次方程式 $ax + by = c$ のグラフをかこう。</p><p style='margin:3px 0;'>方法1：y について解く → 3x - 4y = 12 ⇒ y = ($3/4$)$x - 3$</p><p style='margin:3px 0;'>方法2：$x=0$ と $y=0$ を代入して座標軸との2交点を結ぶ</p><p style='margin:3px 0;'>2x - 3y = -12 → (0, 4) と (-6, 0) を通る直線</p><p style='margin:3px 0;'>特別な直線（$a = 0$ や $b = 0$ のとき）：</p><p style='margin:3px 0;'>・$y = 3$ (2y=6)：点(0,3)を通り x軸に平行な横線</p><p style='margin:3px 0;'>・$x = 2$：点(2,0)を通り y軸に平行な縦線</p><p><strong>【合言葉】</strong> 「$y=k$ は横線（$x$ 軸平行）」「$x=h$ は縦線（$y$ 軸平行）」！</p></div>",
+          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 2元1次方程式 $ax + by = c$ のグラフ（<strong>方程式のグラフ</strong>）をかこう。</p><p style='margin:3px 0;'>方法1：y について解く → 3x - 4y = 12 ⇒ y = ($3/4$)$x - 3$</p><p style='margin:3px 0;'>方法2：$x=0$ と $y=0$ を代入して座標軸との2交点を結ぶ</p><p style='margin:3px 0;'>2x - 3y = -12 → (0, 4) と (-6, 0) を通る直線</p><p style='margin:3px 0;'>特別な直線（$a = 0$ や $b = 0$ のとき）：</p><p style='margin:3px 0;'>・$y = 3$ (2y=6)：点(0,3)を通り x軸に平行な横線</p><p style='margin:3px 0;'>・$x = 2$：点(2,0)を通り y軸に平行な縦線</p><p><strong>【合言葉】</strong> 「$y=k$ は横線（$x$ 軸平行）」「$x=h$ は縦線（$y$ 軸平行）」！</p></div>",
           "hint_html": "<p>教科書 p.76〜79 を参照し、$y$ について解く方法、$x=0,\\ y=0$ の2交点を求める方法、および $x$ 軸・$y$ 軸に平行な直線の特徴を写そう。</p>",
           "answer_html": "<p><strong>板書確認：</strong> 方程式 $x-2y=4$ のグラフ上の点かどうかは、座標を代入して左辺が $4$ になるかで確かめる（$B(5.2,\\ 0.6)$ は $5.2 - 1.2 = 4$ なのでグラフ上の点）。</p>"
         },

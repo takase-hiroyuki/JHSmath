@@ -35,7 +35,7 @@
       "topic": "単項式・多項式の次数（何次式か）",
       "scenes": {
         "scene-note": {
-          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 単項式と多項式の「次数」の求め方を覚えよう。</p><p style='margin:3px 0;'>① 単項式の次数 ＝ かけられている文字の個数</p><p style='margin:3px 0;'>-4x²y ＝ $-4 \\times x \\times x \\times y$（文字が3個 → 次数 3）</p><p style='margin:3px 0;'>② 多項式の次数 ＝ 各項の次数のうち最大のもの</p><p style='margin:3px 0;'>x³ + 4x² - 5x → 次数(3, 2, 1)の最大は 3</p><p style='margin:3px 0;'>→ この式は「3次式」（次数2なら「2次式」）</p><p><strong>【合言葉】</strong> 多項式の次数は「足し算せず、一番大きい次数を選ぶ」！</p></div>",
+          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 単項式と多項式の「次数」の求め方を覚えよう。</p><p style='margin:3px 0;'>① 単項式の次数 ＝ かけられている文字の個数</p><p style='margin:3px 0;'>-4x²y ＝ $-4 \\times x \\times x \\times y$（文字が3個 → 次数 3）</p><p style='margin:3px 0;'>② 多項式の次数 ＝ 各項の次数のうち最大のもの</p><p style='margin:3px 0;'>x³ + 4x² - 5x → 次数(3, 2, 1)の最大は 3</p><p style='margin:3px 0;'>→ この式は「3次式」（次数2なら「2次式」、次数1なら「<strong>1次式</strong>」）</p><p><strong>【合言葉】</strong> 多項式の次数は「足し算せず、一番大きい次数を選ぶ」！</p></div>",
           "hint_html": "<p>多項式 $x^3+4x^2-5x$ の次数を $3+2+1=6$ と足してしまう誤答に気をつけ、各項の次数の最大値を選ぶことを写そう。</p>",
           "answer_html": "<p><strong>板書確認：</strong> 文字を含まない数だけの項（定数項）の次数は $0$ と考える。</p>"
         },
