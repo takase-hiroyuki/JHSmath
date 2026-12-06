@@ -12,7 +12,14 @@
 <body data-page="drill">
   <header>
     <div class="container nav-bar">
-      <a href="./index.html" class="back-link">← 単元一覧へ戻る</a>
+      <div class="nav-left">
+        <a href="./index.html" class="back-link">← 単元一覧へ戻る</a>
+        <div class="unit-step-nav" aria-label="前後の単元へ移動">
+          <button type="button" class="unit-step-btn" id="prevUnitBtn">前の単元</button>
+          <span class="unit-step-sep" aria-hidden="true">｜</span>
+          <button type="button" class="unit-step-btn" id="nextUnitBtn">次の単元</button>
+        </div>
+      </div>
       <div class="scene-switcher" id="sceneSwitcher" aria-label="学習場面の切り替え"></div>
     </div>
   </header>

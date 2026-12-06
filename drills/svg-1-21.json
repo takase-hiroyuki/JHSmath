@@ -3,29 +3,41 @@
   "grade": 1,
   "unit": "5章 平面図形",
   "title": "平行移動",
+  "subtitle": "平行移動の性質（対応する点を結ぶ線分が平行で長さが等しい）と作図方法を理解する",
   "total_hours": 2,
+  "stage_type": "jxg",
   "lessons": [
     {
       "hour": 1,
-      "pages": "p.160～167",
-      "topic": "１　図形の移動（平行移動）",
+      "pages": "p.160〜161",
+      "topic": "平行移動の性質と記号（// と =）",
       "scenes": {
         "scene-note": {
-          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 平行移動の意味とその性質をよう</p><p><strong>【単元】</strong> 5章 平面図形 ／ １　図形の移動（教科書 p.160～167）</p><ul><li>正六角形の模様の中の2つの図形の関係を移動の見方で観察し、平行移動について知る。</li><li>平行移動の性質をもとにして、ある図形を平行移動させた図形をかく。</li></ul><p><strong>【用語・記号】</strong> 直線ＡＢ、線分ＡＢ、半直線ＡＢ、△ＡＢＣ、平行移動、//</p></div>",
-          "hint_html": "<p>教科書 p.160～167 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
-          "answer_html": "<p><strong>学習目標：</strong>平行移動の意味とその性質を理解する。</p>"
+          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 「平行移動」の性質と記号を覚えよう。</p><svg viewBox='0 0 200 130' width='200' height='130' style='display:block;margin:6px auto;'><polygon points='25,22 15,62 55,62' fill='none' stroke='#222' stroke-width='2'/><foreignObject x='25.0' y='7.5' width='240' height='24' style='overflow:visible;'><div xmlns='http://www.w3.org/1999/xhtml' style='font-size:10px;line-height:1.2;color:#222;font-weight:normal;text-align:left;white-space:nowrap;'>$A$</div></foreignObject><foreignObject x='10.0' y='62.5' width='240' height='24' style='overflow:visible;'><div xmlns='http://www.w3.org/1999/xhtml' style='font-size:10px;line-height:1.2;color:#222;font-weight:normal;text-align:left;white-space:nowrap;'>$B$</div></foreignObject><foreignObject x='58.0' y='62.5' width='240' height='24' style='overflow:visible;'><div xmlns='http://www.w3.org/1999/xhtml' style='font-size:10px;line-height:1.2;color:#222;font-weight:normal;text-align:left;white-space:nowrap;'>$C$</div></foreignObject><polygon points='135,52 125,92 165,92' fill='none' stroke='#d32f2f' stroke-width='2'/><foreignObject x='138.0' y='37.5' width='240' height='24' style='overflow:visible;'><div xmlns='http://www.w3.org/1999/xhtml' style='font-size:10px;line-height:1.2;color:#d32f2f;font-weight:normal;text-align:left;white-space:nowrap;'>$A'$</div></foreignObject><foreignObject x='120.0' y='93.5' width='240' height='24' style='overflow:visible;'><div xmlns='http://www.w3.org/1999/xhtml' style='font-size:10px;line-height:1.2;color:#d32f2f;font-weight:normal;text-align:left;white-space:nowrap;'>$B'$</div></foreignObject><foreignObject x='168.0' y='93.5' width='240' height='24' style='overflow:visible;'><div xmlns='http://www.w3.org/1999/xhtml' style='font-size:10px;line-height:1.2;color:#d32f2f;font-weight:normal;text-align:left;white-space:nowrap;'>$C'$</div></foreignObject><line x1='25' y1='22' x2='135' y2='52' stroke='#1976d2' stroke-width='1.5' stroke-dasharray='3,2'/><line x1='15' y1='62' x2='125' y2='92' stroke='#1976d2' stroke-width='1.5' stroke-dasharray='3,2'/><line x1='55' y1='62' x2='165' y2='92' stroke='#1976d2' stroke-width='1.5' stroke-dasharray='3,2'/><foreignObject x='-20.0' y='108.5' width='240' height='24' style='overflow:visible;'><div xmlns='http://www.w3.org/1999/xhtml' style='font-size:10px;line-height:1.2;color:#1976d2;font-weight:bold;text-align:center;white-space:nowrap;'>$AA'$ /\\!/ $BB'$ /\\!/ $CC'$ かつ $AA' = BB' = CC'$</div></foreignObject></svg><p><strong>【合言葉】</strong> 対応する点を結ぶ線分は「平行で等しい長さ」！</p></div>",
+          "hint_html": "<p>一定の方向に一定の距離だけずらす移動が「平行移動」。青の破線3本がすべて平行で同じ長さになることを写そう。</p>",
+          "answer_html": "<p><strong>板書確認：</strong> 平行は記号 $//$（$AA' // BB'$）、長さが等しいことは $=$（$AA' = BB'$）で表す。</p>"
+        },
+        "scene-practice": {
+          "problem_html": "<p><strong>【練習】</strong> $\\triangle ABC$ を平行移動させて $\\triangle A'B'C'$ に重ね合わせるとき、次の空らんにあてはまる記号や関係を入れなさい。</p><p>(1) 線分 $AA'$ と線分 $BB'$ は平行である $\\rightarrow$ $AA'$（ ① ）$BB'$</p><p>(2) 線分 $AA'$ と線分 $CC'$ の長さは等しい $\\rightarrow$ $AA'$（ ② ）$CC'$</p>",
+          "hint_html": "<p>平行を表す記号と、長さが等しいことを表す記号を思い出そう。</p>",
+          "answer_html": "<p>(1) ① <strong>$//$</strong> (2) ② <strong>$=$</strong></p>"
         }
       }
     },
     {
       "hour": 2,
-      "pages": "p.160～167",
-      "topic": "１　図形の移動（平行移動）",
+      "pages": "p.162",
+      "topic": "平行移動させた図形のかき方（方眼・平行線）",
       "scenes": {
         "scene-note": {
-          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 回転移動の意味とその性質をよう</p><p><strong>【単元】</strong> 5章 平面図形 ／ １　図形の移動（教科書 p.160～167）</p><ul><li>正六角形の模様の中の2つの図形の関係を移動の見方で観察し、回転移動について知る。</li><li>回転移動の性質をもとにして、ある図形を回転移動させた図形をかく。</li><li>点対称な図形を回転移動の見方で捉える。</li></ul><p><strong>【用語・記号】</strong> 回転移動、回転の中心、∠ＡＯＢ</p></div>",
-          "hint_html": "<p>教科書 p.160～167 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
-          "answer_html": "<p><strong>学習目標：</strong>回転移動の意味とその性質を理解する。</p>"
+          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 矢印のとおりに平行移動した図形をかこう。</p><svg viewBox='0 0 200 130' width='200' height='130' style='display:block;margin:6px auto;'><line x1='40' y1='35' x2='150' y2='20' stroke='#d32f2f' stroke-width='2'/><polygon points='150,20 142,18 144,24' fill='#d32f2f'/><foreignObject x='-25.0' y='10.5' width='240' height='24' style='overflow:visible;'><div xmlns='http://www.w3.org/1999/xhtml' style='font-size:10px;line-height:1.2;color:#d32f2f;font-weight:bold;text-align:center;white-space:nowrap;'>右へ$5$マス・上へ$1$マス</div></foreignObject><polygon points='40,35 25,85 65,95' fill='none' stroke='#222' stroke-width='2'/><foreignObject x='32.0' y='22.5' width='240' height='24' style='overflow:visible;'><div xmlns='http://www.w3.org/1999/xhtml' style='font-size:10px;line-height:1.2;color:#222;font-weight:normal;text-align:left;white-space:nowrap;'>$A$</div></foreignObject><foreignObject x='18.0' y='82.5' width='240' height='24' style='overflow:visible;'><div xmlns='http://www.w3.org/1999/xhtml' style='font-size:10px;line-height:1.2;color:#222;font-weight:normal;text-align:left;white-space:nowrap;'>$B$</div></foreignObject><foreignObject x='68.0' y='93.5' width='240' height='24' style='overflow:visible;'><div xmlns='http://www.w3.org/1999/xhtml' style='font-size:10px;line-height:1.2;color:#222;font-weight:normal;text-align:left;white-space:nowrap;'>$C$</div></foreignObject><polygon points='150,20 135,70 175,80' fill='none' stroke='#1976d2' stroke-width='2'/><foreignObject x='155.0' y='7.5' width='240' height='24' style='overflow:visible;'><div xmlns='http://www.w3.org/1999/xhtml' style='font-size:10px;line-height:1.2;color:#1976d2;font-weight:normal;text-align:left;white-space:nowrap;'>$A'$</div></foreignObject><foreignObject x='128.0' y='68.5' width='240' height='24' style='overflow:visible;'><div xmlns='http://www.w3.org/1999/xhtml' style='font-size:10px;line-height:1.2;color:#1976d2;font-weight:normal;text-align:left;white-space:nowrap;'>$B'$</div></foreignObject><foreignObject x='178.0' y='78.5' width='240' height='24' style='overflow:visible;'><div xmlns='http://www.w3.org/1999/xhtml' style='font-size:10px;line-height:1.2;color:#1976d2;font-weight:normal;text-align:left;white-space:nowrap;'>$C'$</div></foreignObject><foreignObject x='-20.0' y='110.5' width='240' height='24' style='overflow:visible;'><div xmlns='http://www.w3.org/1999/xhtml' style='font-size:10px;line-height:1.2;color:#222;font-weight:normal;text-align:center;white-space:nowrap;'>① すべての頂点を同じ向き・距離だけ移す → ② 結ぶ</div></foreignObject></svg><p><strong>【合言葉】</strong> 3つの頂点を同じだけずらして結ぶ！</p></div>",
+          "hint_html": "<p>三角定規で平行線をひきコンパスで同じ長さをとる方法と、方眼のマス目を数える方法の両方を押さえよう。</p>",
+          "answer_html": "<p><strong>板書確認：</strong> 頂点 $A$ が右へ $5$、上へ $1$ 動いたら、頂点 $B$ と $C$ もまったく同じ向きと距離だけ動かす。</p>"
+        },
+        "scene-practice": {
+          "problem_html": "<p><strong>【練習】</strong> 方眼紙上で、頂点 $A(1,\\ 2)$、$B(0,\\ 0)$、$C(3,\\ 0)$ の $\\triangle ABC$ を、頂点 $A$ が点 $A'(5,\\ 4)$ に移るように平行移動させました。移動後の頂点 $B'$、$C'$ の座標を求めなさい。</p>",
+          "hint_html": "<p>$A(1,\\ 2) \\rightarrow A'(5,\\ 4)$ より、右へ $4$、上へ $2$ だけ平行移動しているね。</p>",
+          "answer_html": "<p><strong>$B'(4,\\ 2)$</strong>、<strong>$C'(7,\\ 2)$</strong></p>"
         }
       }
     }

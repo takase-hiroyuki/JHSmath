@@ -11,9 +11,9 @@
       "topic": "基本の問題（平行線と面積（等積変形））",
       "scenes": {
         "scene-note": {
-          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 基本の問題の確認と演習</p><p><strong>【単元】</strong> 5章 三角形と四角形 ／ 基本の問題（教科書 p.155）</p><ul><li>基本の問題の要点を確認する</li></ul></div>",
-          "hint_html": "<p>教科書 p.155 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
-          "answer_html": "<p><strong>学習目標：</strong>基本の問題の確認と演習</p>"
+          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 2節「四角形」の基本の問題（平行四辺形・特別な平行四辺形・等積変形）を解こう。</p><p style='margin:3px 0;'>・平行四辺形の性質：対辺・対角・対角線の中点</p><p style='margin:3px 0;'>・平行四辺形になる条件：5つの条件のどれかを導く</p><p style='margin:3px 0;'>・特別な平行四辺形の対角線：</p><p style='margin:3px 0;'>長方形＝等しい ／ ひし形＝垂直 ／ 正方形＝両方</p><p style='margin:3px 0;'>・平行線と面積：底辺共通＋平行線上の頂点</p><p style='margin:3px 0;'>⇒ 三角形の面積は等しい（等積変形）</p><p><strong>【合言葉】</strong> 四角形の定義・性質・条件と「平行線による等積変形」を総点検！</p></div>",
+          "hint_html": "<p>教科書 p.155 基本の問題を参照し、平行四辺形になるための条件の証明と、長方形・ひし形・正方形の性質、等積変形の考え方を整理しよう。</p>",
+          "answer_html": "<p><strong>板書確認：</strong> p.155 の基本の問題では、平行四辺形になるための5つの条件と、平行線の間にできる面積の等しい三角形の組み合わせを確認する。</p>"
         }
       }
     },
@@ -23,9 +23,9 @@
       "topic": "章の問題Ａ（平行線と面積（等積変形））",
       "scenes": {
         "scene-note": {
-          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 章の問題Ａの確認と演習</p><p><strong>【単元】</strong> 5章 三角形と四角形 ／ 章の問題Ａ（教科書 p.158）</p><ul><li>章の問題Ａの要点を確認する</li></ul></div>",
-          "hint_html": "<p>教科書 p.158 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
-          "answer_html": "<p><strong>学習目標：</strong>章の問題Ａの確認と演習</p>"
+          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 5章「三角形と四角形」の章の問題 A で全体のまとめをしよう。</p><p style='margin:3px 0;'>① 二等辺三角形・正三角形：底角相等・2角相等・60°</p><p style='margin:3px 0;'>② 逆と反例：仮定と結論の入れかえ、反例1つで不成立</p><p style='margin:3px 0;'>③ 直角三角形の合同：斜辺と1鋭角 ／ 斜辺と他の1辺</p><p style='margin:3px 0;'>④ 平行四辺形と特別な四角形：5条件・対角線の性質</p><p style='margin:3px 0;'>⑤ 平行線と面積：底辺を共有し平行線上に頂点をもつ三角形</p><p style='margin:3px 0;'>※定義と定理を区別し、根拠を明記して証明しよう</p><p><strong>【合言葉】</strong> 「定義」と「定理（性質・条件）」を武器に、5章の証明を完全制覇！</p></div>",
+          "hint_html": "<p>教科書 p.158 章の問題 A を参照し、三角形の性質・合同条件、平行四辺形の条件、平行線と面積の要点を整理しよう。</p>",
+          "answer_html": "<p><strong>板書確認：</strong> 5章の証明では、二等辺三角形・直角三角形・平行四辺形の定義や性質・条件を正確に使い分けることが重要である。</p>"
         }
       }
     }

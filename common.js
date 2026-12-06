@@ -8,6 +8,15 @@
     './svg-icons-grade3.json'
   ];
 
+  // シーン表示順：「ノートにまとめる」を先頭、「探す・調べる」を2番目
+  const SCENE_ORDER = [
+    'scene-note',
+    'scene-explore',
+    'scene-manipulate',
+    'scene-practice',
+    'scene-explain'
+  ];
+
   // =========================================
   // 共通ヘルパー
   // =========================================
@@ -26,6 +35,15 @@
     const doc = new DOMParser().parseFromString(svgString, 'image/svg+xml');
     const svgEl = doc.querySelector('svg');
     return svgEl ? svgEl.innerHTML : '';
+  }
+
+  function orderScenes(scenes) {
+    if (!Array.isArray(scenes)) return [];
+    const rank = id => {
+      const idx = SCENE_ORDER.indexOf(id);
+      return idx === -1 ? SCENE_ORDER.length : idx;
+    };
+    return [...scenes].sort((a, b) => rank(a.id) - rank(b.id));
   }
 
   function showToast(text) {
@@ -53,7 +71,8 @@
   }
 
   function renderSceneButtons(container, scenes, activeId, btnClass, enabledIds = null) {
-    container.innerHTML = scenes.map(sc => {
+    const ordered = orderScenes(scenes);
+    container.innerHTML = ordered.map(sc => {
       const isEnabled = !enabledIds || enabledIds.includes(sc.id);
       const isActive = isEnabled && sc.id === activeId;
       const style = isActive
@@ -86,22 +105,33 @@
     const baseInner = extractInnerSvg(scene.svg);
     const iconInner = extractInnerSvg(icon.svg);
     const { x, y, scale } = scene.icon_slot;
-    const t = scene.text_slot;
+    const t = scene.text_slot || {};
+
+    // 左側アイコン寄りへコンパクトにまとめた座標
+    const leftX = 158;
+    const badgeX = Math.min(Number(t.badge_x) || leftX, leftX);
+    const badgeY = Number(t.badge_y) || 24;
+    const unitX = leftX + 104;
+    const unitY = Number(t.unit_y) || 38;
+    const titleX = leftX;
+    const titleY = Number(t.title_y) || 74;
+    const subX = leftX;
+    const subY = Number(t.sub_y) || 132;
 
     const badgeWidth = scene.badge_label.length * 14 + 20;
-    const badgeCenterX = t.badge_x + badgeWidth / 2;
-    const badgeTextY = t.badge_y + 17;
-    const titleSize = titleText.length > 20 ? Math.max(16, Math.floor(456 / titleText.length)) : 22;
-    const subSize = subText.length > 32 ? Math.max(12, Math.floor(456 / subText.length)) : 14;
+    const badgeCenterX = badgeX + badgeWidth / 2;
+    const badgeTextY = badgeY + 17;
+    const titleSize = titleText.length > 20 ? Math.max(16, Math.floor(410 / titleText.length)) : 22;
+    const subSize = subText.length > 26 ? Math.max(15, Math.floor(440 / subText.length)) : 18;
 
     return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 180" width="760" height="180">
   ${baseInner}
   <g transform="translate(${x}, ${y}) scale(${scale})">${iconInner}</g>
   <text x="${badgeCenterX}" y="${badgeTextY}" text-anchor="middle" font-family="'Hiragino Sans', 'Noto Sans JP', sans-serif" font-size="13" font-weight="700" fill="#ffffff">${escapeXml(scene.badge_label)}</text>
-  <text x="${t.unit_x}" y="${t.unit_y}" font-family="'Hiragino Sans', 'Noto Sans JP', sans-serif" font-size="13" font-weight="700" fill="#475569">${escapeXml(unitText)}</text>
-  <text x="${t.title_x}" y="${t.title_y}" font-family="'Hiragino Sans', 'Noto Sans JP', sans-serif" font-size="${titleSize}" font-weight="700" fill="#0f172a">${escapeXml(titleText)}</text>
-  <line x1="152" y1="108" x2="608" y2="108" stroke="#e2e8f0" stroke-width="1.5"/>
-  <text x="${t.sub_x}" y="${t.sub_y}" font-family="'Hiragino Sans', 'Noto Sans JP', sans-serif" font-size="${subSize}" font-weight="500" fill="#334155">${escapeXml(subText)}</text>
+  <text x="${unitX}" y="${unitY}" font-family="'Hiragino Sans', 'Noto Sans JP', sans-serif" font-size="12.5" font-weight="700" fill="#475569">${escapeXml(unitText)}</text>
+  <text x="${titleX}" y="${titleY}" font-family="'Hiragino Sans', 'Noto Sans JP', sans-serif" font-size="${titleSize}" font-weight="700" fill="#0f172a">${escapeXml(titleText)}</text>
+  <line x1="${leftX}" y1="104" x2="558" y2="104" stroke="#e2e8f0" stroke-width="1.5"/>
+  <text x="${subX}" y="${subY}" font-family="'Hiragino Sans', 'Noto Sans JP', sans-serif" font-size="${subSize}" font-weight="700" fill="#0f172a">${escapeXml(subText)}</text>
 </svg>`;
   }
 
@@ -111,7 +141,7 @@
       fetch(sceneUrl).then(r => { if (!r.ok) throw new Error(`${SCENE_FILE} (${r.status})`); return r.json(); }),
       ...ICON_FILES.map(f => fetch(f).then(r => { if (!r.ok) throw new Error(`${f} (${r.status})`); return r.json(); }))
     ]);
-    return { scenes, allIcons: iconArrays.flat() };
+    return { scenes: orderScenes(scenes), allIcons: iconArrays.flat() };
   }
 
   // =========================================
@@ -119,7 +149,7 @@
   // =========================================
   async function initIndexPage() {
     let scenes = [], allIcons = [], fuse = null;
-    let activeSceneId = 'scene-manipulate', activeGrade = 'all';
+    let activeSceneId = 'scene-note', activeGrade = 'all';
 
     const sceneTabsEl = $('sceneTabs'), bannerEl = $('activeBannerBox');
     const searchEl = $('searchInput'), gradeTabsEl = $('gradeTabs');
@@ -167,6 +197,9 @@
 
     try {
       ({ scenes, allIcons } = await loadMasterData(false));
+      if (scenes.length > 0 && !scenes.some(s => s.id === activeSceneId)) {
+        activeSceneId = scenes[0].id;
+      }
       if (typeof Fuse !== 'undefined') {
         fuse = new Fuse(allIcons, {
           keys: [{ name: 'keyword', weight: 0.5 }, { name: 'unit', weight: 0.3 }, { name: 'motif', weight: 0.2 }],
@@ -209,16 +242,17 @@
   }
 
   // =========================================
-  // 2. drill.html（時限切り替え・有効場面ボタン判定対応）
+  // 2. drill.html（時限切り替え・前後単元移動・有効場面ボタン判定対応）
   // =========================================
   async function initDrillPage() {
     const params = new URLSearchParams(window.location.search);
-    const unitId = params.get('id') || 'svg-3-19';
-    let currentSceneId = params.get('scene') || 'scene-manipulate';
+    let unitId = params.get('id') || 'svg-3-19';
+    let currentSceneId = params.get('scene') || 'scene-note';
     let currentHour = Math.max(1, parseInt(params.get('hour') || '1', 10));
-    let scenes = [], currentIcon = null, drillData = null;
+    let scenes = [], allIcons = [], currentIcon = null, drillData = null;
 
     const sceneSwitcherEl = $('sceneSwitcher'), hourBarEl = $('hourBar');
+    const prevUnitBtn = $('prevUnitBtn'), nextUnitBtn = $('nextUnitBtn');
     const bannerEl = $('bannerWrap'), statusEl = $('dataStatus');
     const titleEl = $('sectionTitle'), problemEl = $('problemText');
     const jxgEl = $('jxgBoard'), threeEl = $('threeBoard'), captionEl = $('stageCaption');
@@ -240,6 +274,27 @@
       url.searchParams.set('scene', currentSceneId);
       url.searchParams.set('hour', String(currentHour));
       window.history.replaceState({}, '', url);
+    }
+
+    function updateUnitNavButtons() {
+      const idx = allIcons.findIndex(i => i.id === unitId);
+      if (prevUnitBtn) prevUnitBtn.disabled = idx <= 0;
+      const nextDisabled = idx < 0 || idx >= allIcons.length - 1;
+      document.querySelectorAll("#nextUnitBtn, .js-next-unit-btn").forEach(btn => { btn.disabled = nextDisabled; });
+    }
+
+    async function loadUnit(nextUnitId, resetHour = true) {
+      unitId = nextUnitId;
+      currentIcon = allIcons.find(i => i.id === unitId) || allIcons[0];
+      if (resetHour) currentHour = 1;
+      drillData = null;
+      try {
+        const res = await fetch(`./drills/${encodeURIComponent(unitId)}.json`, { cache: 'no-store' });
+        if (res.ok) drillData = await res.json();
+      } catch (_) { /* フォールバック表示 */ }
+      syncUrl();
+      updateUnitNavButtons();
+      render();
     }
 
     function initSampleJxg() {
@@ -267,7 +322,7 @@
       threeEl.classList.remove('hidden');
       if (typeof THREE === 'undefined') return;
 
-      const w = threeEl.clientWidth || 520, h = threeEl.clientHeight || 360;
+      const w = threeEl.clientWidth || 520, h = threeEl.clientHeight || 320;
       const scene = new THREE.Scene();
       const camera = new THREE.PerspectiveCamera(45, w / h, 0.1, 100);
       camera.position.set(3.2, 2.6, 4.2);
@@ -302,13 +357,13 @@
       if (currentHour > total) currentHour = 1;
       const lesson = getActiveLesson();
 
-      // 個別JSONの該当時限に scenes が定義されている場合、そのキー一覧だけを有効化
       const definedSceneIds = (lesson && lesson.scenes && Object.keys(lesson.scenes).length > 0)
         ? Object.keys(lesson.scenes)
         : null;
 
       if (definedSceneIds && !definedSceneIds.includes(currentSceneId)) {
-        currentSceneId = definedSceneIds[0];
+        const orderedEnabled = orderScenes(scenes).map(s => s.id).filter(id => definedSceneIds.includes(id));
+        currentSceneId = orderedEnabled[0] || definedSceneIds[0];
         syncUrl();
       }
 
@@ -317,18 +372,15 @@
 
       renderSceneButtons(sceneSwitcherEl, scenes, currentSceneId, 'scene-chip', definedSceneIds);
 
-      if (total > 1) {
-        hourBarEl.classList.remove('hidden');
-        hourBarEl.innerHTML = `<span class="hour-bar-label">時限選択（全${total}時間配当）：</span>` +
-          Array.from({ length: total }, (_, idx) => {
+      hourBarEl.classList.remove('hidden');
+      const hourButtonsHtml = total > 1
+        ? Array.from({ length: total }, (_, idx) => {
             const h = idx + 1;
-            const l = Array.isArray(drillData?.lessons) ? drillData.lessons.find(x => Number(x.hour) === h) : null;
-            const pTag = l?.pages ? `［教科書 ${l.pages}］` : '';
-            return `<button type="button" class="hour-btn ${h === currentHour ? 'active' : ''}" data-hour="${h}">${escapeXml((l?.topic ? `第${h}時：${l.topic}` : `第${h}時`) + pTag)}</button>`;
-          }).join('');
-      } else {
-        hourBarEl.classList.add('hidden');
-      }
+            return `<button type="button" class="hour-btn ${h === currentHour ? 'active' : ''}" data-hour="${h}">第${h}時</button>`;
+          }).join('')
+        : '';
+      hourBarEl.innerHTML = `${hourButtonsHtml}<button type="button" class="unit-step-btn js-next-unit-btn">次の単元</button>`;
+      updateUnitNavButtons();
 
       const pageSuffix = lesson?.pages ? `・教科書 ${lesson.pages}` : '';
       const pagePipe = lesson?.pages ? `｜教科書 ${lesson.pages}` : '';
@@ -373,15 +425,31 @@
     try {
       const data = await loadMasterData(false);
       scenes = data.scenes;
-      currentIcon = data.allIcons.find(i => i.id === unitId) || data.allIcons[0];
+      allIcons = data.allIcons;
+      currentIcon = allIcons.find(i => i.id === unitId) || allIcons[0];
+      if (currentIcon) unitId = currentIcon.id;
       try {
-        const res = await fetch(`./drills/${encodeURIComponent(unitId)}.json`);
+        const res = await fetch(`./drills/${encodeURIComponent(unitId)}.json`, { cache: 'no-store' });
         if (res.ok) drillData = await res.json();
       } catch (_) { /* フォールバック表示 */ }
+      updateUnitNavButtons();
       render();
     } catch (err) {
       bannerEl.textContent = `読み込みエラー: ${err.message}`;
     }
+
+    if (prevUnitBtn) {
+      prevUnitBtn.addEventListener('click', () => {
+        const idx = allIcons.findIndex(i => i.id === unitId);
+        if (idx > 0) loadUnit(allIcons[idx - 1].id, true);
+      });
+    }
+    document.addEventListener('click', e => {
+      if (e.target.closest("#nextUnitBtn, .js-next-unit-btn")) {
+        const idx = allIcons.findIndex(i => i.id === unitId);
+        if (idx >= 0 && idx < allIcons.length - 1) loadUnit(allIcons[idx + 1].id, true);
+      }
+    });
 
     sceneSwitcherEl.addEventListener('click', e => {
       const btn = e.target.closest('.scene-chip');
@@ -523,7 +591,7 @@
       scenes = data.scenes;
       icons = data.allIcons;
       sceneSel.innerHTML = scenes.map(s => `<option value="${escapeXml(s.id)}">${escapeXml(s.scene_name)}（${escapeXml(s.badge_label)}）</option>`).join('');
-      sceneSel.value = 'scene-manipulate';
+      sceneSel.value = 'scene-note';
       iconSel.innerHTML = icons.map(i => `<option value="${escapeXml(i.id)}">[${escapeXml(i.id)}] 中${escapeXml(i.grade)} ${escapeXml(i.keyword)}</option>`).join('');
       if (icons.some(i => i.id === 'svg-3-19')) iconSel.value = 'svg-3-19';
       render();

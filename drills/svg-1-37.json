@@ -2,66 +2,93 @@
   "unit_id": "svg-1-37",
   "grade": 1,
   "unit": "7章 データの分析と活用",
-  "title": "代表値（平均値・中央値・最頻値）と範囲",
+  "title": "代表値（平均値・中央値・最頻値）と範囲・確率",
+  "subtitle": "平均値・中央値・最頻値と範囲の求め方、データの適切な読み取り、多数回試行の相対度数と確率を理解する",
   "total_hours": 5,
+  "stage_type": "jxg",
   "lessons": [
     {
       "hour": 1,
-      "pages": "p.239～240",
-      "topic": "１　データの活用（代表値（平均値・中央値・最頻値）と範囲）",
+      "pages": "p.234〜236",
+      "topic": "代表値（平均値・中央値・最頻値）と範囲（レンジ）",
       "scenes": {
         "scene-note": {
-          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> データを使った問題解決の過程を振り返り、批判的に考察し判断よう</p><p><strong>【単元】</strong> 7章 データの分析と活用 ／ １　データの活用（教科書 p.239～240）</p><ul><li>データを正しく読みとることができているかを、批判的に考察し判断する。</li></ul></div>",
-          "hint_html": "<p>教科書 p.239～240 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
-          "answer_html": "<p><strong>学習目標：</strong>データを使った問題解決の過程を振り返り、批判的に考察し判断することができる。</p>"
+          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> $3$ つの「代表値」と「範囲」の求め方を覚えよう。</p><p style='margin:3px 0;'>① 平均値 ＝ データの値の合計 ÷ データの総数</p><p style='margin:3px 0;'>② 中央値(メジアン) ＝ 大きさ順に並べた真ん中</p><p style='margin:3px 0;'>（※偶数個のときは中央の2つの値の平均）</p><p style='margin:3px 0;'>③ 最頻値(モード) ＝ 最も多く出る値（階級値）</p><p style='margin:3px 0;'>・範囲(レンジ) ＝ 最大値 － 最小値</p><p><strong>【合言葉】</strong> 中央値は必ず「小さい順（または大きい順）」に並べてから！</p></div>",
+          "hint_html": "<p>極端に大きかったり小さかったりする値（外れ値）があるときは、平均値よりも中央値や最頻値のほうが代表値として適していることがあるよ。</p>",
+          "answer_html": "<p><strong>板書確認：</strong> 度数分布表から最頻値を求めるときは、度数がもっとも多い階級の真ん中の値（階級値）を答える。</p>"
+        },
+        "scene-practice": {
+          "problem_html": "<p><strong>【練習】</strong> $10$ 人のゲームの得点「$77,\\ 48,\\ 73,\\ 92,\\ 89,\\ 79,\\ 66,\\ 57,\\ 78,\\ 82$」（単位：点）について、次の値を求めなさい。</p><p>(1) 範囲（レンジ）  (2) 平均値  (3) 中央値（メジアン）</p>",
+          "hint_html": "<p>小さい順に並べると「$48, 57, 66, 73, 77, 78, 79, 82, 89, 92$」になるよ。$10$ 個（偶数）なので $5$ 番目と $6$ 番目の平均をとろう。</p>",
+          "answer_html": "<p>(1) $92 - 48 =$ <strong>$44$ 点</strong> (2) $741\\div 10 =$ <strong>$74.1$ 点</strong> (3) $(77+78)\\div 2 =$ <strong>$77.5$ 点</strong></p>"
         }
       }
     },
     {
       "hour": 2,
-      "pages": "p.241",
-      "topic": "どちらを選ぶ？（代表値（平均値・中央値・最頻値）と範囲）",
+      "pages": "p.237〜240",
+      "topic": "データの活用と批判的思考（平均値と最頻値のズレ）",
       "scenes": {
         "scene-note": {
-          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 不確定な事象の起こりやすさを、その事象の起こる割合や試行の回数に着目して考え、説明よう</p><p><strong>【単元】</strong> 7章 データの分析と活用 ／ どちらを選ぶ？（教科書 p.241）</p><ul><li>ホエールウォッチングで、A社とB社のどちらのほうがクジラと出会いやすいかを、出航回数と出会った回数のデータを用いて考え、説明する。</li></ul></div>",
-          "hint_html": "<p>教科書 p.241 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
-          "answer_html": "<p><strong>学習目標：</strong>不確定な事象の起こりやすさを、その事象の起こる割合や試行の回数に着目して考え、説明することができる。</p>"
+          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 代表値やグラフから「正しく判断」しよう。</p><svg viewBox='0 0 200 130' width='200' height='130' style='display:block;margin:6px auto;'><foreignObject x='12.0' y='12.5' width='240' height='24' style='overflow:visible;'><div xmlns='http://www.w3.org/1999/xhtml' style='font-size:10px;line-height:1.2;color:#222;font-weight:bold;text-align:left;white-space:nowrap;'>スマホ使用時間($300$人)：平均$186$分, 中央$165$分, 最頻$90$分</div></foreignObject><path d='M 24 85 Q 48 22 72 58 Q 110 82 176 85' fill='none' stroke='#d32f2f' stroke-width='2'/><line x1='16' y1='85' x2='184' y2='85' stroke='#222' stroke-width='1.5'/><line x1='52' y1='35' x2='52' y2='85' stroke='#1976d2' stroke-width='1.5' stroke-dasharray='3,2'/><foreignObject x='-68.0' y='89.5' width='240' height='24' style='overflow:visible;'><div xmlns='http://www.w3.org/1999/xhtml' style='font-size:9px;line-height:1.2;color:#1976d2;font-weight:bold;text-align:center;white-space:nowrap;'>最頻$90$分</div></foreignObject><line x1='96' y1='68' x2='96' y2='85' stroke='#d32f2f' stroke-width='1.5' stroke-dasharray='3,2'/><foreignObject x='-16.0' y='89.5' width='240' height='24' style='overflow:visible;'><div xmlns='http://www.w3.org/1999/xhtml' style='font-size:9px;line-height:1.2;color:#d32f2f;font-weight:bold;text-align:center;white-space:nowrap;'>平均$186$分</div></foreignObject><foreignObject x='-20.0' y='108.5' width='240' height='24' style='overflow:visible;'><div xmlns='http://www.w3.org/1999/xhtml' style='font-size:10px;line-height:1.2;color:#222;font-weight:bold;text-align:center;white-space:nowrap;'>山が左右非対称だと「平均値＝多い人」とは限らない！</div></foreignObject></svg><p><strong>【合言葉】</strong> 平均値だけで決めつけず、中央値・最頻値・分布の形も見る！</p></div>",
+          "hint_html": "<p>一部の人の使用時間がとても長い（最大450分）と平均値が右に引っ張られるため、「平均186分くらい利用している人が多い」とは言えないよ。</p>",
+          "answer_html": "<p><strong>板書確認：</strong> データの分析は「問題(Problem) $\\rightarrow$ 計画(Plan) $\\rightarrow$ データ(Data) $\\rightarrow$ 分析(Analysis) $\\rightarrow$ 結論(Conclusion)」のPPDACサイクルで進める。</p>"
+        },
+        "scene-practice": {
+          "problem_html": "<p><strong>【練習】</strong> $300$ 人の休日のスマホ使用時間を調べたところ、平均値は $186$ 分、中央値は $165$ 分、最頻値は $90$ 分、最小値は $20$ 分、最大値は $450$ 分でした。</p><p>(1) このデータの範囲は何分ですか。</p><p>(2) 「$186$ 分くらい利用している人が最も多い」という主張が正しくない理由を、代表値を使って説明しなさい。</p>",
+          "hint_html": "<p>(2) 最も多くの人が集中している時間を表す代表値はどれか比べよう。</p>",
+          "answer_html": "<p>(1) $450 - 20 =$ <strong>$430$ 分</strong></p><p>(2) <strong>最頻値が $90$ 分（中央値も $165$ 分）であり、一部の長時間利用者の影響で平均値が引き上げられているため。</strong></p>"
         }
       }
     },
     {
       "hour": 3,
-      "pages": "p.242～245",
-      "topic": "１　起こりやすさの表し方（代表値（平均値・中央値・最頻値）と範囲）",
+      "pages": "p.241〜243",
+      "topic": "ことがらの起こりやすさと確率（多数回試行の相対度数）",
       "scenes": {
         "scene-note": {
-          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 多数の観察や多数回の試行によって得られる確率の必要性と意味をよう</p><p><strong>【単元】</strong> 7章 データの分析と活用 ／ １　起こりやすさの表し方（教科書 p.242～245）</p><ul><li>ペットボトルキャップを投げる実験を多数回行った結果を表やグラフに整理し、表向きになる相対度数がどのように変化するかを調べる。</li></ul><p><strong>【用語・記号】</strong> 確率</p></div>",
-          "hint_html": "<p>教科書 p.242～245 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
-          "answer_html": "<p><strong>学習目標：</strong>多数の観察や多数回の試行によって得られる確率の必要性と意味を理解する。</p>"
+          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 多数回くり返した実験の相対度数と「確率」を知ろう。</p><svg viewBox='0 0 200 130' width='200' height='130' style='display:block;margin:6px auto;'><line x1='24' y1='82' x2='184' y2='82' stroke='#222' stroke-width='1.5'/><line x1='24' y1='82' x2='24' y2='16' stroke='#222' stroke-width='1.5'/><line x1='24' y1='46' x2='184' y2='46' stroke='#1976d2' stroke-width='1.5' stroke-dasharray='4,3'/><foreignObject x='158.0' y='32.5' width='240' height='24' style='overflow:visible;'><div xmlns='http://www.w3.org/1999/xhtml' style='font-size:9px;line-height:1.2;color:#1976d2;font-weight:bold;text-align:left;white-space:nowrap;'>一定の値 $p$</div></foreignObject><polyline points='34,24 54,72 74,36 94,54 114,43 134,48 154,45 174,46' fill='none' stroke='#d32f2f' stroke-width='2'/><foreignObject x='-20.0' y='87.5' width='240' height='24' style='overflow:visible;'><div xmlns='http://www.w3.org/1999/xhtml' style='font-size:9px;line-height:1.2;color:#222;font-weight:normal;text-align:center;white-space:nowrap;'>投げた回数（$200$ → $1000$ → $2000$回）</div></foreignObject><foreignObject x='-20.0' y='106.5' width='240' height='24' style='overflow:visible;'><div xmlns='http://www.w3.org/1999/xhtml' style='font-size:10px;line-height:1.2;color:#d32f2f;font-weight:bold;text-align:center;white-space:nowrap;'>多数回くり返すとき近づく相対度数の値 ＝ 確率</div></foreignObject></svg><p><strong>【合言葉】</strong> 回数を増やすほど相対度数は一定の値「確率」に近づく！</p></div>",
+          "hint_html": "<p>ペットボトルキャップを $2000$ 回投げたとき、最初は大きく上下していた表向きの相対度数が $0.21$ 付近に落ち着いていくグラフを写そう。</p>",
+          "answer_html": "<p><strong>板書確認：</strong> 確率が $p$ であるとは、同じ実験を多数回くり返すとき、そのことがらの起こる相対度数が $p$ に限りなく近づくという意味をもつ。</p>"
+        },
+        "scene-practice": {
+          "problem_html": "<p><strong>【練習】</strong> ペットボトルキャップを $2000$ 回投げたところ、表向きになった回数は $422$ 回、それ以外になった回数は $1578$ 回でした。</p><p>(1) 表向きになった相対度数を、小数第3位まで求めなさい。</p><p>(2) このペットボトルキャップを投げるとき、表向きになる場合とそれ以外になる場合では、どちらが起こりやすいといえますか。</p>",
+          "hint_html": "<p>(1) $422\\div 2000$ を計算しよう。(2) 相対度数が大きいほうが起こりやすいね。</p>",
+          "answer_html": "<p>(1) <strong>$0.211$</strong> (2) <strong>それ以外になる場合</strong>（相対度数が約 $0.79$ で、表向きの約 $0.21$ より大きいため）</p>"
         }
       }
     },
     {
       "hour": 4,
-      "pages": "p.242～245",
-      "topic": "１　起こりやすさの表し方（代表値（平均値・中央値・最頻値）と範囲）",
+      "pages": "p.244〜245",
+      "topic": "起こりやすさの傾向を読みとって判断する（上ばきの仕入れ）",
       "scenes": {
         "scene-note": {
-          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 多数の観察や多数回の試行の結果をもとにして、不確定な事象の起こりやすさの傾向を読みとり、説明よう</p><p><strong>【単元】</strong> 7章 データの分析と活用 ／ １　起こりやすさの表し方（教科書 p.242～245）</p><ul><li>新入生向けに各サイズの上ばきを何足仕入れておけばよいかを、過去3年分のデータをもとに考え、説明する。</li></ul></div>",
-          "hint_html": "<p>教科書 p.242～245 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
-          "answer_html": "<p><strong>学習目標：</strong>多数の観察や多数回の試行の結果をもとにして、不確定な事象の起こりやすさの傾向を読みとり、説明することができる。</p>"
+          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 過去の相対度数から将来の数量を予測しよう。</p><p style='margin:3px 0;'>① データの総数を増やすほど傾向が安定する</p><p style='margin:3px 0;'>（1年分 53人 ＜ 過去3年分の合計 191人）</p><p style='margin:3px 0;'>② 予測数 ＝ 全体の人数 × その階級の相対度数</p><p style='margin:3px 0;'>新入生 216人 × 0.209（24.0cmの割合）</p><p style='margin:3px 0;'>＝ 45.144 → 約 45足 仕入れる</p><p><strong>【合言葉】</strong> 同じ傾向が続くなら「新人数 $\\times$ 過去の相対度数」で予測！</p></div>",
+          "hint_html": "<p>1年分だけのデータよりも、複数年分を合わせた多くのデータから求めた相対度数のほうが偶然の偏りが減って信頼できるよ。</p>",
+          "answer_html": "<p><strong>板書確認：</strong> 天気予報の降水確率 $30\\%$ も、過去の膨大な気象データから「同じ条件なら $100$ 回中 $30$ 回雨が降る」と予測したもの。</p>"
+        },
+        "scene-practice": {
+          "problem_html": "<p><strong>【練習】</strong> 過去3年間のデータから、新入生が購入する上ばきのサイズの相対度数は、$24.0\\text{cm}$ が $0.209$、$24.5\\text{cm}$ が $0.162$ でした。来年度の新入生が $216$ 人のとき、それぞれのサイズをおよそ何足仕入れておけばよいですか（小数第1位を四捨五入して整数で答えなさい）。</p>",
+          "hint_html": "<p>$216$ 人にそれぞれの相対度数をかけよう。</p>",
+          "answer_html": "<p>・$24.0\\text{cm}$：$216\\times 0.209 = 45.144 \\rightarrow$ 約 <strong>$45$ 足</strong></p><p>・$24.5\\text{cm}$：$216\\times 0.162 = 34.992 \\rightarrow$ 約 <strong>$35$ 足</strong></p>"
         }
       }
     },
     {
       "hour": 5,
       "pages": "p.246",
-      "topic": "章の問題Ａ（代表値（平均値・中央値・最頻値）と範囲）",
+      "topic": "7章 データの分析と活用 章の問題 A（総まとめ）",
       "scenes": {
         "scene-note": {
-          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 章の問題Ａの確認と演習</p><p><strong>【単元】</strong> 7章 データの分析と活用 ／ 章の問題Ａ（教科書 p.246）</p><ul><li>章の問題Ａの要点を確認する</li></ul></div>",
-          "hint_html": "<p>教科書 p.246 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
-          "answer_html": "<p><strong>学習目標：</strong>章の問題Ａの確認と演習</p>"
+          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 7章「データの分析と活用」の総仕上げをしよう。</p><p style='margin:3px 0;'>① 8.0秒の記録 → 「8.0秒以上 8.5秒未満」に入る</p><p style='margin:3px 0;'>② 最頻値 → 度数最大の階級の真ん中(階級値)</p><p style='margin:3px 0;'>③ 8.0秒未満の割合の比較（A中20人 vs B中100人）：</p><p style='margin:3px 0;'>A中：$9 \\div 20 = 0.45$ ／ B中：$30 \\div 100 = 0.30$</p><p style='margin:3px 0;'>④ 王冠2000回で表742回 → 相対度数 0.371 (約0.37)</p><p><strong>【合言葉】</strong> 割合（相対度数）で比べれば人数がちがっても大丈夫！</p></div>",
+          "hint_html": "<p>章の問題 A（p.246）の1番・3番・4番のポイントを1枚にまとめておこう。</p>",
+          "answer_html": "<p><strong>板書確認：</strong> 王冠投げで表の相対度数が約 $0.37$ なら、裏の相対度数は $1 - 0.37 = 0.63$ となるため、裏が出るほうが起こりやすい。</p>"
+        },
+        "scene-practice": {
+          "problem_html": "<p><strong>【練習】</strong> 次の問いに答えなさい。</p><p>(1) A中学校（$20$ 人）では $50\\text{m}$ 走で $8.0$ 秒未満の生徒が $9$ 人、B中学校（$100$ 人）では $30$ 人でした。どちらの中学校のほうが $8.0$ 秒未満の生徒の割合が大きいですか。相対度数を求めて答えなさい。</p><p>(2) あるびんの王冠を $2000$ 回投げたところ、表が $742$ 回出ました。表が出る相対度数を小数第2位まで求め、表と裏のどちらが起こりやすいか答えなさい。</p>",
+          "hint_html": "<p>(1) A中は $9\\div 20$、B中は $30\\div 100$ を計算して比べよう。</p>",
+          "answer_html": "<p>(1) A中：$9\\div 20 = 0.45$、B中：$30\\div 100 = 0.30$ より、<strong>A中学校</strong>のほうが大きい。</p><p>(2) 表の相対度数：$742\\div 2000 = 0.371 \\rightarrow$ <strong>$0.37$</strong>（裏は $0.63$ なので、<strong>裏が出るほうが起こりやすい</strong>）</p>"
         }
       }
     }

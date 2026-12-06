@@ -2,78 +2,110 @@
   "unit_id": "svg-2-07",
   "grade": 2,
   "unit": "3章 1次関数",
-  "title": "変化の割合",
+  "title": "変域と1次関数の式の求め方",
+  "subtitle": "グラフを用いた1次関数の変域の求め方と、傾きと1点・通る2点の座標から1次関数の式を求める方法を身につける",
   "total_hours": 6,
+  "stage_type": "jxg",
   "lessons": [
     {
       "hour": 1,
-      "pages": "p.71～73",
-      "topic": "３　１次関数の式を求める方法（変化の割合）",
+      "pages": "p.70",
+      "topic": "1次関数のグラフと変域",
       "scenes": {
         "scene-note": {
-          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> グラフが通る2点から、1次関数の式を求めることがよう</p><p><strong>【単元】</strong> 3章 1次関数 ／ ３　１次関数の式を求める方法（教科書 p.71～73）</p><ul><li>グラフが通る2点の座標から、1次関数の式を求める。</li></ul></div>",
-          "hint_html": "<p>教科書 p.71～73 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
-          "answer_html": "<p><strong>学習目標：</strong>グラフが通る2点から、1次関数の式を求めることができる。</p>"
+          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> グラフを利用して $y$ の「変域」を求めよう。</p><p style='margin:3px 0;'>例：y = 2x + 3 で x の変域が 1 ≦ x ≦ 4 のとき</p><p style='margin:3px 0;'>・$x = 1$ のとき $y = 5$（最小値）</p><p style='margin:3px 0;'>・$x = 4$ のとき $y = 11$（最大値）→ 5 ≦ y ≦ 11</p><p style='margin:3px 0;'>注意！$a < 0$（右下がり）のときは大小が逆転！</p><p style='margin:3px 0;'>y = -2x + 3 (1 ≦ x ≦ 4) → $x=4$で最小(-5), $x=1$で最大(1)</p><p style='margin:3px 0;'>→ -5 ≦ y ≦ 1（必ず 小さい数 ≦ y ≦ 大きい数！）</p><p><strong>【合言葉】</strong> 変域は必ず「小さい値 $\\le y \\le$ 大きい値」の順に書く！</p></div>",
+          "hint_html": "<p>教科書 p.70 を参照し、$x$ の変域の両端の値を代入して最小値と最大値を求め、不等号の向き（$\\lt$ か $\\le$ か）もそろえることを写そう。</p>",
+          "answer_html": "<p><strong>板書確認：</strong> $a<0$ のときは $x$ が大きいほど $y$ は小さくなるため、単純に左と右をそのまま並べて $1\\le y\\le -5$ と書かないよう注意する。</p>"
+        },
+        "scene-practice": {
+          "problem_html": "<p><strong>【練習】</strong> 次の1次関数について、$y$ の変域を求めなさい。</p><p>(1) $y = x - 3$ で、$x$ の変域が $1 &lt; x &lt; 3$ のとき</p><p>(2) $y = x - 3$ で、$x$ の変域が $-4 \\le x \\le 5$ のとき</p><p>(3) $y = -3x + 5$ で、$x$ の変域が $-3 \\le x \\le 2$ のとき</p>",
+          "hint_html": "<p>(3) 傾きが $-3$（右下がり）なので、$x=2$ のとき最小値、$x=-3$ のとき最大値になるよ。</p>",
+          "answer_html": "<p>(1) <strong>$-2 &lt; y &lt; 0$</strong> (2) <strong>$-7 \\le y \\le 2$</strong> (3) <strong>$-1 \\le y \\le 14$</strong></p>"
         }
       }
     },
     {
       "hour": 2,
-      "pages": "p.74",
-      "topic": "基本の問題（変化の割合）",
+      "pages": "p.71",
+      "topic": "グラフから1次関数の式を読み取る方法",
       "scenes": {
         "scene-note": {
-          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 基本の問題の確認と演習</p><p><strong>【単元】</strong> 3章 1次関数 ／ 基本の問題（教科書 p.74）</p><ul><li>基本の問題の要点を確認する</li></ul></div>",
-          "hint_html": "<p>教科書 p.74 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
-          "answer_html": "<p><strong>学習目標：</strong>基本の問題の確認と演習</p>"
+          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> グラフの直線から $y = ax + b$ の式を求めよう。</p><p style='margin:3px 0;'>手順①：y軸との交点から「切片 b」を読み取る</p><p style='margin:3px 0;'>手順②：方眼の交点(格子点)をもう1つ見つける</p><p style='margin:3px 0;'>手順③：「傾き a ＝ (yの増加量) / (xの増加量)」</p><p style='margin:3px 0;'>例：切片が 1 で、右へ 2 進んで上へ 1 上がる直線</p><p style='margin:3px 0;'>→ $a = 1/2$, $b = 1$ より、式は y = ($1/2$)$x + 1$</p><p><strong>【合言葉】</strong> 切片 $b$ を読んでから、次の格子点まで「右にいくつ・上下にいくつ」！</p></div>",
+          "hint_html": "<p>教科書 p.71 を参照し、直線が方眼の目盛りの交点（整数座標）をぴったり通る場所を見つけて傾きを分数で表す手順を写そう。</p>",
+          "answer_html": "<p><strong>板書確認：</strong> 切片が整数で読み取れない直線の場合は、通る2点の座標から傾きを計算して式を求める。</p>"
+        },
+        "scene-practice": {
+          "problem_html": "<p><strong>【練習】</strong> 次の特徴をもつ直線の式を、$y=ax+b$ の形で答えなさい。</p><p>(1) $y$ 軸と点 $(0,\\ 2)$ で交わり、点 $(2,\\ 5)$ を通る直線</p><p>(2) $y$ 軸と点 $(0,\\ -4)$ で交わり、点 $(3,\\ -2)$ を通る直線</p>",
+          "hint_html": "<p>(1) 切片 $b=2$ で、$(0,\\ 2)$ から $(2,\\ 5)$ まで右へ $2$、上へ $3$ 進んでいるね。</p>",
+          "answer_html": "<p>(1) <strong>$y = \\dfrac{3}{2}x + 2$</strong> (2) <strong>$y = \\dfrac{2}{3}x - 4$</strong></p>"
         }
       }
     },
     {
       "hour": 3,
-      "pages": "p.75",
-      "topic": "連立方程式の解はどうなるかな？（変化の割合）",
+      "pages": "p.72",
+      "topic": "傾き（変化の割合）と通る1点から1次関数の式を求める",
       "scenes": {
         "scene-note": {
-          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 2元1次方程式のグラフは、その解を座標とする点の集合で、式を変形してできる1次関数のグラフになっていることをよう</p><p><strong>【単元】</strong> 3章 1次関数 ／ 連立方程式の解はどうなるかな？（教科書 p.75）</p><ul><li>連立方程式の解について調べるために、2元1次方程式の解を座標とする点をとって、どのようなグラフになるかを調べる。</li><li>2元1次方程式のグラフは、式を変形してできる1次関数のグラフになっていることを知る。</li><li>2元1次方程式のグラフを、式を変形して1次関数の傾きと切片を求めてかく。</li></ul><p><strong>【用語・記号】</strong> 方程式のグラフ</p></div>",
-          "hint_html": "<p>教科書 p.75 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
-          "answer_html": "<p><strong>学習目標：</strong>2元1次方程式のグラフは、その解を座標とする点の集合で、式を変形してできる1次関数のグラフになっていることを理解する。</p>"
+          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 「傾き $a$」と「通る1点」から式を求めよう。</p><p style='margin:3px 0;'>例：傾きが -2 で、点 (3, 1) を通る直線の式</p><p style='margin:3px 0;'>① 傾き $a = -2$ を代入：y = -2x + b とおく</p><p style='margin:3px 0;'>② 通る点 $x = 3$, $y = 1$ を代入して b を求める：</p><p style='margin:3px 0;'>$1 = -2 \\times 3 + b$ → $1 = -6 + b$ → $b = 7$</p><p style='margin:3px 0;'>③ 答え：y = -2x + 7</p><p><strong>【合言葉】</strong> 「傾き・変化の割合・平行な直線」はすべて $a$ を教えてくれている！</p></div>",
+          "hint_html": "<p>教科書 p.72 を参照し、「傾きが $-2$」「変化の割合が $-2$」「直線 $y=-2x+5$ に平行」はすべて同じ $a=-2$ を表すことを写そう。</p>",
+          "answer_html": "<p><strong>板書確認：</strong> 切片 $b=5$ と点 $(2,\\ 1)$ がわかっているときは、$y=ax+5$ に $x=2,\\ y=1$ を代入して $a=-2$ を求める。</p>"
+        },
+        "scene-practice": {
+          "problem_html": "<p><strong>【練習】</strong> 次の条件をみたす1次関数の式を求めなさい。</p><p>(1) グラフの傾きが $-3$ で、点 $(1,\\ 2)$ を通る。</p><p>(2) 変化の割合が $-1$ で、$x=-2$ のとき $y=-3$ である。</p><p>(3) グラフが直線 $y=2x+5$ に平行で、点 $(2,\\ 0)$ を通る。</p>",
+          "hint_html": "<p>(3) 直線 $y=2x+5$ に平行ということは、傾き $a=2$ だよ。</p>",
+          "answer_html": "<p>(1) <strong>$y = -3x + 5$</strong> (2) <strong>$y = -x - 5$</strong> (3) <strong>$y = 2x - 4$</strong></p>"
         }
       }
     },
     {
       "hour": 4,
-      "pages": "p.76～79",
-      "topic": "１　２元１次方程式のグラフ（変化の割合）",
+      "pages": "p.73",
+      "topic": "通る2点の座標から1次関数の式を求める（傾き計算と連立方程式）",
       "scenes": {
         "scene-note": {
-          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 2元1次方程式のグラフをかくことができる。また、2元1次方程式ax＋by＝cで、a＝0やb＝0の場合のグラフの特徴を理解し、グラフをかくことがよう</p><p><strong>【単元】</strong> 3章 1次関数 ／ １　２元１次方程式のグラフ（教科書 p.76～79）</p><ul><li>2元1次方程式のグラフを、グラフが通る2点の座標を求めてかく。</li><li>2元1次方程式ax＋by＝cで、a＝0や　b＝0の場合のグラフをかいて、その特徴を調べる。</li></ul></div>",
-          "hint_html": "<p>教科書 p.76～79 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
-          "answer_html": "<p><strong>学習目標：</strong>2元1次方程式のグラフをかくことができる。また、2元1次方程式ax＋by＝cで、a＝0やb＝0の場合のグラフの特徴を理解し、グラフをかくことができる。</p>"
+          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 「2点の座標」から1次関数の式を求めよう。</p><p style='margin:3px 0;'>例：2点 (2, 3), (5, 9) を通る直線の式</p><p style='margin:3px 0;'>方法1：先に傾き a を計算する</p><p style='margin:3px 0;'>$a = (9 - 3)/(5 - 2) = 6/3 = 2$ → y = 2x + b</p><p style='margin:3px 0;'>(2, 3)を代入：$3 = 2 \\times 2 + b$ → $b = -1$ → y = 2x - 1</p><p style='margin:3px 0;'>方法2：$y = ax + b$ に2点を代入して連立方程式</p><p style='margin:3px 0;'>⎧ 3 = 2a + b,  ⎩ 9 = 5a + b → $a = 2$, $b = -1$</p><p><strong>【合言葉】</strong> 傾き $a = \\dfrac{y_2 - y_1}{x_2 - x_1}$ を出せば、あとは1点のときと同じ！</p></div>",
+          "hint_html": "<p>教科書 p.73 を参照し、2点の座標から傾き $a$ を先に求める方法と、連立方程式を作って解く方法の両方を理解しよう。</p>",
+          "answer_html": "<p><strong>板書確認：</strong> 傾き $a$ を計算するときは、分子（$y$ の差）と分母（$x$ の差）のひく順番を必ずそろえる。</p>"
+        },
+        "scene-practice": {
+          "problem_html": "<p><strong>【練習】</strong> 次の条件をみたす1次関数の式を求めなさい。</p><p>(1) グラフが2点 $(-3,\\ 5)$、$(3,\\ -1)$ を通る。</p><p>(2) $x=2$ のとき $y=-3$、$x=4$ のとき $y=-9$ である。</p>",
+          "hint_html": "<p>(1) 傾き $a = \\dfrac{-1 - 5}{3 - (-3)} = \\dfrac{-6}{6} = -1$ になるよ。</p>",
+          "answer_html": "<p>(1) <strong>$y = -x + 2$</strong> (2) <strong>$y = -3x + 3$</strong></p>"
         }
       }
     },
     {
       "hour": 5,
-      "pages": "p.80～81",
-      "topic": "２　連立方程式とグラフ（変化の割合）",
+      "pages": "p.74",
+      "topic": "2節 1次関数の性質と調べ方 基本の問題（前半）",
       "scenes": {
         "scene-note": {
-          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 連立方程式の解が、2つの2元1次方程式のグラフの交点の座標であることを理解し、連立方程式の解をグラフをかいて求めたり、2直線の交点の座標を連立方程式を解いて求めたりよう</p><p><strong>【単元】</strong> 3章 1次関数 ／ ２　連立方程式とグラフ（教科書 p.80～81）</p><ul><li>連立方程式の解が、2つの2元1次方程式のグラフの交点の座標であることを確かめる。</li><li>連立方程式の解をグラフをかいて求めたり、2直線の交点の座標を連立方程式を解いて求めたりする。</li></ul></div>",
-          "hint_html": "<p>教科書 p.80～81 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
-          "answer_html": "<p><strong>学習目標：</strong>連立方程式の解が、2つの2元1次方程式のグラフの交点の座標であることを理解し、連立方程式の解をグラフをかいて求めたり、2直線の交点の座標を連立方程式を解いて求めたりすることができる。</p>"
+          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 文章から1次関数の式を立てる問題を確認しよう。</p><p style='margin:3px 0;'>水が 2L 入っている水そうに一定の割合で水を入れる</p><p style='margin:3px 0;'>3分後に水の量が 11L になったとき：</p><p style='margin:3px 0;'>① 1分あたりの増加量（変化の割合 a）：</p><p style='margin:3px 0;'>($11 - 2$) ÷ $3 = 9 \\div 3 = 3$ (L/分)</p><p style='margin:3px 0;'>② x分後の水の量 yL：y = 3x + 2</p><p><strong>【合言葉】</strong> 「最初の量 $2\\text{L}$」が切片 $b$、「$1$ 分あたりの増え方」が傾き $a$！</p></div>",
+          "hint_html": "<p>教科書 p.74 基本の問題 1〜3 を振り返り、文章中の数値から傾き $a$ と切片 $b$ を読み取る手順を整理しよう。</p>",
+          "answer_html": "<p><strong>板書確認：</strong> 変化の割合は $y=4x+1$ なら $4$、傾きと切片は $y=5x-3$ なら傾き $5$、切片 $-3$ である。</p>"
+        },
+        "scene-practice": {
+          "problem_html": "<p><strong>【練習】</strong> 水が $2\\text{L}$ 入っている水そうに一定の割合で水を入れたところ、$3$ 分後に水の量は $11\\text{L}$ になりました。</p><p>(1) $1$ 分間ごとに水の量は何 $\\text{L}$ ずつ増えましたか。</p><p>(2) 水を入れ始めてから $x$ 分後の水の量を $y\\text{L}$ として、$y$ を $x$ の式で表しなさい。</p>",
+          "hint_html": "<p>(1) $3$ 分間で増えた水の量は $11 - 2 = 9\\text{L}$ だね。</p>",
+          "answer_html": "<p>(1) <strong>$3\\text{L}$</strong> (2) <strong>$y = 3x + 2$</strong></p>"
         }
       }
     },
     {
       "hour": 6,
-      "pages": "p.82",
-      "topic": "基本の問題（変化の割合）",
+      "pages": "p.74",
+      "topic": "2節 1次関数の性質と調べ方 基本の問題（後半）",
       "scenes": {
         "scene-note": {
-          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 基本の問題の確認と演習</p><p><strong>【単元】</strong> 3章 1次関数 ／ 基本の問題（教科書 p.82）</p><ul><li>基本の問題の要点を確認する</li></ul></div>",
-          "hint_html": "<p>教科書 p.82 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
-          "answer_html": "<p><strong>学習目標：</strong>基本の問題の確認と演習</p>"
+          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 1次関数の式の決定の総復習をしよう。</p><p style='margin:3px 0;'>① 変化の割合が 2 で、$x = 1$ のとき $y = -1$</p><p style='margin:3px 0;'>y = 2x + b に代入 → $-1 = 2 + b$ → $b = -3$</p><p style='margin:3px 0;'>→ y = 2x - 3</p><p style='margin:3px 0;'>② 2点 (-3, 3), (3, 5) を通る直線</p><p style='margin:3px 0;'>$a = (5 - 3)$/{$3 - (-3)$} = $2/6 = 1/3$,  $b = 4$</p><p style='margin:3px 0;'>→ y = ($1/3$)$x + 4$</p><p><strong>【合言葉】</strong> 分数の傾きになっても計算手順はまったく同じ！</p></div>",
+          "hint_html": "<p>教科書 p.74 基本の問題 6 のように、傾きが分数 $\\dfrac{1}{3}$ になる場合も約分を丁寧に行って式を求めよう。</p>",
+          "answer_html": "<p><strong>板書確認：</strong> 求めた式にもう一方の点の座標を代入して成り立つか確かめると確実に検算できる。</p>"
+        },
+        "scene-practice": {
+          "problem_html": "<p><strong>【練習】</strong> 次の条件をみたす1次関数の式を求めなさい。</p><p>(1) 変化の割合が $2$ で、$x=1$ のとき $y=-1$ である。</p><p>(2) グラフが2点 $(-3,\\ 3)$、$(3,\\ 5)$ を通る。</p>",
+          "hint_html": "<p>(2) $x$ の増加量は $3 - (-3) = 6$、$y$ の増加量は $5 - 3 = 2$ だよ。</p>",
+          "answer_html": "<p>(1) <strong>$y = 2x - 3$</strong> (2) <strong>$y = \\dfrac{1}{3}x + 4$</strong></p>"
         }
       }
     }

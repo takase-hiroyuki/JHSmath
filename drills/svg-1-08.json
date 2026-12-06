@@ -2,66 +2,98 @@
   "unit_id": "svg-1-08",
   "grade": 1,
   "unit": "1章 正負の数",
-  "title": "分配法則",
+  "title": "四則の混じった計算と正負の数の利用",
+  "subtitle": "計算の順序・分配法則と、仮平均を使った平均の求め方を理解する",
   "total_hours": 5,
+  "stage_type": "jxg",
   "lessons": [
     {
       "hour": 1,
-      "pages": "p.54～55",
-      "topic": "４　数の範囲と四則（分配法則）",
+      "pages": "p.52",
+      "topic": "四則の混じった計算（累乗・かっこ・乗除優先）",
       "scenes": {
         "scene-note": {
-          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 数の範囲と四則計算の可能性について調べ、その関係を考えることがよう</p><p><strong>【単元】</strong> 1章 正負の数 ／ ４　数の範囲と四則（教科書 p.54～55）</p><ul><li>自然数どうしの加法、減法、乗法、除法の表を完成させるためには、どんな数が必要であるかを考える。</li><li>数の範囲とその範囲でいつでもできる四則について調べる。</li></ul></div>",
-          "hint_html": "<p>教科書 p.54～55 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
-          "answer_html": "<p><strong>学習目標：</strong>数の範囲と四則計算の可能性について調べ、その関係を考えることができる。</p>"
+          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 四則の混じった計算の順序を確認しよう。</p><p style='margin:3px 0;'>順序：① 累乗 → ② かっこ → ③ 乗除 → ④ 加減</p><p style='margin:3px 0;'>$18 \\div (-3)$² + (-4)</p><p style='margin:3px 0;'>= $18 \\div 9 + (-4)$ ← ① 累乗を先に</p><p style='margin:3px 0;'>= $2 + (-4)$    ← ③ わり算を先に</p><p style='margin:3px 0;'>= -2</p><p><strong>【合言葉】</strong> 累乗・かっこ・乗除が先、加減は最後！</p></div>",
+          "hint_html": "<p>加・減・乗・除をまとめて「四則」という。計算する順番に番号をつけて写そう。</p>",
+          "answer_html": "<p><strong>板書確認：</strong> $9+(-2)\\times 8$ で先に $9+(-2)$ を計算しないよう注意する。</p>"
+        },
+        "scene-practice": {
+          "problem_html": "<p><strong>【練習】</strong> 次の計算をしなさい。</p><p>(1) $5+2\\times(-3)$  (2) $14\\div(-5+3)$  (3) $8-(-4^2)\\div(-2)$</p>",
+          "hint_html": "<p>(3) $-4^2 = -16$ なので、$8 - (-16)\\div(-2) = 8 - 8$ となるよ。</p>",
+          "answer_html": "<p>(1) $5+(-6)=$ <strong>$-1$</strong> (2) $14\\div(-2)=$ <strong>$-7$</strong> (3) $8-8=$ <strong>$0$</strong></p>"
         }
       }
     },
     {
       "hour": 2,
-      "pages": "p.56",
-      "topic": "基本の問題（分配法則）",
+      "pages": "p.53",
+      "topic": "正負の数の分配法則",
       "scenes": {
         "scene-note": {
-          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 基本の問題の確認と演習</p><p><strong>【単元】</strong> 1章 正負の数 ／ 基本の問題（教科書 p.56）</p><ul><li>基本の問題の要点を確認する</li></ul></div>",
-          "hint_html": "<p>教科書 p.56 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
-          "answer_html": "<p><strong>学習目標：</strong>基本の問題の確認と演習</p>"
+          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 分配法則で計算をかんたんにしよう。</p><p style='margin:3px 0;'>($a + b$) × $c = a \\times c + b \\times c$</p><p style='margin:3px 0;'>① 広げる：($7/9 - 5/6$) × 18</p><p style='margin:3px 0;'>= $7/9 \\times 18 - 5/6 \\times 18 = 14 - 15 = -1$</p><p style='margin:3px 0;'>② まとめる：$92 \\times (-15) + 8 \\times (-15)$</p><p style='margin:3px 0;'>= ($92 + 8$)×(-15) = $100 \\times (-15) = -1500$</p><p><strong>【合言葉】</strong> かけて分けるも、共通因数でくくるも自由！</p></div>",
+          "hint_html": "<p>分数の通分をなくす「広げる使い方（赤）」と、キリのよい数を作る「まとめる使い方（青）」の両方を押さえよう。</p>",
+          "answer_html": "<p><strong>板書確認：</strong> $98\\times(-13) = (100-2)\\times(-13) = -1300+26 = -1274$ も分配法則の応用。</p>"
+        },
+        "scene-practice": {
+          "problem_html": "<p><strong>【練習】</strong> 分配法則を利用して、次の計算をしなさい。</p><p>(1) $(-24)\\times\\left(\\dfrac{5}{6}-\\dfrac{11}{8}\\right)$  (2) $9\\times 14 - 59\\times 14$  (3) $102\\times(-32)$</p>",
+          "hint_html": "<p>(2) $(9-59)\\times 14$ に、(3) $(100+2)\\times(-32)$ になおして計算しよう。</p>",
+          "answer_html": "<p>(1) $-20+33=$ <strong>$13$</strong> (2) $(-50)\\times 14=$ <strong>$-700$</strong> (3) $-3200-64=$ <strong>$-3264$</strong></p>"
         }
       }
     },
     {
       "hour": 3,
-      "pages": "p.57～58",
-      "topic": "身長の平均をくふうして求めてみよう（分配法則）",
+      "pages": "p.54〜56",
+      "topic": "数の範囲と四則（集合のひろがり）",
       "scenes": {
         "scene-note": {
-          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 正負の数を利用して、身長の平均をくふうして求める方法を考え、説明よう</p><p><strong>【単元】</strong> 1章 正負の数 ／ 身長の平均をくふうして求めてみよう（教科書 p.57～58）</p><ul><li>身長の平均を、基準を決めてくふうして求める方法を考え、説明する。</li><li>複数の考え方を比べて、似ているところやちがうところを話し合う。</li></ul></div>",
-          "hint_html": "<p>教科書 p.57～58 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
-          "answer_html": "<p><strong>学習目標：</strong>正負の数を利用して、身長の平均をくふうして求める方法を考え、説明することができる。</p>"
+          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 数の範囲と四則の可否をまとめよう。</p><svg viewBox='0 0 200 130' width='200' height='130' style='display:block;margin:6px auto;'><ellipse cx='100' cy='66' rx='90' ry='54' fill='none' stroke='#222' stroke-width='1.5'/><foreignObject x='-20.0' y='102.5' width='240' height='24' style='overflow:visible;'><div xmlns='http://www.w3.org/1999/xhtml' style='font-size:10px;line-height:1.2;color:#222;font-weight:bold;text-align:center;white-space:nowrap;'>数全体（分数・小数もOK → 四則すべて○）</div></foreignObject><ellipse cx='100' cy='58' rx='66' ry='38' fill='none' stroke='#1976d2' stroke-width='1.5'/><foreignObject x='-20.0' y='78.5' width='240' height='24' style='overflow:visible;'><div xmlns='http://www.w3.org/1999/xhtml' style='font-size:10px;line-height:1.2;color:#1976d2;font-weight:bold;text-align:center;white-space:nowrap;'>整数（負の整数・$0$ → 加・減・乗が○）</div></foreignObject><ellipse cx='100' cy='48' rx='40' ry='22' fill='none' stroke='#d32f2f' stroke-width='1.5'/><foreignObject x='-20.0' y='42.5' width='240' height='24' style='overflow:visible;'><div xmlns='http://www.w3.org/1999/xhtml' style='font-size:10px;line-height:1.2;color:#d32f2f;font-weight:bold;text-align:center;white-space:nowrap;'>自然数（加・乗のみ○）</div></foreignObject></svg><p><strong>【合言葉】</strong> 数の世界をひろげると計算がいつでもできる！</p></div>",
+          "hint_html": "<p>自然数 $\\subset$ 整数 $\\subset$ 数全体 の包含関係と、いつでも計算できる演算をベン図で写そう。</p>",
+          "answer_html": "<p><strong>板書確認：</strong> $0$ でわる除法はどの集合でも考えない。</p>"
+        },
+        "scene-practice": {
+          "problem_html": "<p><strong>【練習】</strong> 次の各集合の中で、いつでもできる計算（加法・減法・乗法・除法、ただし $0$ でわる除法は除く）をすべて答えなさい。</p><p>(1) 自然数の集合  (2) 整数の集合  (3) 数全体の集合</p>",
+          "hint_html": "<p>(2) 整数どうしでは $2\\div 3$ の答えが整数にならないため除法はできないね。</p>",
+          "answer_html": "<p>(1) <strong>加法・乗法</strong> (2) <strong>加法・減法・乗法</strong> (3) <strong>加法・減法・乗法・除法</strong></p>"
         }
       }
     },
     {
       "hour": 4,
-      "pages": "p.59",
-      "topic": "１　正負の数の利用（分配法則）",
+      "pages": "p.57〜59",
+      "topic": "4節 正負の数の利用（基準を使った平均の求め方）",
       "scenes": {
+        "scene-explore": {
+          "problem_html": "<p><strong>【課題】</strong> バレーボール選手 6 人の身長（$180, 177, 167, 176, 178, 172\\text{cm}$）の平均を、$177\\text{cm}$ を基準にして正負の数で求めよう。</p>",
+          "hint_html": "<p>$177\\text{cm}$ との差は順に $+3,\\ 0,\\ -10,\\ -1,\\ +1,\\ -5$ になるよ。これらの平均を $177$ にたそう。</p>",
+          "answer_html": "<p><strong>答え：</strong> 差の合計は $+3+0-10-1+1-5 = -12$、差の平均は $-12\\div 6 = -2$</p><p>よって平均身長は $177 + (-2) =$ <strong>$175\\text{cm}$</strong></p>"
+        },
         "scene-note": {
-          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 身のまわりの問題を、正負の数を利用して解決よう</p><p><strong>【単元】</strong> 1章 正負の数 ／ １　正負の数の利用（教科書 p.59）</p><ul><li>正負の数を利用して、売れたパンの個数の平均をくふうして求める。</li><li>正負の数で表された前の地点との標高差をもとにして、基準の位置との標高のちがいを調べる。</li></ul></div>",
-          "hint_html": "<p>教科書 p.59 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
-          "answer_html": "<p><strong>学習目標：</strong>身のまわりの問題を、正負の数を利用して解決することができる。</p>"
+          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 基準との差を使って平均をくふうして求めよう。</p><p style='margin:3px 0;'>平均 ＝ 基準 ＋ (基準との差の平均)</p><p style='margin:3px 0;'>例：基準 177cm との差（6人）</p><p style='margin:3px 0;'>(+3) + $0 + (-10) + (-1) + (+1) + (-5) = -12$</p><p style='margin:3px 0;'>差の平均：$-12 \\div 6$ = -2cm</p><p style='margin:3px 0;'>平均身長 = $177 + (-2)$ = 175cm</p><p><strong>【合言葉】</strong> 基準を決めて、正負の差で打ち消し合う！</p></div>",
+          "hint_html": "<p>大きな数をそのまま全部たす代わりに、基準との「ちがい」の平均を求める公式を写そう。</p>",
+          "answer_html": "<p><strong>板書確認：</strong> 基準はデータの真ん中あたりのキリのよい数（例：$175\\text{cm}$ や $100$ 個）に自分で決めてよい。</p>"
+        },
+        "scene-practice": {
+          "problem_html": "<p><strong>【練習】</strong> 月〜金曜日のパンの販売数（$125,\\ 93,\\ 89,\\ 107,\\ 91$ 個）の平均を、$100$ 個を基準にして求めなさい。</p>",
+          "hint_html": "<p>$100$ との差は $+25,\\ -7,\\ -11,\\ +7,\\ -9$。$-7$ と $+7$ が打ち消し合うね。</p>",
+          "answer_html": "<p>差の合計は $+25-7-11+7-9 = +5$、差の平均は $5\\div 5 = +1$</p><p>よって平均は $100 + 1 =$ <strong>$101$ 個</strong></p>"
         }
       }
     },
     {
       "hour": 5,
       "pages": "p.60",
-      "topic": "章の問題Ａ（分配法則）",
+      "topic": "1章 正負の数 章の問題 A（総まとめ）",
       "scenes": {
         "scene-note": {
-          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 章の問題Ａの確認と演習</p><p><strong>【単元】</strong> 1章 正負の数 ／ 章の問題Ａ（教科書 p.60）</p><ul><li>章の問題Ａの要点を確認する</li></ul></div>",
-          "hint_html": "<p>教科書 p.60 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
-          "answer_html": "<p><strong>学習目標：</strong>章の問題Ａの確認と演習</p>"
+          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 1章「正負の数」の重要ポイントを確認しよう。</p><p style='margin:3px 0;'>① 基準との差：平均70点で -15 → 55点</p><p style='margin:3px 0;'>② 絶対値3未満の整数：-2, -1, 0, 1, 2</p><p style='margin:3px 0;'>③ (-2)⁴ = +16 ／ -2⁴ = -16</p><p style='margin:3px 0;'>④ 反例：$3 + (-5) = -2$（負の数を加えると減る）</p><p><strong>【合言葉】</strong> 符号・累乗・反例の3つを確実に！</p></div>",
+          "hint_html": "<p>章の問題 A でよく出題される4つの定番パターンを1枚のカードにまとめておこう。</p>",
+          "answer_html": "<p><strong>板書確認：</strong> 「$3$ に整数を加えると $3$ より大きくなる」は、負の整数や $0$ を加える場合が反例になる。</p>"
+        },
+        "scene-practice": {
+          "problem_html": "<p><strong>【練習】</strong> 次の問いに答えなさい。</p><p>(1) 絶対値が $3$ より小さい整数を、小さいほうから順にすべて書きなさい。</p><p>(2) $(-4)^2\\times(-5)$ を計算しなさい。</p><p>(3) $15+(-10)\\div(-2)$ を計算しなさい。</p>",
+          "hint_html": "<p>(1) 「$3$ より小さい」なので、$-3$ と $+3$ は入らないよ。</p>",
+          "answer_html": "<p>(1) <strong>$-2,\\ -1,\\ 0,\\ 1,\\ 2$</strong> (2) $16\\times(-5)=$ <strong>$-80$</strong> (3) $15+5=$ <strong>$20$</strong></p>"
         }
       }
     }

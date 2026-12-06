@@ -3,41 +3,58 @@
   "grade": 2,
   "unit": "4章 平行と合同",
   "title": "同位角と錯角",
+  "subtitle": "同位角・錯角の意味と平行線の性質・条件、三角形の内角と外角の性質、補助線を用いた角の求め方を身につける",
   "total_hours": 3,
+  "stage_type": "jxg",
   "lessons": [
     {
       "hour": 1,
-      "pages": "p.102～106",
-      "topic": "１　平行線と角（同位角と錯角）",
+      "pages": "p.103〜104",
+      "topic": "同位角・錯角と平行線の性質・平行線になる条件",
       "scenes": {
         "scene-note": {
-          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 三角形の内角の和が180゜であることを、論理的に筋道を立てて説明よう</p><p><strong>【単元】</strong> 4章 平行と合同 ／ １　平行線と角（教科書 p.102～106）</p><ul><li>三角形の内角の和が180゜であることを、平行線の性質をもとにして説明する。</li><li>証明の意味を知る。</li><li>三角形の外角は、となり合わない2つの内角の和に等しいことを見いだす。</li><li>三角形の内角、外角の性質や多角形の内角の和、外角の和の性質を利用して、角の大きさを求める。</li></ul><p><strong>【用語・記号】</strong> 証明</p></div>",
-          "hint_html": "<p>教科書 p.102～106 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
-          "answer_html": "<p><strong>学習目標：</strong>三角形の内角の和が180゜であることを、論理的に筋道を立てて説明することができる。</p>"
+          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 「同位角」「錯角」と平行線の性質・条件を覚えよう。</p><p style='margin:3px 0;'>a</p><p style='margin:3px 0;'>b</p><p style='margin:3px 0;'>c</p><p style='margin:3px 0;'>a と b：同位角</p><p style='margin:3px 0;'>a と c：錯角(Z形)</p><p style='margin:3px 0;'>ℓ // m ⇔ 同位角が等しい、または 錯角が等しい</p><p style='margin:3px 0;'>※錯角（または同位角）が等しければ 2直線は平行！</p><p><strong>【合言葉】</strong> 平行線なら「同位角も錯角も等しい」、逆も成り立つ！</p></div>",
+          "hint_html": "<p>教科書 p.103〜104 を参照し、同位角・錯角の位置と、「平行線の性質」「平行線になるための条件」の両方を写そう。</p>",
+          "answer_html": "<p><strong>板書確認：</strong> 錯角が等しいことがわかれば、平行線になるための条件より2直線は平行といえる。</p>"
+        },
+        "scene-practice": {
+          "problem_html": "<p><strong>【練習】</strong> $2$ 直線 $\\ell,\\ m$ に $1$ つの直線 $n$ が交わるとき、次の問いに答えなさい。</p><p>(1) $\\ell // m$ で、ある同位角が $50^\\circ$ のとき、その錯角の大きさは何度ですか。</p><p>(2) $2$ 直線の錯角が等しいとき、その $2$ 直線についてどんなことがいえますか。</p>",
+          "hint_html": "<p>(1) $\\ell // m$ なら、同位角も錯角も等しくなるよ。</p>",
+          "answer_html": "<p>(1) <strong>$50^\\circ$</strong> (2) <strong>その $2$ 直線は平行である</strong>（$\\ell // m$）</p>"
         }
       }
     },
     {
       "hour": 2,
-      "pages": "p.107～109",
-      "topic": "角の大きさを求める方法を考えてみよう（同位角と錯角）",
+      "pages": "p.105〜106",
+      "topic": "三角形の内角と外角の性質・証明の意味",
       "scenes": {
         "scene-note": {
-          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 角の大きさの求め方を、補助線や根拠となる図形の性質を明らかにして説明よう</p><p><strong>【単元】</strong> 4章 平行と合同 ／ 角の大きさを求める方法を考えてみよう（教科書 p.107～109）</p><ul><li>平行線と折れ線の角の大きさの求め方を考え、図にかき加えた線や、根拠となる図形の性質を明らかにして説明する。</li></ul></div>",
-          "hint_html": "<p>教科書 p.107～109 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
-          "answer_html": "<p><strong>学習目標：</strong>角の大きさの求め方を、補助線や根拠となる図形の性質を明らかにして説明することができる。</p>"
+          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 平行線から「三角形の内角と外角の性質」を証明しよう。</p><svg viewBox='0 0 200 130' width='200' height='130' style='display:block;margin:6px auto;'><polygon points='52,88 86,28 116,88' fill='none' stroke='#222' stroke-width='1.5'/><line x1='52' y1='88' x2='168' y2='88' stroke='#222' stroke-width='1.5'/><line x1='86' y1='28' x2='146' y2='88' stroke='#1976d2' stroke-width='1.2' stroke-dasharray='3,2'/><foreignObject x='-34.0' y='36.5' width='240' height='24' style='overflow:visible;'><div xmlns='http://www.w3.org/1999/xhtml' style='font-size:10px;line-height:1.2;color:#1976d2;font-weight:bold;text-align:center;white-space:nowrap;'>$a$</div></foreignObject><foreignObject x='65.0' y='72.5' width='240' height='24' style='overflow:visible;'><div xmlns='http://www.w3.org/1999/xhtml' style='font-size:10px;line-height:1.2;color:#d32f2f;font-weight:bold;text-align:left;white-space:nowrap;'>$b$</div></foreignObject><foreignObject x='108.0' y='72.5' width='240' height='24' style='overflow:visible;'><div xmlns='http://www.w3.org/1999/xhtml' style='font-size:10px;line-height:1.2;color:#222;font-weight:bold;text-align:left;white-space:nowrap;'>$c$</div></foreignObject><foreignObject x='122.0' y='72.5' width='240' height='24' style='overflow:visible;'><div xmlns='http://www.w3.org/1999/xhtml' style='font-size:10px;line-height:1.2;color:#1976d2;font-weight:bold;text-align:left;white-space:nowrap;'>$a'$</div></foreignObject><foreignObject x='138.0' y='72.5' width='240' height='24' style='overflow:visible;'><div xmlns='http://www.w3.org/1999/xhtml' style='font-size:10px;line-height:1.2;color:#d32f2f;font-weight:bold;text-align:left;white-space:nowrap;'>$b'$</div></foreignObject><foreignObject x='152.0' y='24.5' width='240' height='24' style='overflow:visible;'><div xmlns='http://www.w3.org/1999/xhtml' style='font-size:10px;line-height:1.2;color:#222;font-weight:bold;text-align:left;white-space:nowrap;'>① 内角の和 ＝ $180^\\circ$</div></foreignObject><foreignObject x='152.0' y='46.5' width='240' height='24' style='overflow:visible;'><div xmlns='http://www.w3.org/1999/xhtml' style='font-size:10px;line-height:1.2;color:#d32f2f;font-weight:bold;text-align:left;white-space:nowrap;'>② 外角 ＝ となり</div></foreignObject><foreignObject x='152.0' y='60.5' width='240' height='24' style='overflow:visible;'><div xmlns='http://www.w3.org/1999/xhtml' style='font-size:10px;line-height:1.2;color:#d32f2f;font-weight:bold;text-align:left;white-space:nowrap;'>合わない$2$内角の和</div></foreignObject><foreignObject x='152.0' y='79.5' width='240' height='24' style='overflow:visible;'><div xmlns='http://www.w3.org/1999/xhtml' style='font-size:9px;line-height:1.2;color:#1976d2;font-weight:normal;text-align:left;white-space:nowrap;'>($a + b$ に等しい)</div></foreignObject><foreignObject x='-20.0' y='106.5' width='240' height='24' style='overflow:visible;'><div xmlns='http://www.w3.org/1999/xhtml' style='font-size:10px;line-height:1.2;color:#222;font-weight:bold;text-align:center;white-space:nowrap;'>根拠をもとに筋道立てて示すこと ＝「証明」</div></foreignObject></svg><p><strong>【合言葉】</strong> 三角形の外角は「遠い $2$ つの内角のたし算」！</p></div>",
+          "hint_html": "<p>教科書 p.105〜106 を参照し、辺 $AB$ に平行な線を引いて同位角・錯角を移す証明と、三角形の外角の性質を写そう。</p>",
+          "answer_html": "<p><strong>板書確認：</strong> $44^\\circ$ と $\\angle x$ を内角にもつ三角形の外角が $131^\\circ$ のとき、$44^\\circ + \\angle x = 131^\\circ$ より $\\angle x = 87^\\circ$ となる。</p>"
+        },
+        "scene-practice": {
+          "problem_html": "<p><strong>【練習】</strong> 次の $\\angle x$ の大きさを求めなさい。</p><p>(1) $\\triangle ABC$ の $2$ つの内角が $73^\\circ$ と $58^\\circ$ のとき、残りの内角 $\\angle x$ の大きさ</p><p>(2) 三角形の $1$ つの内角が $44^\\circ$ で、そのとなりにない外角が $131^\\circ$ のとき、もう $1$ つの内角 $\\angle x$ の大きさ</p>",
+          "hint_html": "<p>(1) $180^\\circ - (73^\\circ + 58^\\circ)$ で求めよう。(2) $44^\\circ + \\angle x = 131^\\circ$ になるね。</p>",
+          "answer_html": "<p>(1) <strong>$49^\\circ$</strong> (2) <strong>$87^\\circ$</strong></p>"
         }
       }
     },
     {
       "hour": 3,
-      "pages": "p.110",
-      "topic": "基本の問題（同位角と錯角）",
+      "pages": "p.107〜110",
+      "topic": "補助線を使った角の求め方と2節 基本の問題",
       "scenes": {
         "scene-note": {
-          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 基本の問題の確認と演習</p><p><strong>【単元】</strong> 4章 平行と合同 ／ 基本の問題（教科書 p.110）</p><ul><li>基本の問題の要点を確認する</li></ul></div>",
-          "hint_html": "<p>教科書 p.110 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
-          "answer_html": "<p><strong>学習目標：</strong>基本の問題の確認と演習</p>"
+          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 「補助線」をひいて角の大きさを求めよう。</p><svg viewBox='0 0 200 130' width='200' height='130' style='display:block;margin:6px auto;'><line x1='24' y1='26' x2='176' y2='26' stroke='#222' stroke-width='1.5'/><line x1='24' y1='86' x2='176' y2='86' stroke='#222' stroke-width='1.5'/><line x1='24' y1='56' x2='176' y2='56' stroke='#d32f2f' stroke-width='1.5' stroke-dasharray='4,2'/><polyline points='48,26 108,56 154,86' fill='none' stroke='#1976d2' stroke-width='1.5'/><foreignObject x='58.0' y='12.5' width='240' height='24' style='overflow:visible;'><div xmlns='http://www.w3.org/1999/xhtml' style='font-size:10px;line-height:1.2;color:#222;font-weight:normal;text-align:left;white-space:nowrap;'>$60^\\circ$</div></foreignObject><foreignObject x='144.0' y='72.5' width='240' height='24' style='overflow:visible;'><div xmlns='http://www.w3.org/1999/xhtml' style='font-size:10px;line-height:1.2;color:#222;font-weight:normal;text-align:left;white-space:nowrap;'>$50^\\circ$</div></foreignObject><foreignObject x='92.0' y='40.5' width='240' height='24' style='overflow:visible;'><div xmlns='http://www.w3.org/1999/xhtml' style='font-size:10px;line-height:1.2;color:#d32f2f;font-weight:bold;text-align:left;white-space:nowrap;'>$60^\\circ$</div></foreignObject><foreignObject x='122.0' y='40.5' width='240' height='24' style='overflow:visible;'><div xmlns='http://www.w3.org/1999/xhtml' style='font-size:10px;line-height:1.2;color:#d32f2f;font-weight:bold;text-align:left;white-space:nowrap;'>$50^\\circ$</div></foreignObject><foreignObject x='164.0' y='43.5' width='240' height='24' style='overflow:visible;'><div xmlns='http://www.w3.org/1999/xhtml' style='font-size:9px;line-height:1.2;color:#d32f2f;font-weight:bold;text-align:left;white-space:nowrap;'>補助線</div></foreignObject><foreignObject x='-20.0' y='101.5' width='240' height='24' style='overflow:visible;'><div xmlns='http://www.w3.org/1999/xhtml' style='font-size:11px;line-height:1.2;color:#d32f2f;font-weight:bold;text-align:center;white-space:nowrap;'>$\\angle x = 60^\\circ + 50^\\circ = 110^\\circ$</div></foreignObject><foreignObject x='-20.0' y='116.5' width='240' height='24' style='overflow:visible;'><div xmlns='http://www.w3.org/1999/xhtml' style='font-size:9px;line-height:1.2;color:#222;font-weight:normal;text-align:center;white-space:nowrap;'>平行線をひくと錯角・同位角が使える！</div></foreignObject></svg><p><strong>【合言葉】</strong> 折れ曲がった角は、頂点を通る「平行な補助線」をひく！</p></div>",
+          "hint_html": "<p>教科書 p.107〜110 を参照し、性質を使いやすくするために図にかき加える線を「補助線」ということと、平行線の錯角で角を移す考え方を写そう。</p>",
+          "answer_html": "<p><strong>板書確認：</strong> p.110 2番(1)では $\\ell // m$ のとき同位角で $\\angle x = 60^\\circ$、2番(2)では $40^\\circ$ の同位角（$40^\\circ$）と $\\angle x$ が一直線上の角になるため $\\angle x = 140^\\circ$ となる。</p>"
+        },
+        "scene-practice": {
+          "problem_html": "<p><strong>【練習】</strong> 平行な $2$ 直線 $\\ell,\\ m$ の間に点 $P$ があり、上側の直線 $\\ell$ との角が $60^\\circ$、下側の直線 $m$ との角が $50^\\circ$ になるように折れ線を作るとき、点 $P$ の角 $\\angle x$ の大きさを求めなさい。</p>",
+          "hint_html": "<p>点 $P$ を通り $\\ell,\\ m$ に平行な補助線をひくと、$\u0007ngle x$ が $60^\\circ$ と $50^\\circ$ の錯角に分かれるよ。</p>",
+          "answer_html": "<p><strong>$110^\\circ$</strong></p>"
         }
       }
     }

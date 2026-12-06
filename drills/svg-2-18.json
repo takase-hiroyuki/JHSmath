@@ -11,9 +11,9 @@
       "topic": "テープを重ねてできる図形は？（平行四辺形の性質と条件）",
       "scenes": {
         "scene-note": {
-          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 平行四辺形の定義と性質をよう</p><p><strong>【単元】</strong> 5章 三角形と四角形 ／ テープを重ねてできる図形は？（教科書 p.139）</p><ul><li>2つのテープが重なる部分の四角形は、どんな四角形になるかを調べる。</li><li>平行四辺形の定義と性質を確認する。</li></ul><p><strong>【用語・記号】</strong> 対辺、対角、□ABCD</p></div>",
-          "hint_html": "<p>教科書 p.139 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
-          "answer_html": "<p><strong>学習目標：</strong>平行四辺形の定義と性質を理解する。</p>"
+          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 平行四辺形の「定義」と記号 $\\square ABCD$ の表し方を確認しよう。</p><p style='margin:3px 0;'>平行四辺形の定義：2組の向かい合う辺が</p><p style='margin:3px 0;'>それぞれ平行な四角形（AB//DC, AD//BC）</p><p style='margin:3px 0;'>表し方：記号 □ を用いて □ABCD と書く</p><p style='margin:3px 0;'>2本のテープが重なる部分（p.139）：</p><p style='margin:3px 0;'>テープの対辺が平行 → 重なる四角形は平行四辺形</p><p style='margin:3px 0;'>※「対辺」「対角」の意味もあわせて確認しよう</p><p><strong>【合言葉】</strong> 「2組の対辺がそれぞれ平行」が平行四辺形の定義！</p></div>",
+          "hint_html": "<p>教科書 p.139〜140 を参照し、平行四辺形の定義と「対辺」「対角」、記号 $\\square ABCD$ の書き方を写そう。</p>",
+          "answer_html": "<p><strong>板書確認：</strong> 四角形 $ABCD$ で $AB // DC$、$AD // BC$ であるとき、$\\square ABCD$ は平行四辺形である。</p>"
         }
       }
     },
@@ -23,9 +23,9 @@
       "topic": "１　平行四辺形の性質（平行四辺形の性質と条件）",
       "scenes": {
         "scene-note": {
-          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 平行四辺形の性質を証明よう</p><p><strong>【単元】</strong> 5章 三角形と四角形 ／ １　平行四辺形の性質（教科書 p.140～142）</p><ul><li>平行四辺形の性質を証明する。</li></ul></div>",
-          "hint_html": "<p>教科書 p.140～142 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
-          "answer_html": "<p><strong>学習目標：</strong>平行四辺形の性質を証明することができる。</p>"
+          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 平行四辺形の「対辺」「対角」の性質を証明しよう。</p><p style='margin:3px 0;'>平行四辺形の性質（定理）：</p><p style='margin:3px 0;'>① 2組の対辺はそれぞれ等しい（$AB=DC$, $AD=BC$）</p><p style='margin:3px 0;'>② 2組の対角はそれぞれ等しい（∠A=∠C, ∠B=∠D）</p><p style='margin:3px 0;'>証明のすじ道（対角線 AC をひく）：</p><p style='margin:3px 0;'>平行線の錯角2組＋共通な辺 AC → 1辺と両端の角</p><p style='margin:3px 0;'>⇒ △ABC ≡ △CDA ⇒ 対辺・対角がそれぞれ等しい</p><p><strong>【合言葉】</strong> 対角線を1本ひいて「錯角＋共通な辺」で合同へ！</p></div>",
+          "hint_html": "<p>教科書 p.140〜142 を参照し、対角線 $AC$ をひいて $\\triangle ABC \\equiv \\triangle CDA$ を示し、対辺・対角の性質を導く証明を写そう。</p>",
+          "answer_html": "<p><strong>板書確認：</strong> 平行四辺形では、定義（2組の対辺が平行）から、2組の対辺・2組の対角がそれぞれ等しいことが証明できる。</p>"
         }
       }
     },
@@ -35,9 +35,9 @@
       "topic": "１　平行四辺形の性質（平行四辺形の性質と条件）",
       "scenes": {
         "scene-note": {
-          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 平行四辺形の性質を利用して、図形の性質を証明よう</p><p><strong>【単元】</strong> 5章 三角形と四角形 ／ １　平行四辺形の性質（教科書 p.140～142）</p><ul><li>平行四辺形の性質を利用して、図形の性質を証明する。</li><li>証明のための図をかいて、どんな図でも証明できていることを確認する。</li></ul></div>",
-          "hint_html": "<p>教科書 p.140～142 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
-          "answer_html": "<p><strong>学習目標：</strong>平行四辺形の性質を利用して、図形の性質を証明することができる。</p>"
+          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 平行四辺形の「対角線」の性質を証明し、図形の性質を導こう。</p><p style='margin:3px 0;'>平行四辺形の性質（定理 ③）：</p><p style='margin:3px 0;'>③ 対角線はそれぞれの中点で交わる（$OA=OC$, $OB=OD$）</p><p style='margin:3px 0;'>証明のポイント（△ABO と △CDO に着目）：</p><p style='margin:3px 0;'>$AB=CD$（対辺）と平行線の錯角2組が等しい</p><p style='margin:3px 0;'>⇒ 1組の辺とその両端の角が等しく △ABO ≡ △CDO</p><p style='margin:3px 0;'>※3つの性質を使って辺の長さや角の大きさを求める</p><p><strong>【合言葉】</strong> 平行四辺形の3大性質は「対辺」「対角」「対角線の中点」！</p></div>",
+          "hint_html": "<p>教科書 p.140〜142 を参照し、対角線がそれぞれの中点で交わる証明と、3つの性質のまとめを写そう。</p>",
+          "answer_html": "<p><strong>板書確認：</strong> 平行四辺形の性質①2組の対辺が等しい、②2組の対角が等しい、③対角線がそれぞれの中点で交わる、の3つを根拠に利用できる。</p>"
         }
       }
     },
@@ -47,9 +47,9 @@
       "topic": "２　平行四辺形になるための条件（平行四辺形の性質と条件）",
       "scenes": {
         "scene-note": {
-          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 具体的な事象を考察することを通して、平行四辺形になるための条件を証明よう</p><p><strong>【単元】</strong> 5章 三角形と四角形 ／ ２　平行四辺形になるための条件（教科書 p.143～147）</p><ul><li>ロボットが動くようすから、その仕組みについて考察する。</li><li>2組の対辺がそれぞれ等しい四角形は、平行四辺形であることを証明する。</li></ul></div>",
-          "hint_html": "<p>教科書 p.143～147 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
-          "answer_html": "<p><strong>学習目標：</strong>具体的な事象を考察することを通して、平行四辺形になるための条件を証明することができる。</p>"
+          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 四角形が「平行四辺形になるための条件」の成り立つわけを証明しよう。</p><p style='margin:3px 0;'>逆の証明：性質から定義（2組の対辺が平行）を導く</p><p style='margin:3px 0;'>例：2組の対辺がそれぞれ等しい四角形（p.143）</p><p style='margin:3px 0;'>対角線 AC で △ABC ≡ △CDA（3組の辺が等しい）</p><p style='margin:3px 0;'>→ 錯角 ∠BAC=∠DCA, ∠ACB=∠CAD が等しい</p><p style='margin:3px 0;'>⇒ AB // DC, AD // BC → 平行四辺形！</p><p style='margin:3px 0;'>※錯角・同位角が等しいことを使って平行を示す</p><p><strong>【合言葉】</strong> 「錯角・同位角が等しい → 2組の対辺が平行」で平行四辺形へ！</p></div>",
+          "hint_html": "<p>教科書 p.143〜147 を参照し、2組の対辺がそれぞれ等しい四角形が平行四辺形になる証明の組み立てを写そう。</p>",
+          "answer_html": "<p><strong>板書確認：</strong> 平行四辺形になることを証明するには、定義である「2組の対辺がそれぞれ平行」か、平行四辺形になる条件のどれかを導けばよい。</p>"
         }
       }
     },
@@ -59,9 +59,9 @@
       "topic": "２　平行四辺形になるための条件（平行四辺形の性質と条件）",
       "scenes": {
         "scene-note": {
-          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 平行四辺形の性質の逆を証明することを通して、平行四辺形になるための条件、を見いだすことがよう</p><p><strong>【単元】</strong> 5章 三角形と四角形 ／ ２　平行四辺形になるための条件（教科書 p.143～147）</p><ul><li>2組の対角がそれぞれ等しい四角形は、平行四辺形であることを証明する。</li><li>対角線がそれぞれの中点で交わる四角形は、平行四辺形であることを証明する。</li></ul></div>",
-          "hint_html": "<p>教科書 p.143～147 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
-          "answer_html": "<p><strong>学習目標：</strong>平行四辺形の性質の逆を証明することを通して、平行四辺形になるための条件、を見いだすことができる。</p>"
+          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 「平行四辺形になるための5つの条件」を整理して覚えよう。</p><p style='margin:3px 0;'>平行四辺形になるための条件（5つ）：</p><p style='margin:3px 0;'>① 2組の対辺がそれぞれ平行である（定義）</p><p style='margin:3px 0;'>② 2組の対辺がそれぞれ等しい</p><p style='margin:3px 0;'>③ 2組の対角がそれぞれ等しい</p><p style='margin:3px 0;'>④ 対角線がそれぞれの中点で交わる</p><p style='margin:3px 0;'>⑤ 1組の対辺が平行でその長さが等しい</p><p style='margin:3px 0;'>※⑤は特に証明問題でよく使う重要条件！</p><p><strong>【合言葉】</strong> 定義＋3性質＋「1組の対辺が平行で等しい」の合計5つ！</p></div>",
+          "hint_html": "<p>教科書 p.143〜147 を参照し、平行四辺形になるための5つの条件（特に5つ目の条件）を整理して写そう。</p>",
+          "answer_html": "<p><strong>板書確認：</strong> 四角形 $ABCD$ で $AD // BC$ かつ $AD = BC$ がいえれば、5つ目の条件「1組の対辺が平行でその長さが等しい」から平行四辺形と結論づけられる。</p>"
         }
       }
     },
@@ -71,9 +71,9 @@
       "topic": "２　平行四辺形になるための条件（平行四辺形の性質と条件）",
       "scenes": {
         "scene-note": {
-          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 平行四辺形になるための条件を証明よう</p><p><strong>【単元】</strong> 5章 三角形と四角形 ／ ２　平行四辺形になるための条件（教科書 p.143～147）</p><ul><li>あたえられた手順でノートに図をかくと、どんな四角形になるかを考える。</li><li>1組の対辺が平行でその長さが等しい四角形は、平行四辺形であることを証明する。</li><li>平行四辺形になるための条件を確認する。</li></ul></div>",
-          "hint_html": "<p>教科書 p.143～147 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
-          "answer_html": "<p><strong>学習目標：</strong>平行四辺形になるための条件を証明することができる。</p>"
+          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 「平行四辺形になるための条件」を利用して、図形の性質を証明しよう。</p><p style='margin:3px 0;'>証明の型（p.146 例1：□EBFD が平行四辺形）</p><p style='margin:3px 0;'>Step1：もとの □ABCD の性質から平行・長さを取り出す</p><p style='margin:3px 0;'>Step2：等式の性質（$BE = BC - EC$ 等）で長さを比べる</p><p style='margin:3px 0;'>Step3：5つの条件のどれにあてはまるか明記する</p><p style='margin:3px 0;'>⇒ 1組の対辺が平行でその長さが等しい → 平行四辺形</p><p style='margin:3px 0;'>※対角線の中点（④）を使う証明も同様に組み立てる</p><p><strong>【合言葉】</strong> 狙う条件を1つ決め、仮定から必要な辺や角をそろえて証明！</p></div>",
+          "hint_html": "<p>教科書 p.143〜147 を参照し、もとの平行四辺形の性質と等式の性質を組み合わせて新しい平行四辺形を証明する手順を写そう。</p>",
+          "answer_html": "<p><strong>板書確認：</strong> $\\square ABCD$ で $AE=CF$ のとき、$AD // BC$ より $ED // BF$、さらに $AD=BC$ から $ED=BF$ を導けば、1組の対辺が平行で等しいことが示せる。</p>"
         }
       }
     },
@@ -83,9 +83,9 @@
       "topic": "２　平行四辺形になるための条件（平行四辺形の性質と条件）",
       "scenes": {
         "scene-note": {
-          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 平行四辺形になるための条件を利用して図形の性質を証明したり、その証明を振り返って統合的・発展的に考えたりよう</p><p><strong>【単元】</strong> 5章 三角形と四角形 ／ ２　平行四辺形になるための条件（教科書 p.143～147）</p><ul><li>平行四辺形になるための条件を利用して、図形の性質を証明する。</li><li>平行四辺形になるための条件を利用した証明を振り返って、統合的</li><li>発展的に考える。</li></ul></div>",
-          "hint_html": "<p>教科書 p.143～147 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
-          "answer_html": "<p><strong>学習目標：</strong>平行四辺形になるための条件を利用して図形の性質を証明したり、その証明を振り返って統合的・発展的に考えたりすることができる。</p>"
+          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 証明を振り返り、条件を変えた場合でも成り立つ性質を統合的に考えよう。</p><p style='margin:3px 0;'>証明の振り返り（p.147）：点を延長線上に移すと？</p><p style='margin:3px 0;'>・点 E, F が辺の延長線上にあっても同じ手順で証明可</p><p style='margin:3px 0;'>・対角線上の点（$BE = DF$）でも同じ根拠が使える</p><p style='margin:3px 0;'>見方・考え方：共通の根拠を見いだす</p><p style='margin:3px 0;'>図の形が変わっても「対角線がそれぞれの中点で交わる」</p><p style='margin:3px 0;'>などの共通の性質を使えば同じように証明できる</p><p><strong>【合言葉】</strong> 図が変わっても「使える同じ条件・根拠」を見つけて統合的にとらえよう！</p></div>",
+          "hint_html": "<p>教科書 p.143〜147 を参照し、点の位置を動かした場合でも同じ根拠を用いて平行四辺形であることを証明できる理由を整理しよう。</p>",
+          "answer_html": "<p><strong>板書確認：</strong> 対角線 $AC, BD$ の交点を $O$ とすると、$OA=OC$、$OB=OD$ から $OE=OF$ を導くことで、点が辺の内部でも延長線上でも統一的に証明できる。</p>"
         }
       }
     },
@@ -95,9 +95,9 @@
       "topic": "３　特別な平行四辺形（平行四辺形の性質と条件）",
       "scenes": {
         "scene-note": {
-          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 長方形、ひし形、正方形の定義やそれらと平行四辺形との相互関係をよう</p><p><strong>【単元】</strong> 5章 三角形と四角形 ／ ３　特別な平行四辺形（教科書 p.148～150）</p><ul><li>2つのテープの重なる部分が長方形やひし形、正方形になるのはどんなときかを考える。</li><li>長方形、ひし形、正方形の定義をもとにして、それらが平行四辺形であることを証明する。</li></ul></div>",
-          "hint_html": "<p>教科書 p.148～150 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
-          "answer_html": "<p><strong>学習目標：</strong>長方形、ひし形、正方形の定義やそれらと平行四辺形との相互関係を理解する。</p>"
+          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 長方形・ひし形・正方形の「定義」と、平行四辺形との関係を調べよう。</p><p style='margin:3px 0;'>・長方形：4つの角がすべて等しい四角形（各90°）</p><p style='margin:3px 0;'>・ひし形：4つの辺がすべて等しい四角形</p><p style='margin:3px 0;'>・正方形：4つの角が等しく、4つの辺が等しい四角形</p><p style='margin:3px 0;'>平行四辺形との関係：</p><p style='margin:3px 0;'>長方形・ひし形・正方形はすべて「平行四辺形」の特別な場合</p><p style='margin:3px 0;'>（2組の対角・2組の対辺がそれぞれ等しいから）</p><p><strong>【合言葉】</strong> 長方形・ひし形・正方形はすべて「特別な平行四辺形」の仲間！</p></div>",
+          "hint_html": "<p>教科書 p.148〜150 を参照し、長方形・ひし形・正方形の定義と、それらがすべて平行四辺形であることを証明する根拠を写そう。</p>",
+          "answer_html": "<p><strong>板書確認：</strong> 長方形は2組の対角が等しく、ひし形は2組の対辺が等しいため、どちらも平行四辺形になるための条件を満たす。</p>"
         }
       }
     }

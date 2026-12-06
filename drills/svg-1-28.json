@@ -2,30 +2,42 @@
   "unit_id": "svg-1-28",
   "grade": 1,
   "unit": "5章 平面図形",
-  "title": "円の接線と接点",
+  "title": "円の接線と接点・いろいろな作図",
+  "subtitle": "円の接線の性質（接点を通る半径に垂直）と、基本の作図を組み合わせた応用作図を理解する",
   "total_hours": 2,
+  "stage_type": "jxg",
   "lessons": [
     {
       "hour": 1,
-      "pages": "p.181～182",
-      "topic": "いろいろな角を作図してみよう（円の接線と接点）",
+      "pages": "p.179",
+      "topic": "円の接線と接点の性質（接線 ⊥ 半径）",
       "scenes": {
         "scene-note": {
-          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 基本的な作図を利用して75°の角を作図する方法を考え、式や図を使って説明よう</p><p><strong>【単元】</strong> 5章 平面図形 ／ いろいろな角を作図してみよう（教科書 p.181～182）</p><ul><li>基本的な作図を利用して75°の角を作図する方法を考え、式や図を使って説明する。</li><li>複数の作図の方法を比べて、同じところやちがうところを話し合う。</li></ul></div>",
-          "hint_html": "<p>教科書 p.181～182 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
-          "answer_html": "<p><strong>学習目標：</strong>基本的な作図を利用して75°の角を作図する方法を考え、式や図を使って説明することができる。</p>"
+          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 「円の接線」の性質と作図方法を覚えよう。</p><svg viewBox='0 0 200 130' width='200' height='130' style='display:block;margin:6px auto;'><circle cx='85' cy='58' r='36' fill='none' stroke='#222' stroke-width='2'/><circle cx='85' cy='58' r='3' fill='#222'/><foreignObject x='76.0' y='45.5' width='240' height='24' style='overflow:visible;'><div xmlns='http://www.w3.org/1999/xhtml' style='font-size:10px;line-height:1.2;color:#222;font-weight:normal;text-align:left;white-space:nowrap;'>$O$</div></foreignObject><line x1='85' y1='58' x2='116' y2='76' stroke='#1976d2' stroke-width='2'/><circle cx='116' cy='76' r='3.5' fill='#d32f2f'/><foreignObject x='125.0' y='62.5' width='240' height='24' style='overflow:visible;'><div xmlns='http://www.w3.org/1999/xhtml' style='font-size:10px;line-height:1.2;color:#d32f2f;font-weight:bold;text-align:left;white-space:nowrap;'>$A$(接点)</div></foreignObject><line x1='142' y1='31' x2='90' y2='121' stroke='#d32f2f' stroke-width='2'/><foreignObject x='150.0' y='34.5' width='240' height='24' style='overflow:visible;'><div xmlns='http://www.w3.org/1999/xhtml' style='font-size:10px;line-height:1.2;color:#d32f2f;font-weight:bold;text-align:left;white-space:nowrap;'>接線 $l$</div></foreignObject><polyline points='110,72 106,79 112,83' fill='none' stroke='#1976d2' stroke-width='1.5'/><foreignObject x='-20.0' y='115.5' width='240' height='24' style='overflow:visible;'><div xmlns='http://www.w3.org/1999/xhtml' style='font-size:10px;line-height:1.2;color:#1976d2;font-weight:bold;text-align:center;white-space:nowrap;'>円の接線 $l \\perp$  接点$A$を通る半径 $OA$</div></foreignObject></svg><p><strong>【合言葉】</strong> 接線を作図するには「半直線 $OA$ 上の点 $A$ を通る垂線」！</p></div>",
+          "hint_html": "<p>円と直線が1点だけでふれあうとき、その直線を「接線」、ふれあう点を「接点」といい、接線は接点を通る半径に垂直になるよ。</p>",
+          "answer_html": "<p><strong>板書確認：</strong> 円 $O$ の周上の点 $A$ を通る接線を作図するには、半直線 $OA$ をのばし、点 $A$ を通る垂線をひけばよい。</p>"
+        },
+        "scene-practice": {
+          "problem_html": "<p><strong>【練習】</strong> 円 $O$ の周上の点 $A$ を通る接線 $l$ について、次の問いに答えなさい。</p><p>(1) 円と直線が1点だけで交わる（ふれあう）点 $A$ を何といいますか。</p><p>(2) 半径 $OA$ と接線 $l$ がつくる角の大きさは何度ですか。</p><p>(3) 点 $A$ を通る接線 $l$ を作図するには、半直線 $OA$ 上の点 $A$ を通るどんな線をひけばよいですか。</p>",
+          "hint_html": "<p>(2) 垂直に交わるので $90^\\circ$ だね。</p>",
+          "answer_html": "<p>(1) <strong>接点</strong> (2) <strong>$90^\\circ$</strong> (3) <strong>半直線 $OA$ に垂直な直線（垂線）</strong></p>"
         }
       }
     },
     {
       "hour": 2,
-      "pages": "p.183～184",
-      "topic": "ケーキを3等分するには？（円の接線と接点）",
+      "pages": "p.179〜180",
+      "topic": "基本の作図の組み合わせ（3辺に接する円・銅鏡の円の復元）",
       "scenes": {
         "scene-note": {
-          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 身のまわりにあるものを円とみなして、その円を等分してできるおうぎ形に着目し、弧の長さや面積が中心角に比例することをよう</p><p><strong>【単元】</strong> 5章 平面図形 ／ ケーキを3等分するには？（教科書 p.183～184）</p><ul><li>ケーキを円とみなして、その円を3等分する方法を考え、その方法で円を3等分できる理由を説明する。</li><li>おうぎ形の中心角が2倍、3倍になると、弧の長さや面積がそれぞれ何倍になるかを調べる。</li></ul><p><strong>【用語・記号】</strong> おうぎ形、中心角</p></div>",
-          "hint_html": "<p>教科書 p.183～184 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
-          "answer_html": "<p><strong>学習目標：</strong>身のまわりにあるものを円とみなして、その円を等分してできるおうぎ形に着目し、弧の長さや面積が中心角に比例することを理解する。</p>"
+          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 条件に合う点を作図で見つけよう。</p><p style='margin:3px 0;'>① 2直線（2辺）から等しい距離にある点</p><p style='margin:3px 0;'>→ 「角の二等分線」の交点（内接円の中心）</p><p style='margin:3px 0;'>② 3点（円周上の点）から等しい距離にある点</p><p style='margin:3px 0;'>→ 「垂直二等分線」の交点（もとの円の中心）</p><p style='margin:3px 0;'>※2つの条件の「交点」が求める点になる！</p><p><strong>【合言葉】</strong> 「辺から等距離 $\\rightarrow$ 角の二等分線」「点から等距離 $\\rightarrow$ 垂直二等分線」！</p></div>",
+          "hint_html": "<p>銅鏡の破片からもとの円を復元する問題（p.180）では、円周上に適当な3点 $A,\\ B,\\ C$ をとり、弦 $AB$ と弦 $BC$ の垂直二等分線の交点を中心とするよ。</p>",
+          "answer_html": "<p><strong>板書確認：</strong> 「線（辺）までの距離」なら角の二等分線、「点までの距離」なら垂直二等分線と使い分ける。</p>"
+        },
+        "scene-practice": {
+          "problem_html": "<p><strong>【練習】</strong> 次の作図をするとき、どの基本の作図を2回使って交点を求めればよいか答えなさい。</p><p>(1) $\\triangle ABC$ の3つの辺 $AB,\\ BC,\\ CA$ すべてに接する円の中心</p><p>(2) 割れた丸いお皿（円周の一部）からもとの円の中心を復元するとき</p>",
+          "hint_html": "<p>(1) 3辺までの距離が等しい点、(2) 円周上の3点までの距離が等しい点を探すよ。</p>",
+          "answer_html": "<p>(1) <strong>角の二等分線</strong>（$2$ つの内角の二等分線の交点）</p><p>(2) <strong>垂直二等分線</strong>（円周上の $3$ 点を結ぶ $2$ つの弦の垂直二等分線の交点）</p>"
         }
       }
     }

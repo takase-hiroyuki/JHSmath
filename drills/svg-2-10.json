@@ -3,29 +3,41 @@
   "grade": 2,
   "unit": "4章 平行と合同",
   "title": "対頂角",
+  "subtitle": "2直線が交わってできる対頂角の意味と、「対頂角は等しい」性質およびその説明を理解する",
   "total_hours": 2,
+  "stage_type": "jxg",
   "lessons": [
     {
       "hour": 1,
-      "pages": "p.101",
-      "topic": "説明でもとにしていることがらを調べてみよう（対頂角）",
+      "pages": "p.101〜102",
+      "topic": "対頂角の意味と「対頂角は等しい」性質",
       "scenes": {
         "scene-note": {
-          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 対頂角の意味を理解し、対頂角は等しいことを、論理的に筋道を立てて説明よう</p><p><strong>【単元】</strong> 4章 平行と合同 ／ 説明でもとにしていることがらを調べてみよう（教科書 p.101）</p><ul><li>算数で学習した三角形の内角の和が180°であることの説明を振り返り、何を根拠にしているかを考える。</li><li>対頂角の意味を知る。</li><li>対頂角は等しいことを、論理的に筋道を立てて説明する。</li><li>同位角、錯角の意味を知る。</li></ul><p><strong>【用語・記号】</strong> 対頂角、同位角、錯角</p></div>",
-          "hint_html": "<p>教科書 p.101 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
-          "answer_html": "<p><strong>学習目標：</strong>対頂角の意味を理解し、対頂角は等しいことを、論理的に筋道を立てて説明することができる。</p>"
+          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 「対頂角」を見つけて、等しい理由を説明しよう。</p><p style='margin:3px 0;'>a</p><p style='margin:3px 0;'>c</p><p style='margin:3px 0;'>b</p><p style='margin:3px 0;'>d</p><p style='margin:3px 0;'>∠a + ∠$b = 180$°</p><p style='margin:3px 0;'>∠b + ∠$c = 180$°</p><p style='margin:3px 0;'>⇒ ∠a = ∠c</p><p style='margin:3px 0;'>対頂角の性質：対頂角は等しい</p><p><strong>【合言葉】</strong> 交わる2直線の「向かい合う角」はいつも等しい！</p></div>",
+          "hint_html": "<p>教科書 p.102 を参照し、$\\angle a = 180^\\circ - \\angle b$ と $\\angle c = 180^\\circ - \\angle b$ から $\\angle a = \\angle c$ がいえる説明の流れを写そう。</p>",
+          "answer_html": "<p><strong>板書確認：</strong> 同じように $\\angle b = 180^\\circ - \\angle a$、$\\angle d = 180^\\circ - \\angle a$ であることから $\\angle b = \\angle d$ も示せる。</p>"
+        },
+        "scene-practice": {
+          "problem_html": "<p><strong>【練習】</strong> $2$ 直線が交わってできる角について、次の問いに答えなさい。</p><p>(1) 向かい合っている角を何といいますか。</p><p>(2) $2$ 直線が交わってできる $1$ つの角が $52^\\circ$ のとき、その対頂角ととなりの角の大きさをそれぞれ求めなさい。</p>",
+          "hint_html": "<p>(2) 対頂角は等しく、となりの角とは合わせて $180^\\circ$ になるよ。</p>",
+          "answer_html": "<p>(1) <strong>対頂角</strong> (2) 対頂角：<strong>$52^\\circ$</strong>、となりの角：<strong>$128^\\circ$</strong></p>"
         }
       }
     },
     {
       "hour": 2,
-      "pages": "p.102～106",
-      "topic": "１　平行線と角（対頂角）",
+      "pages": "p.102",
+      "topic": "3直線が1点で交わるときの角の計算",
       "scenes": {
         "scene-note": {
-          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 同位角、錯角の意味を理解し、平行線と錯角の関係を、論理的に筋道を立てて説明よう</p><p><strong>【単元】</strong> 4章 平行と合同 ／ １　平行線と角（教科書 p.102～106）</p><ul><li>平行線と同位角の関係を、基本性質として確認する。</li><li>平行線と錯角の関係を、平行線と同位角の関係をもとにして説明する。</li></ul></div>",
-          "hint_html": "<p>教科書 p.102～106 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
-          "answer_html": "<p><strong>学習目標：</strong>同位角、錯角の意味を理解し、平行線と錯角の関係を、論理的に筋道を立てて説明することができる。</p>"
+          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 対頂角と「直線は $180^\\circ$」を使って角を求めよう。</p><p style='margin:3px 0;'>30°</p><p style='margin:3px 0;'>45°</p><p style='margin:3px 0;'>a</p><p style='margin:3px 0;'>c</p><p style='margin:3px 0;'>$c = 45$°(対頂角)</p><p style='margin:3px 0;'>直線上で</p><p style='margin:3px 0;'>30° + $a + 45$° = 180°</p><p style='margin:3px 0;'>⇒ $a = 105$°</p><p><strong>【合言葉】</strong> まずは「対頂角」を移し、次に「一直線 $180^\\circ$」を作る！</p></div>",
+          "hint_html": "<p>教科書 p.102 問2のように、同じ直線上に並ぶ角の和が $180^\\circ$ になることを使って未知の角を求めよう。</p>",
+          "answer_html": "<p><strong>板書確認：</strong> 問2の図では $\\angle c = 45^\\circ$、$\\angle a = 180^\\circ - (30^\\circ + 45^\\circ) = 105^\\circ$、$\\angle d = 180^\\circ - 30^\\circ = 150^\\circ$、$\\angle b = 180^\\circ - 45^\\circ = 135^\\circ$ となる。</p>"
+        },
+        "scene-practice": {
+          "problem_html": "<p><strong>【練習】</strong> 教科書 p.102 問2の図において、$30^\\circ$ の角と $45^\\circ$ の角があるとき、次の角の大きさを求めなさい。</p><p>(1) $\\angle c$ の大きさ  (2) $\\angle a$ の大きさ</p>",
+          "hint_html": "<p>(1) $45^\\circ$ の角の対頂角が $\\angle c$ だよ。(2) $30^\\circ + \\angle a + 45^\\circ = 180^\\circ$ で求めよう。</p>",
+          "answer_html": "<p>(1) <strong>$45^\\circ$</strong> (2) <strong>$105^\\circ$</strong></p>"
         }
       }
     }

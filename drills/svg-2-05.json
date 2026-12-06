@@ -2,66 +2,98 @@
   "unit_id": "svg-2-05",
   "grade": 2,
   "unit": "2章 連立方程式",
-  "title": "連立方程式の代入法",
+  "title": "代入法・いろいろな連立方程式と利用",
+  "subtitle": "代入法や分数・小数・かっこを含む連立方程式を解き、文章題を連立方程式で解決する手順を身につける",
   "total_hours": 5,
+  "stage_type": "jxg",
   "lessons": [
     {
       "hour": 1,
-      "pages": "p.49～50",
-      "topic": "プリンとケーキを何個買う？（連立方程式の代入法）",
+      "pages": "p.44〜45",
+      "topic": "代入法（一方の式を他方の式に代入して解く）",
       "scenes": {
         "scene-note": {
-          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 具体的な問題を、連立方程式を利用して解決するときの考え方や手順をよう</p><p><strong>【単元】</strong> 2章 連立方程式 ／ プリンとケーキを何個買う？（教科書 p.49～50）</p><ul><li>プリンとケーキの個数を、連立方程式を利用して求めることについて考える。</li><li>連立方程式を利用して問題を解決するときの手順を確認する。</li></ul></div>",
-          "hint_html": "<p>教科書 p.49～50 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
-          "answer_html": "<p><strong>学習目標：</strong>具体的な問題を、連立方程式を利用して解決するときの考え方や手順を理解する。</p>"
+          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 「代入法」で文字を消去して解こう。</p><p style='margin:3px 0;'>⎧ 2x + 5y = 1  … ①</p><p style='margin:3px 0;'>⎩ x = 3y + 6   … ② （「x = 〜」や「y = 〜」の形）</p><p style='margin:3px 0;'>②を①の x に代入（かっこをつける！）：</p><p style='margin:3px 0;'>2(3y + 6) + 5y = 1 → 6y + 12 + 5y = 1</p><p style='margin:3px 0;'>11y = -11 → $y = -1$</p><p style='margin:3px 0;'>②に代入：$x = 3 \\times (-1) + 6 = 3$（$x=3$, $y=-1$）</p><p><strong>【合言葉】</strong> 代入するときは必ず「かっこ $(\\ \\ )$」をつける！</p></div>",
+          "hint_html": "<p>加減法も代入法も「文字を1つ消去して、文字が1つの方程式をつくる」という目的は同じであることを写そう。</p>",
+          "answer_html": "<p><strong>板書確認：</strong> $\\begin{cases} y=4x+1 \\\\ y=-2x+7 \\end{cases}$ のように両方「$y=$」のときは、$4x+1=-2x+7$ と右辺どうしを $=$ で結べる。</p>"
+        },
+        "scene-practice": {
+          "problem_html": "<p><strong>【練習】</strong> 代入法を使って、次の連立方程式を解きなさい。</p><p>(1) $\\begin{cases} y=2x \\\\ x+y=6 \\end{cases}$  (2) $\\begin{cases} 2x-3y=-8 \\\\ x=4y+1 \\end{cases}$  (3) $\\begin{cases} y=4x+1 \\\\ y=-2x+7 \\end{cases}$</p>",
+          "hint_html": "<p>(2) $2(4y+1)-3y=-8$ として $y$ から求めよう。</p>",
+          "answer_html": "<p>(1) <strong>$x=2,\\ y=4$</strong> (2) <strong>$x=-7,\\ y=-2$</strong> (3) <strong>$x=1,\\ y=5$</strong></p>"
         }
       }
     },
     {
       "hour": 2,
-      "pages": "p.51～53",
-      "topic": "１　連立方程式の利用（連立方程式の代入法）",
+      "pages": "p.46〜48",
+      "topic": "かっこ・分数・小数と A = B = C の形の連立方程式",
       "scenes": {
         "scene-note": {
-          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 個数と代金に関する問題を、連立方程式を利用して解決よう</p><p><strong>【単元】</strong> 2章 連立方程式 ／ １　連立方程式の利用（教科書 p.51～53）</p><ul><li>個数と代金に関する問題を、連立方程式を利用して解決する。</li></ul></div>",
-          "hint_html": "<p>教科書 p.51～53 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
-          "answer_html": "<p><strong>学習目標：</strong>個数と代金に関する問題を、連立方程式を利用して解決することができる。</p>"
+          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 複雑な連立方程式を基本の形に直して解こう。</p><p style='margin:3px 0;'>① かっこ：分配法則でかっこを外して整理する</p><p style='margin:3px 0;'>② 分数・小数：両辺に公倍数や 10 をかけて整数に</p><p style='margin:3px 0;'>($1/2$)x - ($1/3$)$y = 2$ → 両辺 ×6 → 3x - 2y = 12</p><p style='margin:3px 0;'>③ $A = B = C$ の形：2つの式を組み合わせて作る</p><p style='margin:3px 0;'>4x + y = 3x - $y = 7$ → ⎧ 4x + $y = 7$, ⎩ 3x - $y = 7$</p><p><strong>【合言葉】</strong> $A=B=C$ は「一番簡単な $C$（定数）」とそれぞれ結ぶ！</p></div>",
+          "hint_html": "<p>$A=B=C$ の形の連立方程式では、数字だけの項（例：$7$）がある場合は、残りの2つの式をそれぞれ $7$ と $=$ で結ぶと計算が最も簡単になるよ。</p>",
+          "answer_html": "<p><strong>板書確認：</strong> 分母をはらうときや小数を消すときは、右辺の定数項にも同じ数をかけ忘れないように注意する。</p>"
+        },
+        "scene-practice": {
+          "problem_html": "<p><strong>【練習】</strong> 次の連立方程式を解きなさい。</p><p>(1) $\\begin{cases} 4x+y=10 \\\\ 5x-2(3x-y)=-7 \\end{cases}$  (2) $\\begin{cases} 3x+2y=6 \\\\ \\dfrac{1}{4}x+\\dfrac{2}{3}y=-1 \\end{cases}$  (3) $2x+y=x+3y=5$</p>",
+          "hint_html": "<p>(2) 下の式の両辺に $12$ をかけると $3x+8y=-12$ になるよ。(3) $\\begin{cases} 2x+y=5 \\\\ x+3y=5 \\end{cases}$ を解こう。</p>",
+          "answer_html": "<p>(1) <strong>$x=3,\\ y=-2$</strong> (2) <strong>$x=4,\\ y=-3$</strong> (3) <strong>$x=2,\\ y=1$</strong></p>"
         }
       }
     },
     {
       "hour": 3,
-      "pages": "p.51～53",
-      "topic": "１　連立方程式の利用（連立方程式の代入法）",
+      "pages": "p.49〜51",
+      "topic": "連立方程式の利用①（個数と代金・4つの手順）",
       "scenes": {
+        "scene-explore": {
+          "problem_html": "<p><strong>【課題】</strong> $1$ 個 $150$ 円のプリンと $1$ 個 $250$ 円のケーキを合わせて $10$ 個買い、代金の合計を $2000$ 円にします。</p><p>プリンを $x$ 個、ケーキを $y$ 個買うとして連立方程式をつくり、それぞれの個数を求めましょう。</p>",
+          "hint_html": "<p>個数の合計から $x+y=10$、代金の合計から $150x+250y=2000$ の2つの式ができるよ。</p>",
+          "answer_html": "<p>連立方程式：<strong>$\\begin{cases} x+y=10 \\\\ 150x+250y=2000 \\end{cases}$</strong></p><p>解：$x=5,\\ y=5$（答え：<strong>プリン $5$ 個、ケーキ $5$ 個</strong>）</p>"
+        },
         "scene-note": {
-          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 速さ・時間・道のりに関する問題を、連立方程式を利用して解決よう</p><p><strong>【単元】</strong> 2章 連立方程式 ／ １　連立方程式の利用（教科書 p.51～53）</p><ul><li>速さ</li><li>時間</li><li>道のりに関する問題を、連立方程式を利用して解決する。</li></ul></div>",
-          "hint_html": "<p>教科書 p.51～53 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
-          "answer_html": "<p><strong>学習目標：</strong>速さ・時間・道のりに関する問題を、連立方程式を利用して解決することができる。</p>"
+          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 2つの数量を $x,\\ y$ において連立方程式をつくろう。</p><p style='margin:3px 0;'>① 何を x, y で表すか決める（単位も書く！）</p><p style='margin:3px 0;'>② 2つの数量関係を見つけて連立方程式をつくる</p><p style='margin:3px 0;'>チョコ4個+クッキー8個=1600円 → 4x + 8y = 1600</p><p style='margin:3px 0;'>チョコ5個+クッキー5個=1400円 → 5x + 5y = 1400</p><p style='margin:3px 0;'>③ 連立方程式を解く → $x = 160$, $y = 120$</p><p style='margin:3px 0;'>④ 解が問題に適しているか確かめて答えとする</p><p><strong>【合言葉】</strong> 「条件が $2$ つある」から「式も $2$ つ」作れる！</p></div>",
+          "hint_html": "<p>1年生の1次方程式では片方を $(10-x)$ と表した問題も、2つの文字 $x,\\ y$ を使うとそのまま素直に2本の式で表せるよさを写そう。</p>",
+          "answer_html": "<p><strong>板書確認：</strong> もし $11$ 個で $2000$ 円のように解が整数にならなかった場合は「問題に適していない（買い方はない）」と答える。</p>"
+        },
+        "scene-practice": {
+          "problem_html": "<p><strong>【練習】</strong> ボールペン $5$ 本とノート $4$ 冊の代金の合計は $890$ 円です。また、ボールペン $6$ 本とノート $3$ 冊の代金の合計は $870$ 円です。ボールペン $1$ 本とノート $1$ 冊の値段は、それぞれ何円ですか。</p>",
+          "hint_html": "<p>ボールペン $1$ 本を $x$ 円、ノート $1$ 冊を $y$ 円とすると、$\\begin{cases} 5x+4y=890 \\\\ 6x+3y=870 \\end{cases}$ になるよ。</p>",
+          "answer_html": "<p>$x=90,\\ y=110$（答え：<strong>ボールペン $90$ 円、ノート $110$ 円</strong>）</p>"
         }
       }
     },
     {
       "hour": 4,
-      "pages": "p.51～53",
-      "topic": "１　連立方程式の利用（連立方程式の代入法）",
+      "pages": "p.52〜53",
+      "topic": "連立方程式の利用②（速さ・時間・道のりと割合の増減）",
       "scenes": {
         "scene-note": {
-          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 割合に関する問題を、連立方程式を利用して解決よう</p><p><strong>【単元】</strong> 2章 連立方程式 ／ １　連立方程式の利用（教科書 p.51～53）</p><ul><li>割合に関する問題を、連立方程式を利用して解決する。</li></ul></div>",
-          "hint_html": "<p>教科書 p.51～53 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
-          "answer_html": "<p><strong>学習目標：</strong>割合に関する問題を、連立方程式を利用して解決することができる。</p>"
+          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 「速さ」と「割合」の連立方程式を立てよう。</p><p style='margin:3px 0;'>① 速さ（道のり x m, y m／時間 = 道のり÷速さ）：</p><p style='margin:3px 0;'>⎧ $x + y = 1200$ （全体の道のり 1200m）</p><p style='margin:3px 0;'>⎩ $x/50 + y/80 = 18$（かかった時間 18分）</p><p style='margin:3px 0;'>② 割合の増減（先月の人数 x 人, y 人）：</p><p style='margin:3px 0;'>⎧ $x + y = 130$ （先月の合計 130人）</p><p style='margin:3px 0;'>⎩ ($15/100$)x + ($10/100$)$y = 16$（増えた人数 16人）</p><p><strong>【合言葉】</strong> 割合の式は「増減分だけ」で式をつくると計算が楽！</p></div>",
+          "hint_html": "<p>先月 $130$ 人から $16$ 人増えた問題では、$1.15x+1.10y=146$ よりも増えた分だけの $\\dfrac{15}{100}x+\\dfrac{10}{100}y=16$ のほうが計算がずっと簡単になるよ。</p>",
+          "answer_html": "<p><strong>板書確認：</strong> 例2は $x=400,\\ y=800$（歩いた道のり $400\\text{m}$、走った道のり $800\\text{m}$）、例3は $x=60,\\ y=70$（1年生 $60$ 人、2年生 $70$ 人）になる。</p>"
+        },
+        "scene-practice": {
+          "problem_html": "<p><strong>【練習】</strong> 次の問いに答えなさい。</p><p>(1) 目的地まで高速道路は時速 $80\\text{km}$、ふつうの道路は時速 $40\\text{km}$ で走り、全体で $3$ 時間かかりました。走った道のりが全部で $200\\text{km}$ のとき、高速道路とふつうの道路はそれぞれ何 $\\text{km}$ ですか。</p><p>(2) 特売日にお弁当（定価の $10\\%$ 引き）とお茶（定価の $20\\%$ 引き）を $1$ つずつ買ったところ、定価で買うより $72$ 円安くなり、代金の合計は $528$ 円でした。お弁当とお茶の定価はそれぞれ何円ですか。</p>",
+          "hint_html": "<p>(2) 定価の合計は $528+72=600$ 円なので、$\\begin{cases} x+y=600 \\\\ \\dfrac{10}{100}x+\\dfrac{20}{100}y=72 \\end{cases}$ を解こう。</p>",
+          "answer_html": "<p>(1) <strong>高速道路 $160\\text{km}$、ふつうの道路 $40\\text{km}$</strong> (2) <strong>お弁当 $480$ 円、お茶 $120$ 円</strong></p>"
         }
       }
     },
     {
       "hour": 5,
-      "pages": "p.54",
-      "topic": "章の問題Ａ（連立方程式の代入法）",
+      "pages": "p.54〜56",
+      "topic": "2章 連立方程式 章の問題 A（総まとめ）",
       "scenes": {
         "scene-note": {
-          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 章の問題Ａの確認と演習</p><p><strong>【単元】</strong> 2章 連立方程式 ／ 章の問題Ａ（教科書 p.54）</p><ul><li>章の問題Ａの要点を確認する</li></ul></div>",
-          "hint_html": "<p>教科書 p.54 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
-          "answer_html": "<p><strong>学習目標：</strong>章の問題Ａの確認と演習</p>"
+          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 2章「連立方程式」の総仕上げをしよう。</p><p style='margin:3px 0;'>① 4週間(28日)で 500円と 100円を1枚ずつ計10000円：</p><p style='margin:3px 0;'>⎧ $x + y = 28$,  ⎩ 500x + 100y = 10000 → $x=18$, $y=10$</p><p style='margin:3px 0;'>② 大人 x 円(中学生 y 円より150円高い)、計2500円：</p><p style='margin:3px 0;'>⎧ $x = y + 150$,  ⎩ 4x + 6y = 2500 → 大人340円, 中学生190円</p><p style='margin:3px 0;'>③ $A = B = C$ 形：$x - y$ = 5x + $y = 3$ → $x=1$, $y=-2$</p><p><strong>【合言葉】</strong> 「4週間 $= 28$ 日」など隠れた条件を見落とさない！</p></div>",
+          "hint_html": "<p>章の問題 A（p.54）の2番(6)・3番・4番の代表パターンを1枚にまとめておこう。</p>",
+          "answer_html": "<p><strong>板書確認：</strong> 問題の単位（週間 $\\rightarrow$ 日、$\\text{km}$ と $\\text{m}$、時間と分など）がそろっているかを式を立てる前に必ず確認する。</p>"
+        },
+        "scene-practice": {
+          "problem_html": "<p><strong>【練習】</strong> 次の問いに答えなさい。</p><p>(1) 連立方程式 $x-y = 5x+y = 3$ を解きなさい。</p><p>(2) 毎日 $500$ 円硬貨か $100$ 円硬貨のどちらか $1$ 枚を貯金箱に入れます。貯金を始めて $4$ 週間（$28$ 日）でちょうど $10000$ 円ためるには、$500$ 円硬貨と $100$ 円硬貨をそれぞれ何日入れればよいですか。</p><p>(3) 大人 $1$ 人の入館料は中学生 $1$ 人の入館料より $150$ 円高く、大人 $4$ 人と中学生 $6$ 人の入館料の合計は $2500$ 円でした。大人 $1$ 人と中学生 $1$ 人の入館料をそれぞれ求めなさい。</p>",
+          "hint_html": "<p>(1) $\\begin{cases} x-y=3 \\\\ 5x+y=3 \\end{cases}$ を足して $x$ から求めよう。</p>",
+          "answer_html": "<p>(1) <strong>$x=1,\\ y=-2$</strong> (2) <strong>$500$ 円硬貨 $18$ 日、$100$ 円硬貨 $10$ 日</strong> (3) <strong>大人 $340$ 円、中学生 $190$ 円</strong></p>"
         }
       }
     }

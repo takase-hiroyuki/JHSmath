@@ -2,30 +2,42 @@
   "unit_id": "svg-1-23",
   "grade": 1,
   "unit": "5章 平面図形",
-  "title": "対称移動",
+  "title": "対称移動と移動の組み合わせ",
+  "subtitle": "対称移動の性質（対称の軸が対応する点を結ぶ線分の垂直二等分線になる）と移動の組み合わせを理解する",
   "total_hours": 2,
+  "stage_type": "jxg",
   "lessons": [
     {
       "hour": 1,
-      "pages": "p.160～167",
-      "topic": "１　図形の移動（対称移動）",
+      "pages": "p.164〜165",
+      "topic": "対称移動の性質と垂直二等分線（⊥ と中点）",
       "scenes": {
         "scene-note": {
-          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 2つの合同な図形の関係を移動の見方で捉え、説明よう</p><p><strong>【単元】</strong> 5章 平面図形 ／ １　図形の移動（教科書 p.160～167）</p><ul><li>正六角形の模様の中の2つの図形の関係を移動の見方で観察し、その移動の方法を平行移動、回転移動、対称移動を用いて説明する。</li><li>図形の合同の意味を確認する。</li></ul></div>",
-          "hint_html": "<p>教科書 p.160～167 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
-          "answer_html": "<p><strong>学習目標：</strong>2つの合同な図形の関係を移動の見方で捉え、説明することができる。</p>"
+          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 「対称移動」と「垂直二等分線」の性質を知ろう。</p><svg viewBox='0 0 200 130' width='200' height='130' style='display:block;margin:6px auto;'><line x1='100' y1='12' x2='100' y2='102' stroke='#d32f2f' stroke-width='2.5'/><foreignObject x='108.0' y='10.5' width='240' height='24' style='overflow:visible;'><div xmlns='http://www.w3.org/1999/xhtml' style='font-size:10px;line-height:1.2;color:#d32f2f;font-weight:bold;text-align:left;white-space:nowrap;'>対称の軸 $l$</div></foreignObject><polygon points='45,35 25,85 68,85' fill='none' stroke='#222' stroke-width='2'/><foreignObject x='40.0' y='20.5' width='240' height='24' style='overflow:visible;'><div xmlns='http://www.w3.org/1999/xhtml' style='font-size:10px;line-height:1.2;color:#222;font-weight:normal;text-align:left;white-space:nowrap;'>$A$</div></foreignObject><polygon points='155,35 175,85 132,85' fill='none' stroke='#1976d2' stroke-width='2'/><foreignObject x='158.0' y='20.5' width='240' height='24' style='overflow:visible;'><div xmlns='http://www.w3.org/1999/xhtml' style='font-size:10px;line-height:1.2;color:#1976d2;font-weight:normal;text-align:left;white-space:nowrap;'>$A'$</div></foreignObject><line x1='45' y1='35' x2='155' y2='35' stroke='#222' stroke-width='1.5' stroke-dasharray='3,2'/><polyline points='100,42 107,42 107,35' fill='none' stroke='#1976d2' stroke-width='1.5'/><foreignObject x='72.0' y='23.5' width='240' height='24' style='overflow:visible;'><div xmlns='http://www.w3.org/1999/xhtml' style='font-size:9px;line-height:1.2;color:#1976d2;font-weight:normal;text-align:left;white-space:nowrap;'>$AM$</div></foreignObject><foreignObject x='128.0' y='23.5' width='240' height='24' style='overflow:visible;'><div xmlns='http://www.w3.org/1999/xhtml' style='font-size:9px;line-height:1.2;color:#1976d2;font-weight:normal;text-align:left;white-space:nowrap;'>$A'M$</div></foreignObject><foreignObject x='-20.0' y='108.5' width='240' height='24' style='overflow:visible;'><div xmlns='http://www.w3.org/1999/xhtml' style='font-size:10px;line-height:1.2;color:#1976d2;font-weight:bold;text-align:center;white-space:nowrap;'>$l \\perp  AA'$ かつ $AM = A'M$（垂直に$2$等分）</div></foreignObject></svg><p><strong>【合言葉】</strong> 対称の軸は、対応する点を結ぶ線分の「垂直二等分線」！</p></div>",
+          "hint_html": "<p>2直線が垂直に交わる記号 $\\perp$（$l\\perp AA'$）と、線分の中点 $M$（$AM=A'M$）の関係を図とともに写そう。</p>",
+          "answer_html": "<p><strong>板書確認：</strong> 二等辺三角形は、頂角の二等分線（または底辺の垂直二等分線）を対称の軸とする線対称な図形である。</p>"
+        },
+        "scene-practice": {
+          "problem_html": "<p><strong>【練習】</strong> $\\triangle ABC$ を、直線 $l$ を対称の軸として対称移動させた図形を $\\triangle A'B'C'$ とし、線分 $AA'$ と直線 $l$ の交点を $M$ とします。</p><p>(1) 線分 $AA'$ と直線 $l$ が垂直であることを、記号を使って表しなさい。</p><p>(2) 点 $M$ が線分 $AA'$ の中点であるとき、$AM=4\\text{cm}$ ならば $AA'$ の長さは何 $\\text{cm}$ ですか。</p>",
+          "hint_html": "<p>(1) 垂直を表す記号は $\\perp$ だよ。(2) $M$ は真ん中の点なので $AA' = 2\\times AM$ だね。</p>",
+          "answer_html": "<p>(1) <strong>$AA'\\perp l$</strong>（または $l\\perp AA'$） (2) <strong>$8\\text{cm}$</strong></p>"
         }
       }
     },
     {
       "hour": 2,
-      "pages": "p.168",
-      "topic": "基本の問題（対称移動）",
+      "pages": "p.166〜168",
+      "topic": "3つの移動の組み合わせと1節 基本の問題",
       "scenes": {
         "scene-note": {
-          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 基本の問題の確認と演習</p><p><strong>【単元】</strong> 5章 平面図形 ／ 基本の問題（教科書 p.168）</p><ul><li>基本の問題の要点を確認する</li></ul></div>",
-          "hint_html": "<p>教科書 p.168 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
-          "answer_html": "<p><strong>学習目標：</strong>基本の問題の確認と演習</p>"
+          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 3つの移動を組み合わせて図形を重ねよう。</p><p style='margin:3px 0;'>合同な2つの図形を重ねる3つの基本移動：</p><p style='margin:3px 0;'>① 平行移動（向きを変えずにずらす）</p><p style='margin:3px 0;'>② 回転移動（ある点を中心に回す）</p><p style='margin:3px 0;'>③ 対称移動（ある直線を折り目に折り返す）</p><p style='margin:3px 0;'>※裏返った図形は必ず「対称移動」を1回使う！</p><p><strong>【合言葉】</strong> 頂点の並び順が逆（裏返し）なら「対称移動」を入れる！</p></div>",
+          "hint_html": "<p>p.166 問11 のように、1回の移動で重ならないときは「対称移動してから平行移動」など2段階の組み合わせで考えるよ。</p>",
+          "answer_html": "<p><strong>板書確認：</strong> 平行移動・回転移動・対称移動のどれを使っても、図形の形や大きさは変わらない（合同）。</p>"
+        },
+        "scene-practice": {
+          "problem_html": "<p><strong>【練習】</strong> 次の問いに答えなさい。</p><p>(1) 頂点 $A(0,\\ 3)$、$B(0,\\ 0)$、$C(4,\\ 0)$ の直角三角形 $\\triangle ABC$ を、$y$ 軸を対称の軸として対称移動させました。移動後の頂点 $C'$ の座標を求めなさい。</p><p>(2) 二等辺三角形 $ABC$（$AB=AC$）を対称移動させて自分自身に重ねるとき、対称の軸となる直線はどんな線ですか。</p>",
+          "hint_html": "<p>(1) $y$ 軸を折り目にして折り返すと、$C(4,\\ 0)$ は左側に移るね。</p>",
+          "answer_html": "<p>(1) <strong>$C'(-4,\\ 0)$</strong> (2) <strong>$\\angle A$ の二等分線（または辺 $BC$ の垂直二等分線）</strong></p>"
         }
       }
     }

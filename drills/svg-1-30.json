@@ -2,54 +2,76 @@
   "unit_id": "svg-1-30",
   "grade": 1,
   "unit": "6章 空間図形",
-  "title": "角柱・円柱・角錐・円錐",
+  "title": "角柱・円柱・角錐・円錐と多面体",
+  "subtitle": "多面体の意味と、角柱・円柱・角錐・円錐・球の底面や側面の形・特徴を理解する",
   "total_hours": 4,
+  "stage_type": "jxg",
   "lessons": [
     {
       "hour": 1,
-      "pages": "p.191～193",
-      "topic": "身のまわりから立体を見つけよう（角柱・円柱・角錐・円錐）",
+      "pages": "p.191〜194",
+      "topic": "多面体の分類（平面だけで囲まれた立体）",
       "scenes": {
         "scene-note": {
-          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 身のまわりにあるものから立体を見いだし、それらの立体をいろいろな見方で分類よう</p><p><strong>【単元】</strong> 6章 空間図形 ／ 身のまわりから立体を見つけよう（教科書 p.191～193）</p><ul><li>身のまわりにあるものから立体を見いだし、それらの立体をいろいろな見方で分類する。</li></ul></div>",
-          "hint_html": "<p>教科書 p.191～193 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
-          "answer_html": "<p><strong>学習目標：</strong>身のまわりにあるものから立体を見いだし、それらの立体をいろいろな見方で分類することができる。</p>"
+          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 「多面体」の意味と分類のしかたを知ろう。</p><svg viewBox='0 0 200 130' width='200' height='130' style='display:block;margin:6px auto;'><foreignObject x='12.0' y='11.6' width='240' height='24' style='overflow:visible;'><div xmlns='http://www.w3.org/1999/xhtml' style='font-size:11px;line-height:1.2;color:#d32f2f;font-weight:bold;text-align:left;white-space:nowrap;'>多面体：平面だけで囲まれた立体（曲面なし）</div></foreignObject><polygon points='25,52 55,42 75,55 45,65' fill='none' stroke='#222' stroke-width='1.5'/><polygon points='25,88 55,78 75,91 45,101' fill='none' stroke='#222' stroke-width='1.5'/><line x1='25' y1='52' x2='25' y2='88' stroke='#222' stroke-width='1.5'/><line x1='45' y1='65' x2='45' y2='101' stroke='#222' stroke-width='1.5'/><line x1='75' y1='55' x2='75' y2='91' stroke='#222' stroke-width='1.5'/><foreignObject x='-70.0' y='108.5' width='240' height='24' style='overflow:visible;'><div xmlns='http://www.w3.org/1999/xhtml' style='font-size:10px;line-height:1.2;color:#1976d2;font-weight:bold;text-align:center;white-space:nowrap;'>四角柱（六面体）</div></foreignObject><polygon points='145,42 120,96 155,104 175,90' fill='none' stroke='#222' stroke-width='1.5'/><line x1='145' y1='42' x2='155' y2='104' stroke='#222' stroke-width='1.5'/><line x1='145' y1='42' x2='175' y2='90' stroke='#222' stroke-width='1.5'/><foreignObject x='28.0' y='108.5' width='240' height='24' style='overflow:visible;'><div xmlns='http://www.w3.org/1999/xhtml' style='font-size:10px;line-height:1.2;color:#d32f2f;font-weight:bold;text-align:center;white-space:nowrap;'>四角錐（五面体）</div></foreignObject></svg><p><strong>【合言葉】</strong> 面の数が $n$ 個なら「$n$ 面体」！</p></div>",
+          "hint_html": "<p>円柱・円錐・球は曲面があるので多面体ではないこと、角柱や角錐は平面だけで囲まれているので多面体であることを写そう。</p>",
+          "answer_html": "<p><strong>板書確認：</strong> 三角柱は $5$ つの面でできているので五面体、三角錐は $4$ つの面でできているので四面体である。</p>"
+        },
+        "scene-practice": {
+          "problem_html": "<p><strong>【練習】</strong> 次の立体は、それぞれ何面体ですか。また、多面体でないものは「多面体ではない」と答えなさい。</p><p>(1) 三角柱  (2) 三角錐  (3) 四角錐  (4) 円柱</p>",
+          "hint_html": "<p>底面の数と側面の数を合計した数が面の数になるよ。</p>",
+          "answer_html": "<p>(1) <strong>五面体</strong> (2) <strong>四面体</strong> (3) <strong>五面体</strong> (4) <strong>多面体ではない</strong>（曲面があるため）</p>"
         }
       }
     },
     {
       "hour": 2,
-      "pages": "p.194～196",
-      "topic": "１　いろいろな立体（角柱・円柱・角錐・円錐）",
+      "pages": "p.194〜195",
+      "topic": "角柱と角錐（正角柱・正角錐の定義とちがい）",
       "scenes": {
         "scene-note": {
-          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 多面体の意味を理解する。また、角錐や円錐の意味とそれらの特徴をよう</p><p><strong>【単元】</strong> 6章 空間図形 ／ １　いろいろな立体（教科書 p.194～196）</p><ul><li>多面体の意味を知る。</li><li>角錐、円錐の意味を知る。</li><li>角柱と角錐、円柱と円錐、角錐と円錐の共通点やちがいを考える。</li></ul><p><strong>【用語・記号】</strong> 多面体、角錐、円錐</p></div>",
-          "hint_html": "<p>教科書 p.194～196 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
-          "answer_html": "<p><strong>学習目標：</strong>多面体の意味を理解する。また、角錐や円錐の意味とそれらの特徴を理解する。</p>"
+          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 「角柱」と「角錐」の特徴とちがいを比べよう。</p><p style='margin:3px 0;'>・角柱：底面2つ（平行・合同）／ 側面は長方形</p><p style='margin:3px 0;'>・角錐：底面1つ・頂点1つ ／ 側面は三角形</p><p style='margin:3px 0;'>正三角柱：底面が正三角形、側面が合同な長方形</p><p style='margin:3px 0;'>正三角錐：底面が正三角形、側面が合同な</p><p style='margin:3px 0;'>二等辺三角形</p><p><strong>【合言葉】</strong> 柱の側面は長方形、錐の側面は三角形！</p></div>",
+          "hint_html": "<p>正角錐の側面は「正三角形」とは限らず、「すべて合同な二等辺三角形」になることに注意して写そう。</p>",
+          "answer_html": "<p><strong>板書確認：</strong> 底面が $n$ 角形のとき、角柱の面の数は $(n+2)$ 個、角錐の面の数は $(n+1)$ 個になる。</p>"
+        },
+        "scene-practice": {
+          "problem_html": "<p><strong>【練習】</strong> 正三角柱と正三角錐について、次の問いに答えなさい。</p><p>(1) 底面の形はどちらもどんな三角形ですか。</p><p>(2) 側面の形は、正三角柱ではどんな四角形、正三角錐ではどんな三角形になりますか。</p>",
+          "hint_html": "<p>「正」がつく角柱・角錐なので、底面は正多角形になるね。</p>",
+          "answer_html": "<p>(1) <strong>正三角形</strong> (2) 正三角柱：<strong>合同な長方形</strong>、正三角錐：<strong>合同な二等辺三角形</strong></p>"
         }
       }
     },
     {
       "hour": 3,
-      "pages": "p.194～196",
-      "topic": "１　いろいろな立体（角柱・円柱・角錐・円錐）",
+      "pages": "p.195",
+      "topic": "円柱・円錐・球の特徴",
       "scenes": {
         "scene-note": {
-          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 正多面体の意味とその特徴をよう</p><p><strong>【単元】</strong> 6章 空間図形 ／ １　いろいろな立体（教科書 p.194～196）</p><ul><li>巻末の紙を使って正多面体の模型を作り、それらの共通点やちがいを考える。</li><li>正多面体の意味を知る。</li><li>正多面体の面の数、辺の数、頂点の数などをもとにして、正多面体の性質を調べる。</li></ul><p><strong>【用語・記号】</strong> 正多面体</p></div>",
-          "hint_html": "<p>教科書 p.194～196 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
-          "answer_html": "<p><strong>学習目標：</strong>正多面体の意味とその特徴を理解する。</p>"
+          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 「円柱・円錐・球」の特徴を整理しよう。</p><svg viewBox='0 0 200 130' width='200' height='130' style='display:block;margin:6px auto;'><ellipse cx='42' cy='34' rx='22' ry='7' fill='none' stroke='#1976d2' stroke-width='1.5'/><ellipse cx='42' cy='84' rx='22' ry='7' fill='none' stroke='#1976d2' stroke-width='1.5'/><line x1='20' y1='34' x2='20' y2='84' stroke='#222' stroke-width='1.5'/><line x1='64' y1='34' x2='64' y2='84' stroke='#222' stroke-width='1.5'/><foreignObject x='-78.0' y='96.5' width='240' height='24' style='overflow:visible;'><div xmlns='http://www.w3.org/1999/xhtml' style='font-size:10px;line-height:1.2;color:#1976d2;font-weight:bold;text-align:center;white-space:nowrap;'>円柱(底面$2$)</div></foreignObject><ellipse cx='106' cy='84' rx='22' ry='7' fill='none' stroke='#d32f2f' stroke-width='1.5'/><line x1='106' y1='26' x2='84' y2='84' stroke='#222' stroke-width='1.5'/><line x1='106' y1='26' x2='128' y2='84' stroke='#222' stroke-width='1.5'/><foreignObject x='-14.0' y='96.5' width='240' height='24' style='overflow:visible;'><div xmlns='http://www.w3.org/1999/xhtml' style='font-size:10px;line-height:1.2;color:#d32f2f;font-weight:bold;text-align:center;white-space:nowrap;'>円錐(底面$1$)</div></foreignObject><circle cx='165' cy='58' r='26' fill='none' stroke='#222' stroke-width='1.5'/><ellipse cx='165' cy='58' rx='26' ry='8' fill='none' stroke='#222' stroke-width='1' stroke-dasharray='3,2'/><foreignObject x='45.0' y='96.5' width='240' height='24' style='overflow:visible;'><div xmlns='http://www.w3.org/1999/xhtml' style='font-size:10px;line-height:1.2;color:#222;font-weight:bold;text-align:center;white-space:nowrap;'>球(底面なし)</div></foreignObject></svg><p><strong>【合言葉】</strong> 球は「どの方向から見ても同じ円」！</p></div>",
+          "hint_html": "<p>円柱と円錐は底面が円という共通点があり、円柱には合同な底面が $2$ つ、円錐には底面が $1$ つと頂点が $1$ つあることを写そう。</p>",
+          "answer_html": "<p><strong>板書確認：</strong> 球は平らな面がなく、1つの曲面で囲まれていて、どの方向から見ても合同な円に見える。</p>"
+        },
+        "scene-practice": {
+          "problem_html": "<p><strong>【練習】</strong> 円柱、円錐、球について、次のア〜ウにあてはまる立体をすべて答えなさい。</p><p>ア：底面が円である  イ：平らな面がない  ウ：とがった頂点が1つある</p>",
+          "hint_html": "<p>円柱と円錐には底面（平らな円）があるけれど、球には平らな面がないね。</p>",
+          "answer_html": "<p>ア：<strong>円柱、円錐</strong> イ：<strong>球</strong> ウ：<strong>円錐</strong></p>"
         }
       }
     },
     {
       "hour": 4,
-      "pages": "p.197",
-      "topic": "どこから撮ったのかな？（角柱・円柱・角錐・円錐）",
+      "pages": "p.193〜195",
+      "topic": "立体の分類の総まとめ",
       "scenes": {
         "scene-note": {
-          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 空間内にある平面が1つに決まる条件をよう</p><p><strong>【単元】</strong> 6章 空間図形 ／ どこから撮ったのかな？（教科書 p.197）</p><ul><li>ピサの斜塔を鉛筆に見立てて、地図の上に斜めに立てた鉛筆を観察し、ピサの斜塔の写真が撮られた位置を考える。</li><li>空間内にある直線と平面について、1つの直線上にない3点によって、平面が1つに決まるかどうかを考える。</li></ul></div>",
-          "hint_html": "<p>教科書 p.197 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
-          "answer_html": "<p><strong>学習目標：</strong>空間内にある平面が1つに決まる条件を理解する。</p>"
+          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> いろいろな立体を「観点」を決めて分類しよう。</p><p style='margin:3px 0;'>分類① 面の形（平面だけか、曲面があるか）</p><p style='margin:3px 0;'>・多面体：角柱、角錐 ／ 曲面あり：円柱、円錐、球</p><p style='margin:3px 0;'>分類② 全体のつくり（柱・錐・球）</p><p style='margin:3px 0;'>・柱体（底面2）：角柱、円柱</p><p style='margin:3px 0;'>・錐体（底面1）：角錐、円錐 ／ 球</p><p><strong>【合言葉】</strong> 着目するポイントを変えると分類が変わる！</p></div>",
+          "hint_html": "<p>はるきさんの分類（多面体か曲面を含むか）と、あおいさんの分類（柱・錐・球）の2つの視点をまとめて写そう。</p>",
+          "answer_html": "<p><strong>板書確認：</strong> 立体の特徴をとらえるには、面・辺・頂点の数や形に着目する。</p>"
+        },
+        "scene-practice": {
+          "problem_html": "<p><strong>【練習】</strong> 正五角柱について、次の数を答えなさい。</p><p>(1) 面の数  (2) 辺の数  (3) 頂点の数</p>",
+          "hint_html": "<p>底面が五角形なので、上と下の底面で辺は $5\\times 2$ 本、側面の縦の辺が $5$ 本あるね。</p>",
+          "answer_html": "<p>(1) <strong>$7$ 個</strong> (2) <strong>$15$ 本</strong> (3) <strong>$10$ 個</strong></p>"
         }
       }
     }

@@ -2,90 +2,127 @@
   "unit_id": "svg-2-03",
   "grade": 2,
   "unit": "1章 式の計算",
-  "title": "単項式の乗法・除法（面積図）",
+  "title": "単項式の乗法・除法と文字式の利用",
+  "subtitle": "単項式の乗除・式の値の計算と、文字式を使った数の性質の説明および等式の変形を身につける",
   "total_hours": 7,
+  "stage_type": "jxg",
   "lessons": [
     {
       "hour": 1,
-      "pages": "p.23",
-      "topic": "数の性質を説明するには？（単項式の乗法・除法（面積図））",
+      "pages": "p.19",
+      "topic": "単項式の乗法（面積図・係数どうしと文字どうしの積）",
       "scenes": {
         "scene-note": {
-          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 具体的な数の計算をもとに数の性質を見いだし、その性質が成り立つことを、文字を使って一般的に説明できることをよう</p><p><strong>【単元】</strong> 1章 式の計算 ／ 数の性質を説明するには？（教科書 p.23）</p><ul><li>3つの続いた整数の和の性質を、具体的な数の計算をもとに予想し、その予想がいつでも成り立つことを説明するには文字を使えばよいことを知る。</li></ul></div>",
-          "hint_html": "<p>教科書 p.23 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
-          "answer_html": "<p><strong>学習目標：</strong>具体的な数の計算をもとに数の性質を見いだし、その性質が成り立つことを、文字を使って一般的に説明できることを理解する。</p>"
+          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 単項式どうしのかけ算と累乗を計算しよう。</p><div style='border:1.5px solid #1976d2;border-radius:6px;padding:8px 10px;margin:8px 0;'><p style='margin:3px 0;'>横 4b</p><p style='margin:3px 0;'>縦 3a</p><p style='margin:3px 0;'>面積 3a × 4b = 12ab</p><p style='margin:3px 0;'>係数の積 × 文字の積</p><p style='margin:3px 0;'>2a × 3a² = 6a³</p><p style='margin:3px 0;'>(-4m)² = (-4m)×(-4m)</p><p style='margin:3px 0;'>= 16m²（符号＋）</p></div><p><strong>【合言葉】</strong> 同じ文字の積は「指数を足す」（$a^1\\times a^2 = a^3$）！</p></div>",
+          "hint_html": "<p>縦 $3a$、横 $4b$ の長方形の中に面積 $ab$ のタイルが $3\\times 4 = 12$ 枚並んでいる面積図をイメージして写そう。</p>",
+          "answer_html": "<p><strong>板書確認：</strong> $(-4m)^2 = +16m^2$ だが、$-4m^2$ なら $-4\\times m\\times m = -4m^2$ で符号が異なる。</p>"
+        },
+        "scene-practice": {
+          "problem_html": "<p><strong>【練習】</strong> 次の計算をしなさい。</p><p>(1) $8x\\times(-4y)$  (2) $ab\\times 4ab^2$  (3) $(-4m)^2$  (4) $(-a)^3\\times 2b$</p>",
+          "hint_html": "<p>(4) $(-a)^3 = (-a)\\times(-a)\\times(-a) = -a^3$ になるよ。</p>",
+          "answer_html": "<p>(1) <strong>$-32xy$</strong> (2) <strong>$4a^2b^3$</strong> (3) <strong>$16m^2$</strong> (4) <strong>$-2a^3b$</strong></p>"
         }
       }
     },
     {
       "hour": 2,
-      "pages": "p.24～26",
-      "topic": "１　式による説明（単項式の乗法・除法（面積図））",
+      "pages": "p.20〜22",
+      "topic": "単項式の除法・乗除混合と式の値・1節 基本の問題",
       "scenes": {
         "scene-note": {
-          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 数の性質が成り立つことを、文字を使って説明よう</p><p><strong>【単元】</strong> 1章 式の計算 ／ １　式による説明（教科書 p.24～26）</p><ul><li>3つの続いた整数の和は3の倍数であることを、文字を使って説明する。</li><li>3つの続いた整数の和が3の倍数であることの説明を読んで、新たな性質を見いだしたり、問題の条件の「3つ」を「5つ」に変えて考えたりする。</li></ul></div>",
-          "hint_html": "<p>教科書 p.24～26 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
-          "answer_html": "<p><strong>学習目標：</strong>数の性質が成り立つことを、文字を使って説明することができる。</p>"
+          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 単項式のわり算（逆数の位置）と式の値を求めよう。</p><p style='margin:3px 0;'>注意：($2/3$)a の逆数は $3/(2a)$（文字は分母へ！）</p><p style='margin:3px 0;'>($1/2$)a²b ÷ ($2/3$)$a = (a²b / 2) \\times (3 / 2a)$ = ($3/4$)ab</p><p style='margin:3px 0;'>乗除混合：左から順に（わる式だけを分母へ）</p><p style='margin:3px 0;'>6a³b ÷ 2a² × 3b = (6a³b × 3b) / 2a² = 9ab²</p><p style='margin:3px 0;'>※式の値は「式を簡単にしてから」代入する！</p><p><strong>【合言葉】</strong> $\\dfrac{2}{3}a$ は $\\dfrac{2a}{3}$ だから、逆数は $\\dfrac{3}{2a}$！</p></div>",
+          "hint_html": "<p>p.20 問4・p.21 問6 のよくある誤答「文字を分子に残したまま逆数にする」「後ろのかけ算を先にやってしまう」に注意して写そう。</p>",
+          "answer_html": "<p><strong>板書確認：</strong> $a=5,\\ b=-3$ のとき $8a^2b\\div 4a$ の値を求めるなら、先に $2ab$ に簡単にしてから $2\\times 5\\times(-3)=-30$ と計算する。</p>"
+        },
+        "scene-practice": {
+          "problem_html": "<p><strong>【練習】</strong> 次の問いに答えなさい。</p><p>(1) $\\dfrac{1}{2}a^2b\\div\\dfrac{2}{3}a$ を計算しなさい。</p><p>(2) $6a^3b\\div 2a^2\\times 3b$ を計算しなさい。</p><p>(3) $a=-2,\\ b=\\dfrac{1}{3}$ のとき、$12ab^2\\div 2ab$ の値を求めなさい。</p>",
+          "hint_html": "<p>(3) 先に $12ab^2\\div 2ab$ を計算すると $6b$ になるよ。そこに $b=\\dfrac{1}{3}$ を代入しよう。</p>",
+          "answer_html": "<p>(1) <strong>$\\dfrac{3}{4}ab$</strong> (2) <strong>$9ab^2$</strong> (3) $6\\times\\dfrac{1}{3} =$ <strong>$2$</strong></p>"
         }
       }
     },
     {
       "hour": 3,
-      "pages": "p.24～26",
-      "topic": "１　式による説明（単項式の乗法・除法（面積図））",
+      "pages": "p.23〜24",
+      "topic": "式による説明①（3つの続いた整数の和）",
       "scenes": {
         "scene-note": {
-          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 数の性質が成り立つことを、文字を使って説明よう</p><p><strong>【単元】</strong> 1章 式の計算 ／ １　式による説明（教科書 p.24～26）</p><ul><li>2けたの自然数と、その数の一の位と十の位を入れかえた数との和の性質を予想し、その予想がいつでも成り立つことを、文字を使って説明する。</li><li>問題の条件の「和」を「差」に変えて考える</li></ul></div>",
-          "hint_html": "<p>教科書 p.24～26 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
-          "answer_html": "<p><strong>学習目標：</strong>数の性質が成り立つことを、文字を使って説明することができる。</p>"
+          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 「3つの続いた整数の和は3の倍数」を説明しよう。</p><p style='margin:3px 0;'>① 文字で表す：最も小さい整数を n とすると</p><p style='margin:3px 0;'>3つの続いた整数は n,  $n+1$,  $n+2$</p><p style='margin:3px 0;'>② 式を変形する：和は $n + (n+1) + (n+2)$</p><p style='margin:3px 0;'>= 3n + $3 = 3$($n + 1$) ← $3 \\times (整数)$の形！</p><p style='margin:3px 0;'>③ 結論：$n+1$ は整数だから 3($n+1$) は3の倍数。</p><p style='margin:3px 0;'>よって3つの続いた整数の和は3の倍数になる。</p><p><strong>【合言葉】</strong> $3$ の倍数を示すときは「$3(\\text{整数})$」の形にくくる！</p></div>",
+          "hint_html": "<p>いくつかの具体例（$1+2+3=6$ など）だけでは「すべての場合」を証明したことにならないため、文字 $n$ を使って説明する流れを写そう。</p>",
+          "answer_html": "<p><strong>板書確認：</strong> 「$n+1$ は整数だから」という一言を必ず添えてから、$3(n+1)$ が $3$ の倍数であることを示す。</p>"
+        },
+        "scene-practice": {
+          "problem_html": "<p><strong>【練習】</strong> 「$5$ つの続いた整数の和は $5$ の倍数になる」ことを説明するとき、次の空らんにあてはまる式やことばを答えなさい。</p><p>もっとも小さい整数を $n$ とすると、$5$ つの続いた整数は $n,\\ n+1,\\ n+2,\\ n+3,\\ n+4$ と表される。</p><p>それらの和は $n+(n+1)+(n+2)+(n+3)+(n+4) = 5n+10 =$（ ① ）。</p><p>（ ② ）は整数だから、①は $5$ の倍数である。</p>",
+          "hint_html": "<p>$5n+10$ を $5\\times(\\text{整数})$ の形に変形しよう。</p>",
+          "answer_html": "<p>① <strong>$5(n+2)$</strong> ② <strong>$n+2$</strong></p>"
         }
       }
     },
     {
       "hour": 4,
-      "pages": "p.27～28",
-      "topic": "スタート地点を決めよう（単項式の乗法・除法（面積図））",
+      "pages": "p.25〜26",
+      "topic": "式による説明②（2けたの自然数と入れかえた数）",
       "scenes": {
         "scene-note": {
-          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 身のまわりの場面において、文字を使って数量の関係を見いだし、説明よう</p><p><strong>【単元】</strong> 1章 式の計算 ／ スタート地点を決めよう（教科書 p.27～28）</p><ul><li>となり合うレーンの1周の長さの差を求め、どのとなり合うレーンでも、1周の長さの差は等しいことを見いだす。</li></ul></div>",
-          "hint_html": "<p>教科書 p.27～28 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
-          "answer_html": "<p><strong>学習目標：</strong>身のまわりの場面において、文字を使って数量の関係を見いだし、説明することができる。</p>"
+          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 「2けたの自然数」を文字式で表して説明しよう。</p><p style='margin:3px 0;'>十の位を x、一の位を y とすると（$53 = 10 \\times 5 + 3$）：</p><p style='margin:3px 0;'>・もとの2けたの自然数 ＝ 10x + y</p><p style='margin:3px 0;'>・十の位と一の位を入れかえた数 ＝ 10y + x</p><p style='margin:3px 0;'>和：(10x + y) + (10y + x) = 11x + 11y = 11($x + y$)</p><p style='margin:3px 0;'>→ $x+y$ は整数なので、和はいつでも「11の倍数」！</p><p><strong>【合言葉】</strong> $2$ けたの自然数は $xy$ ではなく「$10x+y$」！</p></div>",
+          "hint_html": "<p>十の位の数字 $x$ は $10$ のまとまりが $x$ 個あるので $10x+y$ と表すこと、差をとると $(10x+y)-(10y+x)=9(x-y)$ で $9$ の倍数になることも押さえよう。</p>",
+          "answer_html": "<p><strong>板書確認：</strong> 2けたの自然数から各位の数の和 $(x+y)$ をひいても、$(10x+y)-(x+y)=9x$ となり $9$ の倍数になる。</p>"
+        },
+        "scene-practice": {
+          "problem_html": "<p><strong>【練習】</strong> 2けたの自然数と、その数の十の位の数字と一の位の数字を入れかえた数の<strong>差</strong>（大きいほうから小さいほうをひいた差）は、いつでも何の倍数になりますか。十の位を $x$、一の位を $y$（$x\\gt y$）として式を変形して答えなさい。</p>",
+          "hint_html": "<p>$(10x+y)-(10y+x)$ を計算して、共通な数でくくろう。</p>",
+          "answer_html": "<p>$(10x+y)-(10y+x) = 9x-9y = 9(x-y)$ より、いつでも <strong>$9$ の倍数</strong>になる。</p>"
         }
       }
     },
     {
       "hour": 5,
-      "pages": "p.29～31",
-      "topic": "２　等式の変形（単項式の乗法・除法（面積図））",
+      "pages": "p.27〜28",
+      "topic": "式による説明③（トラックのスタート地点の差）",
       "scenes": {
         "scene-note": {
-          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 目的に応じて等式を変形することの必要性を理解し、等式を変形して、ある文字について解くことがよう</p><p><strong>【単元】</strong> 1章 式の計算 ／ ２　等式の変形（教科書 p.29～31）</p><ul><li>具体的な問題の中の数量の間の関係を等式で表し、その等式を成り立たせる文字の値を求める。</li><li>等式を変形して、ある文字について解く。</li></ul></div>",
-          "hint_html": "<p>教科書 p.29～31 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
-          "answer_html": "<p><strong>学習目標：</strong>目的に応じて等式を変形することの必要性を理解し、等式を変形して、ある文字について解くことができる。</p>"
+          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 陸上トラックのスタート地点の差を文字式で調べよう。</p><p style='margin:3px 0;'>直線 a m、半円の半径 r m、レーン幅 1m のとき：</p><p style='margin:3px 0;'>・第1レーン1周 ＝ 2a + 2πr</p><p style='margin:3px 0;'>・第2レーン1周 ＝ 2a + 2π($r + 1$) = 2a + 2π$r + 2$π</p><p style='margin:3px 0;'>1周の差 ＝ (2a + 2π$r + 2$π) - (2a + 2πr) ＝ 2π (m)</p><p style='margin:3px 0;'>※式に a や r が残らない → トラックの大きさに関係ない！</p><p><strong>【合言葉】</strong> 文字が消えることは「その数量に関係なく決まる」サイン！</p></div>",
+          "hint_html": "<p>直線部分の長さ $a$ や半円の半径 $r$ がひき算で消えて $2\\pi$ だけが残るため、どんな大きさの運動場でもレーン幅 $1\\text{m}$ ならスタートの差は同じ $2\\pi\\text{m}$ になるよ。</p>",
+          "answer_html": "<p><strong>板書確認：</strong> レーンの幅が $x\\text{m}$ のときは、隣り合うレーンのスタート地点の差は $2\\pi x\\text{m}$ になる。</p>"
+        },
+        "scene-practice": {
+          "problem_html": "<p><strong>【練習】</strong> 直線部分の長さが $a\\text{m}$、半円部分の半径が $r\\text{m}$ で、レーンの幅が $x\\text{m}$ の陸上トラックがあります。</p><p>(1) 第1レーンと第2レーンの1周の長さの差を、文字を使った式で表しなさい。</p><p>(2) レーンの幅が $x=1.2\\text{m}$ のとき、第1レーンと第2レーンのスタート地点の差は何 $\\text{m}$ にすればよいですか（$\\pi$ を使って答えなさい）。</p>",
+          "hint_html": "<p>(1) 第2レーンの半円の半径は $(r+x)\\text{m}$ になるね。</p>",
+          "answer_html": "<p>(1) <strong>$2\\pi x\\text{m}$</strong> (2) $2\\pi\\times 1.2 =$ <strong>$2.4\\pi\\text{m}$</strong></p>"
         }
       }
     },
     {
       "hour": 6,
-      "pages": "p.29～31",
-      "topic": "２　等式の変形（単項式の乗法・除法（面積図））",
+      "pages": "p.29〜31",
+      "topic": "等式の変形（ある文字について解く）",
       "scenes": {
         "scene-note": {
-          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> ２　等式の変形の確認と演習</p><p><strong>【単元】</strong> 1章 式の計算 ／ ２　等式の変形（教科書 p.29～31）</p><ul><li>２　等式の変形の要点を確認する</li></ul></div>",
-          "hint_html": "<p>教科書 p.29～31 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
-          "answer_html": "<p><strong>学習目標：</strong>２　等式の変形の確認と演習</p>"
+          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 等式を変形して「指定された文字について」解こう。</p><p style='margin:3px 0;'>例1：2x - 4y = 7 を [x] について解く（x = 〜 の形へ）</p><p style='margin:3px 0;'>2x = 7 + 4y → $x = (7 + 4y)/2$ （または $7/2$ + 2y）</p><p style='margin:3px 0;'>例2：V = ($1/3$)a²h を [h] について解く</p><p style='margin:3px 0;'>① 両辺を入れかえる：($1/3$)$a²h = V$</p><p style='margin:3px 0;'>② 両辺 ×3 して a² でわる：h = 3V / a²</p><p><strong>【合言葉】</strong> 求める文字を「左辺にひとりぼっち」にする！</p></div>",
+          "hint_html": "<p>求めたい文字が右辺にあるときは、最初に両辺をまるごと入れかえてから変形すると符号ミスを防げるよ。</p>",
+          "answer_html": "<p><strong>板書確認：</strong> $2a+2\\pi r=200$ を $a$ について解くと、$2a=200-2\\pi r \\rightarrow a=100-\\pi r$ となる。</p>"
+        },
+        "scene-practice": {
+          "problem_html": "<p><strong>【練習】</strong> 次の等式を〔 〕の中の文字について解きなさい。</p><p>(1) $3x-6y=5$ 〔$x$〕  (2) $l=2(a+b)$ 〔$a$〕  (3) $V=\\dfrac{1}{3}a^2h$ 〔$h$〕</p>",
+          "hint_html": "<p>(2) $2(a+b)=l$ と両辺を入れかえてから、かっこを外すか両辺を $2$ でわろう。</p>",
+          "answer_html": "<p>(1) <strong>$x=\\dfrac{5+6y}{3}$</strong>（または $x=\\dfrac{5}{3}+2y$） (2) <strong>$a=\\dfrac{l-2b}{2}$</strong>（または $a=\\dfrac{l}{2}-b$） (3) <strong>$h=\\dfrac{3V}{a^2}$</strong></p>"
         }
       }
     },
     {
       "hour": 7,
-      "pages": "p.32",
-      "topic": "章の問題Ａ（単項式の乗法・除法（面積図））",
+      "pages": "p.31〜34",
+      "topic": "1章 式の計算 章の問題 A（総まとめ）",
       "scenes": {
         "scene-note": {
-          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 章の問題Ａの確認と演習</p><p><strong>【単元】</strong> 1章 式の計算 ／ 章の問題Ａ（教科書 p.32）</p><ul><li>章の問題Ａの要点を確認する</li></ul></div>",
-          "hint_html": "<p>教科書 p.32 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
-          "answer_html": "<p><strong>学習目標：</strong>章の問題Ａの確認と演習</p>"
+          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 1章「式の計算」の総仕上げをしよう。</p><p style='margin:3px 0;'>① 次数：2ab² + 3ab - 4b → 最大の 2ab² から 3次式</p><p style='margin:3px 0;'>② 単項式の除除：5x²$y \\div (x/3)$ = 5x²$y \\times (3/x)$ = 15xy</p><p style='margin:3px 0;'>③ 等式の変形：$m = (a+b)/2$ を [a] について解く</p><p style='margin:3px 0;'>→ $a + b$ = 2m → a = 2m - b</p><p style='margin:3px 0;'>④ 3つの続いた偶数の和：2n+(2n+2)+(2n+4) = 6($n+1$)</p><p><strong>【合言葉】</strong> 次数・逆数・等式変形・説明の4本柱を完璧に！</p></div>",
+          "hint_html": "<p>章の問題 A（p.32）の1番・4番・6番・7番の重要ポイントを1枚にまとめておこう。</p>",
+          "answer_html": "<p><strong>板書確認：</strong> 3つの続いた偶数を表すときは、整数 $n$ を使って $2n,\\ 2n+2,\\ 2n+4$ とおくと和が $6(n+1)$ となり $6$ の倍数を示せる。</p>"
+        },
+        "scene-practice": {
+          "problem_html": "<p><strong>【練習】</strong> 次の問いに答えなさい。</p><p>(1) $5x^2y\\div\\dfrac{x}{3}$ を計算しなさい。</p><p>(2) 等式 $m=\\dfrac{a+b}{2}$ を〔$a$〕について解きなさい。</p><p>(3) 「$3$ つの続いた偶数の和は $6$ の倍数になる」ことを説明するとき、整数 $n$ を使って $3$ つの続いた偶数を表し、その和を $6(\\text{整数})$ の形に変形しなさい。</p>",
+          "hint_html": "<p>(2) まず両辺に $2$ をかけて分母をはらおう。</p>",
+          "answer_html": "<p>(1) <strong>$15xy$</strong> (2) <strong>$a=2m-b$</strong> (3) 偶数を $2n,\\ 2n+2,\\ 2n+4$ とすると、和は <strong>$6(n+1)$</strong></p>"
         }
       }
     }

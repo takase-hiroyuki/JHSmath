@@ -2,18 +2,25 @@
   "unit_id": "svg-1-27",
   "grade": 1,
   "unit": "5章 平面図形",
-  "title": "弧と弦",
+  "title": "円・弧と弦",
+  "subtitle": "円の弧と弦の意味・記号、およびコンパスと定規の役割と正六角形の作図原理を理解する",
   "total_hours": 1,
+  "stage_type": "jxg",
   "lessons": [
     {
       "hour": 1,
-      "pages": "p.180",
-      "topic": "基本の問題（弧と弦）",
+      "pages": "p.169〜170",
+      "topic": "円・弧と弦の用語と記号・正六角形の作図",
       "scenes": {
         "scene-note": {
-          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 基本の問題の確認と演習</p><p><strong>【単元】</strong> 5章 平面図形 ／ 基本の問題（教科書 p.180）</p><ul><li>基本の問題の要点を確認する</li></ul></div>",
-          "hint_html": "<p>教科書 p.180 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
-          "answer_html": "<p><strong>学習目標：</strong>基本の問題の確認と演習</p>"
+          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 円の「弧」と「弦」の用語・記号を知ろう。</p><svg viewBox='0 0 200 130' width='200' height='130' style='display:block;margin:6px auto;'><circle cx='70' cy='65' r='44' fill='none' stroke='#222' stroke-width='1.5'/><circle cx='70' cy='65' r='2.5' fill='#222'/><foreignObject x='62.0' y='59.5' width='240' height='24' style='overflow:visible;'><div xmlns='http://www.w3.org/1999/xhtml' style='font-size:10px;line-height:1.2;color:#222;font-weight:normal;text-align:left;white-space:nowrap;'>$O$</div></foreignObject><path d='M 36 38 A 44 44 0 0 1 104 38' fill='none' stroke='#d32f2f' stroke-width='3'/><line x1='36' y1='38' x2='104' y2='38' stroke='#1976d2' stroke-width='2.5'/><foreignObject x='26.0' y='26.5' width='240' height='24' style='overflow:visible;'><div xmlns='http://www.w3.org/1999/xhtml' style='font-size:10px;line-height:1.2;color:#222;font-weight:normal;text-align:left;white-space:nowrap;'>$A$</div></foreignObject><foreignObject x='110.0' y='26.5' width='240' height='24' style='overflow:visible;'><div xmlns='http://www.w3.org/1999/xhtml' style='font-size:10px;line-height:1.2;color:#222;font-weight:normal;text-align:left;white-space:nowrap;'>$B$</div></foreignObject><foreignObject x='-50.0' y='5.5' width='240' height='24' style='overflow:visible;'><div xmlns='http://www.w3.org/1999/xhtml' style='font-size:10px;line-height:1.2;color:#d32f2f;font-weight:bold;text-align:center;white-space:nowrap;'>弧 $AB$（円周の一部）</div></foreignObject><foreignObject x='-50.0' y='42.5' width='240' height='24' style='overflow:visible;'><div xmlns='http://www.w3.org/1999/xhtml' style='font-size:10px;line-height:1.2;color:#1976d2;font-weight:bold;text-align:center;white-space:nowrap;'>弦 $AB$（$2$点を結ぶ線分）</div></foreignObject><foreignObject x='124.0' y='65.5' width='240' height='24' style='overflow:visible;'><div xmlns='http://www.w3.org/1999/xhtml' style='font-size:9px;line-height:1.2;color:#222;font-weight:bold;text-align:left;white-space:nowrap;'>・定規：直線をひく</div></foreignObject><foreignObject x='124.0' y='83.5' width='240' height='24' style='overflow:visible;'><div xmlns='http://www.w3.org/1999/xhtml' style='font-size:9px;line-height:1.2;color:#222;font-weight:bold;text-align:left;white-space:nowrap;'>・コンパス：円をかく</div></foreignObject><foreignObject x='128.0' y='97.5' width='240' height='24' style='overflow:visible;'><div xmlns='http://www.w3.org/1999/xhtml' style='font-size:9px;line-height:1.2;color:#222;font-weight:normal;text-align:left;white-space:nowrap;'>等しい長さを移す</div></foreignObject></svg><p><strong>【合言葉】</strong> 曲がった円周は「弧」、まっすぐ結ぶ線分は「弦」！</p></div>",
+          "hint_html": "<p>円周上の2点 $A,\\ B$ を結ぶまっすぐな線分が「弦 $AB$」、円周に沿った曲がった部分が「弧 $AB$」であることを色分けして写そう。</p>",
+          "answer_html": "<p><strong>板書確認：</strong> 円の中心を通る弦（もっとも長い弦）が「直径」であり、半径と同じ長さで円周を6等分すると正六角形が作図できる。</p>"
+        },
+        "scene-practice": {
+          "problem_html": "<p><strong>【練習】</strong> 円 $O$ の周上の2点 $A,\\ B$ について、次の問いに答えなさい。</p><p>(1) 円周上の $A$ から $B$ までの円周の部分を何といいますか。</p><p>(2) 円周上の2点 $A,\\ B$ をまっすぐに結ぶ線分を何といいますか。</p><p>(3) 定規とコンパスだけを使って正三角形を作図するとき、すべての角は何度になりますか。</p>",
+          "hint_html": "<p>(3) 正三角形の $3$ つの内角はすべて等しくなるね。</p>",
+          "answer_html": "<p>(1) <strong>弧 $AB$</strong> (2) <strong>弦 $AB$</strong> (3) <strong>$60^\\circ$</strong></p>"
         }
       }
     }

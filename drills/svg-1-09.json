@@ -3,89 +3,114 @@
   "grade": 1,
   "unit": "2章 文字と式",
   "title": "文字を使った式",
-  "total_hours": 7,
+  "subtitle": "文字式の積・商の表し方のきまりと、数量・単位・割合の表し方を身につける",
+  "total_hours": 6,
+  "stage_type": "jxg",
   "lessons": [
     {
       "hour": 1,
-      "pages": "p.63～65",
-      "topic": "棒の本数を求めてみよう（文字を使った式）",
+      "pages": "p.63〜67",
+      "topic": "文字の使用（正方形をつなげた棒の本数）",
       "scenes": {
+        "scene-explore": {
+          "problem_html": "<p><strong>【課題】</strong> 同じ長さの棒を並べて正方形を横につなげます。</p><p>はるきさんの考え方（左端の $1$ 本 ＋ コの字の $3$ 本 $\\times$ 個数）で、正方形を $5$ 個、$20$ 個、$x$ 個つなげたときの棒の本数をそれぞれ式で表しましょう。</p>",
+          "hint_html": "<p>$1$ 個のときは $1+3\\times 1$、$2$ 個のときは $1+3\\times 2$ となるね。個数の部分を文字 $x$ におきかえよう。</p>",
+          "answer_html": "<p>・$5$ 個：$1+3\\times 5 = 16$（本） ・$20$ 個：$1+3\\times 20 = 61$（本）</p><p>・$x$ 個：<strong>$(1+3\\times x)$ 本</strong></p>"
+        },
         "scene-note": {
-          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 正方形をつなげた棒の本数の求め方を自分なりの方法で考え、式や図を使って説明よう</p><p><strong>【単元】</strong> 2章 文字と式 ／ 棒の本数を求めてみよう（教科書 p.63～65）</p><ul><li>正方形を5個つなげた棒の本数の求め方を考え、式や図を使って説明する。</li><li>正方形を20個つなげた棒の本数を求める。</li></ul></div>",
-          "hint_html": "<p>教科書 p.63～65 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
-          "answer_html": "<p><strong>学習目標：</strong>正方形をつなげた棒の本数の求め方を自分なりの方法で考え、式や図を使って説明することができる。</p>"
+          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 数量のきまりを文字を使った1つの式で表そう。</p><svg viewBox='0 0 200 130' width='200' height='130' style='display:block;margin:6px auto;'><line x1='22' y1='25' x2='22' y2='65' stroke='#d32f2f' stroke-width='4'/><foreignObject x='-98.0' y='70.5' width='240' height='24' style='overflow:visible;'><div xmlns='http://www.w3.org/1999/xhtml' style='font-size:10px;line-height:1.2;color:#d32f2f;font-weight:bold;text-align:center;white-space:nowrap;'>$1$本</div></foreignObject><polyline points='26,25 62,25 62,65 26,65' fill='none' stroke='#1976d2' stroke-width='3'/><polyline points='66,25 102,25 102,65 66,65' fill='none' stroke='#1976d2' stroke-width='3'/><polyline points='106,25 142,25 142,65 106,65' fill='none' stroke='#1976d2' stroke-width='3'/><foreignObject x='158.0' y='37.6' width='240' height='24' style='overflow:visible;'><div xmlns='http://www.w3.org/1999/xhtml' style='font-size:12px;line-height:1.2;color:#222;font-weight:normal;text-align:left;white-space:nowrap;'>… $x$個</div></foreignObject><foreignObject x='-35.0' y='70.5' width='240' height='24' style='overflow:visible;'><div xmlns='http://www.w3.org/1999/xhtml' style='font-size:10px;line-height:1.2;color:#1976d2;font-weight:bold;text-align:center;white-space:nowrap;'>$3$本 $\\times  x$個</div></foreignObject><foreignObject x='-20.0' y='96.6' width='240' height='24' style='overflow:visible;'><div xmlns='http://www.w3.org/1999/xhtml' style='font-size:12px;line-height:1.2;color:#222;font-weight:bold;text-align:center;white-space:nowrap;'>棒の本数 ＝ ($1 + 3 \\times  x$) 本</div></foreignObject></svg><p><strong>【合言葉】</strong> 変わる数を文字 $x$ にすると全部まとめて表せる！</p></div>",
+          "hint_html": "<p>左端の $1$ 本（赤）と、$3$ 本のまとまり $x$ 個分（青）の図を色分けして写そう。</p>",
+          "answer_html": "<p><strong>板書確認：</strong> かけ算の記号 $\\times$ と見分けがつくよう、文字のエックスは筆記体風の $x$ で書く。</p>"
+        },
+        "scene-practice": {
+          "problem_html": "<p><strong>【練習】</strong> 次の数量を、文字を使った式で表しなさい。</p><p>(1) $1$ 個 $60$ 円のお菓子を $x$ 個買うときの代金</p><p>(2) 全部で $a$ 脚あるいすのうち、$3$ 脚に人が座っているときの残りのいすの数</p><p>(3) $x\\text{m}$ のリボンを $4$ 人で等しく分けたときの $1$ 人分の長さ</p>",
+          "hint_html": "<p>(1) $60\\times x$ 円、(2) 全体から座っている分をひく、(3) 全体の長さを人数でわるよ。</p>",
+          "answer_html": "<p>(1) <strong>$(60\\times x)$ 円</strong> (2) <strong>$(a-3)$ 脚</strong> (3) <strong>$(x\\div 4)\\text{m}$</strong></p>"
         }
       }
     },
     {
       "hour": 2,
-      "pages": "p.66～67",
-      "topic": "１　文字の使用（文字を使った式）",
+      "pages": "p.68〜69",
+      "topic": "積の表し方のきまり（×を省く・数の位置・指数）",
       "scenes": {
         "scene-note": {
-          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 文字を用いることの必要性と意味を理解し、具体的な数量を、文字を使った式で表すことがよう</p><p><strong>【単元】</strong> 2章 文字と式 ／ １　文字の使用（教科書 p.66～67）</p><ul><li>文字を用いることの必要性と意味を知る。</li><li>具体的な数量を、文字を使った式で表す。</li><li>具体的な数量を表した文字が、どんな数の代わりとして使われているかを考える。</li></ul></div>",
-          "hint_html": "<p>教科書 p.66～67 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
-          "answer_html": "<p><strong>学習目標：</strong>文字を用いることの必要性と意味を理解し、具体的な数量を、文字を使った式で表すことができる。</p>"
+          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 文字式の積（かけ算）のきまりを覚えよう。</p><p style='margin:3px 0;'>① 記号 $\\times$ を省き、数を文字の前に書く</p><p style='margin:3px 0;'>$x \\times 3 \\times y = 3xy$ ／ $(n - 5) \\times 2 = 2(n - 5)$</p><p style='margin:3px 0;'>② $1$ と $-1$ の $1$ は省く（$1a$・$-1a$ は×）</p><p style='margin:3px 0;'>$1 \\times a = a$ ／ $(-1) \\times a = -a$</p><p style='margin:3px 0;'>③ 同じ文字の積は指数：$x \\times 4 \\times x = 4x^2$</p><p><strong>【合言葉】</strong> 数 $\\rightarrow$ 文字（ABC順）$\\rightarrow$ 指数、$1$ は消す！</p></div>",
+          "hint_html": "<p>文字どうしの積は原則アルファベット順（$b\\times a \\rightarrow ab$）に並べることも押さえよう。</p>",
+          "answer_html": "<p><strong>板書確認：</strong> $0.1\\times a$ は $0.1a$ と書き、小数点の前の $0$ は省かない。</p>"
+        },
+        "scene-practice": {
+          "problem_html": "<p><strong>【練習】</strong> 次の式を、文字式の表し方にしたがって表しなさい。</p><p>(1) $a\\times x\\times 2$  (2) $(a-b)\\times 5$  (3) $(-1)\\times x + y\\times 11$  (4) $a\\times b\\times a\\times a\\times b$</p>",
+          "hint_html": "<p>(3) $(-1)\\times x$ の $1$ は省くよ。(4) $a$ が3個、$b$ が2個かけられているね。</p>",
+          "answer_html": "<p>(1) <strong>$2ax$</strong> (2) <strong>$5(a-b)$</strong> (3) <strong>$-x+11y$</strong> (4) <strong>$a^3b^2$</strong></p>"
         }
       }
     },
     {
       "hour": 3,
-      "pages": "p.68～72",
-      "topic": "２　文字を使った式の表し方（文字を使った式）",
+      "pages": "p.70",
+      "topic": "商の表し方のきまり（分数の形）",
       "scenes": {
         "scene-note": {
-          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 文字式での積の表し方にしたがって、式を表すことがよう</p><p><strong>【単元】</strong> 2章 文字と式 ／ ２　文字を使った式の表し方（教科書 p.68～72）</p><ul><li>具体的な数量を、積の表し方にしたがって、文字を使った式で表す。</li><li>文字式での積の表し方にしたがって、式を表す。</li></ul></div>",
-          "hint_html": "<p>教科書 p.68～72 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
-          "answer_html": "<p><strong>学習目標：</strong>文字式での積の表し方にしたがって、式を表すことができる。</p>"
+          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 文字式の商（わり算）を分数で表そう。</p><p style='margin:3px 0;'>記号 $\\div$ を使わず、分数の形で書く</p><p style='margin:3px 0;'>① $a \\div 9 = \\frac{a}{9}$（または $\\frac{1}{9}a$）</p><p style='margin:3px 0;'>② $(x + 3) \\div 2 = \\frac{x + 3}{2}$（かっこは省く）</p><p style='margin:3px 0;'>③ $x \\div (-2) = -\\frac{x}{2}$（マイナスは分数の前へ）</p><p><strong>【合言葉】</strong> わる数が分母、わられる数が分子！</p></div>",
+          "hint_html": "<p>分数線（横棒）自体にかっこの働きがあるので、分子全体の $(x+3)$ のかっこは外して書くよ。</p>",
+          "answer_html": "<p><strong>板書確認：</strong> 逆に $6ab$ を記号を使って表すと $6\\times a\\times b$、$\\dfrac{m+n}{4}$ は $(m+n)\\div 4$ となる。</p>"
+        },
+        "scene-practice": {
+          "problem_html": "<p><strong>【練習】</strong> 次の式を、文字式の表し方にしたがって表しなさい。</p><p>(1) $5x\\div 2$  (2) $(a+b)\\div 6$  (3) $a\\div(-3)$  (4) バスケットボール $3$ 試合（$15$ 点、$10$ 点、$x$ 点）の平均点</p>",
+          "hint_html": "<p>(4) $3$ 試合の合計点 $(15+10+x)$ を $3$ でわろう。</p>",
+          "answer_html": "<p>(1) <strong>$\\dfrac{5x}{2}$</strong>（または $\\dfrac{5}{2}x$） (2) <strong>$\\dfrac{a+b}{6}$</strong> (3) <strong>$-\\dfrac{a}{3}$</strong> (4) <strong>$\\dfrac{25+x}{3}$ 点</strong></p>"
         }
       }
     },
     {
       "hour": 4,
-      "pages": "p.68～72",
-      "topic": "２　文字を使った式の表し方（文字を使った式）",
+      "pages": "p.71",
+      "topic": "単位の換算・割合・速さの表し方",
       "scenes": {
         "scene-note": {
-          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 文字式での累乗や商の表し方にしたがって、式を表すことがよう</p><p><strong>【単元】</strong> 2章 文字と式 ／ ２　文字を使った式の表し方（教科書 p.68～72）</p><ul><li>文字式での累乗の表し方にしたがって、式を表す。</li><li>文字式での商の表し方にしたがって、式を表す。</li></ul></div>",
-          "hint_html": "<p>教科書 p.68～72 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
-          "answer_html": "<p><strong>学習目標：</strong>文字式での累乗や商の表し方にしたがって、式を表すことができる。</p>"
+          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 単位・割合・速さを文字式で表そう。</p><p style='margin:3px 0;'>① 単位をそろえる：$x\\text{ m} - y\\text{ cm} = (100x - y)\\text{ cm}$</p><p style='margin:3px 0;'>② 割合：$a\\text{ L}$ の $70\\%$ $\\rightarrow$ $\\frac{70}{100}a = \\frac{7}{10}a\\text{ L}$</p><p style='margin:3px 0;'>※ $1\\% = \\frac{1}{100}$ ／ $1$割 $= \\frac{1}{10}$</p><p style='margin:3px 0;'>③ 速さ：$a\\text{ km}$ を $2$ 時間 $\\rightarrow$ 時速 $\\frac{a}{2}\\text{ km}$</p><p style='margin:3px 0;'>※ 速さ $=$ 道のり $\\div$ 時間</p><p><strong>【合言葉】</strong> 単位をそろえる！％は $100$ 分の、割は $10$ 分の！</p></div>",
+          "hint_html": "<p>$x\\text{m}$ から $y\\text{cm}$ をそのまま $x-y$ とひかないよう、単位をそろえることが大切だよ。</p>",
+          "answer_html": "<p><strong>板書確認：</strong> 定価 $x$ 円の $10\\%$ 引きなら、値引き額は $\\dfrac{1}{10}x$ 円、代金は $\\dfrac{9}{10}x$ 円になる。</p>"
+        },
+        "scene-practice": {
+          "problem_html": "<p><strong>【練習】</strong> 次の数量を、文字を使った式で表しなさい。</p><p>(1) $a\\text{kg}$ と $40\\text{g}$ の重さの和（単位：$\\text{g}$）</p><p>(2) $y$ 円の $3$ 割の値段（単位：円）</p><p>(3) $800\\text{m}$ の道のりを分速 $x\\text{m}$ で歩くときにかかる時間（単位：分）</p>",
+          "hint_html": "<p>(1) $1\\text{kg}=1000\\text{g}$ より $a\\text{kg}=1000a\\text{g}$。(3) 時間 $=$ 道のり $\\div$ 速さ だよ。</p>",
+          "answer_html": "<p>(1) <strong>$(1000a+40)\\text{g}$</strong> (2) <strong>$\\dfrac{3}{10}y$ 円</strong>（または $0.3y$ 円） (3) <strong>$\\dfrac{800}{x}$ 分</strong></p>"
         }
       }
     },
     {
       "hour": 5,
-      "pages": "p.68～72",
-      "topic": "２　文字を使った式の表し方（文字を使った式）",
+      "pages": "p.72",
+      "topic": "円周率πの表し方と式が表す数量の意味",
       "scenes": {
         "scene-note": {
-          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 単位の異なる数量どうしの和や差を、単位をそろえた式に表すことができる。また、割合や速さに関する数量を、文字を使った式で表したり、文字を使った式が表す数量を読みとったりよう</p><p><strong>【単元】</strong> 2章 文字と式 ／ ２　文字を使った式の表し方（教科書 p.68～72）</p><ul><li>単位の異なる数量どうしの和や差を、単位をそろえた式に表す。</li><li>割合に関する数量を、文字を使った式で表す。</li><li>速さに関する数量を、文字を使った式で表す。</li><li>文字を使った式が表す具体的な数量を、読みとる。</li></ul></div>",
-          "hint_html": "<p>教科書 p.68～72 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
-          "answer_html": "<p><strong>学習目標：</strong>単位の異なる数量どうしの和や差を、単位をそろえた式に表すことができる。また、割合や速さに関する数量を、文字を使った式で表したり、文字を使った式が表す数量を読みとったりすることができる。</p>"
+          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 円周率 $\\pi$ を使った式と、式の意味を読み取ろう。</p><svg viewBox='0 0 200 130' width='200' height='130' style='display:block;margin:6px auto;'><circle cx='46' cy='46' r='28' fill='none' stroke='#1976d2' stroke-width='2'/><line x1='46' y1='46' x2='74' y2='46' stroke='#d32f2f' stroke-width='2'/><foreignObject x='-60.0' y='31.5' width='240' height='24' style='overflow:visible;'><div xmlns='http://www.w3.org/1999/xhtml' style='font-size:10px;line-height:1.2;color:#d32f2f;font-weight:bold;text-align:center;white-space:nowrap;'>$r$</div></foreignObject><foreignObject x='86.0' y='23.6' width='240' height='24' style='overflow:visible;'><div xmlns='http://www.w3.org/1999/xhtml' style='font-size:11px;line-height:1.2;color:#222;font-weight:bold;text-align:left;white-space:nowrap;'>円周 ＝ $2\\pi r cm$</div></foreignObject><foreignObject x='86.0' y='45.5' width='240' height='24' style='overflow:visible;'><div xmlns='http://www.w3.org/1999/xhtml' style='font-size:11px;line-height:1.2;color:#222;font-weight:bold;text-align:left;white-space:nowrap;'>面積 ＝ $\\pi r^2$ \\,$\\mathrm{cm}^2$</div></foreignObject><foreignObject x='86.0' y='64.5' width='240' height='24' style='overflow:visible;'><div xmlns='http://www.w3.org/1999/xhtml' style='font-size:10px;line-height:1.2;color:#d32f2f;font-weight:normal;text-align:left;white-space:nowrap;'>※ $\\pi$  は数のあと・文字の前！</div></foreignObject><line x1='10' y1='86' x2='190' y2='86' stroke='#222' stroke-width='1' stroke-dasharray='3,2'/><foreignObject x='-20.0' y='98.5' width='240' height='24' style='overflow:visible;'><div xmlns='http://www.w3.org/1999/xhtml' style='font-size:10px;line-height:1.2;color:#222;font-weight:normal;text-align:center;white-space:nowrap;'>縦 $a$、横 $b$ の長方形：$ab$ は面積、$2(a + b)$ は周の長さ</div></foreignObject></svg><p><strong>【合言葉】</strong> 語順は「数 $\\rightarrow$ $\\pi$ $\\rightarrow$ ほかの文字」！</p></div>",
+          "hint_html": "<p>円周率 $\\pi$ は決まった $1$ つの数を表すので、$r$ や $x$ などの文字よりも前に書くルールを写そう。</p>",
+          "answer_html": "<p><strong>板書確認：</strong> $2r\\pi$ ではなく $2\\pi r$、$r^2\\pi$ ではなく $\\pi r^2$ と書く。</p>"
+        },
+        "scene-practice": {
+          "problem_html": "<p><strong>【練習】</strong> 次の問いに答えなさい。</p><p>(1) 半径 $3\\text{cm}$ の円の周の長さを、$\\pi$ を使って表しなさい。</p><p>(2) 半径 $r\\text{cm}$ の円の面積を、$\\pi$ を使って表しなさい。</p><p>(3) $1$ 辺が $a\\text{cm}$ の正方形で、$4a$ と $a^2$ はそれぞれどんな数量を表していますか。</p>",
+          "hint_html": "<p>(1) 直径は $3\\times 2 = 6\\text{cm}$ だよ。</p>",
+          "answer_html": "<p>(1) <strong>$6\\pi\\text{cm}$</strong> (2) <strong>$\\pi r^2\\text{cm}^2$</strong> (3) $4a$：<strong>正方形の周の長さ（$\\text{cm}$）</strong>、$a^2$：<strong>正方形の面積（$\\text{cm}^2$）</strong></p>"
         }
       }
     },
     {
       "hour": 6,
-      "pages": "p.68～72",
-      "topic": "２　文字を使った式の表し方（文字を使った式）",
+      "pages": "p.72",
+      "topic": "文字式の表し方の習熟（クイックチェック）",
       "scenes": {
         "scene-note": {
-          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> πの意味を理解し、円周の長さや円の面積を、文字を使った式で表したり、文字を使った式が表す数量を読みとったりよう</p><p><strong>【単元】</strong> 2章 文字と式 ／ ２　文字を使った式の表し方（教科書 p.68～72）</p><ul><li>πの意味を知る。</li><li>円周の長さや円の面積を、文字を使った式で表す。</li><li>文字を使った式が表す具体的な数量を、読みとる。</li></ul><p><strong>【用語・記号】</strong> π</p></div>",
-          "hint_html": "<p>教科書 p.68～72 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
-          "answer_html": "<p><strong>学習目標：</strong>πの意味を理解し、円周の長さや円の面積を、文字を使った式で表したり、文字を使った式が表す数量を読みとったりすることができる。</p>"
-        }
-      }
-    },
-    {
-      "hour": 7,
-      "pages": "p.73～74",
-      "topic": "３　代入と式の値（文字を使った式）",
-      "scenes": {
-        "scene-note": {
-          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 文字に数を代入することや式の値の意味を理解し、式の値を求めることがよう</p><p><strong>【単元】</strong> 2章 文字と式 ／ ３　代入と式の値（教科書 p.73～74）</p><ul><li>文字に数を代入することや式の値の意味を知る。</li><li>式の中の文字に数を代入して、式の値を求める。</li></ul><p><strong>【用語・記号】</strong> 代入する、式の値</p></div>",
-          "hint_html": "<p>教科書 p.73～74 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
-          "answer_html": "<p><strong>学習目標：</strong>文字に数を代入することや式の値の意味を理解し、式の値を求めることができる。</p>"
+          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 文字式の表し方の $4$ つのミスを防ごう。</p><p style='margin:3px 0;'>× $y5x$ $\\rightarrow$ ○ $5xy$（数を前・ABC順）</p><p style='margin:3px 0;'>× $1x$ $\\rightarrow$ ○ $x$（$1$ は省く）</p><p style='margin:3px 0;'>× $m3$ $\\rightarrow$ ○ $m^3$（同じ文字は指数）</p><p style='margin:3px 0;'>× $7x \\div 8$ $\\rightarrow$ ○ $\\frac{7x}{8}$（$\\div$ は分数に）</p><p><strong>【合言葉】</strong> 書いた式を「数・順・指数・分数」で点検！</p></div>",
+          "hint_html": "<p>よくある誤答（青）と正しい表記（赤）を並べて確認しておこう。</p>",
+          "answer_html": "<p><strong>板書確認：</strong> 文字式のルールはこれからの数学すべての共通言語になる。</p>"
+        },
+        "scene-practice": {
+          "problem_html": "<p><strong>【練習】</strong> 次の式を、$\\times$ や $\\div$ の記号を使って表しなさい。</p><p>(1) $6ab$  (2) $5x^2$  (3) $a - \\dfrac{b}{2}$  (4) $\\dfrac{1}{5}(a-b)$</p>",
+          "hint_html": "<p>(3) $\\dfrac{b}{2} = b\\div 2$、(4) $\\dfrac{1}{5}$ をかけることは $5$ でわることと同じだね。</p>",
+          "answer_html": "<p>(1) <strong>$6\\times a\\times b$</strong> (2) <strong>$5\\times x\\times x$</strong> (3) <strong>$a - b\\div 2$</strong> (4) <strong>$(a-b)\\div 5$</strong>（または $\\dfrac{1}{5}\\times(a-b)$）</p>"
         }
       }
     }

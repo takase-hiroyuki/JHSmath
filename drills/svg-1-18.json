@@ -3,89 +3,126 @@
   "grade": 1,
   "unit": "4章 比例と反比例",
   "title": "比例のグラフ",
+  "subtitle": "比例 y = ax のグラフの特徴（原点を通る直線・増減）とかき方、グラフから式を求める方法を理解する",
   "total_hours": 7,
+  "stage_type": "jxg",
   "lessons": [
     {
       "hour": 1,
-      "pages": "p.130～135",
-      "topic": "２　比例のグラフ（比例のグラフ）",
+      "pages": "p.132〜133",
+      "topic": "比例のグラフの形（原点を通る直線）",
       "scenes": {
         "scene-note": {
-          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 座標の意味や点の位置の表し方を理解し、点の座標を求めたり、座標を平面上の点で表したりよう</p><p><strong>【単元】</strong> 4章 比例と反比例 ／ ２　比例のグラフ（教科書 p.130～135）</p><ul><li>変域を負の数にひろげたときの比例のグラフをかくために、負の数も範囲に入れた点の位置の表し方を考える。</li><li>点の座標を求めたり、座標を平面上の点で表したりする。</li></ul><p><strong>【用語・記号】</strong> x軸、y軸、座標軸、原点、x座標、y座標、座標</p></div>",
-          "hint_html": "<p>教科書 p.130～135 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
-          "answer_html": "<p><strong>学習目標：</strong>座標の意味や点の位置の表し方を理解し、点の座標を求めたり、座標を平面上の点で表したりすることができる。</p>"
+          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 変域を負の数にひろげた比例のグラフを知ろう。</p><p style='margin:3px 0;'>O</p><p style='margin:3px 0;'>y = 2x</p><p style='margin:3px 0;'>y = -2x</p><p style='margin:3px 0;'>どちらも原点 O(0, 0) を通る 1つの直線</p><p><strong>【合言葉】</strong> 比例 $y=ax$ のグラフは「原点を通る直線」！</p></div>",
+          "hint_html": "<p>点を細かくたくさんとっていくと、正の側と負の側がつながった $1$ 本の直線になることを図で写そう。</p>",
+          "answer_html": "<p><strong>板書確認：</strong> $y=2x$ と $y=-2x$ はどちらも原点 $O$ を通り、$y$ 軸（または $x$ 軸）について対称な直線になる。</p>"
+        },
+        "scene-practice": {
+          "problem_html": "<p><strong>【練習】</strong> 比例 $y=-2x$ について、次の問に答えなさい。</p><p>(1) $x=-3,\\ -1,\\ 0,\\ 2,\\ 4$ に対応する $y$ の値をそれぞれ求めなさい。</p><p>(2) このグラフはどんな形になりますか。また、必ず通る点の座標を答えなさい。</p>",
+          "hint_html": "<p>(2) 比例のグラフはすべて共通して $(0,\\ 0)$ を通るね。</p>",
+          "answer_html": "<p>(1) $x=-3$ のとき <strong>$6$</strong>、$x=-1$ のとき <strong>$2$</strong>、$x=0$ のとき <strong>$0$</strong>、$x=2$ のとき <strong>$-4$</strong>、$x=4$ のとき <strong>$-8$</strong></p><p>(2) <strong>原点 $O(0,\\ 0)$ を通る直線</strong></p>"
         }
       }
     },
     {
       "hour": 2,
-      "pages": "p.130～135",
-      "topic": "２　比例のグラフ（比例のグラフ）",
+      "pages": "p.134〜135",
+      "topic": "比例 y = ax の増減とグラフの特徴",
       "scenes": {
         "scene-note": {
-          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 比例のグラフは、その式をみたす点の集合であり、原点を通る1つの直線であることを理解する。また、比例のグラフの特徴をよう</p><p><strong>【単元】</strong> 4章 比例と反比例 ／ ２　比例のグラフ（教科書 p.130～135）</p><ul><li>変域を負の数にひろげたときの比例のグラフがどのようになるかを、点を細かくとって調べる。</li><li>比例定数が負の数の場合の比例のグラフをかいて、正の数の場合との共通点やちがいを調べる。</li></ul></div>",
-          "hint_html": "<p>教科書 p.130～135 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
-          "answer_html": "<p><strong>学習目標：</strong>比例のグラフは、その式をみたす点の集合であり、原点を通る1つの直線であることを理解する。また、比例のグラフの特徴を理解する。</p>"
+          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 比例定数 $a$ の符号とグラフの向きをまとめよう。</p><p style='margin:3px 0;'>① $a > 0$（右上がり）</p><p style='margin:3px 0;'>x が増加すると</p><p style='margin:3px 0;'>y も増加する</p><p style='margin:3px 0;'>② $a < 0$（右下がり）</p><p style='margin:3px 0;'>x が増加すると</p><p style='margin:3px 0;'>y は減少する</p><p><strong>【合言葉】</strong> $a\\gt 0$ は右上がり（増加）、$a\\lt 0$ は右下がり（減少）！</p></div>",
+          "hint_html": "<p>グラフを左から右（$x$ が増加する向き）に見たとき、上に向かうか下に向かうかで整理して写そう。</p>",
+          "answer_html": "<p><strong>板書確認：</strong> $x$ の値が $1$ ずつ増加すると、$y$ の値は $a$ ずつ変化する。</p>"
+        },
+        "scene-practice": {
+          "problem_html": "<p><strong>【練習】</strong> 次の比例の式について、グラフが右上がりになるものをすべて選びなさい。また、$x$ の値が増加するとき $y$ の値が減少するものをすべて選びなさい。</p><p>ア：$y=4x$  イ：$y=-3x$  ウ：$y=\\dfrac{2}{3}x$  エ：$y=-0.5x$</p>",
+          "hint_html": "<p>比例定数 $a$ が正の数なら右上がり、負の数なら右下がり（$y$ が減少）だよ。</p>",
+          "answer_html": "<p>・右上がり：<strong>ア、ウ</strong> ・$x$ が増加すると $y$ が減少：<strong>イ、エ</strong></p>"
         }
       }
     },
     {
       "hour": 3,
-      "pages": "p.130～135",
-      "topic": "２　比例のグラフ（比例のグラフ）",
+      "pages": "p.135",
+      "topic": "比例のグラフの簡単な書き方（原点ともう1点）",
       "scenes": {
         "scene-note": {
-          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 比例について、xの値が増加するときのyの値の変化の特徴を理解する。また、比例のグラフの特徴をもとに、グラフをかくことがよう</p><p><strong>【単元】</strong> 4章 比例と反比例 ／ ２　比例のグラフ（教科書 p.130～135）</p><ul><li>比例について、xの値が増加するときのyの値の変化の様子を、比例定数が正の数の場合と負の数の場合で、表やグラフを用いて調べる。</li><li>比例のグラフの特徴をもとに、グラフをかく。</li><li>比例の性質を調べる方法を振り返る。</li></ul></div>",
-          "hint_html": "<p>教科書 p.130～135 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
-          "answer_html": "<p><strong>学習目標：</strong>比例について、xの値が増加するときのyの値の変化の特徴を理解する。また、比例のグラフの特徴をもとに、グラフをかくことができる。</p>"
+          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 原点ともう $1$ 点をとってグラフをかこう。</p><svg viewBox='0 0 200 130' width='200' height='130' style='display:block;margin:6px auto;'><line x1='24' y1='68' x2='176' y2='68' stroke='#222' stroke-width='1'/><line x1='80' y1='115' x2='80' y2='14' stroke='#222' stroke-width='1'/><line x1='35' y1='98' x2='155' y2='18' stroke='#d32f2f' stroke-width='2.5'/><circle cx='80' cy='68' r='4' fill='#1976d2'/><foreignObject x='64.0' y='70.5' width='240' height='24' style='overflow:visible;'><div xmlns='http://www.w3.org/1999/xhtml' style='font-size:10px;line-height:1.2;color:#1976d2;font-weight:bold;text-align:left;white-space:nowrap;'>$O(0, 0)$</div></foreignObject><circle cx='125' cy='38' r='4' fill='#d32f2f'/><foreignObject x='25.0' y='42.5' width='240' height='24' style='overflow:visible;'><div xmlns='http://www.w3.org/1999/xhtml' style='font-size:10px;line-height:1.2;color:#d32f2f;font-weight:bold;text-align:center;white-space:nowrap;'>($3, 2$)</div></foreignObject><foreignObject x='-20.0' y='112.2' width='240' height='30' style='overflow:visible;'><div xmlns='http://www.w3.org/1999/xhtml' style='font-size:10px;line-height:1.2;color:#222;font-weight:bold;text-align:center;white-space:nowrap;'>$y = \\frac{2}{3}x$ は $(0, 0)$ と $(3, 2)$ を直線で結ぶ</div></foreignObject></svg><p><strong>【合言葉】</strong> 原点 $(0,0)$ と整数座標の $1$ 点を定規で結ぶ！</p></div>",
+          "hint_html": "<p>比例定数が分数 $y=\\dfrac{2}{3}x$ のときは、分母と同じ $x=3$ を代入すると $y=2$ となり整数の点がとれるよ。</p>",
+          "answer_html": "<p><strong>板書確認：</strong> 直線はとった $2$ 点の間だけで止めず、方眼の端までまっすぐ伸ばしてかく。</p>"
+        },
+        "scene-practice": {
+          "problem_html": "<p><strong>【練習】</strong> 次の比例のグラフをかくとき、原点 $O(0,\\ 0)$ 以外にとるとかきやすい整数座標の点を $1$ つ答えなさい。</p><p>(1) $y=-5x$  (2) $y=-\\dfrac{1}{2}x$  (3) $y=1.5x$</p>",
+          "hint_html": "<p>(2) $x=2$ を代入すると $y=-1$、(3) $1.5 = \\dfrac{3}{2}$ なので $x=2$ を代入すると $y=3$ になるよ。</p>",
+          "answer_html": "<p>(1) <strong>$(1,\\ -5)$</strong>（または $(-1,\\ 5)$） (2) <strong>$(2,\\ -1)$</strong>（または $(-2,\\ 1)$） (3) <strong>$(2,\\ 3)$</strong></p>"
         }
       }
     },
     {
       "hour": 4,
-      "pages": "p.136～137",
-      "topic": "３　比例の表、式、グラフ（比例のグラフ）",
+      "pages": "p.136〜137",
+      "topic": "比例の表・式・グラフのつながり",
       "scenes": {
         "scene-note": {
-          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 比例の表、式、グラフを関連づけて理解する。また、比例のグラフから式を求めることがよう</p><p><strong>【単元】</strong> 4章 比例と反比例 ／ ３　比例の表、式、グラフ（教科書 p.136～137）</p><ul><li>比例の表やグラフから式を求める方法を考える。</li><li>比例の表、式、グラフのどこに比例定数があらわれるかをまとめる。</li><li>比例のグラフから式を求める。</li></ul></div>",
-          "hint_html": "<p>教科書 p.136～137 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
-          "answer_html": "<p><strong>学習目標：</strong>比例の表、式、グラフを関連づけて理解する。また、比例のグラフから式を求めることができる。</p>"
+          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 比例定数 $a$ が表・式・グラフのどこにあるか見よう。</p><p style='margin:3px 0;'>比例 y = -3x の比例定数「-3」の正体：</p><p style='margin:3px 0;'>① 表：x が 1 増えたときの y の増加量（-3）</p><p style='margin:3px 0;'>② 式：y = -3x の x の係数（-3）</p><p style='margin:3px 0;'>③ グラフ：$x = 1$ のときの y の値（点 (1, -3)）</p><p style='margin:3px 0;'>※どの見方でもすべて同じ値 -3 になる！</p><p><strong>【合言葉】</strong> 比例定数 $a$ は「$x=1$ のときの $y$ の値」！</p></div>",
+          "hint_html": "<p>教科書 p.137 の「表・式・グラフ」の対応図を3つのポイントにまとめて写そう。</p>",
+          "answer_html": "<p><strong>板書確認：</strong> 表から比例の式を求めるときは、$x=1$ のときの $y$ の値を読むか、$\\dfrac{y}{x}$ を計算する。</p>"
+        },
+        "scene-practice": {
+          "problem_html": "<p><strong>【練習】</strong> $y$ が $x$ に比例し、下の表のように変化するとき、$y$ を $x$ の式で表しなさい。</p><p>$x$：$-2,\\ -1,\\ 0,\\ 1,\\ 2$ ／ $y$：$6,\\ 3,\\ 0,\\ -3,\\ -6$</p>",
+          "hint_html": "<p>$x=1$ のときの $y$ の値を見れば、比例定数がすぐにわかるね。</p>",
+          "answer_html": "<p><strong>$y=-3x$</strong></p>"
         }
       }
     },
     {
       "hour": 5,
-      "pages": "p.138",
-      "topic": "基本の問題（比例のグラフ）",
+      "pages": "p.137",
+      "topic": "比例のグラフから式を求める",
       "scenes": {
         "scene-note": {
-          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 基本の問題の確認と演習</p><p><strong>【単元】</strong> 4章 比例と反比例 ／ 基本の問題（教科書 p.138）</p><ul><li>基本の問題の要点を確認する</li></ul></div>",
-          "hint_html": "<p>教科書 p.138 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
-          "answer_html": "<p><strong>学習目標：</strong>基本の問題の確認と演習</p>"
+          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> グラフの通る点から比例の式を求めよう。</p><svg viewBox='0 0 200 130' width='200' height='130' style='display:block;margin:6px auto;'><line x1='24' y1='78' x2='176' y2='78' stroke='#222' stroke-width='1'/><line x1='74' y1='115' x2='74' y2='14' stroke='#222' stroke-width='1'/><line x1='34' y1='98' x2='164' y2='33' stroke='#d32f2f' stroke-width='2.5'/><circle cx='114' cy='58' r='4' fill='#1976d2'/><foreignObject x='118.0' y='62.5' width='240' height='24' style='overflow:visible;'><div xmlns='http://www.w3.org/1999/xhtml' style='font-size:10px;line-height:1.2;color:#1976d2;font-weight:bold;text-align:left;white-space:nowrap;'>$(2, 1)$</div></foreignObject><foreignObject x='14.0' y='13.6' width='240' height='24' style='overflow:visible;'><div xmlns='http://www.w3.org/1999/xhtml' style='font-size:11px;line-height:1.2;color:#222;font-weight:bold;text-align:left;white-space:nowrap;'>① 整数座標の点 $(2, 1)$ を読み取る</div></foreignObject><foreignObject x='14.0' y='29.9' width='240' height='30' style='overflow:visible;'><div xmlns='http://www.w3.org/1999/xhtml' style='font-size:11px;line-height:1.2;color:#d32f2f;font-weight:bold;text-align:left;white-space:nowrap;'>② $y = ax$ に代入：$1 = 2a$ → $a = \\frac{1}{2}$</div></foreignObject><foreignObject x='14.0' y='103.9' width='240' height='30' style='overflow:visible;'><div xmlns='http://www.w3.org/1999/xhtml' style='font-size:11px;line-height:1.2;color:#222;font-weight:bold;text-align:left;white-space:nowrap;'>答：$y = \\frac{1}{2}x$</div></foreignObject></svg><p><strong>【合言葉】</strong> 格子点（目もりの交点）を $1$ つ見つけて代入！</p></div>",
+          "hint_html": "<p>$x=1$ のときの $y$ の値が分数で読み取りにくいときは、方眼の交点を通る整数座標 $(2,1)$ を使って $y=ax$ に代入しよう。</p>",
+          "answer_html": "<p><strong>板書確認：</strong> $(4, 2)$ や $(-2, -1)$ を代入しても同じ $a=\\dfrac{1}{2}$ が求められる。</p>"
+        },
+        "scene-practice": {
+          "problem_html": "<p><strong>【練習】</strong> 原点を通る直線（比例のグラフ）が次の点を通るとき、それぞれ比例の式を求めなさい。</p><p>(1) 点 $(3,\\ 4)$ を通る直線  (2) 点 $(-2,\\ 6)$ を通る直線</p>",
+          "hint_html": "<p>$y=ax$ に $x$ 座標と $y$ 座標を代入して $a$ を求めよう。</p>",
+          "answer_html": "<p>(1) $4=3a \\rightarrow$ <strong>$y=\\dfrac{4}{3}x$</strong> (2) $6=-2a \\rightarrow$ <strong>$y=-3x$</strong></p>"
         }
       }
     },
     {
       "hour": 6,
-      "pages": "p.139",
-      "topic": "負の数の世界へひろげてみよう（比例のグラフ）",
+      "pages": "p.138",
+      "topic": "2節 比例の性質と調べ方 基本の問題（前半）",
       "scenes": {
         "scene-note": {
-          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> xの変域や比例定数を負の数にひろげても、反比例の性質が成り立つことをよう</p><p><strong>【単元】</strong> 4章 比例と反比例 ／ 負の数の世界へひろげてみよう（教科書 p.139）</p><ul><li>算数で学習した反比例の性質やグラフの特徴を振り返る。</li><li>xの変域や比例定数のとりうる範囲を負の数にひろげても、反比例の性質が成り立つかどうかを調べる。</li></ul></div>",
-          "hint_html": "<p>教科書 p.139 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
-          "answer_html": "<p><strong>学習目標：</strong>xの変域や比例定数を負の数にひろげても、反比例の性質が成り立つことを理解する。</p>"
+          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 比例の性質と座標の読み方を総点検しよう。</p><p style='margin:3px 0;'>① y = -2x でも「x が 2倍, 3倍 → y も 2倍, 3倍」</p><p style='margin:3px 0;'>（※「y の値が -2倍」というのは誤り！）</p><p style='margin:3px 0;'>② $x = 4$ のとき $y = -8$ → y = -2x</p><p style='margin:3px 0;'>$x = 3$ なら $y = -6$ ／ $x = -6$ なら $y = 12$</p><p style='margin:3px 0;'>③ 座標の符号：左上(-, +)、左下(-, -)、右下(+, -)</p><p><strong>【合言葉】</strong> 比例定数が負でも「$y$ も $2$ 倍・$3$ 倍」になる！</p></div>",
+          "hint_html": "<p>p.138 基本の問題 1 でひっかかりやすい「$-2$ 倍になる（誤り）」の理由を確認しておこう。</p>",
+          "answer_html": "<p><strong>板書確認：</strong> $y=-2x$ で $x=1$ のとき $y=-2$、$x=2$ のとき $y=-4$ なので、$y$ の値も $-2\\times 2 = -4$ と $2$ 倍になっている。</p>"
+        },
+        "scene-practice": {
+          "problem_html": "<p><strong>【練習】</strong> $y$ は $x$ に比例し、$x=4$ のとき $y=-8$ です。</p><p>(1) $y$ を $x$ の式で表しなさい。</p><p>(2) $x=3$、$x=-6$ のときの $y$ の値をそれぞれ求めなさい。</p>",
+          "hint_html": "<p>(1) $-8 = 4a$ から比例定数 $a$ を求めよう。</p>",
+          "answer_html": "<p>(1) <strong>$y=-2x$</strong> (2) $x=3$ のとき <strong>$-6$</strong>、$x=-6$ のとき <strong>$12$</strong></p>"
         }
       }
     },
     {
       "hour": 7,
-      "pages": "p.140～141",
-      "topic": "１　反比例の表と式（比例のグラフ）",
+      "pages": "p.138",
+      "topic": "2節 比例の性質と調べ方 基本の問題（後半）",
       "scenes": {
         "scene-note": {
-          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> yがxに反比例するとき、1組のx、yの値から、反比例の式を求めることがよう</p><p><strong>【単元】</strong> 4章 比例と反比例 ／ １　反比例の表と式（教科書 p.140～141）</p><ul><li>xの変域や比例定数が負の数の場合をふくめた反比例の式を考える。</li></ul></div>",
-          "hint_html": "<p>教科書 p.140～141 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
-          "answer_html": "<p><strong>学習目標：</strong>yがxに反比例するとき、1組のx、yの値から、反比例の式を求めることができる。</p>"
+          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> グラフの式と直線の傾き具合を確認しよう。</p><svg viewBox='0 0 200 130' width='200' height='130' style='display:block;margin:6px auto;'><line x1='24' y1='65' x2='176' y2='65' stroke='#222' stroke-width='1'/><line x1='100' y1='115' x2='100' y2='14' stroke='#222' stroke-width='1'/><line x1='66' y1='14' x2='134' y2='116' stroke='#1976d2' stroke-width='2.5'/><circle cx='120' cy='95' r='3.5' fill='#d32f2f'/><foreignObject x='146.0' y='88.5' width='240' height='24' style='overflow:visible;'><div xmlns='http://www.w3.org/1999/xhtml' style='font-size:10px;line-height:1.2;color:#d32f2f;font-weight:bold;text-align:left;white-space:nowrap;'>$(2, -3)$</div></foreignObject><foreignObject x='14.0' y='13.6' width='240' height='24' style='overflow:visible;'><div xmlns='http://www.w3.org/1999/xhtml' style='font-size:11px;line-height:1.2;color:#1976d2;font-weight:bold;text-align:left;white-space:nowrap;'>点$(2, -3)$を通る比例の式</div></foreignObject><foreignObject x='14.0' y='29.9' width='240' height='30' style='overflow:visible;'><div xmlns='http://www.w3.org/1999/xhtml' style='font-size:11px;line-height:1.2;color:#222;font-weight:normal;text-align:left;white-space:nowrap;'>$-3 = 2a$ → $a = -\\frac{3}{2}$</div></foreignObject><foreignObject x='14.0' y='103.9' width='240' height='30' style='overflow:visible;'><div xmlns='http://www.w3.org/1999/xhtml' style='font-size:11px;line-height:1.2;color:#222;font-weight:bold;text-align:left;white-space:nowrap;'>式：$y = -\\frac{3}{2}x$</div></foreignObject></svg><p><strong>【合言葉】</strong> 右下がりの直線なら比例定数 $a$ は必ずマイナス！</p></div>",
+          "hint_html": "<p>p.138 基本の問題 5 の直線①が点 $(2,-3)$ を通ることを使って式を求める手順を写そう。</p>",
+          "answer_html": "<p><strong>板書確認：</strong> グラフが右下がりなのに $a$ がプラスになっていたら計算ミスにすぐ気づける。</p>"
+        },
+        "scene-practice": {
+          "problem_html": "<p><strong>【練習】</strong> 次の比例のグラフについて答えなさい。</p><p>(1) $y=\\dfrac{3}{4}x$ のグラフが通る点のうち、$x$ 座標と $y$ 座標がともに正の整数である点を $1$ つ答えなさい。</p><p>(2) 原点と点 $(2,\\ -3)$ を通る直線の式を求めなさい。</p>",
+          "hint_html": "<p>(1) 分母の $4$ を約分できるように $x=4$ を代入してみよう。</p>",
+          "answer_html": "<p>(1) <strong>$(4,\\ 3)$</strong> (2) <strong>$y=-\\dfrac{3}{2}x$</strong></p>"
         }
       }
     }

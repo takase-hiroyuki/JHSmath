@@ -11,9 +11,9 @@
       "topic": "３　証明のすすめ方（仮定と結論）",
       "scenes": {
         "scene-note": {
-          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 根拠となることがらを明らかにして、簡単な図形の性質を証明よう</p><p><strong>【単元】</strong> 4章 平行と合同 ／ ３　証明のすすめ方（教科書 p.116～121）</p><ul><li>根拠となることがらを明らかにして、簡単な図形の性質を証明する。</li><li>証明の書き方を確認する。</li><li>証明のためにかいた図と、仮定が同じで異なる図をかいた場合、その証明がどうなるかを考える。</li></ul></div>",
-          "hint_html": "<p>教科書 p.116～121 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
-          "answer_html": "<p><strong>学習目標：</strong>根拠となることがらを明らかにして、簡単な図形の性質を証明することができる。</p>"
+          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 根拠となることがらを明らかにして、簡単な図形の性質を証明しよう。</p><p style='margin:3px 0;'>「○○○ ならば □□□」：○○○＝仮定、□□□＝結論</p><p style='margin:3px 0;'>証明の書き方の例（p.119）：</p><p style='margin:3px 0;'>① 仮定から（$EA=EB$）、② 対頂角（∠AED=∠BEC）、</p><p style='margin:3px 0;'>③ 平行線の錯角（∠EAD=∠EBC）→ 1辺と両端の角</p><p style='margin:3px 0;'>⇒ △AED ≡ △BEC ⇒ 対応する辺より $ED = EC$</p><p style='margin:3px 0;'>※仮定が同じで図が異なっても、根拠を用いて筋道立てて示す</p><p><strong>【合言葉】</strong> 「仮定」と「結論」をつかんで、根拠を1つずつ並べて証明！</p></div>",
+          "hint_html": "<p>教科書 p.116〜121 を参照し、証明では「仮定」から出発して使った根拠（対頂角・平行線の性質・合同条件など）を明確に書くことを写そう。</p>",
+          "answer_html": "<p><strong>板書確認：</strong> 「$\\triangle ABC \\equiv \\triangle DEF$ ならば $AB = DE$」の仮定は $\\triangle ABC \\equiv \\triangle DEF$、結論は $AB = DE$ である。</p>"
         }
       }
     },
@@ -23,9 +23,9 @@
       "topic": "基本の問題（仮定と結論）",
       "scenes": {
         "scene-note": {
-          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 基本の問題の確認と演習</p><p><strong>【単元】</strong> 4章 平行と合同 ／ 基本の問題（教科書 p.121）</p><ul><li>基本の問題の要点を確認する</li></ul></div>",
-          "hint_html": "<p>教科書 p.121 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
-          "answer_html": "<p><strong>学習目標：</strong>基本の問題の確認と演習</p>"
+          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 「合同条件」と「証明のすすめ方」の基本問題を解こう。</p><p style='margin:3px 0;'>① 条件を補う（p.121 1番）：</p><p style='margin:3px 0;'>$AC=DF$, $BC=EF$ に $AB=DE$ → 3辺相等</p><p style='margin:3px 0;'>または ∠C=∠F → 2辺とその間の角相等</p><p style='margin:3px 0;'>② 証明の組み立て（p.121 2番）：</p><p style='margin:3px 0;'>$AB=DC$, $AC=DB$ かつ共通な辺 $BC=CB$</p><p style='margin:3px 0;'>→ 3辺相等で △ABC ≡ △DCB → ∠BAC = ∠CDB</p><p><strong>【合言葉】</strong> 「共通な辺」や「重なる角」を見逃さず合同条件へつなごう！</p></div>",
+          "hint_html": "<p>教科書 p.121 基本の問題 1・2 を参照し、足りない条件の補い方と、共通な辺を用いた合同の証明の流れを写そう。</p>",
+          "answer_html": "<p><strong>板書確認：</strong> p.121 2番では $\\triangle ABC$ と $\\triangle DCB$ において $AB=DC$、$AC=DB$、共通な辺 $BC=CB$ より3組の辺がそれぞれ等しく $\\triangle ABC \\equiv \\triangle DCB$ となる。</p>"
         }
       }
     },
@@ -35,9 +35,9 @@
       "topic": "章の問題Ａ（仮定と結論）",
       "scenes": {
         "scene-note": {
-          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 章の問題Ａの確認と演習</p><p><strong>【単元】</strong> 4章 平行と合同 ／ 章の問題Ａ（教科書 p.122）</p><ul><li>章の問題Ａの要点を確認する</li></ul></div>",
-          "hint_html": "<p>教科書 p.122 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
-          "answer_html": "<p><strong>学習目標：</strong>章の問題Ａの確認と演習</p>"
+          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 4章「平行と合同」の章の問題 A で総仕上げをしよう。</p><p style='margin:3px 0;'>1番：平行線の同位角・錯角（ℓ // m, ∠$d=40$° → 錯角∠$f=40$°）</p><p style='margin:3px 0;'>2番：外角360°、内角180°($n-2$)、外角の和・内角の計算</p><p style='margin:3px 0;'>3番：補助線・三角形の角の性質で ∠x を求める</p><p style='margin:3px 0;'>4番（p.122）：$BA=DA$, ∠B=∠D ならば $BC=DE$</p><p style='margin:3px 0;'>仮定：$BA=DA$, ∠B=∠D ／ 結論：$BC=DE$</p><p style='margin:3px 0;'>△ABC と △ADE で 1辺と両端の角が等しい → 合同！</p><p><strong>【合言葉】</strong> 角度計算は「平行線・外角・補助線」、証明は「仮定→合同→対応部分」！</p></div>",
+          "hint_html": "<p>教科書 p.122 章の問題 A 1〜4 を参照し、角の性質と三角形の合同を利用した証明の要点を整理しよう。</p>",
+          "answer_html": "<p><strong>板書確認：</strong> p.122 4番では $\\triangle ABC$ と $\\triangle ADE$ において、仮定より $BA=DA$、$\\angle B=\\angle D$、共通な角より $\\angle BAC=\\angle DAE$ となり、1組の辺とその両端の角がそれぞれ等しい。</p>"
         }
       }
     }

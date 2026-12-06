@@ -3,41 +3,58 @@
   "grade": 2,
   "unit": "4章 平行と合同",
   "title": "多角形の内角と外角",
+  "subtitle": "三角形の内角の和が180°であることをもとにして、n角形の内角の和と外角の和を導く方法を理解する",
   "total_hours": 3,
+  "stage_type": "jxg",
   "lessons": [
     {
       "hour": 1,
-      "pages": "p.95～97",
-      "topic": "角の性質の説明では何をもとにしているかな？（多角形の内角と外角）",
+      "pages": "p.95〜99",
+      "topic": "n角形の内角の和の説明（180°×(n-2)）",
       "scenes": {
         "scene-note": {
-          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 多角形の内角の和の求め方を説明よう</p><p><strong>【単元】</strong> 4章 平行と合同 ／ 角の性質の説明では何をもとにしているかな？（教科書 p.95～97）</p><ul><li>算数で学習した三角形の角の和が180°であることをもとにして、四角形、五角形、…などの多角形の角の和の求め方を説明する。</li></ul></div>",
-          "hint_html": "<p>教科書 p.95～97 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
-          "answer_html": "<p><strong>学習目標：</strong>多角形の内角の和の求め方を説明することができる。</p>"
+          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 「$180^\\circ$」をもとにして、$n$ 角形の内角の和を説明しよう。</p><svg viewBox='0 0 200 130' width='200' height='130' style='display:block;margin:6px auto;'><polygon points='55,22 105,36 118,76 82,98 42,74' fill='none' stroke='#222' stroke-width='1.5'/><line x1='55' y1='22' x2='118' y2='76' stroke='#1976d2' stroke-width='1.2' stroke-dasharray='3,2'/><line x1='55' y1='22' x2='82' y2='98' stroke='#1976d2' stroke-width='1.2' stroke-dasharray='3,2'/><foreignObject x='24.0' y='24.5' width='240' height='24' style='overflow:visible;'><div xmlns='http://www.w3.org/1999/xhtml' style='font-size:10px;line-height:1.2;color:#1976d2;font-weight:bold;text-align:center;white-space:nowrap;'>$1$頂点からの対角線で</div></foreignObject><foreignObject x='24.0' y='38.5' width='240' height='24' style='overflow:visible;'><div xmlns='http://www.w3.org/1999/xhtml' style='font-size:10px;line-height:1.2;color:#1976d2;font-weight:bold;text-align:center;white-space:nowrap;'>$(n - 2)$ 個の$\\triangle$ に分割</div></foreignObject><rect x='110' y='62' width='80' height='36' rx='4' fill='none' stroke='#d32f2f' stroke-width='1.8'/><foreignObject x='30.0' y='68.5' width='240' height='24' style='overflow:visible;'><div xmlns='http://www.w3.org/1999/xhtml' style='font-size:10px;line-height:1.2;color:#d32f2f;font-weight:bold;text-align:center;white-space:nowrap;'>内角の和</div></foreignObject><foreignObject x='30.0' y='82.5' width='240' height='24' style='overflow:visible;'><div xmlns='http://www.w3.org/1999/xhtml' style='font-size:10px;line-height:1.2;color:#d32f2f;font-weight:bold;text-align:center;white-space:nowrap;'>$180^\\circ\\times$ ($n - 2$)</div></foreignObject><foreignObject x='-20.0' y='110.5' width='240' height='24' style='overflow:visible;'><div xmlns='http://www.w3.org/1999/xhtml' style='font-size:10px;line-height:1.2;color:#222;font-weight:normal;text-align:center;white-space:nowrap;'>例：五角形 → $180^\\circ\\times$ ($5-2$) $= 540^\\circ$、六角形 → $720^\\circ$</div></foreignObject></svg><p><strong>【合言葉】</strong> もとは「△の内角の和 $180^\\circ$」、三角形は「辺の数 $-2$」個！</p></div>",
+          "hint_html": "<p>教科書 p.98〜99 を参照し、1つの頂点から出る対角線で分けられる三角形の個数と、説明でもとにしていることがらを写そう。</p>",
+          "answer_html": "<p><strong>板書確認：</strong> 内部の1点から各頂点に線分を引いて $n$ 個の三角形に分けたときは、中心の $360^\\circ$ を引くため $180^\\circ\\times n - 360^\\circ = 180^\\circ(n-2)$ となる。</p>"
+        },
+        "scene-practice": {
+          "problem_html": "<p><strong>【練習】</strong> 次の問いに答えなさい。</p><p>(1) 十二角形の内角の和を求めなさい。</p><p>(2) 内角の和が $1260^\\circ$ であるのは、何角形ですか。</p>",
+          "hint_html": "<p>(1) $180^\\circ\\times(12-2)$ を計算しよう。(2) $180^\\circ\\times(n-2) = 1260^\\circ$ として $n-2$ を求めよう。</p>",
+          "answer_html": "<p>(1) <strong>$1800^\\circ$</strong> (2) <strong>九角形</strong>（$n-2=7 \\rightarrow n=9$）</p>"
         }
       }
     },
     {
       "hour": 2,
-      "pages": "p.98～100",
-      "topic": "１　多角形の角の和の説明（多角形の内角と外角）",
+      "pages": "p.98, 100",
+      "topic": "外角の意味と多角形の外角の和（360°）の説明",
       "scenes": {
         "scene-note": {
-          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> n角形の内角の和の求め方を、もとにしていることがらを明らかにして説明よう</p><p><strong>【単元】</strong> 4章 平行と合同 ／ １　多角形の角の和の説明（教科書 p.98～100）</p><ul><li>n角形の内角の和の求め方を、多角形をどのように三角形に分けるか、また、いくつの三角形に分かれるかをもとにして説明する。</li></ul><p><strong>【用語・記号】</strong> 外角、内角</p></div>",
-          "hint_html": "<p>教科書 p.98～100 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
-          "answer_html": "<p><strong>学習目標：</strong>n角形の内角の和の求め方を、もとにしていることがらを明らかにして説明することができる。</p>"
+          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 「外角」の意味を知り、外角の和が $360^\\circ$ になる理由を説明しよう。</p><p style='margin:3px 0;'>・外角：1つの辺と、となりの辺の延長がつくる角</p><p style='margin:3px 0;'>・各頂点で「内角＋外角 ＝ 180°」</p><p style='margin:3px 0;'>五角形の例：内角と外角の和の合計 180°×$5 = 900$°</p><p style='margin:3px 0;'>内角の和 180°×($5-2$) = 540° をひくと</p><p style='margin:3px 0;'>外角の和 ＝ 900° - 540° = 360°</p><p style='margin:3px 0;'>n角形でも 180°$n - 180$°($n-2$) = 360°（一定）</p><p><strong>【合言葉】</strong> 多角形の外角の和は、何角形でもいつも「$360^\\circ$」！</p></div>",
+          "hint_html": "<p>教科書 p.98・100 を参照し、外角の位置と、内角の和の性質をもとにして外角の和が $360^\\circ$ になる導き方を写そう。</p>",
+          "answer_html": "<p><strong>板書確認：</strong> 1つの外角の大きさが $20^\\circ$ である正多角形は、$360^\\circ \\div 20^\\circ = 18$ より正十八角形になる。</p>"
+        },
+        "scene-practice": {
+          "problem_html": "<p><strong>【練習】</strong> 次の問いに答えなさい。</p><p>(1) 正八角形の $1$ つの外角の大きさを求めなさい。</p><p>(2) $1$ つの外角の大きさが $20^\\circ$ である正多角形は、正何角形ですか。</p>",
+          "hint_html": "<p>外角の和は $360^\\circ$ で、正 $n$ 角形の外角はすべて等しいよ。</p>",
+          "answer_html": "<p>(1) $360^\\circ \\div 8 =$ <strong>$45^\\circ$</strong> (2) <strong>正十八角形</strong></p>"
         }
       }
     },
     {
       "hour": 3,
-      "pages": "p.98～100",
-      "topic": "１　多角形の角の和の説明（多角形の内角と外角）",
+      "pages": "p.100",
+      "topic": "説明のつながりと角の大きさの応用計算",
       "scenes": {
         "scene-note": {
-          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> n角形の外角の和の求め方を、もとにしていることがらを明らかにして説明よう</p><p><strong>【単元】</strong> 4章 平行と合同 ／ １　多角形の角の和の説明（教科書 p.98～100）</p><ul><li>n角形の外角の和の求め方を、n角形の内角の和をもとにして説明する。</li></ul></div>",
-          "hint_html": "<p>教科書 p.98～100 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
-          "answer_html": "<p><strong>学習目標：</strong>n角形の外角の和の求め方を、もとにしていることがらを明らかにして説明することができる。</p>"
+          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 「根拠となる性質」のつながりを整理しよう。</p><p style='margin:3px 0;'>[三角形の内角の和が 180°]</p><p style='margin:3px 0;'>↓</p><p style='margin:3px 0;'>[多角形の内角の和 ＝ 180°×($n - 2$)]</p><p style='margin:3px 0;'>↓</p><p style='margin:3px 0;'>[多角形の外角の和 ＝ 360°]</p><p style='margin:3px 0;'>外角がわかっているときは「外角の和 360°」を使うと速い！</p><p><strong>【合言葉】</strong> わからない角の外側がわかるときは「$360^\\circ$ からひく」！</p></div>",
+          "hint_html": "<p>教科書 p.100 の「学びをふり返ろう」の図のように、前の性質を根拠にして次の性質を導く流れを整理しよう。</p>",
+          "answer_html": "<p><strong>板書確認：</strong> 五角形の $4$ つの外角が $80^\\circ, 80^\\circ, 70^\\circ, 60^\\circ$ のとき、残りの外角は $360^\\circ - (80^\\circ+80^\\circ+70^\\circ+60^\\circ) = 70^\\circ$ となり、その内角 $\\angle x$ は $180^\\circ - 70^\\circ = 110^\\circ$ になる。</p>"
+        },
+        "scene-practice": {
+          "problem_html": "<p><strong>【練習】</strong> 五角形の $5$ つの頂点のうち、$4$ つの頂点における外角の大きさがそれぞれ $80^\\circ,\\ 80^\\circ,\\ 70^\\circ,\\ 60^\\circ$ です。残りの $1$ つの頂点における内角 $\\angle x$ の大きさを求めなさい。</p>",
+          "hint_html": "<p>まず $5$ つめの外角を「$360^\\circ$ からのひき算」で求め、そのあと $180^\\circ$ からひこう。</p>",
+          "answer_html": "<p>5つめの外角は $70^\\circ$ なので、$\\angle x = 180^\\circ - 70^\\circ =$ <strong>$110^\\circ$</strong></p>"
         }
       }
     }

@@ -2,18 +2,25 @@
   "unit_id": "svg-1-20",
   "grade": 1,
   "unit": "5章 平面図形",
-  "title": "直線・線分・半直線",
+  "title": "直線・線分・半直線と2点間の距離",
+  "subtitle": "直線・線分・半直線のちがいと、2点間の距離の定義を記号とともに理解する",
   "total_hours": 1,
+  "stage_type": "jxg",
   "lessons": [
     {
       "hour": 1,
-      "pages": "p.157～159",
-      "topic": "しきつめ模様をデザインしよう（直線・線分・半直線）",
+      "pages": "p.157〜160",
+      "topic": "直線・線分・半直線と2点間の距離",
       "scenes": {
         "scene-note": {
-          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> しきつめ模様の特徴を図形の移動の見方で捉えたり、図形を移動させてしきつめ模様をつくったりよう</p><p><strong>【単元】</strong> 5章 平面図形 ／ しきつめ模様をデザインしよう（教科書 p.157～159）</p><ul><li>日本の伝統模様を合同な図形でしきつめられているとみたり、1つの図形を移動させて正六角形の模様をつくったりする。</li></ul></div>",
-          "hint_html": "<p>教科書 p.157～159 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
-          "answer_html": "<p><strong>学習目標：</strong>しきつめ模様の特徴を図形の移動の見方で捉えたり、図形を移動させてしきつめ模様をつくったりすることができる。</p>"
+          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 「直線・線分・半直線」のちがいを区別しよう。</p><svg viewBox='0 0 200 130' width='200' height='130' style='display:block;margin:6px auto;'><line x1='15' y1='22' x2='185' y2='22' stroke='#222' stroke-width='2'/><circle cx='60' cy='22' r='3' fill='#222'/><circle cx='140' cy='22' r='3' fill='#222'/><foreignObject x='-60.0' y='4.5' width='240' height='24' style='overflow:visible;'><div xmlns='http://www.w3.org/1999/xhtml' style='font-size:10px;line-height:1.2;color:#222;font-weight:normal;text-align:center;white-space:nowrap;'>$A$</div></foreignObject><foreignObject x='20.0' y='4.5' width='240' height='24' style='overflow:visible;'><div xmlns='http://www.w3.org/1999/xhtml' style='font-size:10px;line-height:1.2;color:#222;font-weight:normal;text-align:center;white-space:nowrap;'>$B$</div></foreignObject><foreignObject x='-20.0' y='26.5' width='240' height='24' style='overflow:visible;'><div xmlns='http://www.w3.org/1999/xhtml' style='font-size:10px;line-height:1.2;color:#222;font-weight:bold;text-align:center;white-space:nowrap;'>直線 $AB$（両方に限りなくのびる）</div></foreignObject><line x1='60' y1='56' x2='140' y2='56' stroke='#d32f2f' stroke-width='3'/><circle cx='60' cy='56' r='3' fill='#d32f2f'/><circle cx='140' cy='56' r='3' fill='#d32f2f'/><foreignObject x='-20.0' y='62.5' width='240' height='24' style='overflow:visible;'><div xmlns='http://www.w3.org/1999/xhtml' style='font-size:10px;line-height:1.2;color:#d32f2f;font-weight:bold;text-align:center;white-space:nowrap;'>線分 $AB$（$A$から$B$まで・長さ＝$2$点間の距離）</div></foreignObject><line x1='60' y1='94' x2='185' y2='94' stroke='#1976d2' stroke-width='2.5'/><circle cx='60' cy='94' r='3' fill='#1976d2'/><circle cx='140' cy='94' r='3' fill='#1976d2'/><foreignObject x='-20.0' y='102.5' width='240' height='24' style='overflow:visible;'><div xmlns='http://www.w3.org/1999/xhtml' style='font-size:10px;line-height:1.2;color:#1976d2;font-weight:bold;text-align:center;white-space:nowrap;'>半直線 $AB$（$A$から$B$のほうへ限りなくのびる）</div></foreignObject></svg><p><strong>【合言葉】</strong> 両方無限＝直線、両端あり＝線分、片方無限＝半直線！</p></div>",
+          "hint_html": "<p>2点 $A,\\ B$ を結ぶ線のうちもっとも短いものが「線分 $AB$」で、その長さを「2点 $A,\\ B$ 間の距離」というよ。</p>",
+          "answer_html": "<p><strong>板書確認：</strong> 半直線 $AB$（$A$ が出発点）と半直線 $BA$（$B$ が出発点）はのびる向きが逆になる。</p>"
+        },
+        "scene-practice": {
+          "problem_html": "<p><strong>【練習】</strong> 次の空らんにあてはまることばを答えなさい。</p><p>(1) 2点 $A,\\ B$ を通り、両方に限りなくのびているまっすぐな線を（ ① ）という。</p><p>(2) ①のうち、$A$ から $B$ までの部分を（ ② ）といい、その長さを2点 $A,\\ B$ 間の（ ③ ）という。</p><p>(3) ②を、$B$ のほうへまっすぐに限りなくのばしたものを（ ④ ）という。</p>",
+          "hint_html": "<p>①〜④に「直線 $AB$」「線分 $AB$」「半直線 $AB$」「距離」のどれが入るか整理しよう。</p>",
+          "answer_html": "<p>① <strong>直線 $AB$</strong> ② <strong>線分 $AB$</strong> ③ <strong>距離</strong> ④ <strong>半直線 $AB$</strong></p>"
         }
       }
     }

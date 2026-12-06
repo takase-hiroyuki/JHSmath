@@ -3,29 +3,46 @@
   "grade": 2,
   "unit": "1章 式の計算",
   "title": "単項式・多項式・次数",
+  "subtitle": "単項式と多項式の区別、多項式の項、および単項式・多項式の次数の求め方を理解する",
   "total_hours": 2,
+  "stage_type": "jxg",
   "lessons": [
     {
       "hour": 1,
-      "pages": "p.11～13",
-      "topic": "マジックシートのしくみは？（単項式・多項式・次数）",
+      "pages": "p.11〜14",
+      "topic": "単項式と多項式・多項式の項",
       "scenes": {
+        "scene-explore": {
+          "problem_html": "<p><strong>【課題】</strong> マジックシートで、①「好きな数」を $x$、②「ラッキーナンバー」を $y$ として、③「①$-$②」、④「②$-$③」、⑤「③$-$④」、⑥「④$-$⑤」、⑦「①$+$②$+$③$+$④$+$⑤$+$⑥」の式をそれぞれつくりましょう。</p>",
+          "hint_html": "<p>③は $x-y$、④は $y-(x-y) = -x+2y$ になるよ。⑤と⑥も順にひき算をして求めよう。</p>",
+          "answer_html": "<p>・③：$x-y$ ・④：$-x+2y$ ・⑤：$2x-3y$ ・⑥：$-3x+5y$</p><p>・⑦：すべてたすと $x$ が消えて <strong>$4y$</strong>（ラッキーナンバーの $4$ 倍）になる。</p>"
+        },
         "scene-note": {
-          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> マジックシートの仕組みを見いだし、その仕組みの説明に文字を使う必要があることをよう</p><p><strong>【単元】</strong> 1章 式の計算 ／ マジックシートのしくみは？（教科書 p.11～13）</p><ul><li>マジックシートをいろいろな数で計算し、その仕組みを見いだす。</li><li>文字を使ってマジックシートの仕組みを説明する。</li></ul></div>",
-          "hint_html": "<p>教科書 p.11～13 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
-          "answer_html": "<p><strong>学習目標：</strong>マジックシートの仕組みを見いだし、その仕組みの説明に文字を使う必要があることを理解する。</p>"
+          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 「単項式」と「多項式」の区別と「項」を知ろう。</p><p style='margin:3px 0;'>・単項式：乗法だけでつくられた式（1つの数・文字も）</p><p style='margin:3px 0;'>例：-3x,  xy,  2πr,  a²,  -5</p><p style='margin:3px 0;'>・多項式：単項式の和の形で表された式</p><p style='margin:3px 0;'>3x² - 2x - 5 ＝ 3x² + (-2x) + (-5)</p><p style='margin:3px 0;'>→ 多項式の項：3x²,  -2x,  -5（3つの項）</p><p><strong>【合言葉】</strong> $+,-$ でつながっていれば多項式、符号の前で区切るのが「項」！</p></div>",
+          "hint_html": "<p>多項式の項を答えるときは、$-2x$ や $-5$ のようにマイナスの符号も含めて答えることを写そう。</p>",
+          "answer_html": "<p><strong>板書確認：</strong> 1つの文字 $y$ や 1つの数 $-5$ も「単項式」の仲間である。</p>"
+        },
+        "scene-practice": {
+          "problem_html": "<p><strong>【練習】</strong> 次の多項式の項をいいなさい。</p><p>(1) $6x^2-7x+3$  (2) $4a+3b$  (3) $-2x+y-3$</p>",
+          "hint_html": "<p>項と項の間を「、」で区切って、符号もつけて答えよう。</p>",
+          "answer_html": "<p>(1) <strong>$6x^2,\\ -7x,\\ 3$</strong> (2) <strong>$4a,\\ 3b$</strong> (3) <strong>$-2x,\\ y,\\ -3$</strong></p>"
         }
       }
     },
     {
       "hour": 2,
-      "pages": "p.14～18",
-      "topic": "１　多項式の計算（単項式・多項式・次数）",
+      "pages": "p.14〜15",
+      "topic": "単項式・多項式の次数（何次式か）",
       "scenes": {
         "scene-note": {
-          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 単項式と多項式、次数の意味をよう</p><p><strong>【単元】</strong> 1章 式の計算 ／ １　多項式の計算（教科書 p.14～18）</p><ul><li>文字式を項の数やかけられている文字の個数で分類する。</li><li>単項式と多項式、次数の意味を知る。</li></ul><p><strong>【用語・記号】</strong> 単項式、多項式、項、(単項式の)次数、(多項式の)次数、1次式</p></div>",
-          "hint_html": "<p>教科書 p.14～18 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
-          "answer_html": "<p><strong>学習目標：</strong>単項式と多項式、次数の意味を理解する。</p>"
+          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 単項式と多項式の「次数」の求め方を覚えよう。</p><p style='margin:3px 0;'>① 単項式の次数 ＝ かけられている文字の個数</p><p style='margin:3px 0;'>-4x²y ＝ $-4 \\times x \\times x \\times y$（文字が3個 → 次数 3）</p><p style='margin:3px 0;'>② 多項式の次数 ＝ 各項の次数のうち最大のもの</p><p style='margin:3px 0;'>x³ + 4x² - 5x → 次数(3, 2, 1)の最大は 3</p><p style='margin:3px 0;'>→ この式は「3次式」（次数2なら「2次式」）</p><p><strong>【合言葉】</strong> 多項式の次数は「足し算せず、一番大きい次数を選ぶ」！</p></div>",
+          "hint_html": "<p>多項式 $x^3+4x^2-5x$ の次数を $3+2+1=6$ と足してしまう誤答に気をつけ、各項の次数の最大値を選ぶことを写そう。</p>",
+          "answer_html": "<p><strong>板書確認：</strong> 文字を含まない数だけの項（定数項）の次数は $0$ と考える。</p>"
+        },
+        "scene-practice": {
+          "problem_html": "<p><strong>【練習】</strong> 次の問いに答えなさい。</p><p>(1) 単項式 $\\dfrac{1}{2}x^2y^3$ の次数をいいなさい。</p><p>(2) 多項式 $2x^2-3x+5$ は何次式ですか。</p><p>(3) 多項式 $a^2b-ab+2a$ は何次式ですか。</p>",
+          "hint_html": "<p>(1) $x$ が2個、$y$ が3個かけられているね。(3) $a^2b$ の次数は $2+1=3$ だよ。</p>",
+          "answer_html": "<p>(1) <strong>$5$</strong> (2) <strong>$2$ 次式</strong> (3) <strong>$3$ 次式</strong></p>"
         }
       }
     }

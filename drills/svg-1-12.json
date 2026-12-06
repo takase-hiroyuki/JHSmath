@@ -2,42 +2,81 @@
   "unit_id": "svg-1-12",
   "grade": 1,
   "unit": "2章 文字と式",
-  "title": "等式・不等式",
-  "total_hours": 3,
+  "title": "文字式の利用（数の表し方・等式と不等式）",
+  "subtitle": "立方体をつなげた棒の本数、偶数・奇数の文字式、等式と不等式の表し方を理解する",
+  "total_hours": 4,
+  "stage_type": "jxg",
   "lessons": [
     {
       "hour": 1,
-      "pages": "p.85",
-      "topic": "１　数の表し方（等式・不等式）",
+      "pages": "p.83〜84",
+      "topic": "文字式の利用（立方体をつなげた棒の本数）",
       "scenes": {
+        "scene-explore": {
+          "problem_html": "<p><strong>【課題】</strong> 1段の本棚を作るため、立方体を横に $x$ 個つなげるとき、棒は何本必要でしょうか。</p><p>正方形のときと同じように、「左端の正方形 $4$ 本 ＋ コの字の立体 $8$ 本 $\\times x$ 個」と考えると、どんな式で表せますか。</p>",
+          "hint_html": "<p>立方体 $1$ 個は $12$ 本（$4+8\\times 1$）、$2$ 個つなげると $4+8\\times 2 = 20$ 本になるね。</p>",
+          "answer_html": "<p><strong>答え：</strong> <strong>$(4+8x)$ 本</strong>（または $8x+4$ 本）</p><p>$10$ 個つなげると $4+8\\times 10 = 84$ 本、$20$ 個つなげると $4+8\\times 20 = 164$ 本必要。</p>"
+        },
         "scene-note": {
-          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> いろいろな整数を文字を用いた式で表したり、式が表す数を読みとったりよう</p><p><strong>【単元】</strong> 2章 文字と式 ／ １　数の表し方（教科書 p.85）</p><ul><li>いろいろな整数を、文字を用いた式で表したり、式が表す数を読みとったりする。</li></ul></div>",
-          "hint_html": "<p>教科書 p.85 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
-          "answer_html": "<p><strong>学習目標：</strong>いろいろな整数を文字を用いた式で表したり、式が表す数を読みとったりすることができる。</p>"
+          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 立方体をつなげた棒の本数を文字式で表そう。</p><div style='border:1.5px solid #1976d2;border-radius:6px;padding:8px 10px;margin:8px 0;'><p style='margin:3px 0;'>左端4本</p><p style='margin:3px 0;'>8本 × x個（奥行き含む）</p><p style='margin:3px 0;'>… x個</p><p style='margin:3px 0;'>1段の本棚：(4 + 8x) 本</p><p style='margin:3px 0;'>※2段にした本棚は (7 + 13x) 本</p></div><p><strong>【合言葉】</strong> 正方形のときと同じ「まとまり」に着目！</p></div>",
+          "hint_html": "<p>左端の枠 $4$ 本（赤）と、$1$ 列増えるごとに増える $8$ 本（青）の構造を写そう。</p>",
+          "answer_html": "<p><strong>板書確認：</strong> ゆうまさんの「$12x - 4(x-1)$」を計算しても $12x-4x+4 = 8x+4$ となり一致する。</p>"
+        },
+        "scene-practice": {
+          "problem_html": "<p><strong>【練習】</strong> 立方体を $1$ 段で横に $x$ 個つなげた本棚（$8x+4$ 本）について答えなさい。</p><p>(1) 立方体を $10$ 個つなげるとき、棒は何本必要ですか。</p><p>(2) 立方体を $2$ 段にして横に $x$ 個つなげるとき（左端 $7$ 本＋1列ごとに $13$ 本）、棒は何本必要ですか。</p>",
+          "hint_html": "<p>(1) $8x+4$ に $x=10$ を代入しよう。</p>",
+          "answer_html": "<p>(1) $8\\times 10+4=$ <strong>$84$ 本</strong> (2) <strong>$(7+13x)$ 本</strong>（または $13x+7$ 本）</p>"
         }
       }
     },
     {
       "hour": 2,
-      "pages": "p.86～87",
-      "topic": "２　数量の間の関係の表し方（等式・不等式）",
+      "pages": "p.85",
+      "topic": "数の表し方（倍数・偶数・奇数・続いた整数）",
       "scenes": {
         "scene-note": {
-          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 等式、不等式の意味を理解し、数量の間の関係を等式や不等式で表したり、等式や不等式が表す数量の関係を読みとったりよう</p><p><strong>【単元】</strong> 2章 文字と式 ／ ２　数量の間の関係の表し方（教科書 p.86～87）</p><ul><li>等式、不等式の意味を知る。</li><li>数量の間の関係を等式や不等式で表す。</li><li>等式や不等式が、どんな数量の関係を表しているかを考える。</li></ul><p><strong>【用語・記号】</strong> 等式、不等式、左辺、右辺、≧、≦</p></div>",
-          "hint_html": "<p>教科書 p.86～87 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
-          "answer_html": "<p><strong>学習目標：</strong>等式、不等式の意味を理解し、数量の間の関係を等式や不等式で表したり、等式や不等式が表す数量の関係を読みとったりすることができる。</p>"
+          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 整数や倍数・偶数・奇数を文字式で表そう。</p><p style='margin:3px 0;'>n を整数とするとき：</p><p style='margin:3px 0;'>・3の倍数：3n（…, -3, 0, 3, 6, …）</p><p style='margin:3px 0;'>・偶数（2の倍数）：2n</p><p style='margin:3px 0;'>・奇数：2n + 1（または 2n - 1）</p><p style='margin:3px 0;'>・続いた2つの整数：n, $n+1$（和は 2n+1 → 奇数）</p><p><strong>【合言葉】</strong> 偶数は $2n$、奇数は $2n+1$！</p></div>",
+          "hint_html": "<p>負の整数や $0$ を含めて、$3\\times(\\text{整数})$ の形で表せる数を $3$ の倍数ということも押さえよう。</p>",
+          "answer_html": "<p><strong>板書確認：</strong> 続いた $2$ つの整数の和 $n+(n+1)=2n+1$ は、いつでも奇数になる。</p>"
+        },
+        "scene-practice": {
+          "problem_html": "<p><strong>【練習】</strong> $n$ が整数のとき、次の式はどんな数を表していますか。</p><p>(1) $5n$  (2) $7n$  (3) $2n+1$</p>",
+          "hint_html": "<p>(1) $5\\times(\\text{整数})$ の形になっているね。</p>",
+          "answer_html": "<p>(1) <strong>$5$ の倍数</strong> (2) <strong>$7$ の倍数</strong> (3) <strong>奇数</strong></p>"
         }
       }
     },
     {
       "hour": 3,
-      "pages": "p.88",
-      "topic": "章の問題Ａ（等式・不等式）",
+      "pages": "p.86〜87",
+      "topic": "数量の間の関係の表し方（等式と不等式）",
       "scenes": {
         "scene-note": {
-          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 章の問題Ａの確認と演習</p><p><strong>【単元】</strong> 2章 文字と式 ／ 章の問題Ａ（教科書 p.88）</p><ul><li>章の問題Ａの要点を確認する</li></ul></div>",
-          "hint_html": "<p>教科書 p.88 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
-          "answer_html": "<p><strong>学習目標：</strong>章の問題Ａの確認と演習</p>"
+          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 数量の大小関係を「等式・不等式」で表そう。</p><p style='margin:3px 0;'>・等式（＝）：150x + $500 = 800$（左辺 ＝ 右辺）</p><p style='margin:3px 0;'>・より大きい / 未満（その数を含まない）</p><p style='margin:3px 0;'>a は b より大きい：$a > b$ ／ a は b 未満：$a < b$</p><p style='margin:3px 0;'>・以上 / 以下（その数も含む ＝ つき）</p><p style='margin:3px 0;'>a は b 以上：a ≧ b ／ a は b 以下：a ≦ b</p><p><strong>【合言葉】</strong> 「以上・以下」は下に「$=$」がつく！</p></div>",
+          "hint_html": "<p>「未満（$\\lt$）」と「以下（$\\leqq$）」のちがいを赤と青で区別して写そう。</p>",
+          "answer_html": "<p><strong>板書確認：</strong> 等号や不等号の左側を「左辺」、右側を「右辺」、あわせて「両辺」という。</p>"
+        },
+        "scene-practice": {
+          "problem_html": "<p><strong>【練習】</strong> 次の数量の間の関係を、等式または不等式で表しなさい。</p><p>(1) $1$ 冊 $x$ 円のノート $3$ 冊と $60$ 円の鉛筆 $1$ 本の代金の合計は $600$ 円だった。</p><p>(2) $a$ 人いたバスの乗客のうち $7$ 人降りたので、残りは $5$ 人以下になった。</p><p>(3) $a$ から $b$ をひいた差は $9$ 以上である。</p>",
+          "hint_html": "<p>(2)「以下」なので $\\leqq$、(3)「以上」なので $\\geqq$ を使おう。</p>",
+          "answer_html": "<p>(1) <strong>$3x+60=600$</strong> (2) <strong>$a-7\\leqq 5$</strong> (3) <strong>$a-b\\geqq 9$</strong></p>"
+        }
+      }
+    },
+    {
+      "hour": 4,
+      "pages": "p.88",
+      "topic": "2章 文字と式 章の問題 A（総まとめ）",
+      "scenes": {
+        "scene-note": {
+          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 2章「文字と式」の重要パターンを確認しよう。</p><p style='margin:3px 0;'>① 係数：$-3/4$ $a + b/5$ → $aは -3/4$, bは $1/5$</p><p style='margin:3px 0;'>② 分数の約分：(2a-7)/$4 \\times (-16)$ = -8a + 28</p><p style='margin:3px 0;'>③ 不等式：x に y² を加えると -5 以上</p><p style='margin:3px 0;'>→ $x + y²$ ≧ -5</p><p style='margin:3px 0;'>④ 半円の周の長さ ＝ 2r + πr（直径 + 弧）</p><p><strong>【合言葉】</strong> 係数・約分・不等号の向きを最終チェック！</p></div>",
+          "hint_html": "<p>章の問題 A（p.88）の代表的な4問のポイントを1枚にまとめておこう。</p>",
+          "answer_html": "<p><strong>板書確認：</strong> 半円の周の長さは「弧の長さ $\\pi r$」だけでなく「直径 $2r$」も足すことを忘れない。</p>"
+        },
+        "scene-practice": {
+          "problem_html": "<p><strong>【練習】</strong> 次の問いに答えなさい。</p><p>(1) $2(6x-5)-4(3x-2)$ を計算しなさい。</p><p>(2) 縦が $4\\text{cm}$ で、横が縦より $a\\text{cm}$ 長い長方形の面積を求めなさい。</p><p>(3) $x$ に $y$ の $2$ 乗を加えると $-5$ 以上になることを、不等式で表しなさい。</p>",
+          "hint_html": "<p>(2) 横の長さは $(4+a)\\text{cm}$ になるね。</p>",
+          "answer_html": "<p>(1) $12x-10-12x+8=$ <strong>$-2$</strong> (2) <strong>$4(4+a)\\text{cm}^2$</strong>（または $(16+4a)\\text{cm}^2$） (3) <strong>$x+y^2\\geqq -5$</strong></p>"
         }
       }
     }

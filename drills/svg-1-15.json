@@ -2,42 +2,64 @@
   "unit_id": "svg-1-15",
   "grade": 1,
   "unit": "3章 方程式",
-  "title": "比例式",
+  "title": "比例式と章のまとめ",
+  "subtitle": "比例式の性質（外項の積＝内項の積）を使って未知の数を求め、3章の総まとめを行う",
   "total_hours": 3,
+  "stage_type": "jxg",
   "lessons": [
     {
       "hour": 1,
-      "pages": "p.109～111",
-      "topic": "２　比例式の利用（比例式）",
+      "pages": "p.109〜110",
+      "topic": "比例式とその性質（a : b = m : n ならば an = bm）",
       "scenes": {
+        "scene-explore": {
+          "problem_html": "<p><strong>【課題】</strong> ウスターソースとケチャップを $2:3$ の割合で混ぜてソースを作ります。ケチャップを $120\\text{mL}$ 使うとき、ウスターソースは何 $\\text{mL}$ 必要ですか。</p><p>必要な量を $x\\text{mL}$ として比例式 $x:120 = 2:3$ をつくり、比の値が等しいこと（$\\dfrac{x}{120}=\\dfrac{2}{3}$）から $x$ を求めましょう。</p>",
+          "hint_html": "<p>$\\dfrac{x}{120}=\\dfrac{2}{3}$ の両辺に $120\\times 3$ をかけると、$x\\times 3 = 120\\times 2$ になるね。</p>",
+          "answer_html": "<p>$3x = 240 \\rightarrow x = 80$（答え：<strong>$80\\text{mL}$</strong>）</p>"
+        },
         "scene-note": {
-          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 比例式の性質を理解し、その性質を利用して文字の値を求めたり、具体的な問題を解決したりよう</p><p><strong>【単元】</strong> 3章 方程式 ／ ２　比例式の利用（教科書 p.109～111）</p><ul><li>比の値が等しいことを表す式を変形して、比例式の性質を見いだす。</li><li>比例式の性質を利用して、文字の値を求めたり、具体的な問題を解決したりする。</li></ul><p><strong>【用語・記号】</strong> 比例式</p></div>",
-          "hint_html": "<p>教科書 p.109～111 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
-          "answer_html": "<p><strong>学習目標：</strong>比例式の性質を理解し、その性質を利用して文字の値を求めたり、具体的な問題を解決したりすることができる。</p>"
+          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 比例式の性質を使って $x$ の値を求めよう。</p><svg viewBox='0 0 200 130' width='200' height='130' style='display:block;margin:6px auto;'><foreignObject x='-20.0' y='19.8' width='240' height='24' style='overflow:visible;'><div xmlns='http://www.w3.org/1999/xhtml' style='font-size:15px;line-height:1.2;color:#222;font-weight:bold;text-align:center;white-space:nowrap;'>$a  :  b  =  m  :  n$</div></foreignObject><path d='M 78 40 Q 100 54 122 40' fill='none' stroke='#1976d2' stroke-width='2'/><foreignObject x='-20.0' y='52.5' width='240' height='24' style='overflow:visible;'><div xmlns='http://www.w3.org/1999/xhtml' style='font-size:10px;line-height:1.2;color:#1976d2;font-weight:bold;text-align:center;white-space:nowrap;'>内側どうしの積 $bm$</div></foreignObject><path d='M 46 20 Q 100 2 154 20' fill='none' stroke='#d32f2f' stroke-width='2'/><foreignObject x='-20.0' y='2.5' width='240' height='24' style='overflow:visible;'><div xmlns='http://www.w3.org/1999/xhtml' style='font-size:10px;line-height:1.2;color:#d32f2f;font-weight:bold;text-align:center;white-space:nowrap;'>外側どうしの積 $an$</div></foreignObject><foreignObject x='-20.0' y='72.6' width='240' height='24' style='overflow:visible;'><div xmlns='http://www.w3.org/1999/xhtml' style='font-size:12px;line-height:1.2;color:#222;font-weight:bold;text-align:center;white-space:nowrap;'>$a : b = m : n$ ならば $an = bm$</div></foreignObject><foreignObject x='14.0' y='97.5' width='240' height='24' style='overflow:visible;'><div xmlns='http://www.w3.org/1999/xhtml' style='font-size:11px;line-height:1.2;color:#222;font-weight:normal;text-align:left;white-space:nowrap;'>例：$x : 10 = 3 : 2$ → $2x = 30$ → $x = 15$</div></foreignObject></svg><p><strong>【合言葉】</strong> 外側どうし $=$ 内側どうし で方程式に変身！</p></div>",
+          "hint_html": "<p>外側（赤）と内側（青）を線で結んでかけ合わせる「比例式の性質」の図を写そう。</p>",
+          "answer_html": "<p><strong>板書確認：</strong> $(x-6)$ のように多項式が比に入っているときは、$6(x-6)=8\\times 18$ のようにかっこをつけてかける。</p>"
+        },
+        "scene-practice": {
+          "problem_html": "<p><strong>【練習】</strong> 次の比例式で、$x$ の値を求めなさい。</p><p>(1) $x:12=3:4$  (2) $16:x=12:9$  (3) $8:6=(x-6):18$</p>",
+          "hint_html": "<p>(1) $4x = 12\\times 3$、(2) $12x = 16\\times 9$、(3) $6(x-6) = 8\\times 18$ になるよ。</p>",
+          "answer_html": "<p>(1) <strong>$x=9$</strong> (2) <strong>$x=12$</strong> (3) $6x-36=144 \\rightarrow$ <strong>$x=30$</strong></p>"
         }
       }
     },
     {
       "hour": 2,
-      "pages": "p.109～111",
-      "topic": "２　比例式の利用（比例式）",
+      "pages": "p.110〜111",
+      "topic": "比例式の利用（全体と部分の比・地図の縮尺・重さ）",
       "scenes": {
         "scene-note": {
-          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> ２　比例式の利用の確認と演習</p><p><strong>【単元】</strong> 3章 方程式 ／ ２　比例式の利用（教科書 p.109～111）</p><ul><li>２　比例式の利用の要点を確認する</li></ul></div>",
-          "hint_html": "<p>教科書 p.109～111 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
-          "answer_html": "<p><strong>学習目標：</strong>２　比例式の利用の確認と演習</p>"
+          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 比例式を使って身近な数量を求めよう。</p><p style='margin:3px 0;'>① 地図の縮尺：2cm が実際は 10km</p><p style='margin:3px 0;'>7.2cm の距離 x km → 2 : $10 = 7.2$ : x</p><p style='margin:3px 0;'>2x = 72 → $x = 36$（36km）</p><p style='margin:3px 0;'>② 全体と部分：牛乳と紅茶 3:5 で計1200mL</p><p style='margin:3px 0;'>牛乳 x mL → x : $1200 = 3$ : ($3+5$)</p><p><strong>【合言葉】</strong> 比の左右で「比べる順番（単位）」をそろえる！</p></div>",
+          "hint_html": "<p>全体が $1200\\text{mL}$ のときは、比のほうも全体の割合 $(3+5=8)$ にして対応させることがポイントだよ。</p>",
+          "answer_html": "<p><strong>板書確認：</strong> $x:1200 = 3:8 \\rightarrow 8x = 3600 \\rightarrow x = 450\\text{mL}$ と求められる。</p>"
+        },
+        "scene-practice": {
+          "problem_html": "<p><strong>【練習】</strong> 次の問いに答えなさい。</p><p>(1) ミルクティーを $1200\\text{mL}$ 作ります。牛乳と紅茶を $3:5$ の割合で混ぜるとき、牛乳は何 $\\text{mL}$ 必要ですか。</p><p>(2) 同じ種類のくぎ全体の重さが $180\\text{g}$ あり、そのうち $15$ 本の重さをはかると $27\\text{g}$ でした。くぎは全部で何本ありますか。</p>",
+          "hint_html": "<p>(2) 全部で $x$ 本とすると、$x:180 = 15:27$（または $15:x = 27:180$）がつくれるね。</p>",
+          "answer_html": "<p>(1) <strong>$450\\text{mL}$</strong> (2) $27x = 2700 \\rightarrow$ <strong>$100$ 本</strong></p>"
         }
       }
     },
     {
       "hour": 3,
-      "pages": "p.114",
-      "topic": "章の問題Ａ（比例式）",
+      "pages": "p.112〜114",
+      "topic": "3章 方程式 章の問題 A（総まとめ）",
       "scenes": {
         "scene-note": {
-          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 章の問題Ａの確認と演習</p><p><strong>【単元】</strong> 3章 方程式 ／ 章の問題Ａ（教科書 p.114）</p><ul><li>章の問題Ａの要点を確認する</li></ul></div>",
-          "hint_html": "<p>教科書 p.114 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
-          "answer_html": "<p><strong>学習目標：</strong>章の問題Ａの確認と演習</p>"
+          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 3章「方程式」の重要パターンを確認しよう。</p><p style='margin:3px 0;'>① 符号ミス注意：$2 - 4$($x-1$) = 2x - 18</p><p style='margin:3px 0;'>→ 2 - 4x + 4 = 2x - 18 → -6x = -24 → $x = 4$</p><p style='margin:3px 0;'>② 比例式：4 : $5 = (x-3)$ : ($5+x$)</p><p style='margin:3px 0;'>→ 4($5+x$) = 5($x-3$) → 20+4x = 5x-15 → $x = 35$</p><p style='margin:3px 0;'>③ 過不足：8x + $40 = 5$($x+60$) + 10 → $x = 90$</p><p><strong>【合言葉】</strong> かっこ・分母・比例式を確実に解こう！</p></div>",
+          "hint_html": "<p>章の問題 A（p.114）の4番・5番・6番の代表パターンを1枚にまとめておこう。</p>",
+          "answer_html": "<p><strong>板書確認：</strong> 6番は安いノート $1$ 冊 $90$ 円、持っている金額は $8\\times 90 + 40 = 760$ 円になる。</p>"
+        },
+        "scene-practice": {
+          "problem_html": "<p><strong>【練習】</strong> 次の問いに答えなさい。</p><p>(1) 方程式 $2-4(x-1)=2x-18$ を解きなさい。</p><p>(2) 比例式 $4:5=(x-3):(5+x)$ で、$x$ の値を求めなさい。</p><p>(3) 安いほうのノートは $8$ 冊買えて $40$ 円余り、それより $60$ 円高いノートは $5$ 冊買えて $10$ 円余ります。安いほうのノート $1$ 冊の値段と持っている金額を求めなさい。</p>",
+          "hint_html": "<p>(3) 安いほうのノート $1$ 冊を $x$ 円とすると、$8x+40 = 5(x+60)+10$ になるよ。</p>",
+          "answer_html": "<p>(1) <strong>$x=4$</strong> (2) <strong>$x=35$</strong> (3) <strong>$1$ 冊 $90$ 円、持っている金額 $760$ 円</strong></p>"
         }
       }
     }
