@@ -11,9 +11,14 @@
       "topic": "どのように調査しているのかな？（母集団と標本（無作為抽出））",
       "scenes": {
         "scene-note": {
-          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 身のまわりで行われている調査には全数調査と標本調査があることを知り、標本調査の必要性と意味をよう</p><p><strong>【単元】</strong> 8章 標本調査 ／ どのように調査しているのかな？（教科書 p.211～213）</p><ul><li>身のまわりで行われている調査について、調査の対象が集団の全体か一部分かを考える。</li><li>全数調査、標本調査の意味を知る。</li><li>標本調査が行われるのはどのような場合かを考える。</li><li>母集団、標本の意味を知る。</li></ul><p><strong>【用語・記号】</strong> 全数調査、標本調査、母集団、標本</p></div>",
-          "hint_html": "<p>教科書 p.211～213 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
-          "answer_html": "<p><strong>学習目標：</strong>身のまわりで行われている調査には全数調査と標本調査があることを知り、標本調査の必要性と意味を理解する。</p>"
+          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 身のまわりの調査を知り、集団の全体を調べる調査と一部分を調べる調査があることを見いだそう。</p><p><strong>【単元】</strong> 8章 標本調査 ／ どのように調査しているのかな？（教科書 p.211～213）</p><svg viewBox='0 0 260 105' width='260' height='105' style='display:block;margin:6px auto;'><ellipse cx='74' cy='52' rx='54' ry='34' fill='#eff6ff' stroke='#1976d2' stroke-width='1.6'/><ellipse cx='74' cy='58' rx='22' ry='14' fill='#dbeafe' stroke='#d32f2f' stroke-width='1.6'/><text x='74' y='34' font-size='10.5' text-anchor='middle' fill='#0f172a' font-weight='bold'>集団全体</text><text x='74' y='62' font-size='10' text-anchor='middle' fill='#d32f2f' font-weight='bold'>一部分</text><text x='186' y='42' font-size='10.5' text-anchor='middle' fill='#0f172a' font-weight='bold'>身のまわりの調査の例</text><text x='186' y='62' font-size='10' text-anchor='middle' fill='#334155'>視聴率・社会生活基本調査</text><text x='186' y='80' font-size='10' text-anchor='middle' fill='#334155'>全国学力・学習状況調査など</text></svg><ul><li>身のまわりには、対象となる集団の全体を調べる調査と、一部分だけを調べる調査がある。</li><li>一部分だけを調べる調査によって、集団全体の傾向を推測できるかを考えていく。</li></ul></div>",
+          "hint_html": "<p>全国学力・学習状況調査と視聴率調査や社会生活基本調査では、調べる対象の範囲にどのようなちがいがあるか比べよう。</p>",
+          "answer_html": "<p><strong>板書確認：</strong> 調査には対象集団の全体を調べるものと一部分を調べるものがあり、一部から全体を推測する考え方を学ぶ。</p>"
+        },
+        "scene-explore": {
+          "problem_html": "<p><strong>【課題】</strong> 身のまわりで行われている調査をあげ、それぞれ集団の全体を調べているか、一部分を調べているか考えよう。</p>",
+          "hint_html": "<p>テレビの視聴率ランキングや国の統計調査、学校の調査などを思い浮かべてみよう。</p>",
+          "answer_html": "<p><strong>整理：</strong> 一部分だけを調べて全体の傾向を推測する調査が多くあり、どのようなしくみで推測できるかが課題になる。</p>"
         }
       }
     },
@@ -23,9 +28,14 @@
       "topic": "１　標本調査（母集団と標本（無作為抽出））",
       "scenes": {
         "scene-note": {
-          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 標本調査では、標本を無作為に抽出する必要があることをよう</p><p><strong>【単元】</strong> 8章 標本調査 ／ １　標本調査（教科書 p.214～220）</p><ul><li>母集団の傾向を推測するためには、標本をどのように取り出せばよいかを考える。</li><li>無作為に抽出することの意味を知る。</li><li>無作為に抽出する方法を知る。</li></ul><p><strong>【用語・記号】</strong> 無作為に抽出する</p></div>",
-          "hint_html": "<p>教科書 p.214～220 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
-          "answer_html": "<p><strong>学習目標：</strong>標本調査では、標本を無作為に抽出する必要があることを理解する。</p>"
+          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 全数調査と標本調査のちがいや母集団・標本の意味を理解し、かたよりなく抽出する方法を考えよう。</p><p><strong>【単元】</strong> 8章 標本調査 ／ １ 標本調査（教科書 p.214～216）</p><svg viewBox='0 0 260 105' width='260' height='105' style='display:block;margin:6px auto;'><circle cx='66' cy='50' r='34' fill='#eff6ff' stroke='#1976d2' stroke-width='1.6'/><text x='66' y='48' font-size='10.5' text-anchor='middle' fill='#0f172a' font-weight='bold'>母集団</text><text x='66' y='62' font-size='9.5' text-anchor='middle' fill='#334155'>（全体）</text><line x1='102' y1='50' x2='142' y2='50' stroke='#d32f2f' stroke-width='1.8'/><polygon points='142,50 135,46 135,54' fill='#d32f2f'/><circle cx='168' cy='50' r='22' fill='#fef2f2' stroke='#d32f2f' stroke-width='1.6'/><text x='168' y='48' font-size='10' text-anchor='middle' fill='#d32f2f' font-weight='bold'>標本</text><text x='168' y='60' font-size='9' text-anchor='middle' fill='#334155'>無作為抽出</text><text x='130' y='96' font-size='9.5' text-anchor='middle' fill='#334155'>乱数さい・乱数表・表計算（RAND）</text></svg><ul><li><strong>全数調査</strong>：集団全体について調べる調査。<strong>標本調査</strong>：集団の一部分（<strong>標本</strong>）を調べて全体（<strong>母集団</strong>）の傾向を推測する調査。</li><li>標本データの個数を<strong>標本の大きさ</strong>といい、かたよりなく取り出すことを<strong>無作為に抽出する</strong>という。</li></ul></div>",
+          "hint_html": "<p>国勢調査は全数調査、視聴率調査や品質検査は標本調査。番号を重複や範囲外を除いて取り出す工夫を確認しよう。</p>",
+          "answer_html": "<p><strong>板書確認：</strong> 母集団から無作為に抽出した標本をもとに、母集団全体の傾向を推測する。</p>"
+        },
+        "scene-practice": {
+          "problem_html": "<p><strong>【練習】</strong> (1) 国勢調査は全数調査・標本調査のどちらですか。 (2) ある都市の有権者 $74358$ 人から $1000$ 人を選び出して世論調査を行ったとき、母集団と標本の大きさを答えよう。</p>",
+          "hint_html": "<p>(1) すべての人について調べる調査かどうか。 (2) 全体を調べる対象が母集団、取り出した個数が標本の大きさ。</p>",
+          "answer_html": "<p>(1) <strong>全数調査</strong> (2) 母集団：<strong>ある都市の有権者 $74358$ 人</strong>、標本の大きさ：<strong>$1000$</strong></p>"
         }
       }
     },
@@ -35,9 +45,14 @@
       "topic": "１　標本調査（母集団と標本（無作為抽出））",
       "scenes": {
         "scene-note": {
-          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 簡単な場合について標本調査を繰り返し行い、標本の大きさと標本の平均値の関係を見いだすことがよう</p><p><strong>【単元】</strong> 8章 標本調査 ／ １　標本調査（教科書 p.214～220）</p><ul><li>ミニトマトの糖度の平均値を、標本調査を繰り返し行って推測し、標本の大きさと標本の平均値の関係を考察する。</li></ul></div>",
-          "hint_html": "<p>教科書 p.214～220 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
-          "answer_html": "<p><strong>学習目標：</strong>簡単な場合について標本調査を繰り返し行い、標本の大きさと標本の平均値の関係を見いだすことができる。</p>"
+          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 標本の大きさを変えて無作為抽出したときの標本平均のばらつきを調べ、母集団の平均値の推定につなげよう。</p><p><strong>【単元】</strong> 8章 標本調査 ／ １ 標本調査（教科書 p.217～219）</p><svg viewBox='0 0 260 105' width='260' height='105' style='display:block;margin:6px auto;'><line x1='24' y1='28' x2='152' y2='28' stroke='#64748b' stroke-width='1.4'/><rect x='54' y='20' width='56' height='16' fill='#eff6ff' stroke='#1976d2' stroke-width='1.5'/><line x1='82' y1='20' x2='82' y2='36' stroke='#1976d2' stroke-width='1.5'/><text x='12' y='32' font-size='9.5' fill='#0f172a'>n=5</text><line x1='36' y1='56' x2='138' y2='56' stroke='#64748b' stroke-width='1.4'/><rect x='62' y='49' width='40' height='14' fill='#f0fdf4' stroke='#0d9488' stroke-width='1.5'/><line x1='82' y1='49' x2='82' y2='63' stroke='#0d9488' stroke-width='1.5'/><text x='12' y='60' font-size='9.5' fill='#0f172a'>n=10</text><line x1='52' y1='82' x2='116' y2='82' stroke='#64748b' stroke-width='1.4'/><rect x='72' y='76' width='20' height='12' fill='#fef2f2' stroke='#d32f2f' stroke-width='1.5'/><line x1='82' y1='76' x2='82' y2='88' stroke='#d32f2f' stroke-width='1.5'/><text x='12' y='86' font-size='9.5' fill='#0f172a'>n=50</text><text x='198' y='46' font-size='10' text-anchor='middle' fill='#0f172a' font-weight='bold'>標本の大きさが</text><text x='198' y='60' font-size='10' text-anchor='middle' fill='#0f172a' font-weight='bold'>大きくなるほど</text><text x='198' y='76' font-size='10' text-anchor='middle' fill='#d32f2f' font-weight='bold'>ばらつきは小さく</text></svg><ul><li>標本の大きさを大きくなるほど、標本平均値のばらつきは小さくなり、母集団の平均値に近づく。</li><li>精度の高さと、手間・時間・費用などのバランスを考える必要がある。</li></ul></div>",
+          "hint_html": "<p>箱ひげ図の幅（範囲や四分位範囲）を標本の大きさ $5, 10, 50$ で比べてみよう。</p>",
+          "answer_html": "<p><strong>板書確認：</strong> 標本の大きさが大きくなるほど、標本平均のばらつきは小さくなり推定の精度が上がる。</p>"
+        },
+        "scene-explore": {
+          "problem_html": "<p><strong>【課題】</strong> 標本の大きさを $5, 10, 50$ にして無作為抽出したときの標本平均の分布から、どのようなことが読みとれるか説明しよう。</p>",
+          "hint_html": "<p>抽出する個数を増やしたとき、平均値の散らばり方がどう変化するかに着目しよう。</p>",
+          "answer_html": "<p><strong>結論：</strong> 標本の大きさが大きくなるほど平均値のばらつきは小さくなり、母集団の平均値付近に集まる。</p>"
         }
       }
     },
@@ -47,9 +62,14 @@
       "topic": "１　標本調査（母集団と標本（無作為抽出））",
       "scenes": {
         "scene-note": {
-          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 標本調査を利用して、母集団における割合を推定し、求めたい数量を求めることがよう</p><p><strong>【単元】</strong> 8章 標本調査 ／ １　標本調査（教科書 p.214～220）</p><ul><li>標本調査を利用して、母集団における割合を推定し、求めたい数量を求める。</li></ul></div>",
-          "hint_html": "<p>教科書 p.214～220 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
-          "answer_html": "<p><strong>学習目標：</strong>標本調査を利用して、母集団における割合を推定し、求めたい数量を求めることができる。</p>"
+          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 標本における割合をもとに、母集団に含まれる数量や全体の大きさを推定しよう。</p><p><strong>【単元】</strong> 8章 標本調査 ／ １ 標本調査（教科書 p.220）</p><svg viewBox='0 0 260 105' width='260' height='105' style='display:block;margin:6px auto;'><text x='130' y='30' font-size='10.5' text-anchor='middle' fill='#0f172a' font-weight='bold'>標本と母集団で割合がほぼ等しいとみる</text><text x='130' y='54' font-size='11' text-anchor='middle' fill='#1976d2' font-weight='bold'>全体の個数 × (標本中の割合) ≒ 求める個数</text><text x='130' y='78' font-size='10' text-anchor='middle' fill='#d32f2f' font-weight='bold'>捕獲再捕獲法：全体 N について m/n ≒ M/N</text></svg><ul><li>標本から推定した割合（例：$500$ 個中 $3$ 個なら $\\frac{3}{500}$）を全体にかけて数量を推定できる。</li><li>印をつけて放した数と、再び捕獲した中の印つき数の割合から全体数を推定することもできる。</li></ul></div>",
+          "hint_html": "<p>比例式（例：$28:32 = x:240$）や割合の積を使って、全体に対する個数を求めよう。</p>",
+          "answer_html": "<p><strong>板書確認：</strong> 標本の割合が母集団の割合とほぼ等しいとみなすことで、全体の個数を推定できる。</p>"
+        },
+        "scene-practice": {
+          "problem_html": "<p><strong>【練習】</strong> アルミ缶とスチール缶が合わせて $240$ 個ある。この中から $32$ 個を無作為に抽出したところ、アルミ缶が $28$ 個あった。アルミ缶は全部でおよそ何個あると考えられるか求めよう。</p>",
+          "hint_html": "<p>抽出した $32$ 個のうちアルミ缶の割合は $\\frac{28}{32}=\\frac{7}{8}$。これを $240$ 個にかけよう。</p>",
+          "answer_html": "<p><strong>答え：</strong> $240 \\times \\frac{28}{32} =$ <strong>$210$ 個</strong></p>"
         }
       }
     },
@@ -59,9 +79,14 @@
       "topic": "２　標本調査の利用（母集団と標本（無作為抽出））",
       "scenes": {
         "scene-note": {
-          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 標本調査の方法や結果を批判的に考察よう</p><p><strong>【単元】</strong> 8章 標本調査 ／ ２　標本調査の利用（教科書 p.221）</p><ul><li>身のまわりで行われた標本調査の方法や結論について、批判的に考察する。</li></ul></div>",
-          "hint_html": "<p>教科書 p.221 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
-          "answer_html": "<p><strong>学習目標：</strong>標本調査の方法や結果を批判的に考察することができる。</p>"
+          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 身近な標本調査の方法や結論が適切かどうかを、母集団や抽出方法・結論の根拠から考察しよう。</p><p><strong>【単元】</strong> 8章 標本調査 ／ ２ 標本調査の利用（教科書 p.221）</p><svg viewBox='0 0 260 105' width='260' height='105' style='display:block;margin:6px auto;'><rect x='18' y='22' width='224' height='64' rx='6' fill='#f8fafc' stroke='#334155' stroke-width='1.4'/><text x='130' y='40' font-size='10.5' text-anchor='middle' fill='#0f172a' font-weight='bold'>調査を適切に読みとる3つの視点</text><text x='130' y='58' font-size='10' text-anchor='middle' fill='#1976d2'>1. 目的に対して母集団は適切か</text><text x='130' y='75' font-size='10' text-anchor='middle' fill='#d32f2f'>2. かたよりなく抽出されているか／3. 結果と結論が合うか</text></svg><ul><li>調査の目的に対して母集団が適切か、無作為に抽出されているか、回収率やかたよりがないかを確認する。</li><li>一部の場所や限られた回答者からの結果だけで、全体について断定できるかを吟味する。</li></ul></div>",
+          "hint_html": "<p>「誰を対象にしたいのか」「どこで・どのように集めたのか」「回収率や回答のかたよりはないか」を考えよう。</p>",
+          "answer_html": "<p><strong>板書確認：</strong> 標本調査の結論を解釈するときは、母集団の設定と抽出方法のかたよりを確かめることが大切。</p>"
+        },
+        "scene-explain": {
+          "problem_html": "<p><strong>【説明しよう】</strong> 定期購入を利用した $2054$ 名から $50$ 名を無作為抽出し、回収率 $40\\%$ のアンケートで「満足度 $95\\%$（効果が実感できます）」と宣伝している記事について、適切といえるか理由とともに説明しよう。</p>",
+          "hint_html": "<p>抽出数 $50$ 名のうち回収された人数（$40\\%$ なら $20$ 名）や、定期購入継続者・回答者のかたよりに注目しよう。</p>",
+          "answer_html": "<p><strong>説明のポイント：</strong> 回答数が少なく（$50$ 名の $40\\%$ で $20$ 名）、定期購入を続けている人や回答した人にかたよりがある可能性があるため、全体の効果をそのまま断定するには注意が必要。</p>"
         }
       }
     },
@@ -71,9 +96,14 @@
       "topic": "章の問題Ａ（母集団と標本（無作為抽出））",
       "scenes": {
         "scene-note": {
-          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 章の問題Ａの確認と演習</p><p><strong>【単元】</strong> 8章 標本調査 ／ 章の問題Ａ（教科書 p.222）</p><ul><li>章の問題Ａの要点を確認する</li></ul></div>",
-          "hint_html": "<p>教科書 p.222 を参照し、【めあて】と重要語句を正方形ノートに整理しましょう。</p>",
-          "answer_html": "<p><strong>学習目標：</strong>章の問題Ａの確認と演習</p>"
+          "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 全数調査と標本調査の区別や割合による推定、調査方法の妥当性についての章の問題Aに取り組もう。</p><p><strong>【単元】</strong> 8章 標本調査 ／ 章の問題 A（教科書 p.222）</p><svg viewBox='0 0 260 105' width='260' height='105' style='display:block;margin:6px auto;'><rect x='22' y='24' width='104' height='58' rx='4' fill='#eff6ff' stroke='#1976d2' stroke-width='1.5'/><text x='74' y='44' font-size='10' text-anchor='middle' fill='#0f172a' font-weight='bold'>章の問題 A の柱</text><text x='74' y='60' font-size='9.5' text-anchor='middle' fill='#334155'>・全数／標本の判別</text><text x='74' y='74' font-size='9.5' text-anchor='middle' fill='#334155'>・平均と割合からの推定</text><rect x='142' y='24' width='96' height='58' rx='4' fill='#fef2f2' stroke='#d32f2f' stroke-width='1.5'/><text x='190' y='44' font-size='10' text-anchor='middle' fill='#d32f2f' font-weight='bold'>調査の評価</text><text x='190' y='62' font-size='9.5' text-anchor='middle' fill='#334155'>対象集団や抽出に</text><text x='190' y='76' font-size='9.5' text-anchor='middle' fill='#334155'>かたよりがないか</text></svg><ul><li>複数回の抽出結果の平均から標本中の割合を求め、全体の個数を推定する。</li><li>「日本に住んでいる人」を対象とする調査で若者の集まる場所だけで調べるなど、対象集団にかたよりがあるかを見抜く。</li></ul></div>",
+          "hint_html": "<p>5回の赤球の個数（$19, 22, 21, 18, 20$）の平均を求め、$30$ 個あたりの割合に直してから $600$ 個にかけよう。</p>",
+          "answer_html": "<p><strong>板書確認：</strong> 標本調査の計算手順と、調査方法のかたよりを批判的に見る視点をあわせて復習しよう。</p>"
+        },
+        "scene-practice": {
+          "problem_html": "<p><strong>【章の問題 A】</strong> (1) 袋から $30$ 個を無作為抽出する操作を $5$ 回行い、赤球が $19, 22, 21, 18, 20$ 個出たとき、赤球の個数の平均と、全 $600$ 個中の赤球のおよその個数を求めよう。 (2) 「日本に住んでいる人はどんな歌が好きか」を調べるのに、若者の集まる場所でアンケートをとる方法は適切か理由を答えよう。</p>",
+          "hint_html": "<p>(1) 赤球の平均は $(19+22+21+18+20)\\div 5 = 20$ 個。$30$ 個中 $20$ 個なので割合は $\\frac{20}{30}=\\frac{2}{3}$。</p>",
+          "answer_html": "<p>(1) 平均 <strong>$20$ 個</strong>、割合 <strong>$\\frac{2}{3}$</strong>、赤球はおよそ $600\\times\\frac{2}{3}=$ <strong>$400$ 個</strong> (2) <strong>適切ではない</strong>（若者に偏り、「日本に住んでいる人」全体の傾向を表しているとはいえないため）</p>"
         }
       }
     }
