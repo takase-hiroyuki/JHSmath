@@ -13,7 +13,7 @@
       "topic": "四則の混じった計算（累乗・かっこ・乗除優先）",
       "scenes": {
         "scene-note": {
-          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 四則の混じった計算の順序を確認しよう。</p><p style='margin:3px 0;'>順序：① 累乗 → ② かっこ → ③ 乗除 → ④ 加減</p><p style='margin:3px 0;'>$18 \\div (-3)$² + (-4)</p><p style='margin:3px 0;'>= $18 \\div 9 + (-4)$ ← ① 累乗を先に</p><p style='margin:3px 0;'>= $2 + (-4)$    ← ③ わり算を先に</p><p style='margin:3px 0;'>= -2</p><p><strong>【合言葉】</strong> 累乗・かっこ・乗除が先、加減は最後！</p></div>",
+          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 四則の混じった計算の順序を確認しよう。</p><p style='margin:3px 0;'>順序：① 累乗 → ② かっこ → ③ 乗除 → ④ 加減</p><p style='margin:3px 0;'>$18 \\div (-3)^2$ + (-4)</p><p style='margin:3px 0;'>= $18 \\div 9 + (-4)$ ← ① 累乗を先に</p><p style='margin:3px 0;'>= $2 + (-4)$    ← ③ わり算を先に</p><p style='margin:3px 0;'>= -2</p><p><strong>【合言葉】</strong> 累乗・かっこ・乗除が先、加減は最後！</p></div>",
           "hint_html": "<p>加・減・乗・除をまとめて「四則」という。計算する順番に番号をつけて写そう。</p>",
           "answer_html": "<p><strong>板書確認：</strong> $9+(-2)\\times 8$ で先に $9+(-2)$ を計算しないよう注意する。</p>"
         },
@@ -86,7 +86,7 @@
       "topic": "1章 正負の数 章の問題 A（総まとめ）",
       "scenes": {
         "scene-note": {
-          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 1章「正負の数」の重要ポイントを確認しよう。</p><p style='margin:3px 0;'>① 基準との差：平均70点で -15 → 55点</p><p style='margin:3px 0;'>② 絶対値3未満の整数：-2, -1, 0, 1, 2</p><p style='margin:3px 0;'>③ (-2)⁴ = +16 ／ -2⁴ = -16</p><p style='margin:3px 0;'>④ 反例：$3 + (-5) = -2$（負の数を加えると減る）</p><p><strong>【合言葉】</strong> 符号・累乗・反例の3つを確実に！</p></div>",
+          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 1章「正負の数」の重要ポイントを確認しよう。</p><p style='margin:3px 0;'>① 基準との差：平均70点で -15 → 55点</p><p style='margin:3px 0;'>② 絶対値3未満の整数：-2, -1, 0, 1, 2</p><p style='margin:3px 0;'>③ $(-2)^4$ = +16 ／ -$2^4$ = -16</p><p style='margin:3px 0;'>④ 反例：$3 + (-5) = -2$（負の数を加えると減る）</p><p><strong>【合言葉】</strong> 符号・累乗・反例の3つを確実に！</p></div>",
           "hint_html": "<p>章の問題 A でよく出題される4つの定番パターンを1枚のカードにまとめておこう。</p>",
           "answer_html": "<p><strong>板書確認：</strong> 「$3$ に整数を加えると $3$ より大きくなる」は、負の整数や $0$ を加える場合が反例になる。</p>"
         },

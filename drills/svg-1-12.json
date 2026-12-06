@@ -69,7 +69,7 @@
       "topic": "2章 文字と式 章の問題 A（総まとめ）",
       "scenes": {
         "scene-note": {
-          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 2章「文字と式」の重要パターンを確認しよう。</p><p style='margin:3px 0;'>① 係数：$-3/4$ $a + b/5$ → $aは -3/4$, bは $1/5$</p><p style='margin:3px 0;'>② 分数の約分：(2a-7)/$4 \\times (-16)$ = -8a + 28</p><p style='margin:3px 0;'>③ 不等式：x に y² を加えると -5 以上</p><p style='margin:3px 0;'>→ $x + y²$ ≧ -5</p><p style='margin:3px 0;'>④ 半円の周の長さ ＝ 2r + πr（直径 + 弧）</p><p><strong>【合言葉】</strong> 係数・約分・不等号の向きを最終チェック！</p></div>",
+          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 2章「文字と式」の重要パターンを確認しよう。</p><p style='margin:3px 0;'>① 係数：$-3/4$ $a + b/5$ → $aは -3/4$, bは $1/5$</p><p style='margin:3px 0;'>② 分数の約分：(2a-7)/$4 \\times (-16)$ = -8a + 28</p><p style='margin:3px 0;'>③ 不等式：x に $y^2$ を加えると -5 以上</p><p style='margin:3px 0;'>→ $x + y^2$ ≧ -5</p><p style='margin:3px 0;'>④ 半円の周の長さ ＝ 2r + πr（直径 + 弧）</p><p><strong>【合言葉】</strong> 係数・約分・不等号の向きを最終チェック！</p></div>",
           "hint_html": "<p>章の問題 A（p.88）の代表的な4問のポイントを1枚にまとめておこう。</p>",
           "answer_html": "<p><strong>板書確認：</strong> 半円の周の長さは「弧の長さ $\\pi r$」だけでなく「直径 $2r$」も足すことを忘れない。</p>"
         },

@@ -13,7 +13,7 @@
       "topic": "代入と式の値（負の数の代入と符号・累乗）",
       "scenes": {
         "scene-note": {
-          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 負の数を代入して式の値を求めよう。</p><p style='margin:3px 0;'>例：$x = -3$ のとき、5 - 4x の値</p><p style='margin:3px 0;'>= $5 - 4 \\times (-3)$ ← 負の数はかっこをつける！</p><p style='margin:3px 0;'>= $5 + 12 = 17$</p><p style='margin:3px 0;'>$a = -5$ のとき：-a = -(-5) = +5</p><p style='margin:3px 0;'>$a² = (-5)$² = 25 ／ -a² = -(-5)² = -25</p><p><strong>【合言葉】</strong> 負の数の代入は「かっこ」をつけて変身！</p></div>",
+          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 負の数を代入して式の値を求めよう。</p><p style='margin:3px 0;'>例：$x = -3$ のとき、5 - 4x の値</p><p style='margin:3px 0;'>= $5 - 4 \\times (-3)$ ← 負の数はかっこをつける！</p><p style='margin:3px 0;'>= $5 + 12 = 17$</p><p style='margin:3px 0;'>$a = -5$ のとき：-a = -(-5) = +5</p><p style='margin:3px 0;'>$a^2 = (-5)^2$ = 25 ／ -$a^2$ = -$(-5)^2$ = -25</p><p><strong>【合言葉】</strong> 負の数の代入は「かっこ」をつけて変身！</p></div>",
           "hint_html": "<p>省略されていた「$\\times$」を復活させ、負の数をかっこで囲んで代入する手順を写そう。</p>",
           "answer_html": "<p><strong>板書確認：</strong> $-a$ は「$a$ の符号を変えた数」なので、$a=-5$ なら $-a=+5$ になる。</p>"
         },

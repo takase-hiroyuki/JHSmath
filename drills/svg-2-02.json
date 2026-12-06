@@ -13,7 +13,7 @@
       "topic": "同類項をまとめる計算",
       "scenes": {
         "scene-note": {
-          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 「同類項」を見つけて1つの項にまとめよう。</p><p style='margin:3px 0;'>同類項：文字の部分がまったく同じである項</p><p style='margin:3px 0;'>4x² + 2x - 5x + 6x²</p><p style='margin:3px 0;'>= 4x² + 6x²</p><p style='margin:3px 0;'>+ 2x - 5x ← 仲間を集める</p><p style='margin:3px 0;'>= 10x² - 3x</p><p style='margin:3px 0;'>※ x² の項と x の項は次数がちがうのでまとめられない！</p><p><strong>【合言葉】</strong> 同じ文字でも「$x^2$ と $x$」は別グループ！</p></div>",
+          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 「同類項」を見つけて1つの項にまとめよう。</p><p style='margin:3px 0;'>同類項：文字の部分がまったく同じである項</p><p style='margin:3px 0;'>$4x^2$ + 2x - 5x + $6x^2$</p><p style='margin:3px 0;'>= $4x^2$ + $6x^2$</p><p style='margin:3px 0;'>+ 2x - 5x ← 仲間を集める</p><p style='margin:3px 0;'>= $10x^2$ - 3x</p><p style='margin:3px 0;'>※ $x^2$ の項と x の項は次数がちがうのでまとめられない！</p><p><strong>【合言葉】</strong> 同じ文字でも「$x^2$ と $x$」は別グループ！</p></div>",
           "hint_html": "<p>$x^2$ の項どうし、$x$ の項どうしで計算し、$10x^2-3x$ をそれ以上まとめて $7x^2$ などにしないよう注意しよう。</p>",
           "answer_html": "<p><strong>板書確認：</strong> 文字が2種類ある $4ab - 2a - ab + 2a$ では、$-2a+2a=0$ となり $3ab$ だけが残る。</p>"
         },

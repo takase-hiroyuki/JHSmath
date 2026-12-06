@@ -18,7 +18,7 @@
           "answer_html": "<p>式：<strong>$y = 8x + 20$</strong> ／ $80 = 8x + 20$ より、$80^\\circ\\text{C}$ になるのは <strong>$7.5$ 分後（$7$ 分 $30$ 秒後）</strong></p>"
         },
         "scene-note": {
-          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 「1次関数」の式 $y = ax + b$ の意味を知ろう。</p><div style='border:1.5px solid #1976d2;border-radius:6px;padding:8px 10px;margin:8px 0;'><p style='margin:3px 0;'>y = ax + b（a, b は定数）</p><p style='margin:3px 0;'>・y が x の関数で、y が x の1次式で表される関係</p><p style='margin:3px 0;'>・b = 0 のとき y = ax（比例は1次関数の特別な場合）</p><p style='margin:3px 0;'>・反比例 y = a/x や面積 y = x² は1次関数ではない</p></div><p><strong>【合言葉】</strong> 「最初の値 $b$ ＋ 増える分 $ax$」が $1$ 次関数の基本！</p></div>",
+          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 「1次関数」の式 $y = ax + b$ の意味を知ろう。</p><div style='border:1.5px solid #1976d2;border-radius:6px;padding:8px 10px;margin:8px 0;'><p style='margin:3px 0;'>y = ax + b（a, b は定数）</p><p style='margin:3px 0;'>・y が x の関数で、y が x の1次式で表される関係</p><p style='margin:3px 0;'>・b = 0 のとき y = ax（比例は1次関数の特別な場合）</p><p style='margin:3px 0;'>・反比例 y = a/x や面積 y = $x^2$ は1次関数ではない</p></div><p><strong>【合言葉】</strong> 「最初の値 $b$ ＋ 増える分 $ax$」が $1$ 次関数の基本！</p></div>",
           "hint_html": "<p>教科書 p.57〜60 を参照し、$1$ 次関数 $y=ax+b$ の定義と、比例 $y=ax$ は $b=0$ の特別な場合であることを写そう。</p>",
           "answer_html": "<p><strong>板書確認：</strong> 1分あたり $15^\\circ\\text{C}$ ずつ上がるときは $y=15x+20$ となる。</p>"
         },
@@ -35,7 +35,7 @@
       "topic": "1次関数になるかどうかの判別",
       "scenes": {
         "scene-note": {
-          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 数量の関係を式に表して「1次関数か」見分けよう。</p><p style='margin:3px 0;'>例1：深さ3cmの水そうに毎分2cmずつ水を入れる</p><p style='margin:3px 0;'>→ y = 2x + 3（$a=2$, $b=3$ の1次関数 ○）</p><p style='margin:3px 0;'>例2：16cmの線香が毎分0.5cmずつ短くなる</p><p style='margin:3px 0;'>→ $y = 16 - 0$.5x = -0.5x + 16（1次関数 ○）</p><p style='margin:3px 0;'>・正方形の周 y = 4x → 比例であり1次関数でもある ○</p><p style='margin:3px 0;'>・面積24cm²の長方形 $y = 24/x$ → 反比例で1次関数 ×</p><p><strong>【合言葉】</strong> 式を作って「$y=ax+b$」の形に整理できるか確かめる！</p></div>",
+          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 数量の関係を式に表して「1次関数か」見分けよう。</p><p style='margin:3px 0;'>例1：深さ3cmの水そうに毎分2cmずつ水を入れる</p><p style='margin:3px 0;'>→ y = 2x + 3（$a=2$, $b=3$ の1次関数 ○）</p><p style='margin:3px 0;'>例2：16cmの線香が毎分0.5cmずつ短くなる</p><p style='margin:3px 0;'>→ $y = 16 - 0$.5x = -0.5x + 16（1次関数 ○）</p><p style='margin:3px 0;'>・正方形の周 y = 4x → 比例であり1次関数でもある ○</p><p style='margin:3px 0;'>・面積$24\\,\\mathrm{cm}^2$の長方形 $y = 24/x$ → 反比例で1次関数 ×</p><p><strong>【合言葉】</strong> 式を作って「$y=ax+b$」の形に整理できるか確かめる！</p></div>",
           "hint_html": "<p>教科書 p.61 を参照し、減っていく数量（$y=-0.5x+16$）や比例（$y=4x$）も $1$ 次関数であることを写そう。</p>",
           "answer_html": "<p><strong>板書確認：</strong> $1\\text{m}$ あたり $25\\text{g}$ の針金 $1000\\text{g}$ から $x\\text{m}$ 使った残りは $y = -25x + 1000$ と表せる。</p>"
         },

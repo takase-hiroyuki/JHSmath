@@ -30,7 +30,7 @@
       "topic": "6章 空間図形 章の問題 A（総まとめ）",
       "scenes": {
         "scene-note": {
-          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 6章「空間図形」の総仕上げをしよう。</p><p style='margin:3px 0;'>① 正四角錐(底面16cm, 高さ15cm, 側面高さ17cm)：</p><p style='margin:3px 0;'>体積 = $1/3 \\times 16$²×15 = 1280cm³ / 表面積 = 800cm²</p><p style='margin:3px 0;'>② 直角三角形(3,4,5)の回転体（円錐）：</p><p style='margin:3px 0;'>体積 = $1/3 \\times 16$π×$3 = 16$πcm³ / 表面積 = 36πcm²</p><p style='margin:3px 0;'>③ 立方体の面の角：見取図で斜めに見えても 90°！</p><p><strong>【合言葉】</strong> 見取図の見た目にだまされず、実際の形と公式で解く！</p></div>",
+          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 6章「空間図形」の総仕上げをしよう。</p><p style='margin:3px 0;'>① 正四角錐(底面16cm, 高さ15cm, 側面高さ17cm)：</p><p style='margin:3px 0;'>体積 = $1/3 \\times 16^2$×15 = $1280\\,\\mathrm{cm}^3$ / 表面積 = $800\\,\\mathrm{cm}^2$</p><p style='margin:3px 0;'>② 直角三角形(3,4,5)の回転体（円錐）：</p><p style='margin:3px 0;'>体積 = $1/3 \\times 16$π×$3 = 16 π\\,\\mathrm{cm}^3$ / 表面積 = $36\\pi\\,\\mathrm{cm}^2$</p><p style='margin:3px 0;'>③ 立方体の面の角：見取図で斜めに見えても 90°！</p><p><strong>【合言葉】</strong> 見取図の見た目にだまされず、実際の形と公式で解く！</p></div>",
           "hint_html": "<p>章の問題 A（p.222）の3番・4番・5番の計算と図形の見方を1枚にまとめておこう。</p>",
           "answer_html": "<p><strong>板書確認：</strong> 立方体の各面はすべて正方形なので、見取図で鋭角や鈍角に見えても実際の角度はすべて $90^\\circ$ で等しい。</p>"
         },

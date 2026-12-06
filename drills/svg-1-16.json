@@ -69,7 +69,7 @@
       "topic": "反比例の式と比例定数（y = a/x）",
       "scenes": {
         "scene-note": {
-          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 「反比例」の式と「比例定数」を確認しよう。</p><div style='border:1.5px solid #1976d2;border-radius:6px;padding:8px 10px;margin:8px 0;'><p style='margin:3px 0;'>反比例の式： y = a / x</p><p style='margin:3px 0;'>・反比例でも定数 a を 比例定数 という</p><p style='margin:3px 0;'>・積 xy の値は一定で、比例定数 a に等しい</p><p style='margin:3px 0;'>例：面積18cm²の長方形 (横x, 縦y) → xy=18, y=18/x</p></div><p><strong>【合言葉】</strong> 反比例は $y=\\dfrac{a}{x}$、かけ算 $xy$ がいつも一定！</p></div>",
+          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 「反比例」の式と「比例定数」を確認しよう。</p><div style='border:1.5px solid #1976d2;border-radius:6px;padding:8px 10px;margin:8px 0;'><p style='margin:3px 0;'>反比例の式： y = a / x</p><p style='margin:3px 0;'>・反比例でも定数 a を 比例定数 という</p><p style='margin:3px 0;'>・積 xy の値は一定で、比例定数 a に等しい</p><p style='margin:3px 0;'>例：面積$18\\,\\mathrm{cm}^2$の長方形 (横x, 縦y) → xy=18, y=18/x</p></div><p><strong>【合言葉】</strong> 反比例は $y=\\dfrac{a}{x}$、かけ算 $xy$ がいつも一定！</p></div>",
           "hint_html": "<p>反比例の式 $y=\\dfrac{a}{x}$ の分子 $a$ も「比例定数」と呼ぶこと、$x$ と $y$ の積 $xy$ が一定になることを写そう。</p>",
           "answer_html": "<p><strong>板書確認：</strong> 比例は「商 $\\dfrac{y}{x}$ が一定」、反比例は「積 $xy$ が一定」と対比して覚えると見分けやすい。</p>"
         },

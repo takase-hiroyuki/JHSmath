@@ -13,7 +13,7 @@
       "topic": "単項式の乗法（面積図・係数どうしと文字どうしの積）",
       "scenes": {
         "scene-note": {
-          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 単項式どうしのかけ算と累乗を計算しよう。</p><div style='border:1.5px solid #1976d2;border-radius:6px;padding:8px 10px;margin:8px 0;'><p style='margin:3px 0;'>横 4b</p><p style='margin:3px 0;'>縦 3a</p><p style='margin:3px 0;'>面積 3a × 4b = 12ab</p><p style='margin:3px 0;'>係数の積 × 文字の積</p><p style='margin:3px 0;'>2a × 3a² = 6a³</p><p style='margin:3px 0;'>(-4m)² = (-4m)×(-4m)</p><p style='margin:3px 0;'>= 16m²（符号＋）</p></div><p><strong>【合言葉】</strong> 同じ文字の積は「指数を足す」（$a^1\\times a^2 = a^3$）！</p></div>",
+          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 単項式どうしのかけ算と累乗を計算しよう。</p><div style='border:1.5px solid #1976d2;border-radius:6px;padding:8px 10px;margin:8px 0;'><p style='margin:3px 0;'>横 4b</p><p style='margin:3px 0;'>縦 3a</p><p style='margin:3px 0;'>面積 3a × 4b = 12ab</p><p style='margin:3px 0;'>係数の積 × 文字の積</p><p style='margin:3px 0;'>2a × $3a^2$ = $6a^3$</p><p style='margin:3px 0;'>$(-4m)^2$ = (-4m)×(-4m)</p><p style='margin:3px 0;'>= $16m^2$（符号＋）</p></div><p><strong>【合言葉】</strong> 同じ文字の積は「指数を足す」（$a^1\\times a^2 = a^3$）！</p></div>",
           "hint_html": "<p>縦 $3a$、横 $4b$ の長方形の中に面積 $ab$ のタイルが $3\\times 4 = 12$ 枚並んでいる面積図をイメージして写そう。</p>",
           "answer_html": "<p><strong>板書確認：</strong> $(-4m)^2 = +16m^2$ だが、$-4m^2$ なら $-4\\times m\\times m = -4m^2$ で符号が異なる。</p>"
         },
@@ -30,7 +30,7 @@
       "topic": "単項式の除法・乗除混合と式の値・1節 基本の問題",
       "scenes": {
         "scene-note": {
-          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 単項式のわり算（逆数の位置）と式の値を求めよう。</p><p style='margin:3px 0;'>注意：($2/3$)a の逆数は $3/(2a)$（文字は分母へ！）</p><p style='margin:3px 0;'>($1/2$)a²b ÷ ($2/3$)$a = (a²b / 2) \\times (3 / 2a)$ = ($3/4$)ab</p><p style='margin:3px 0;'>乗除混合：左から順に（わる式だけを分母へ）</p><p style='margin:3px 0;'>6a³b ÷ 2a² × 3b = (6a³b × 3b) / 2a² = 9ab²</p><p style='margin:3px 0;'>※式の値は「式を簡単にしてから」代入する！</p><p><strong>【合言葉】</strong> $\\dfrac{2}{3}a$ は $\\dfrac{2a}{3}$ だから、逆数は $\\dfrac{3}{2a}$！</p></div>",
+          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 単項式のわり算（逆数の位置）と式の値を求めよう。</p><p style='margin:3px 0;'>注意：($2/3$)a の逆数は $3/(2a)$（文字は分母へ！）</p><p style='margin:3px 0;'>($1/2$)$a^2b$ ÷ ($2/3$)$a = (a^2b / 2) \\times (3 / 2a)$ = ($3/4$)ab</p><p style='margin:3px 0;'>乗除混合：左から順に（わる式だけを分母へ）</p><p style='margin:3px 0;'>$6a^3b$ ÷ $2a^2$ × 3b = ($6a^3b$ × 3b) / $2a^2$ = $9ab^2$</p><p style='margin:3px 0;'>※式の値は「式を簡単にしてから」代入する！</p><p><strong>【合言葉】</strong> $\\dfrac{2}{3}a$ は $\\dfrac{2a}{3}$ だから、逆数は $\\dfrac{3}{2a}$！</p></div>",
           "hint_html": "<p>p.20 問4・p.21 問6 のよくある誤答「文字を分子に残したまま逆数にする」「後ろのかけ算を先にやってしまう」に注意して写そう。</p>",
           "answer_html": "<p><strong>板書確認：</strong> $a=5,\\ b=-3$ のとき $8a^2b\\div 4a$ の値を求めるなら、先に $2ab$ に簡単にしてから $2\\times 5\\times(-3)=-30$ と計算する。</p>"
         },
@@ -98,7 +98,7 @@
       "topic": "等式の変形（ある文字について解く）",
       "scenes": {
         "scene-note": {
-          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 等式を変形して「指定された文字について」解こう。</p><p style='margin:3px 0;'>例1：2x - 4y = 7 を [x] について解く（x = 〜 の形へ）</p><p style='margin:3px 0;'>2x = 7 + 4y → $x = (7 + 4y)/2$ （または $7/2$ + 2y）</p><p style='margin:3px 0;'>例2：V = ($1/3$)a²h を [h] について解く</p><p style='margin:3px 0;'>① 両辺を入れかえる：($1/3$)$a²h = V$</p><p style='margin:3px 0;'>② 両辺 ×3 して a² でわる：h = 3V / a²</p><p><strong>【合言葉】</strong> 求める文字を「左辺にひとりぼっち」にする！</p></div>",
+          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 等式を変形して「指定された文字について」解こう。</p><p style='margin:3px 0;'>例1：2x - 4y = 7 を [x] について解く（x = 〜 の形へ）</p><p style='margin:3px 0;'>2x = 7 + 4y → $x = (7 + 4y)/2$ （または $7/2$ + 2y）</p><p style='margin:3px 0;'>例2：V = ($1/3$)$a^2h$ を [h] について解く</p><p style='margin:3px 0;'>① 両辺を入れかえる：($1/3$)$a^2h = V$</p><p style='margin:3px 0;'>② 両辺 ×3 して $a^2$ でわる：h = 3V / $a^2$</p><p><strong>【合言葉】</strong> 求める文字を「左辺にひとりぼっち」にする！</p></div>",
           "hint_html": "<p>求めたい文字が右辺にあるときは、最初に両辺をまるごと入れかえてから変形すると符号ミスを防げるよ。</p>",
           "answer_html": "<p><strong>板書確認：</strong> $2a+2\\pi r=200$ を $a$ について解くと、$2a=200-2\\pi r \\rightarrow a=100-\\pi r$ となる。</p>"
         },
@@ -115,7 +115,7 @@
       "topic": "1章 式の計算 章の問題 A（総まとめ）",
       "scenes": {
         "scene-note": {
-          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 1章「式の計算」の総仕上げをしよう。</p><p style='margin:3px 0;'>① 次数：2ab² + 3ab - 4b → 最大の 2ab² から 3次式</p><p style='margin:3px 0;'>② 単項式の除除：5x²$y \\div (x/3)$ = 5x²$y \\times (3/x)$ = 15xy</p><p style='margin:3px 0;'>③ 等式の変形：$m = (a+b)/2$ を [a] について解く</p><p style='margin:3px 0;'>→ $a + b$ = 2m → a = 2m - b</p><p style='margin:3px 0;'>④ 3つの続いた偶数の和：2n+(2n+2)+(2n+4) = 6($n+1$)</p><p><strong>【合言葉】</strong> 次数・逆数・等式変形・説明の4本柱を完璧に！</p></div>",
+          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 1章「式の計算」の総仕上げをしよう。</p><p style='margin:3px 0;'>① 次数：$2ab^2$ + 3ab - 4b → 最大の $2ab^2$ から 3次式</p><p style='margin:3px 0;'>② 単項式の除除：$5x^2 y \\div (x/3)$ = $5x^2 y \\times (3/x)$ = 15xy</p><p style='margin:3px 0;'>③ 等式の変形：$m = (a+b)/2$ を [a] について解く</p><p style='margin:3px 0;'>→ $a + b$ = 2m → a = 2m - b</p><p style='margin:3px 0;'>④ 3つの続いた偶数の和：2n+(2n+2)+(2n+4) = 6($n+1$)</p><p><strong>【合言葉】</strong> 次数・逆数・等式変形・説明の4本柱を完璧に！</p></div>",
           "hint_html": "<p>章の問題 A（p.32）の1番・4番・6番・7番の重要ポイントを1枚にまとめておこう。</p>",
           "answer_html": "<p><strong>板書確認：</strong> 3つの続いた偶数を表すときは、整数 $n$ を使って $2n,\\ 2n+2,\\ 2n+4$ とおくと和が $6(n+1)$ となり $6$ の倍数を示せる。</p>"
         },

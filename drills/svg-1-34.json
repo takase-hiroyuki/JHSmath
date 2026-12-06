@@ -30,7 +30,7 @@
       "topic": "角柱・円柱の体積（V = Sh）",
       "scenes": {
         "scene-note": {
-          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 「角柱・円柱の体積」の公式を確認しよう。</p><div style='border:1.5px solid #1976d2;border-radius:6px;padding:8px 10px;margin:8px 0;'><p style='margin:3px 0;'>柱体の体積： V = Sh</p><p style='margin:3px 0;'>（体積 ＝ 底面積 S × 高さ h）</p><p style='margin:3px 0;'>・直角三角柱(底辺3, 高さ4, 柱の高さ6)：</p><p style='margin:3px 0;'>S = 3×4÷2 = 6 → V = 6 × 6 = 36 cm³</p></div><p><strong>【合言葉】</strong> 柱の体積は「底面積 $\\times$ 高さ」！</p></div>",
+          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 「角柱・円柱の体積」の公式を確認しよう。</p><div style='border:1.5px solid #1976d2;border-radius:6px;padding:8px 10px;margin:8px 0;'><p style='margin:3px 0;'>柱体の体積： V = Sh</p><p style='margin:3px 0;'>（体積 ＝ 底面積 S × 高さ h）</p><p style='margin:3px 0;'>・直角三角柱(底辺3, 高さ4, 柱の高さ6)：</p><p style='margin:3px 0;'>S = 3×4÷2 = 6 → V = 6 × 6 = $36\\,\\mathrm{cm}^3$</p></div><p><strong>【合言葉】</strong> 柱の体積は「底面積 $\\times$ 高さ」！</p></div>",
           "hint_html": "<p>底面積を $S$、高さを $h$ とすると、角柱でも円柱でも同じ式 $V=Sh$ で体積を求められるよ。</p>",
           "answer_html": "<p><strong>板書確認：</strong> 底面の半径が $r$、高さが $h$ の円柱の体積は $V = \\pi r^2 h$ となる。</p>"
         },
@@ -47,7 +47,7 @@
       "topic": "角錐・円錐の体積（V = 1/3 Sh）",
       "scenes": {
         "scene-note": {
-          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 「角錐・円錐の体積」の公式を覚えよう。</p><div style='border:1.5px solid #1976d2;border-radius:6px;padding:8px 10px;margin:8px 0;'><p style='margin:3px 0;'>錐体の体積： V = (1/3)Sh</p><p style='margin:3px 0;'>底面積・高さが等しい柱体の「1/3」になる！</p><p style='margin:3px 0;'>・円錐（半径 r、高さ h）：V = (1/3)πr²h</p><p style='margin:3px 0;'>例：半径5cm, 高さ9cm → 1/3 × 25π × 9 = 75π cm³</p></div><p><strong>【合言葉】</strong> とんがり（錐体）は「$\\dfrac{1}{3}$」をかけ忘れない！</p></div>",
+          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 「角錐・円錐の体積」の公式を覚えよう。</p><div style='border:1.5px solid #1976d2;border-radius:6px;padding:8px 10px;margin:8px 0;'><p style='margin:3px 0;'>錐体の体積： V = (1/3)Sh</p><p style='margin:3px 0;'>底面積・高さが等しい柱体の「1/3」になる！</p><p style='margin:3px 0;'>・円錐（半径 r、高さ h）：V = (1/3)$\\pi r^2h$</p><p style='margin:3px 0;'>例：半径5cm, 高さ9cm → 1/3 × 25π × 9 = 75π $\\mathrm{cm}^3$</p></div><p><strong>【合言葉】</strong> とんがり（錐体）は「$\\dfrac{1}{3}$」をかけ忘れない！</p></div>",
           "hint_html": "<p>立方体の対角線を結ぶと合同な正四角錐 $6$ 個に分かれること、円錐の容器 $3$ 杯分で同じ底面・高さの円柱がいっぱいになることを思い出そう。</p>",
           "answer_html": "<p><strong>板書確認：</strong> $\\dfrac{1}{3}$ をかける前に、高さや底面積の $3$ の倍数と先に約分すると計算が速い。</p>"
         },
@@ -64,7 +64,7 @@
       "topic": "角錐・円柱の表面積（側面積＋底面積）",
       "scenes": {
         "scene-note": {
-          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 展開図から「表面積」を求めよう。</p><p style='margin:3px 0;'>表面積 ＝ すべての面の面積の和</p><p style='margin:3px 0;'>・柱体：表面積 ＝ 側面積 ＋ 底面積 × 2</p><p style='margin:3px 0;'>・錐体：表面積 ＝ 側面積 ＋ 底面積 × 1</p><p style='margin:3px 0;'>例：半径5cm, 高さ10cmの円柱の表面積</p><p style='margin:3px 0;'>側面積($10 \\times 10$π) + 底面積×2(25π×2) = 150π cm²</p><p><strong>【合言葉】</strong> 柱は底面「$2$ つ」、錐は底面「$1$ つ」！</p></div>",
+          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 展開図から「表面積」を求めよう。</p><p style='margin:3px 0;'>表面積 ＝ すべての面の面積の和</p><p style='margin:3px 0;'>・柱体：表面積 ＝ 側面積 ＋ 底面積 × 2</p><p style='margin:3px 0;'>・錐体：表面積 ＝ 側面積 ＋ 底面積 × 1</p><p style='margin:3px 0;'>例：半径5cm, 高さ10cmの円柱の表面積</p><p style='margin:3px 0;'>側面積($10 \\times 10$π) + 底面積×2(25π×2) = 150π $\\mathrm{cm}^2$</p><p><strong>【合言葉】</strong> 柱は底面「$2$ つ」、錐は底面「$1$ つ」！</p></div>",
           "hint_html": "<p>1つの底面の面積を「底面積」、側面全体の面積を「側面積」、すべての面の面積の和を「表面積」と呼ぶことを写そう。</p>",
           "answer_html": "<p><strong>板書確認：</strong> 円柱の側面積は展開すると長方形になり、$\\text{高さ} \\times \\text{底面の円周}$ で求められる。</p>"
         },
@@ -81,7 +81,7 @@
       "topic": "円錐の表面積（側面積と底面積の和）",
       "scenes": {
         "scene-note": {
-          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 「円錐の表面積」を素早く求めよう。</p><p style='margin:3px 0;'>底面の半径 r、母線 l の円錐：</p><p style='margin:3px 0;'>① 側面積 ＝ π × $l² \\times (r / l)$ ＝ πlr</p><p style='margin:3px 0;'>② 底面積 ＝ πr²</p><p style='margin:3px 0;'>例：半径 3cm, 母線 8cm の円錐</p><p style='margin:3px 0;'>側面積 24π + 底面積 9π = 33π cm²</p><p><strong>【合言葉】</strong> 円錐の側面積は「$\\pi \\times \\text{母線} \\times \\text{半径}$」！</p></div>",
+          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 「円錐の表面積」を素早く求めよう。</p><p style='margin:3px 0;'>底面の半径 r、母線 l の円錐：</p><p style='margin:3px 0;'>① 側面積 ＝ π × $l^2 \\times (r / l)$ ＝ πlr</p><p style='margin:3px 0;'>② 底面積 ＝ $\\pi r^2$</p><p style='margin:3px 0;'>例：半径 3cm, 母線 8cm の円錐</p><p style='margin:3px 0;'>側面積 24π + 底面積 9π = 33π $\\mathrm{cm}^2$</p><p><strong>【合言葉】</strong> 円錐の側面積は「$\\pi \\times \\text{母線} \\times \\text{半径}$」！</p></div>",
           "hint_html": "<p>おうぎ形の面積公式 $S=\\dfrac{1}{2}lr$（$l$ は弧の長さ $2\\pi r$、半径は母線）を使うと、側面積は $\\dfrac{1}{2}\\times 2\\pi r\\times(\\text{母線})$ になるよ。</p>",
           "answer_html": "<p><strong>板書確認：</strong> 側面積を求めたあと、最後に底面の円の面積 $\\pi r^2$ をたし忘れないように注意する。</p>"
         },
