@@ -112,6 +112,15 @@
         ],
         "format": "(x, y, text); (x, y, text); ...",
         "description": "指定座標の右上に HTML (<foreignObject>) 経由でテキストを描画。KaTeX 数式（例: $y=x+2$）に対応（テキスト内にカンマを含められるようセミコロン区切り）"
+      },
+      "labelSize": {
+        "required": false,
+        "aliases": [
+          "labelsize"
+        ],
+        "format": "数値（px）",
+        "default": 12,
+        "description": "labels のフォントサイズを px 単位で指定（省略時は 12px）"
       }
     },
     "example": [
@@ -161,7 +170,8 @@
       "7c935c2: refactor: use graph blocks in 217c_R19y.md",
       "05bdea7: fix: convert ^ to Math.pow in compileMathExpr to avoid unary minus SyntaxError",
       "3b521bf (JHSmath): Add guides and labels to renderGraphBlock and migrate svg-1-17.json",
-      "JHSmath: Render graph labels with foreignObject for KaTeX and adjust svg-2-06 hour 4"
+      "JHSmath: Render graph labels with foreignObject for KaTeX and adjust svg-2-06 hour 4",
+      "JHSmath: Add labelSize option (default 12) and resize svg-2-06.json slope graphs to 320x320"
     ],
     "compileMathExpr": [
       "// 数式文字列を安全なJS関数に変換（x の多項式・分数・累乗に対応）",
@@ -193,6 +203,7 @@
       "  const guides = [];",
       "  const labels = [];",
       "  let grid = true;",
+      "  let labelSize = 12;",
       "",
       "  for (const raw of lines) {",
       "    const line = raw.trim();",
@@ -212,6 +223,9 @@
       "    } else if (key === \"size\") {",
       "      const parts = val.split(\",\").map(Number);",
       "      if (parts.length === 2 && parts.every(Number.isFinite)) [width, height] = parts;",
+      "    } else if (key === \"labelsize\") {",
+      "      const ls = Number(val);",
+      "      if (Number.isFinite(ls) && ls > 0) labelSize = ls;",
       "    } else if (key === \"grid\") {",
       "      grid = val.toLowerCase() !== \"false\" && val !== \"0\";",
       "    } else if (key === \"dots\" || key === \"dot\") {",
@@ -337,7 +351,7 @@
       "    if (lx >= xMin && lx <= xMax && ly >= yMin && ly <= yMax) {",
       "      const px = (mapX(lx) + 6).toFixed(1);",
       "      const py = (mapY(ly) - 6).toFixed(1);",
-      "      svg.push(`<foreignObject x=\"${px}\" y=\"${(mapY(ly) - 18).toFixed(1)}\" width=\"120\" height=\"24\" style=\"overflow:visible;\"><div xmlns=\"http://www.w3.org/1999/xhtml\" style=\"font-size:12px;line-height:1.2;color:#222;font-weight:bold;white-space:nowrap;\">${escapeXml(text)}</div></foreignObject>`);",
+      "      svg.push(`<foreignObject x=\"${px}\" y=\"${(mapY(ly) - 18).toFixed(1)}\" width=\"120\" height=\"24\" style=\"overflow:visible;\"><div xmlns=\"http://www.w3.org/1999/xhtml\" style=\"font-size:${labelSize}px;line-height:1.2;color:#222;font-weight:bold;white-space:nowrap;\">${escapeXml(text)}</div></foreignObject>`);",
       "    }",
       "  }",
       "",
