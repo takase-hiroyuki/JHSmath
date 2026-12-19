@@ -10,7 +10,7 @@
       "pages": "p.133～135",
       "topic": "２　二等辺三角形になるための条件（逆と反例）",
       "scenes": {
-        "scene-note": {
+        "scene-point": {
           "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> ことがらの「逆」と「反例」の意味を知り、正しいかどうかを判断しよう。</p><p style='margin:3px 0;'>逆：仮定と結論を入れかえたことがら</p><p style='margin:3px 0;'>もとの文：P ならば Q → 逆：Q ならば P</p><p style='margin:3px 0;'>反例：仮定は成り立つが、結論が成り立たない例</p><p style='margin:3px 0;'>例）「$x+y>0$ ならば $x>0$ かつ $y>0$」の反例：$x=3$, $y=-1$</p><p style='margin:3px 0;'>※正しいことがらの「逆」がいつも正しいとは限らない</p><p style='margin:3px 0;'>正しくないことを示すには、反例を1つあげればよい</p><p><strong>【合言葉】</strong> 「仮定と結論の入れかえ」が逆、ウソを示す切り札が「反例」！</p></div>",
           "hint_html": "<p>教科書 p.133〜135 を参照し、「逆」のつくり方と、逆が正しくないことを示す「反例」のあげ方を写そう。</p>",
           "answer_html": "<p><strong>板書確認：</strong> 「$a=b$ ならば $a^2=b^2$」は正しいが、その逆「$a^2=b^2$ ならば $a=b$」は反例 $a=2, b=-2$ があるため正しくない。</p>"
@@ -22,7 +22,7 @@
       "pages": "p.136～138",
       "topic": "３　直角三角形の合同（逆と反例）",
       "scenes": {
-        "scene-note": {
+        "scene-point": {
           "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 「斜辺」の意味と、直角三角形の2つの合同条件を覚えよう。</p><p style='margin:3px 0;'>斜辺（しゃへん）：直角三角形の直角に対する辺</p><p style='margin:3px 0;'>直角三角形の合同条件（2つの直角三角形は…）</p><p style='margin:3px 0;'>① 斜辺と1つの鋭角がそれぞれ等しい</p><p style='margin:3px 0;'>② 斜辺と他の1辺がそれぞれ等しい</p><p style='margin:3px 0;'>※①は三角形の内角の和180°から残りの鋭角も等しくなり、</p><p style='margin:3px 0;'>1組の辺とその両端の角が等しいことから導ける</p><p><strong>【合言葉】</strong> 直角三角形は「斜辺＋1鋭角」または「斜辺＋他の1辺」！</p></div>",
           "hint_html": "<p>教科書 p.136〜138 を参照し、「斜辺」の位置と直角三角形の合同条件①・②、およびその成り立つ理由を写そう。</p>",
           "answer_html": "<p><strong>板書確認：</strong> 2つの直角三角形ではすでに $90^{\\circ}$ の角が等しいため、「斜辺と1つの鋭角」または「斜辺と他の1辺」が等しければ合同になる。</p>"
