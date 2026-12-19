@@ -46,6 +46,149 @@
     return [...scenes].sort((a, b) => rank(a.id) - rank(b.id));
   }
 
+  function compileMathExpr(expr) {
+    let s = String(expr).trim()
+      .replace(/（/g, "(").replace(/）/g, ")")
+      .replace(/－/g, "-").replace(/＋/g, "+")
+      .replace(/×/g, "*").replace(/÷/g, "/")
+      .replace(/\s+/g, "");
+    s = s.replace(/(\d)(x)/gi, "$1*$2")
+         .replace(/(\d)(\()/g, "$1*$2")
+         .replace(/(\))(x)/gi, "$1*$2")
+         .replace(/(\))(\()/g, "$1*$2")
+         .replace(/(x)(\()/gi, "$1*$2");
+    s = s.replace(/([a-zA-Z0-9_.]+|\([^()]+\))\^([+-]?[0-9.]+)/g, "Math.pow($1,$2)");
+    s = s.replace(/\^/g, "**");
+    return new Function("x", "return (" + s + ");");
+  }
+
+  function renderGraphBlock(lines) {
+    const fns = [];
+    let xMin = -5, xMax = 5, yMin = -5, yMax = 5;
+    let width = 320, height = 220;
+    const dots = [];
+    let grid = true;
+
+    for (const raw of lines) {
+      const line = raw.trim();
+      if (!line) continue;
+      const m = line.match(/^([a-zA-Z]+)\s*:\s*(.+)$/);
+      if (!m) continue;
+      const key = m[1].toLowerCase();
+      const val = m[2].trim();
+      if (key === "fn" || key === "f" || key === "y1" || key === "y2") {
+        fns.push(val);
+      } else if (key === "x") {
+        const parts = val.split(",").map(Number);
+        if (parts.length === 2 && parts.every(Number.isFinite)) [xMin, xMax] = parts;
+      } else if (key === "y") {
+        const parts = val.split(",").map(Number);
+        if (parts.length === 2 && parts.every(Number.isFinite)) [yMin, yMax] = parts;
+      } else if (key === "size") {
+        const parts = val.split(",").map(Number);
+        if (parts.length === 2 && parts.every(Number.isFinite)) [width, height] = parts;
+      } else if (key === "grid") {
+        grid = val.toLowerCase() !== "false" && val !== "0";
+      } else if (key === "dots" || key === "dot") {
+        const dm = val.matchAll(/\(\s*([^,]+)\s*,\s*([^)]+)\s*\)/g);
+        for (const d of dm) {
+          const dx = Number(d[1]), dy = Number(d[2]);
+          if (Number.isFinite(dx) && Number.isFinite(dy)) dots.push([dx, dy]);
+        }
+      }
+    }
+
+    const pad = 28;
+    const mapX = (x) => pad + ((x - xMin) / (xMax - xMin)) * (width - 2 * pad);
+    const mapY = (y) => height - pad - ((y - yMin) / (yMax - yMin)) * (height - 2 * pad);
+
+    const svg = [];
+    svg.push(`<div style="text-align: center; margin: 6px 0;">`);
+    svg.push(`<svg viewBox="0 0 ${width} ${height}" width="${width}" height="${height}" xmlns="http://www.w3.org/2000/svg" style="max-width: 100%; height: auto;">`);
+
+    if (grid) {
+      for (let x = Math.ceil(xMin); x <= Math.floor(xMax); x++) {
+        const px = mapX(x).toFixed(1);
+        svg.push(`<line x1="${px}" y1="${pad}" x2="${px}" y2="${height - pad}" stroke="#eee" stroke-width="1"/>`);
+      }
+      for (let y = Math.ceil(yMin); y <= Math.floor(yMax); y++) {
+        const py = mapY(y).toFixed(1);
+        svg.push(`<line x1="${pad}" y1="${py}" x2="${width - pad}" y2="${py}" stroke="#eee" stroke-width="1"/>`);
+      }
+    }
+
+    const xAxisY = (yMin <= 0 && 0 <= yMax) ? mapY(0) : (yMin > 0 ? height - pad : pad);
+    const yAxisX = (xMin <= 0 && 0 <= xMax) ? mapX(0) : (xMin > 0 ? pad : width - pad);
+
+    svg.push(`<line x1="${pad}" y1="${xAxisY.toFixed(1)}" x2="${width - pad}" y2="${xAxisY.toFixed(1)}" stroke="#333" stroke-width="1.2"/>`);
+    svg.push(`<line x1="${yAxisX.toFixed(1)}" y1="${height - pad}" x2="${yAxisX.toFixed(1)}" y2="${pad}" stroke="#333" stroke-width="1.2"/>`);
+    svg.push(`<polygon points="${width - pad},${xAxisY.toFixed(1)} ${width - pad - 6},${(xAxisY - 3.5).toFixed(1)} ${width - pad - 6},${(xAxisY + 3.5).toFixed(1)}" fill="#333"/>`);
+    svg.push(`<polygon points="${yAxisX.toFixed(1)},${pad} ${(yAxisX - 3.5).toFixed(1)},${pad + 6} ${(yAxisX + 3.5).toFixed(1)},${pad + 6}" fill="#333"/>`);
+    svg.push(`<text x="${width - pad + 5}" y="${(xAxisY + 4).toFixed(1)}" font-size="12" font-style="italic" fill="#333">x</text>`);
+    svg.push(`<text x="${(yAxisX + 5).toFixed(1)}" y="${pad + 4}" font-size="12" font-style="italic" fill="#333">y</text>`);
+    if (xMin <= 0 && 0 <= xMax && yMin <= 0 && 0 <= yMax) {
+      svg.push(`<text x="${(yAxisX - 12).toFixed(1)}" y="${(xAxisY + 13).toFixed(1)}" font-size="11" fill="#333">O</text>`);
+    }
+
+    const clipId = "clip-" + Math.random().toString(36).slice(2, 9);
+    svg.push(`<defs><clipPath id="${clipId}"><rect x="${pad}" y="${pad}" width="${width - 2 * pad}" height="${height - 2 * pad}"/></clipPath></defs>`);
+    const colors = ["#1f4e79", "#c00000", "#2e7d32"];
+    const steps = 400;
+    const dx = (xMax - xMin) / steps;
+    const ySpan = yMax - yMin;
+
+    svg.push(`<g clip-path="url(#${clipId})">`);
+    fns.forEach((expr, idx) => {
+      let fn;
+      try {
+        fn = compileMathExpr(expr);
+      } catch (e) {
+        return;
+      }
+      const dParts = [];
+      let penDown = false;
+      let prevY = null;
+      for (let i = 0; i <= steps; i++) {
+        const x = xMin + i * dx;
+        let y;
+        try {
+          y = fn(x);
+        } catch (e) {
+          penDown = false;
+          prevY = null;
+          continue;
+        }
+        if (!Number.isFinite(y) || Math.abs(y) > Math.max(Math.abs(yMin), Math.abs(yMax)) + ySpan * 2) {
+          penDown = false;
+          prevY = null;
+          continue;
+        }
+        if (prevY !== null && Math.abs(y - prevY) > ySpan * 0.8) {
+          penDown = false;
+        }
+        const px = mapX(x).toFixed(2);
+        const py = mapY(y).toFixed(2);
+        dParts.push((penDown ? "L" : "M") + px + "," + py);
+        penDown = true;
+        prevY = y;
+      }
+      if (dParts.length > 0) {
+        svg.push(`<path d="${dParts.join(" ")}" fill="none" stroke="${colors[idx % colors.length]}" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>`);
+      }
+    });
+    svg.push(`</g>`);
+
+    for (const [dx, dy] of dots) {
+      if (dx >= xMin && dx <= xMax && dy >= yMin && dy <= yMax) {
+        svg.push(`<circle cx="${mapX(dx).toFixed(1)}" cy="${mapY(dy).toFixed(1)}" r="3.2" fill="#c00000"/>`);
+      }
+    }
+
+    svg.push(`</svg>`);
+    svg.push(`</div>`);
+    return svg.join("\n");
+  }
+
   function showToast(text) {
     let toastEl = $('toast');
     if (!toastEl) {
@@ -412,9 +555,10 @@
 
       if (drillData) {
         statusEl.textContent = `個別教材データ読み込み済み: ./drills/${unitId}.json（第${currentHour}時・${currentSceneId}）`;
-        problemEl.innerHTML = content.problem_html || '<p>この場面の課題データは準備中です。</p>';
-        hintEl.innerHTML = content.hint_html || '<p>ヒントは準備中です。</p>';
-        answerEl.innerHTML = content.answer_html || '<p>解説は準備中です。</p>';
+        const expandGraph = (html) => String(html || '').replace(/```graph\s*([\s\S]*?)```/g, (_, body) => renderGraphBlock(body.split(/\r?\n/)));
+        problemEl.innerHTML = expandGraph(content.problem_html || '<p>この場面の課題データは準備中です。</p>');
+        hintEl.innerHTML = expandGraph(content.hint_html || '<p>ヒントは準備中です。</p>');
+        answerEl.innerHTML = expandGraph(content.answer_html || '<p>解説は準備中です。</p>');
       } else {
         statusEl.textContent = `ひな形プレビュー表示中（個別JSON ./drills/${unitId}.json を配置すると自動で切り替わります）`;
         problemEl.innerHTML = `<p>単元「<strong>${escapeXml(currentIcon.keyword)}</strong>」（全${total}時間配当のうち <strong>第${currentHour}時</strong>）の学習画面ひな形です。</p><p>数式表示テスト: $\\angle APB = \\dfrac{1}{2} \\angle AOB$ 、 $y = ax^2$</p>`;
