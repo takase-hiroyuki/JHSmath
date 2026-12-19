@@ -214,7 +214,7 @@
       if (lx >= xMin && lx <= xMax && ly >= yMin && ly <= yMax) {
         const px = (mapX(lx) + 6).toFixed(1);
         const py = (mapY(ly) - 6).toFixed(1);
-        svg.push(`<text x="${px}" y="${py}" font-size="11" fill="#222" font-weight="bold">${escapeXml(text)}</text>`);
+        svg.push(`<foreignObject x="${px}" y="${(mapY(ly) - 18).toFixed(1)}" width="120" height="24" style="overflow:visible;"><div xmlns="http://www.w3.org/1999/xhtml" style="font-size:12px;line-height:1.2;color:#222;font-weight:bold;white-space:nowrap;">${escapeXml(text)}</div></foreignObject>`);
       }
     }
 
