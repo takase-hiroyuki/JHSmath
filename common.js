@@ -408,7 +408,7 @@
     const bannerEl = $('bannerWrap'), statusEl = $('dataStatus');
     const titleEl = $('sectionTitle'), problemEl = $('problemText');
     const jxgEl = $('jxgBoard'), threeEl = $('threeBoard'), captionEl = $('stageCaption');
-    const hintEl = $('hintBox'), answerEl = $('answerBox');
+    const hintAreaEl = $('hintArea'), hintEl = $('hintBox');
 
     const getTotalHours = () =>
       Number(drillData?.total_hours) ||
@@ -551,19 +551,17 @@
         : `${currentIcon.keyword}（中${currentIcon.grade}・${currentIcon.unit}${pagePipe}）`;
 
       hintEl.classList.remove('open');
-      answerEl.classList.remove('open');
+      if (hintAreaEl) hintAreaEl.classList.toggle('hidden', currentSceneId !== 'scene-problem');
 
       if (drillData) {
         statusEl.textContent = `個別教材データ読み込み済み: ./drills/${unitId}.json（第${currentHour}時・${currentSceneId}）`;
         const expandGraph = (html) => String(html || '').replace(/```graph\s*([\s\S]*?)```/g, (_, body) => renderGraphBlock(body.split(/\r?\n/)));
         problemEl.innerHTML = expandGraph(content.problem_html || '<p>この場面の課題データは準備中です。</p>');
         hintEl.innerHTML = expandGraph(content.hint_html || '<p>ヒントは準備中です。</p>');
-        answerEl.innerHTML = expandGraph(content.answer_html || '<p>解説は準備中です。</p>');
       } else {
         statusEl.textContent = `ひな形プレビュー表示中（個別JSON ./drills/${unitId}.json を配置すると自動で切り替わります）`;
         problemEl.innerHTML = `<p>単元「<strong>${escapeXml(currentIcon.keyword)}</strong>」（全${total}時間配当のうち <strong>第${currentHour}時</strong>）の学習画面ひな形です。</p><p>数式表示テスト: $\\angle APB = \\dfrac{1}{2} \\angle AOB$ 、 $y = ax^2$</p>`;
         hintEl.innerHTML = `<p><strong>第${currentHour}時のヒント:</strong> 画面上の点や図形をドラッグして、変化しない性質を見つけましょう。</p>`;
-        answerEl.innerHTML = `<p><strong>第${currentHour}時のまとめ:</strong> <code>./drills/${escapeXml(unitId)}.json</code> に <code>lessons</code> 配列を定義すると、時限・場面ごとのノートと問題が表示されます。</p>`;
       }
 
       if (currentSceneId === 'scene-app') {
@@ -626,7 +624,6 @@
       if (btn) { currentHour = Number(btn.dataset.hour); syncUrl(); render(); }
     });
     $('toggleHintBtn').addEventListener('click', () => hintEl.classList.toggle('open'));
-    $('toggleAnswerBtn').addEventListener('click', () => answerEl.classList.toggle('open'));
   }
 
   // =========================================
