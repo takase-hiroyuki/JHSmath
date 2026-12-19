@@ -15,7 +15,11 @@
     },
     "html_blocks": {
       "allowed": "<div で始まる行と </div> のみの行（<p> タグで囲まれずそのまま出力）",
-      "use_cases": ["改ページ指定", "レイアウト調整", "SVG の中央揃えラッパー"]
+      "use_cases": [
+        "改ページ指定",
+        "レイアウト調整",
+        "SVG の中央揃えラッパー"
+      ]
     },
     "unsupported": [
       {
@@ -52,7 +56,11 @@
     "keys": {
       "fn": {
         "required": false,
-        "aliases": ["f", "y1", "y2"],
+        "aliases": [
+          "f",
+          "y1",
+          "y2"
+        ],
         "description": "x を使った関数式。複数行指定で最大3色（#1f4e79, #c00000, #2e7d32）の重ね描きが可能。座標のみを描く場合は省略可",
         "supported_input": [
           "全角記号（（）、－、＋、×、÷）の自動正規化",
@@ -83,21 +91,27 @@
       },
       "dots": {
         "required": false,
-        "aliases": ["dot"],
+        "aliases": [
+          "dot"
+        ],
         "format": "(x, y), (x, y), ...",
         "description": "交点や極値などの強調する座標を赤い点（r=3.2）で描画"
       },
       "guides": {
         "required": false,
-        "aliases": ["guide"],
+        "aliases": [
+          "guide"
+        ],
         "format": "(x, y), (x, y), ...",
         "description": "指定座標から x軸（#d32f2f）と y軸（#1976d2）へ破線の垂線を描画"
       },
       "labels": {
         "required": false,
-        "aliases": ["label"],
+        "aliases": [
+          "label"
+        ],
         "format": "(x, y, text); (x, y, text); ...",
-        "description": "指定座標の右上にテキストを描画（テキスト内にカンマを含められるようセミコロン区切り）"
+        "description": "指定座標の右上に HTML (<foreignObject>) 経由でテキストを描画。KaTeX 数式（例: $y=x+2$）に対応（テキスト内にカンマを含められるようセミコロン区切り）"
       }
     },
     "example": [
@@ -123,7 +137,11 @@
     ]
   },
   "inline_svg": {
-    "use_cases": ["幾何図形（三角形・円・立体など）", "統計グラフ", "```graph で表現しない図"],
+    "use_cases": [
+      "幾何図形（三角形・円・立体など）",
+      "統計グラフ",
+      "```graph で表現しない図"
+    ],
     "rules": [
       "開始タグ <svg は行頭に置く（先頭の空白はトリムされる）",
       "1行完結・複数行のどちらも </svg> まで <p>/<br> を挿入せずそのまま出力される",
@@ -131,7 +149,7 @@
     ],
     "template": [
       "<div style=\"text-align: center; margin: 6px 0;\">",
-      "<svg viewBox=\"0 0 240 160\" width=\"240\" height=\"160\" xmlns=\"[http://www.w3.org/2000/svg](http://www.w3.org/2000/svg)\" style=\"max-width: 100%; height: auto;\">",
+      "<svg viewBox=\"0 0 240 160\" width=\"240\" height=\"160\" xmlns=\"http://www.w3.org/2000/svg\" style=\"max-width: 100%; height: auto;\">",
       "  <!-- line / path / circle / polygon / text 等 -->",
       "</svg>",
       "</div>"
@@ -142,7 +160,8 @@
       "5c5e7ac: feat: add graph auto-plotting SVG helper to common.js",
       "7c935c2: refactor: use graph blocks in 217c_R19y.md",
       "05bdea7: fix: convert ^ to Math.pow in compileMathExpr to avoid unary minus SyntaxError",
-      "3b521bf (JHSmath): Add guides and labels to renderGraphBlock and migrate svg-1-17.json"
+      "3b521bf (JHSmath): Add guides and labels to renderGraphBlock and migrate svg-1-17.json",
+      "JHSmath: Render graph labels with foreignObject for KaTeX and adjust svg-2-06 hour 4"
     ],
     "compileMathExpr": [
       "// 数式文字列を安全なJS関数に変換（x の多項式・分数・累乗に対応）",
@@ -154,7 +173,8 @@
       "    .replace(/\\s+/g, \"\");",
       "  // 数字と x の間、)( の間などの暗黙の乗算を補う",
       "  s = s.replace(/(\\d)(x)/gi, \"$1*$2\")",
-      "       .replace(/(\\d)(\\()/g, \"$1*$2\")", "       .replace(/(\\))(x)/gi, \"$1*$2\")",
+      "       .replace(/(\\d)(\\()/g, \"$1*$2\")",
+      "       .replace(/(\\))(x)/gi, \"$1*$2\")",
       "       .replace(/(\\))(\\()/g, \"$1*$2\")",
       "       .replace(/(x)(\\()/gi, \"$1*$2\");",
       "  // x^n や (expr)^n を Math.pow(..., n) に変換（-x**3 の SyntaxError 回避）",
@@ -317,7 +337,7 @@
       "    if (lx >= xMin && lx <= xMax && ly >= yMin && ly <= yMax) {",
       "      const px = (mapX(lx) + 6).toFixed(1);",
       "      const py = (mapY(ly) - 6).toFixed(1);",
-      "      svg.push(`<text x=\"${px}\" y=\"${py}\" font-size=\"11\" fill=\"#222\" font-weight=\"bold\">${escapeXml(text)}</text>`);",
+      "      svg.push(`<foreignObject x=\"${px}\" y=\"${(mapY(ly) - 18).toFixed(1)}\" width=\"120\" height=\"24\" style=\"overflow:visible;\"><div xmlns=\"http://www.w3.org/1999/xhtml\" style=\"font-size:12px;line-height:1.2;color:#222;font-weight:bold;white-space:nowrap;\">${escapeXml(text)}</div></foreignObject>`);",
       "    }",
       "  }",
       "",
