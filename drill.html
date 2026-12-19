@@ -10,7 +10,7 @@
   <link rel="stylesheet" href="./common.css">
 </head>
 <body data-page="drill">
-  <header>
+  <header class="no-print">
     <div class="container nav-bar">
       <div class="nav-left">
         <a href="./index.html" class="back-link">← 単元一覧へ戻る</a>
@@ -27,10 +27,10 @@
   <main class="container">
     <section class="banner-wrap" id="bannerWrap">読み込み中...</section>
 
-    <section class="hour-bar hidden" id="hourBar" aria-label="時限の切り替え"></section>
+    <section class="hour-bar hidden no-print" id="hourBar" aria-label="時限の切り替え"></section>
 
     <section class="card">
-      <div class="status-note" id="dataStatus">データ状態を確認中...</div>
+      <div class="status-note no-print" id="dataStatus">データ状態を確認中...</div>
       <h2 id="sectionTitle">テーマ・課題</h2>
       <div class="problem-text" id="problemText"></div>
 
