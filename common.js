@@ -409,6 +409,7 @@
     const titleEl = $('sectionTitle'), problemEl = $('problemText');
     const jxgEl = $('jxgBoard'), threeEl = $('threeBoard'), captionEl = $('stageCaption');
     const hintAreaEl = $('hintArea'), hintEl = $('hintBox');
+    const rubricAreaEl = $('rubricArea'), rubricStepsEl = $('drillRubricSteps');
 
     const getTotalHours = () =>
       Number(drillData?.total_hours) ||
@@ -552,6 +553,20 @@
 
       hintEl.classList.remove('open');
       if (hintAreaEl) hintAreaEl.classList.toggle('hidden', currentSceneId !== 'scene-problem');
+      if (rubricAreaEl && rubricStepsEl) {
+        const showRubric = currentSceneId === 'scene-point';
+        const steps = Array.isArray(drillData?.rubric) ? drillData.rubric : (Array.isArray(currentIcon?.rubric) ? currentIcon.rubric : []);
+        rubricAreaEl.classList.toggle('hidden', !showRubric || steps.length === 0);
+        if (showRubric && steps.length > 0) {
+          rubricStepsEl.innerHTML = steps.map(s => `
+            <div class="rubric-step-row">
+              <div class="rubric-step-main">
+                <span class="step-badge step-${escapeXml(s.step)}">Step ${escapeXml(s.step)}</span>
+                <span class="rubric-step-goal">${escapeXml(s.goal)}</span>
+              </div>
+            </div>`).join('');
+        }
+      }
 
       if (drillData) {
         statusEl.textContent = `個別教材データ読み込み済み: ./drills/${unitId}.json（第${currentHour}時・${currentSceneId}）`;
