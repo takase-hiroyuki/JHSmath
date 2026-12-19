@@ -73,7 +73,7 @@
   function renderSceneButtons(container, scenes, activeId, btnClass, enabledIds = null) {
     const ordered = orderScenes(scenes);
     container.innerHTML = ordered.map(sc => {
-      const isEnabled = !enabledIds || enabledIds.includes(sc.id);
+      const isEnabled = !enabledIds || enabledIds.includes(sc.id) || sc.id === 'scene-app';
       const isActive = isEnabled && sc.id === activeId;
       const style = isActive
         ? `background-color:${sc.accent_color};border-color:${sc.accent_color};`
