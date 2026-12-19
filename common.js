@@ -422,7 +422,17 @@
         answerEl.innerHTML = `<p><strong>第${currentHour}時のまとめ:</strong> <code>./drills/${escapeXml(unitId)}.json</code> に <code>lessons</code> 配列を定義すると、時限・場面ごとのノートと問題が表示されます。</p>`;
       }
 
-      (content?.stage_type || drillData?.stage_type) === 'three' ? initSampleThree() : initSampleJxg();
+      if (currentSceneId === 'scene-app') {
+        if (captionEl) captionEl.classList.remove('hidden');
+        (content?.stage_type || drillData?.stage_type) === 'three' ? initSampleThree() : initSampleJxg();
+      } else {
+        jxgEl.classList.add('hidden');
+        threeEl.classList.add('hidden');
+        if (captionEl) {
+          captionEl.textContent = '';
+          captionEl.classList.add('hidden');
+        }
+      }
       if (typeof renderMathInElement === 'function') {
         renderMathInElement(document.body, {
           delimiters: [{ left: '$$', right: '$$', display: true }, { left: '$', right: '$', display: false }],
