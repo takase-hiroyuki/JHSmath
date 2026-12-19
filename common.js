@@ -8,13 +8,13 @@
     './svg-icons-grade3.json'
   ];
 
-  // シーン表示順：「ノートにまとめる」を先頭、「探す・調べる」を2番目
+  // シーン表示順：ポイント・問題・答え・アプリ・ドリル
   const SCENE_ORDER = [
-    'scene-note',
-    'scene-explore',
-    'scene-manipulate',
-    'scene-practice',
-    'scene-explain'
+    'scene-point',
+    'scene-problem',
+    'scene-answer',
+    'scene-app',
+    'scene-drill'
   ];
 
   // =========================================
@@ -81,6 +81,15 @@
       const disabledAttr = isEnabled ? '' : 'disabled aria-disabled="true"';
       return `<button type="button" class="${btnClass} ${isActive ? 'active' : ''}" data-scene="${escapeXml(sc.id)}" style="${style}" ${disabledAttr}>${escapeXml(sc.badge_label)}</button>`;
     }).join('');
+    if (btnClass === 'scene-chip') {
+      const printableIds = ['scene-point', 'scene-problem', 'scene-answer'];
+      const canPrint = printableIds.includes(activeId);
+      const printStyle = canPrint
+        ? 'border-color:#475569;color:#475569;'
+        : 'border-color:#cbd5e1;color:#94a3b8;';
+      const disabledAttr = canPrint ? '' : 'disabled aria-disabled="true"';
+      container.innerHTML += `<button type="button" class="${btnClass} print-btn no-print" style="${printStyle}" ${disabledAttr} onclick="window.print()">印刷</button>`;
+    }
   }
 
   function filterIcons(icons, { grade = 'all', query = '', fuse = null } = {}) {
@@ -149,7 +158,7 @@
   // =========================================
   async function initIndexPage() {
     let scenes = [], allIcons = [], fuse = null;
-    let activeSceneId = 'scene-note', activeGrade = 'all';
+    let activeSceneId = 'scene-point', activeGrade = 'all';
 
     const sceneTabsEl = $('sceneTabs'), bannerEl = $('activeBannerBox');
     const searchEl = $('searchInput'), gradeTabsEl = $('gradeTabs');
@@ -247,7 +256,7 @@
   async function initDrillPage() {
     const params = new URLSearchParams(window.location.search);
     let unitId = params.get('id') || 'svg-3-19';
-    let currentSceneId = params.get('scene') || 'scene-note';
+    let currentSceneId = params.get('scene') || 'scene-point';
     let currentHour = Math.max(1, parseInt(params.get('hour') || '1', 10));
     let scenes = [], allIcons = [], currentIcon = null, drillData = null;
 
@@ -591,7 +600,7 @@
       scenes = data.scenes;
       icons = data.allIcons;
       sceneSel.innerHTML = scenes.map(s => `<option value="${escapeXml(s.id)}">${escapeXml(s.scene_name)}（${escapeXml(s.badge_label)}）</option>`).join('');
-      sceneSel.value = 'scene-note';
+      sceneSel.value = 'scene-point';
       iconSel.innerHTML = icons.map(i => `<option value="${escapeXml(i.id)}">[${escapeXml(i.id)}] 中${escapeXml(i.grade)} ${escapeXml(i.keyword)}</option>`).join('');
       if (icons.some(i => i.id === 'svg-3-19')) iconSel.value = 'svg-3-19';
       render();
@@ -637,10 +646,10 @@
     const listEl = $("rubricsList");
 
     const stepSceneMap = {
-      1: { scene: "scene-note", label: "ノートを開く" },
-      2: { scene: "scene-practice", label: "練習問題へ" },
-      3: { scene: "scene-practice", label: "練習問題へ" },
-      4: { scene: "scene-explain", label: "説明場面へ" }
+      1: { scene: "scene-point", label: "ノートを開く" },
+      2: { scene: "scene-answer", label: "練習問題へ" },
+      3: { scene: "scene-answer", label: "練習問題へ" },
+      4: { scene: "scene-drill", label: "説明場面へ" }
     };
 
     function rebuildUnitOptions() {
@@ -663,7 +672,7 @@
       const steps = Array.isArray(item.rubric) ? item.rubric : [];
       const visible = showAllSteps ? steps : steps.filter(s => String(s.step) === String(activeStep));
       return visible.map(s => {
-        const jump = stepSceneMap[s.step] || { scene: "scene-note", label: "学習画面へ" };
+        const jump = stepSceneMap[s.step] || { scene: "scene-point", label: "学習画面へ" };
         const href = `./drill.html?id=${encodeURIComponent(item.id)}&scene=${encodeURIComponent(jump.scene)}&hour=1`;
         return `
           <div class="rubric-step-row">
@@ -699,7 +708,7 @@
                 </div>
               </div>
               <div class="btn-row no-print">
-                <a class="btn" href="./drill.html?id=${encodeURIComponent(target.id)}&scene=scene-note&hour=1">この単元の学習を始める</a>
+                <a class="btn" href="./drill.html?id=${encodeURIComponent(target.id)}&scene=scene-point&hour=1">この単元の学習を始める</a>
                 <button type="button" class="clear-btn" id="closeFocusBtn">拡大を閉じる</button>
               </div>
             </div>
@@ -724,7 +733,7 @@
               </div>
               <div class="btn-row no-print">
                 <button type="button" class="clear-btn focus-btn" data-focus="${escapeXml(item.id)}">大きく表示</button>
-                <a class="back-link" href="./drill.html?id=${encodeURIComponent(item.id)}&scene=scene-note&hour=1">学習画面を開く</a>
+                <a class="back-link" href="./drill.html?id=${encodeURIComponent(item.id)}&scene=scene-point&hour=1">学習画面を開く</a>
               </div>
             </div>
             <div class="rubric-steps">${renderStepsHtml(item, activeStep === "all")}</div>
