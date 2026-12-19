@@ -57,7 +57,7 @@
       "topic": "比例のグラフの簡単な書き方（原点ともう1点）",
       "scenes": {
         "scene-point": {
-          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 原点ともう $1$ 点をとってグラフをかこう。</p>```graph\nfn: (2/3)x\nx: -3, 5\ny: -3, 4\nsize: 240, 170\ngrid: true\ndots: (0, 0), (3, 2)\n```<p>$y = \\frac{2}{3}x$ は $(0, 0)$ と $(3, 2)$ を直線で結ぶ</p><p><strong>【合言葉】</strong> 原点 $(0,0)$ と整数座標の $1$ 点を定規で結ぶ！</p></div>",
+          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 原点ともう $1$ 点をとってグラフをかこう。</p>```graph\nfn: (2/3)x\nx: -3, 5\ny: -3, 4\nsize: 248, 224\ngrid: true\ndots: (0, 0), (3, 2)\n```<p>$y = \\frac{2}{3}x$ は $(0, 0)$ と $(3, 2)$ を直線で結ぶ</p><p><strong>【合言葉】</strong> 原点 $(0,0)$ と整数座標の $1$ 点を定規で結ぶ！</p></div>",
           "hint_html": "<p>比例定数が分数 $y=\\dfrac{2}{3}x$ のときは、分母と同じ $x=3$ を代入すると $y=2$ となり整数の点がとれるよ。</p>",
           "answer_html": "<p><strong>板書確認：</strong> 直線はとった $2$ 点の間だけで止めず、方眼の端までまっすぐ伸ばしてかく。</p>"
         },
@@ -101,7 +101,7 @@
       "topic": "比例のグラフから式を求める",
       "scenes": {
         "scene-point": {
-          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> グラフの通る点から比例の式を求めよう。</p>```graph\nfn: (1/2)x\nx: -3, 5\ny: -2, 3\nsize: 240, 160\ngrid: true\ndots: (0, 0), (2, 1)\n```<p>① 整数座標の点 $(2, 1)$ を読み取る<br>② $y = ax$ に代入：$1 = 2a$ → $a = \\frac{1}{2}$<br>答：$y = \\frac{1}{2}x$</p><p><strong>【合言葉】</strong> 格子点（目もりの交点）を $1$ つ見つけて代入！</p></div>",
+          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> グラフの通る点から比例の式を求めよう。</p>```graph\nfn: (1/2)x\nx: -3, 5\ny: -2, 3\nsize: 248, 176\ngrid: true\ndots: (0, 0), (2, 1)\n```<p>① 整数座標の点 $(2, 1)$ を読み取る<br>② $y = ax$ に代入：$1 = 2a$ → $a = \\frac{1}{2}$<br>答：$y = \\frac{1}{2}x$</p><p><strong>【合言葉】</strong> 格子点（目もりの交点）を $1$ つ見つけて代入！</p></div>",
           "hint_html": "<p>$x=1$ のときの $y$ の値が分数で読み取りにくいときは、方眼の交点を通る整数座標 $(2,1)$ を使って $y=ax$ に代入しよう。</p>",
           "answer_html": "<p><strong>板書確認：</strong> $(4, 2)$ や $(-2, -1)$ を代入しても同じ $a=\\dfrac{1}{2}$ が求められる。</p>"
         },
@@ -145,7 +145,7 @@
       "topic": "2節 比例の性質と調べ方 基本の問題（後半）",
       "scenes": {
         "scene-point": {
-          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> グラフの式と直線の傾き具合を確認しよう。</p>```graph\nfn: (-3/2)x\nx: -3, 4\ny: -4, 4\nsize: 240, 170\ngrid: true\ndots: (0, 0), (2, -3)\n```<p>点 $(2, -3)$ を通る比例の式<br>$-3 = 2a$ → $a = -\\frac{3}{2}$<br>式：$y = -\\frac{3}{2}x$</p><p><strong>【合言葉】</strong> 右下がりの直線なら比例定数 $a$ は必ずマイナス！</p></div>",
+          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> グラフの式と直線の傾き具合を確認しよう。</p>```graph\nfn: (-3/2)x\nx: -3, 4\ny: -4, 4\nsize: 224, 248\ngrid: true\ndots: (0, 0), (2, -3)\n```<p>点 $(2, -3)$ を通る比例の式<br>$-3 = 2a$ → $a = -\\frac{3}{2}$<br>式：$y = -\\frac{3}{2}x$</p><p><strong>【合言葉】</strong> 右下がりの直線なら比例定数 $a$ は必ずマイナス！</p></div>",
           "hint_html": "<p>p.138 基本の問題 5 の直線①が点 $(2,-3)$ を通ることを使って式を求める手順を写そう。</p>",
           "answer_html": "<p><strong>板書確認：</strong> グラフが右下がりなのに $a$ がプラスになっていたら計算ミスにすぐ気づける。</p>"
         },
