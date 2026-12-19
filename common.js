@@ -67,6 +67,8 @@
     let xMin = -5, xMax = 5, yMin = -5, yMax = 5;
     let width = 320, height = 220;
     const dots = [];
+    const guides = [];
+    const labels = [];
     let grid = true;
 
     for (const raw of lines) {
@@ -94,6 +96,21 @@
         for (const d of dm) {
           const dx = Number(d[1]), dy = Number(d[2]);
           if (Number.isFinite(dx) && Number.isFinite(dy)) dots.push([dx, dy]);
+        }
+      } else if (key === "guides" || key === "guide") {
+        const gm = val.matchAll(/\(\s*([^,]+)\s*,\s*([^)]+)\s*\)/g);
+        for (const g of gm) {
+          const gx = Number(g[1]), gy = Number(g[2]);
+          if (Number.isFinite(gx) && Number.isFinite(gy)) guides.push([gx, gy]);
+        }
+      } else if (key === "labels" || key === "label") {
+        const items = val.split(";");
+        for (const item of items) {
+          const lm = item.trim().match(/^\(\s*([^,]+)\s*,\s*([^,]+)\s*,\s*(.+)\s*\)$/);
+          if (lm) {
+            const lx = Number(lm[1]), ly = Number(lm[2]), text = lm[3].trim();
+            if (Number.isFinite(lx) && Number.isFinite(ly) && text) labels.push([lx, ly, text]);
+          }
         }
       }
     }
@@ -178,9 +195,26 @@
     });
     svg.push(`</g>`);
 
+    for (const [gx, gy] of guides) {
+      if (gx >= xMin && gx <= xMax && gy >= yMin && gy <= yMax) {
+        const px = mapX(gx).toFixed(1);
+        const py = mapY(gy).toFixed(1);
+        svg.push(`<line x1="${px}" y1="${xAxisY.toFixed(1)}" x2="${px}" y2="${py}" stroke="#d32f2f" stroke-width="1.4" stroke-dasharray="3,2"/>`);
+        svg.push(`<line x1="${yAxisX.toFixed(1)}" y1="${py}" x2="${px}" y2="${py}" stroke="#1976d2" stroke-width="1.4" stroke-dasharray="3,2"/>`);
+      }
+    }
+
     for (const [dx, dy] of dots) {
       if (dx >= xMin && dx <= xMax && dy >= yMin && dy <= yMax) {
         svg.push(`<circle cx="${mapX(dx).toFixed(1)}" cy="${mapY(dy).toFixed(1)}" r="3.2" fill="#c00000"/>`);
+      }
+    }
+
+    for (const [lx, ly, text] of labels) {
+      if (lx >= xMin && lx <= xMax && ly >= yMin && ly <= yMax) {
+        const px = (mapX(lx) + 6).toFixed(1);
+        const py = (mapY(ly) - 6).toFixed(1);
+        svg.push(`<text x="${px}" y="${py}" font-size="11" fill="#222" font-weight="bold">${escapeXml(text)}</text>`);
       }
     }
 
