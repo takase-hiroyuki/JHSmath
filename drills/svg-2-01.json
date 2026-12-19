@@ -21,11 +21,6 @@
           "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 「単項式」と「多項式」の区別と「項」を知ろう。</p><p style='margin:3px 0;'>・単項式：乗法だけでつくられた式（1つの数・文字も）</p><p style='margin:3px 0;'>例：-3x,  xy,  2πr,  $a^2$,  -5</p><p style='margin:3px 0;'>・多項式：単項式の和の形で表された式</p><p style='margin:3px 0;'>$3x^2$ - 2x - 5 ＝ $3x^2$ + (-2x) + (-5)</p><p style='margin:3px 0;'>→ 多項式の項：$3x^2$,  -2x,  -5（3つの項）</p><p><strong>【合言葉】</strong> $+,-$ でつながっていれば多項式、符号の前で区切るのが「項」！</p></div>",
           "hint_html": "<p>多項式の項を答えるときは、$-2x$ や $-5$ のようにマイナスの符号も含めて答えることを写そう。</p>",
           "answer_html": "<p><strong>板書確認：</strong> 1つの文字 $y$ や 1つの数 $-5$ も「単項式」の仲間である。</p>"
-        },
-        "scene-answer": {
-          "problem_html": "<p><strong>【練習】</strong> 次の多項式の項をいいなさい。</p><p>(1) $6x^2-7x+3$  (2) $4a+3b$  (3) $-2x+y-3$</p>",
-          "hint_html": "<p>項と項の間を「、」で区切って、符号もつけて答えよう。</p>",
-          "answer_html": "<p>(1) <strong>$6x^2,\\ -7x,\\ 3$</strong> (2) <strong>$4a,\\ 3b$</strong> (3) <strong>$-2x,\\ y,\\ -3$</strong></p>"
         }
       }
     },
@@ -38,11 +33,6 @@
           "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 単項式と多項式の「次数」の求め方を覚えよう。</p><p style='margin:3px 0;'>① 単項式の次数 ＝ かけられている文字の個数</p><p style='margin:3px 0;'>-$4x^2y$ ＝ $-4 \\times x \\times x \\times y$（文字が3個 → 次数 3）</p><p style='margin:3px 0;'>② 多項式の次数 ＝ 各項の次数のうち最大のもの</p><p style='margin:3px 0;'>$x^3$ + $4x^2$ - 5x → 次数(3, 2, 1)の最大は 3</p><p style='margin:3px 0;'>→ この式は「3次式」（次数2なら「2次式」、次数1なら「<strong>1次式</strong>」）</p><p><strong>【合言葉】</strong> 多項式の次数は「足し算せず、一番大きい次数を選ぶ」！</p></div>",
           "hint_html": "<p>多項式 $x^3+4x^2-5x$ の次数を $3+2+1=6$ と足してしまう誤答に気をつけ、各項の次数の最大値を選ぶことを写そう。</p>",
           "answer_html": "<p><strong>板書確認：</strong> 文字を含まない数だけの項（定数項）の次数は $0$ と考える。</p>"
-        },
-        "scene-answer": {
-          "problem_html": "<p><strong>【練習】</strong> 次の問いに答えなさい。</p><p>(1) 単項式 $\\dfrac{1}{2}x^2y^3$ の次数をいいなさい。</p><p>(2) 多項式 $2x^2-3x+5$ は何次式ですか。</p><p>(3) 多項式 $a^2b-ab+2a$ は何次式ですか。</p>",
-          "hint_html": "<p>(1) $x$ が2個、$y$ が3個かけられているね。(3) $a^2b$ の次数は $2+1=3$ だよ。</p>",
-          "answer_html": "<p>(1) <strong>$5$</strong> (2) <strong>$2$ 次式</strong> (3) <strong>$3$ 次式</strong></p>"
         },
         "scene-app": {
           "problem_html": "<p>アプリ（準備中）</p>",

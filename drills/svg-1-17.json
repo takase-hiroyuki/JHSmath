@@ -17,11 +17,6 @@
           "hint_html": "<p>比例定数 $a$ が負の数（例：$y=-2x$）であっても、$x$ が $2$ 倍・$3$ 倍になると $y$ も $2$ 倍・$3$ 倍になることを押さえよう。</p>",
           "answer_html": "<p><strong>板書確認：</strong> $a=\\dfrac{y}{x}$ の関係から、$a=\\dfrac{-6}{2}=-3$ と直接比例定数を求めてもよい。</p>"
         },
-        "scene-answer": {
-          "problem_html": "<p><strong>【練習】</strong> $y$ は $x$ に比例するとき、次のそれぞれの場合について、$y$ を $x$ の式で表しなさい。</p><p>(1) $x=2$ のとき $y=-8$  (2) $x=3$ のとき $y=15$  (3) $x=-8$ のとき $y=4$</p>",
-          "hint_html": "<p>(3) $4 = -8a$ を解くと、$a = -\\dfrac{4}{8} = -\\dfrac{1}{2}$ になるよ。</p>",
-          "answer_html": "<p>(1) <strong>$y=-4x$</strong> (2) <strong>$y=5x$</strong> (3) <strong>$y=-\\dfrac{1}{2}x$</strong></p>"
-        },
         "scene-app": {
           "problem_html": "<p>アプリ（準備中）</p>",
           "hint_html": "<p>ヒントは準備中です。</p>",
@@ -38,11 +33,6 @@
           "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 「座標」を使って平面上の点の位置を表そう。</p>```graph\nx: -1, 5\ny: -1, 4\nsize: 224, 196\ngrid: true\nguides: (4, 3)\ndots: (4, 3)\nlabels: (4, 3, P(4, 3)); (4, 0, x座標); (0, 3, y座標)\n```<p><strong>【合言葉】</strong> 座標は $(x\\text{座標},\\ y\\text{座標})$ で「横 $\\rightarrow$ 縦」の順！</p></div>",
           "hint_html": "<p>横の数直線を $x$ 軸、縦の数直線を $y$ 軸、交点 $O(0,0)$ を原点と呼ぶことを図とともに写そう。</p>",
           "answer_html": "<p><strong>板書確認：</strong> $x$ 軸上の点は $y$ 座標が $0$（例：$(4,0)$）、$y$ 軸上の点は $x$ 座標が $0$（例：$(0,-2)$）になる。</p>"
-        },
-        "scene-answer": {
-          "problem_html": "<p><strong>【練習】</strong> 次の点の座標を答えなさい。</p><p>(1) 原点 $O$ から右へ $3$、上へ $2$ 進んだ点 $A$</p><p>(2) 原点 $O$ から左へ $2$、上へ $3$ 進んだ点 $B$</p><p>(3) 原点 $O$ から左へ $4$、下へ $3$ 進んだ点 $C$</p><p>(4) 原点 $O$ から左へ $3$ 進んだ $x$ 軸上の点 $F$</p>",
-          "hint_html": "<p>右・上はプラス、左・下はマイナスで表すよ。</p>",
-          "answer_html": "<p>(1) <strong>$A(3,\\ 2)$</strong> (2) <strong>$B(-2,\\ 3)$</strong> (3) <strong>$C(-4,\\ -3)$</strong> (4) <strong>$F(-3,\\ 0)$</strong></p>"
         },
         "scene-app": {
           "problem_html": "<p>アプリ（準備中）</p>",

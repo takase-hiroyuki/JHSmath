@@ -17,11 +17,6 @@
           "hint_html": "<p>投影図では、見える辺は実線、見えない辺は破線でかくこと、立面図と平面図だけでは決まらないときは側面図も使うことを写そう。</p>",
           "answer_html": "<p><strong>板書確認：</strong> 立面図・平面図のどちらも円になる立体は「球」、どちらも長方形なら「直方体（四角柱）」である。</p>"
         },
-        "scene-answer": {
-          "problem_html": "<p><strong>【練習】</strong> 次の立面図と平面図の組で表される立体を、それぞれ答えなさい。</p><p>(1) 立面図：長方形、平面図：円</p><p>(2) 立面図：二等辺三角形、平面図：正方形に対角線2本</p><p>(3) 立面図：円、平面図：円</p>",
-          "hint_html": "<p>平面図（真上から見た形）が底面の形を表していることが多いよ。</p>",
-          "answer_html": "<p>(1) <strong>円柱</strong> (2) <strong>正四角錐</strong>（四角錐） (3) <strong>球</strong></p>"
-        },
         "scene-app": {
           "problem_html": "<p>アプリ（準備中）</p>",
           "hint_html": "<p>ヒントは準備中です。</p>",
@@ -38,11 +33,6 @@
           "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 6章「空間図形」の総仕上げをしよう。</p><p style='margin:3px 0;'>① 正四角錐(底面16cm, 高さ15cm, 側面高さ17cm)：</p><p style='margin:3px 0;'>体積 = $1/3 \\times 16^2$×15 = $1280\\,\\mathrm{cm}^3$ / 表面積 = $800\\,\\mathrm{cm}^2$</p><p style='margin:3px 0;'>② 直角三角形(3,4,5)の回転体（円錐）：</p><p style='margin:3px 0;'>体積 = $1/3 \\times 16$π×$3 = 16 π\\,\\mathrm{cm}^3$ / 表面積 = $36\\pi\\,\\mathrm{cm}^2$</p><p style='margin:3px 0;'>③ 立方体の面の角：見取図で斜めに見えても 90°！</p><p><strong>【合言葉】</strong> 見取図の見た目にだまされず、実際の形と公式で解く！</p></div>",
           "hint_html": "<p>章の問題 A（p.222）の3番・4番・5番の計算と図形の見方を1枚にまとめておこう。</p>",
           "answer_html": "<p><strong>板書確認：</strong> 立方体の各面はすべて正方形なので、見取図で鋭角や鈍角に見えても実際の角度はすべて $90^\\circ$ で等しい。</p>"
-        },
-        "scene-answer": {
-          "problem_html": "<p><strong>【練習】</strong> 次の問いに答えなさい。</p><p>(1) 半径が $10\\text{cm}$ の球の体積と表面積を求めなさい。</p><p>(2) 底面の半径が $4\\text{cm}$、高さが $3\\text{cm}$、母線が $5\\text{cm}$ の円錐の体積と表面積を求めなさい。</p><p>(3) 立方体 $ABCD-EFGH$ で、上面の角 $\\angle ABC$ と側面の角 $\\angle AEF$ はどちらが大きいですか。</p>",
-          "hint_html": "<p>(3) 立方体の面はすべてどんな四角形か思い出そう。</p>",
-          "answer_html": "<p>(1) 体積：<strong>$\\dfrac{4000}{3}\\pi\\text{cm}^3$</strong>、表面積：<strong>$400\\pi\\text{cm}^2$</strong></p><p>(2) 体積：<strong>$16\\pi\\text{cm}^3$</strong>、表面積：$20\\pi + 16\\pi =$ <strong>$36\\pi\\text{cm}^2$</strong></p><p>(3) <strong>2つの角の大きさは等しい</strong>（どちらも正方形の1つの角なので $90^\\circ$）</p>"
         },
         "scene-app": {
           "problem_html": "<p>アプリ（準備中）</p>",

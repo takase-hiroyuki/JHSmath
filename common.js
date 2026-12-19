@@ -112,8 +112,32 @@
         for (const item of items) {
           const lm = item.trim().match(/^\(\s*([^,]+)\s*,\s*([^,]+)\s*,\s*(.+)\s*\)$/);
           if (lm) {
-            const lx = Number(lm[1]), ly = Number(lm[2]), text = lm[3].trim();
-            if (Number.isFinite(lx) && Number.isFinite(ly) && text) labels.push([lx, ly, text]);
+            const lx = Number(lm[1]), ly = Number(lm[2]);
+            let rest = lm[3].trim();
+            let dx = 6, dy = -18, align = "left";
+            const parts = rest.split(",");
+            if (parts.length >= 3) {
+              const last = parts[parts.length - 1].trim().toLowerCase();
+              const hasAlign = (last === "left" || last === "right" || last === "center");
+              if (hasAlign && parts.length >= 4) {
+                const pDy = Number(parts[parts.length - 2].trim());
+                const pDx = Number(parts[parts.length - 3].trim());
+                if (Number.isFinite(pDx) && Number.isFinite(pDy)) {
+                  dx = pDx; dy = pDy; align = last;
+                  rest = parts.slice(0, -3).join(",").trim();
+                }
+              } else {
+                const pDy = Number(parts[parts.length - 1].trim());
+                const pDx = Number(parts[parts.length - 2].trim());
+                if (Number.isFinite(pDx) && Number.isFinite(pDy)) {
+                  dx = pDx; dy = pDy;
+                  rest = parts.slice(0, -2).join(",").trim();
+                }
+              }
+            }
+            if (Number.isFinite(lx) && Number.isFinite(ly) && rest) {
+              labels.push([lx, ly, rest, dx, dy, align]);
+            }
           }
         }
       }
@@ -125,7 +149,7 @@
 
     const svg = [];
     svg.push(`<div style="text-align: center; margin: 6px 0;">`);
-    svg.push(`<svg viewBox="0 0 ${width} ${height}" width="${width}" height="${height}" xmlns="http://www.w3.org/2000/svg" style="max-width: 100%; height: auto;">`);
+    svg.push(`<svg viewBox="0 0 ${width} ${height}" width="${width}" height="${height}" style="overflow:visible;" xmlns="http://www.w3.org/2000/svg" style="max-width: 100%; height: auto;">`);
 
     if (grid) {
       for (let x = Math.ceil(xMin); x <= Math.floor(xMax); x++) {
@@ -145,10 +169,14 @@
     svg.push(`<line x1="${yAxisX.toFixed(1)}" y1="${height - pad}" x2="${yAxisX.toFixed(1)}" y2="${pad}" stroke="#333" stroke-width="1.2"/>`);
     svg.push(`<polygon points="${width - pad},${xAxisY.toFixed(1)} ${width - pad - 6},${(xAxisY - 3.5).toFixed(1)} ${width - pad - 6},${(xAxisY + 3.5).toFixed(1)}" fill="#333"/>`);
     svg.push(`<polygon points="${yAxisX.toFixed(1)},${pad} ${(yAxisX - 3.5).toFixed(1)},${pad + 6} ${(yAxisX + 3.5).toFixed(1)},${pad + 6}" fill="#333"/>`);
-    svg.push(`<text x="${width - pad + 5}" y="${(xAxisY + 4).toFixed(1)}" font-size="12" font-style="italic" fill="#333">x</text>`);
-    svg.push(`<text x="${(yAxisX + 5).toFixed(1)}" y="${pad + 4}" font-size="12" font-style="italic" fill="#333">y</text>`);
+    const axisLabelSize = Math.max(11, Math.min(64, Math.round(Math.min(width, height) * 0.09)));
+    const originLabelSize = Math.max(10, axisLabelSize - 1);
+    const axisObjW = Math.round(axisLabelSize * 2);
+    const axisObjH = Math.round(axisLabelSize * 1.6);
+    svg.push(`<foreignObject x="${(width - pad - 2).toFixed(1)}" y="${(xAxisY - axisLabelSize * 0.75).toFixed(1)}" width="${axisObjW}" height="${axisObjH}" style="overflow:visible;"><div xmlns="http://www.w3.org/1999/xhtml" style="font-size:${axisLabelSize}px;line-height:1.2;color:#333;white-space:nowrap;">$x$</div></foreignObject>`);
+    svg.push(`<foreignObject x="${(yAxisX - axisObjW / 2).toFixed(1)}" y="${(pad - axisLabelSize * 1.5).toFixed(1)}" width="${axisObjW}" height="${axisObjH}" style="overflow:visible;"><div xmlns="http://www.w3.org/1999/xhtml" style="font-size:${axisLabelSize}px;line-height:1.2;color:#333;text-align:center;white-space:nowrap;">$y$</div></foreignObject>`);
     if (xMin <= 0 && 0 <= xMax && yMin <= 0 && 0 <= yMax) {
-      svg.push(`<text x="${(yAxisX - 12).toFixed(1)}" y="${(xAxisY + 13).toFixed(1)}" font-size="11" fill="#333">O</text>`);
+      svg.push(`<foreignObject x="${(yAxisX - originLabelSize * 1.7).toFixed(1)}" y="${(xAxisY + 4).toFixed(1)}" width="${axisObjW}" height="${axisObjH}" style="overflow:visible;"><div xmlns="http://www.w3.org/1999/xhtml" style="font-size:${originLabelSize}px;line-height:1.2;color:#333;white-space:nowrap;">$\\mathrm{O}$</div></foreignObject>`);
     }
 
     const clipId = "clip-" + Math.random().toString(36).slice(2, 9);
@@ -214,11 +242,13 @@
       }
     }
 
-    for (const [lx, ly, text] of labels) {
+    for (const [lx, ly, text, dx = 6, dy = -18, align = "left"] of labels) {
       if (lx >= xMin && lx <= xMax && ly >= yMin && ly <= yMax) {
-        const px = (mapX(lx) + 6).toFixed(1);
-        const py = (mapY(ly) - 6).toFixed(1);
-        svg.push(`<foreignObject x="${px}" y="${(mapY(ly) - 18).toFixed(1)}" width="120" height="24" style="overflow:visible;"><div xmlns="http://www.w3.org/1999/xhtml" style="font-size:${labelSize}px;line-height:1.2;color:#222;font-weight:bold;white-space:nowrap;">${escapeXml(text)}</div></foreignObject>`);
+        const baseX = mapX(lx) + dx;
+        const baseY = mapY(ly) + dy;
+        const foW = 120;
+        const foX = align === "right" ? baseX - foW : (align === "center" ? baseX - foW / 2 : baseX);
+        svg.push(`<foreignObject x="${foX.toFixed(1)}" y="${baseY.toFixed(1)}" width="${foW}" height="24" style="overflow:visible;"><div xmlns="http://www.w3.org/1999/xhtml" style="font-size:${labelSize}px;line-height:1.2;color:#222;font-weight:bold;text-align:${align};white-space:nowrap;">${escapeXml(text)}</div></foreignObject>`);
       }
     }
 
@@ -548,8 +578,47 @@
       if (currentHour > total) currentHour = 1;
       const lesson = getActiveLesson();
 
-      const definedSceneIds = (lesson && lesson.scenes && Object.keys(lesson.scenes).length > 0)
-        ? Object.keys(lesson.scenes)
+      const hourStrForCheck = String(currentHour).padStart(2, '0');
+      const wsPathForCheck = `./worksheets/${encodeURIComponent(unitId)}/${encodeURIComponent(unitId)}-Q${hourStrForCheck}.md`;
+      const ansPathForCheck = `./answers/${encodeURIComponent(unitId)}/${encodeURIComponent(unitId)}-A${hourStrForCheck}.md`;
+      const hasWorksheetMd = (typeof window.__wsExistsCache === 'object' && window.__wsExistsCache[wsPathForCheck] === true);
+      const hasAnswerMd = (typeof window.__ansExistsCache === 'object' && window.__ansExistsCache[ansPathForCheck] === true);
+      if (typeof window.__wsExistsCache !== 'object') window.__wsExistsCache = {};
+      if (!(wsPathForCheck in window.__wsExistsCache)) {
+        window.__wsExistsCache[wsPathForCheck] = null;
+        fetch(wsPathForCheck, { cache: 'no-store' })
+          .then(res => {
+            const exists = res.ok;
+            window.__wsExistsCache[wsPathForCheck] = exists;
+            if (exists) render();
+          })
+          .catch(() => {
+            window.__wsExistsCache[wsPathForCheck] = false;
+          });
+      }
+      if (typeof window.__ansExistsCache !== 'object') window.__ansExistsCache = {};
+      if (!(ansPathForCheck in window.__ansExistsCache)) {
+        window.__ansExistsCache[ansPathForCheck] = null;
+        fetch(ansPathForCheck, { cache: 'no-store' })
+          .then(res => {
+            const exists = res.ok;
+            window.__ansExistsCache[ansPathForCheck] = exists;
+            if (exists) render();
+          })
+          .catch(() => {
+            window.__ansExistsCache[ansPathForCheck] = false;
+          });
+      }
+
+      const baseSceneIds = (lesson && lesson.scenes && Object.keys(lesson.scenes).length > 0)
+        ? Object.keys(lesson.scenes).filter(id => id !== 'scene-problem' && id !== 'scene-answer')
+        : null;
+      const definedSceneIds = baseSceneIds
+        ? [
+            ...baseSceneIds,
+            ...(hasWorksheetMd ? ['scene-problem'] : []),
+            ...(hasAnswerMd ? ['scene-answer'] : [])
+          ]
         : null;
 
       if (definedSceneIds && !definedSceneIds.includes(currentSceneId)) {
@@ -609,8 +678,78 @@
       if (drillData) {
         statusEl.textContent = `個別教材データ読み込み済み: ./drills/${unitId}.json（第${currentHour}時・${currentSceneId}）`;
         const expandGraph = (html) => String(html || '').replace(/```graph\s*([\s\S]*?)```/g, (_, body) => renderGraphBlock(body.split(/\r?\n/)));
+        const renderSimpleMarkdown = (md) => {
+          const lines = String(md || '').split(/\r?\n/);
+          const out = [];
+          let inGraph = false;
+          let graphLines = [];
+          let inSvg = false;
+          for (const raw of lines) {
+            const line = raw.trim();
+            if (line === '```graph') { inGraph = true; graphLines = []; continue; }
+            if (inGraph) {
+              if (line === '```') { inGraph = false; out.push(renderGraphBlock(graphLines)); }
+              else { graphLines.push(raw); }
+              continue;
+            }
+            if (line.startsWith('<svg')) { inSvg = true; out.push(raw); if (line.includes('</svg>')) inSvg = false; continue; }
+            if (inSvg) { out.push(raw); if (line.includes('</svg>')) inSvg = false; continue; }
+            if (line.startsWith('<div') || line === '</div>') { out.push(raw); continue; }
+            if (line.startsWith('## ')) { out.push(`<h3 class="section-title">${line.slice(3)}</h3>`); continue; }
+            if (line.startsWith('# ')) { out.push(`<h2 class="section-title">${line.slice(2)}</h2>`); continue; }
+            if (line === '') { continue; }
+            out.push(`<p>${raw}</p>`);
+          }
+          return out.join('\n');
+        };
         problemEl.innerHTML = expandGraph(content.problem_html || '<p>この場面の課題データは準備中です。</p>');
         hintEl.innerHTML = expandGraph(content.hint_html || '<p>ヒントは準備中です。</p>');
+        if (currentSceneId === 'scene-problem') {
+          const hourStr = String(currentHour).padStart(2, '0');
+          const wsPath = `./worksheets/${encodeURIComponent(unitId)}/${encodeURIComponent(unitId)}-Q${hourStr}.md`;
+          fetch(wsPath, { cache: 'no-store' })
+            .then(res => res.ok ? res.text() : null)
+            .then(md => {
+              if (!md) return;
+              const parts = md.split(/<!--\s*hint\s*-->/i);
+              const problemMd = parts[0].trim();
+              const hintMd = parts.length > 1 ? parts.slice(1).join('\n').trim() : '';
+              const html = renderSimpleMarkdown(problemMd);
+              problemEl.innerHTML = html.includes('ws-left') ? `<div class="ws-grid">${html}</div>` : html;
+              if (typeof renderMathInElement === 'function') {
+                renderMathInElement(problemEl, {
+                  delimiters: [{ left: '$$', right: '$$', display: true }, { left: '$', right: '$', display: false }],
+                  throwOnError: false
+                });
+              }
+              if (hintMd) {
+                hintEl.innerHTML = renderSimpleMarkdown(hintMd);
+                if (typeof renderMathInElement === 'function') {
+                  renderMathInElement(hintEl, {
+                    delimiters: [{ left: '$$', right: '$$', display: true }, { left: '$', right: '$', display: false }],
+                    throwOnError: false
+                  });
+                }
+              }
+            })
+            .catch(() => {});
+        } else if (currentSceneId === 'scene-answer') {
+          const hourStr = String(currentHour).padStart(2, '0');
+          const ansPath = `./answers/${encodeURIComponent(unitId)}/${encodeURIComponent(unitId)}-A${hourStr}.md`;
+          fetch(ansPath, { cache: 'no-store' })
+            .then(res => res.ok ? res.text() : null)
+            .then(md => {
+              if (!md) return;
+              problemEl.innerHTML = renderSimpleMarkdown(md);
+              if (typeof renderMathInElement === 'function') {
+                renderMathInElement(problemEl, {
+                  delimiters: [{ left: '$$', right: '$$', display: true }, { left: '$', right: '$', display: false }],
+                  throwOnError: false
+                });
+              }
+            })
+            .catch(() => {});
+        }
       } else {
         statusEl.textContent = `ひな形プレビュー表示中（個別JSON ./drills/${unitId}.json を配置すると自動で切り替わります）`;
         problemEl.innerHTML = `<p>単元「<strong>${escapeXml(currentIcon.keyword)}</strong>」（全${total}時間配当のうち <strong>第${currentHour}時</strong>）の学習画面ひな形です。</p><p>数式表示テスト: $\\angle APB = \\dfrac{1}{2} \\angle AOB$ 、 $y = ax^2$</p>`;

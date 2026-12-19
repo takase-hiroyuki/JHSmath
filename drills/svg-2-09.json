@@ -17,11 +17,6 @@
           "hint_html": "<p>教科書 p.98〜99 を参照し、1つの頂点から出る対角線で分けられる三角形の個数と、説明でもとにしていることがらを写そう。</p>",
           "answer_html": "<p><strong>板書確認：</strong> 内部の1点から各頂点に線分を引いて $n$ 個の三角形に分けたときは、中心の $360^\\circ$ を引くため $180^\\circ\\times n - 360^\\circ = 180^\\circ(n-2)$ となる。</p>"
         },
-        "scene-answer": {
-          "problem_html": "<p><strong>【練習】</strong> 次の問いに答えなさい。</p><p>(1) 十二角形の内角の和を求めなさい。</p><p>(2) 内角の和が $1260^\\circ$ であるのは、何角形ですか。</p>",
-          "hint_html": "<p>(1) $180^\\circ\\times(12-2)$ を計算しよう。(2) $180^\\circ\\times(n-2) = 1260^\\circ$ として $n-2$ を求めよう。</p>",
-          "answer_html": "<p>(1) <strong>$1800^\\circ$</strong> (2) <strong>九角形</strong>（$n-2=7 \\rightarrow n=9$）</p>"
-        },
         "scene-app": {
           "problem_html": "<p>アプリ（準備中）</p>",
           "hint_html": "<p>ヒントは準備中です。</p>",
@@ -39,11 +34,6 @@
           "hint_html": "<p>教科書 p.98・100 を参照し、外角の位置と、内角の和の性質をもとにして外角の和が $360^\\circ$ になる導き方を写そう。</p>",
           "answer_html": "<p><strong>板書確認：</strong> 1つの外角の大きさが $20^\\circ$ である正多角形は、$360^\\circ \\div 20^\\circ = 18$ より正十八角形になる。</p>"
         },
-        "scene-answer": {
-          "problem_html": "<p><strong>【練習】</strong> 次の問いに答えなさい。</p><p>(1) 正八角形の $1$ つの外角の大きさを求めなさい。</p><p>(2) $1$ つの外角の大きさが $20^\\circ$ である正多角形は、正何角形ですか。</p>",
-          "hint_html": "<p>外角の和は $360^\\circ$ で、正 $n$ 角形の外角はすべて等しいよ。</p>",
-          "answer_html": "<p>(1) $360^\\circ \\div 8 =$ <strong>$45^\\circ$</strong> (2) <strong>正十八角形</strong></p>"
-        },
         "scene-app": {
           "problem_html": "<p>アプリ（準備中）</p>",
           "hint_html": "<p>ヒントは準備中です。</p>",
@@ -60,11 +50,6 @@
           "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 「根拠となる性質」のつながりを整理しよう。</p><p style='margin:3px 0;'>[三角形の内角の和が 180°]</p><p style='margin:3px 0;'>↓</p><p style='margin:3px 0;'>[多角形の内角の和 ＝ 180°×($n - 2$)]</p><p style='margin:3px 0;'>↓</p><p style='margin:3px 0;'>[多角形の外角の和 ＝ 360°]</p><p style='margin:3px 0;'>外角がわかっているときは「外角の和 360°」を使うと速い！</p><p><strong>【合言葉】</strong> わからない角の外側がわかるときは「$360^\\circ$ からひく」！</p></div>",
           "hint_html": "<p>教科書 p.100 の「学びをふり返ろう」の図のように、前の性質を根拠にして次の性質を導く流れを整理しよう。</p>",
           "answer_html": "<p><strong>板書確認：</strong> 五角形の $4$ つの外角が $80^\\circ, 80^\\circ, 70^\\circ, 60^\\circ$ のとき、残りの外角は $360^\\circ - (80^\\circ+80^\\circ+70^\\circ+60^\\circ) = 70^\\circ$ となり、その内角 $\\angle x$ は $180^\\circ - 70^\\circ = 110^\\circ$ になる。</p>"
-        },
-        "scene-answer": {
-          "problem_html": "<p><strong>【練習】</strong> 五角形の $5$ つの頂点のうち、$4$ つの頂点における外角の大きさがそれぞれ $80^\\circ,\\ 80^\\circ,\\ 70^\\circ,\\ 60^\\circ$ です。残りの $1$ つの頂点における内角 $\\angle x$ の大きさを求めなさい。</p>",
-          "hint_html": "<p>まず $5$ つめの外角を「$360^\\circ$ からのひき算」で求め、そのあと $180^\\circ$ からひこう。</p>",
-          "answer_html": "<p>5つめの外角は $70^\\circ$ なので、$\\angle x = 180^\\circ - 70^\\circ =$ <strong>$110^\\circ$</strong></p>"
         },
         "scene-app": {
           "problem_html": "<p>アプリ（準備中）</p>",

@@ -21,11 +21,6 @@
           "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 立方体をつなげた棒の本数を文字式で表そう。</p><div style='border:1.5px solid #1976d2;border-radius:6px;padding:8px 10px;margin:8px 0;'><p style='margin:3px 0;'>左端4本</p><p style='margin:3px 0;'>8本 × x個（奥行き含む）</p><p style='margin:3px 0;'>… x個</p><p style='margin:3px 0;'>1段の本棚：(4 + 8x) 本</p><p style='margin:3px 0;'>※2段にした本棚は (7 + 13x) 本</p></div><p><strong>【合言葉】</strong> 正方形のときと同じ「まとまり」に着目！</p></div>",
           "hint_html": "<p>左端の枠 $4$ 本（赤）と、$1$ 列増えるごとに増える $8$ 本（青）の構造を写そう。</p>",
           "answer_html": "<p><strong>板書確認：</strong> ゆうまさんの「$12x - 4(x-1)$」を計算しても $12x-4x+4 = 8x+4$ となり一致する。</p>"
-        },
-        "scene-answer": {
-          "problem_html": "<p><strong>【練習】</strong> 立方体を $1$ 段で横に $x$ 個つなげた本棚（$8x+4$ 本）について答えなさい。</p><p>(1) 立方体を $10$ 個つなげるとき、棒は何本必要ですか。</p><p>(2) 立方体を $2$ 段にして横に $x$ 個つなげるとき（左端 $7$ 本＋1列ごとに $13$ 本）、棒は何本必要ですか。</p>",
-          "hint_html": "<p>(1) $8x+4$ に $x=10$ を代入しよう。</p>",
-          "answer_html": "<p>(1) $8\\times 10+4=$ <strong>$84$ 本</strong> (2) <strong>$(7+13x)$ 本</strong>（または $13x+7$ 本）</p>"
         }
       }
     },
@@ -38,11 +33,6 @@
           "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 整数や倍数・偶数・奇数を文字式で表そう。</p><p style='margin:3px 0;'>n を整数とするとき：</p><p style='margin:3px 0;'>・3の倍数：3n（…, -3, 0, 3, 6, …）</p><p style='margin:3px 0;'>・偶数（2の倍数）：2n</p><p style='margin:3px 0;'>・奇数：2n + 1（または 2n - 1）</p><p style='margin:3px 0;'>・続いた2つの整数：n, $n+1$（和は 2n+1 → 奇数）</p><p><strong>【合言葉】</strong> 偶数は $2n$、奇数は $2n+1$！</p></div>",
           "hint_html": "<p>負の整数や $0$ を含めて、$3\\times(\\text{整数})$ の形で表せる数を $3$ の倍数ということも押さえよう。</p>",
           "answer_html": "<p><strong>板書確認：</strong> 続いた $2$ つの整数の和 $n+(n+1)=2n+1$ は、いつでも奇数になる。</p>"
-        },
-        "scene-answer": {
-          "problem_html": "<p><strong>【練習】</strong> $n$ が整数のとき、次の式はどんな数を表していますか。</p><p>(1) $5n$  (2) $7n$  (3) $2n+1$</p>",
-          "hint_html": "<p>(1) $5\\times(\\text{整数})$ の形になっているね。</p>",
-          "answer_html": "<p>(1) <strong>$5$ の倍数</strong> (2) <strong>$7$ の倍数</strong> (3) <strong>奇数</strong></p>"
         },
         "scene-app": {
           "problem_html": "<p>アプリ（準備中）</p>",
@@ -61,11 +51,6 @@
           "hint_html": "<p>「未満（$\\lt$）」と「以下（$\\leqq$）」のちがいを赤と青で区別して写そう。</p>",
           "answer_html": "<p><strong>板書確認：</strong> 等号や不等号の左側を「左辺」、右側を「右辺」、あわせて「両辺」という。</p>"
         },
-        "scene-answer": {
-          "problem_html": "<p><strong>【練習】</strong> 次の数量の間の関係を、等式または不等式で表しなさい。</p><p>(1) $1$ 冊 $x$ 円のノート $3$ 冊と $60$ 円の鉛筆 $1$ 本の代金の合計は $600$ 円だった。</p><p>(2) $a$ 人いたバスの乗客のうち $7$ 人降りたので、残りは $5$ 人以下になった。</p><p>(3) $a$ から $b$ をひいた差は $9$ 以上である。</p>",
-          "hint_html": "<p>(2)「以下」なので $\\leqq$、(3)「以上」なので $\\geqq$ を使おう。</p>",
-          "answer_html": "<p>(1) <strong>$3x+60=600$</strong> (2) <strong>$a-7\\leqq 5$</strong> (3) <strong>$a-b\\geqq 9$</strong></p>"
-        },
         "scene-app": {
           "problem_html": "<p>アプリ（準備中）</p>",
           "hint_html": "<p>ヒントは準備中です。</p>",
@@ -82,11 +67,6 @@
           "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 2章「文字と式」の重要パターンを確認しよう。</p><p style='margin:3px 0;'>① 係数：$-3/4$ $a + b/5$ → $aは -3/4$, bは $1/5$</p><p style='margin:3px 0;'>② 分数の約分：(2a-7)/$4 \\times (-16)$ = -8a + 28</p><p style='margin:3px 0;'>③ 不等式：x に $y^2$ を加えると -5 以上</p><p style='margin:3px 0;'>→ $x + y^2$ ≧ -5</p><p style='margin:3px 0;'>④ 半円の周の長さ ＝ 2r + πr（直径 + 弧）</p><p><strong>【合言葉】</strong> 係数・約分・不等号の向きを最終チェック！</p></div>",
           "hint_html": "<p>章の問題 A（p.88）の代表的な4問のポイントを1枚にまとめておこう。</p>",
           "answer_html": "<p><strong>板書確認：</strong> 半円の周の長さは「弧の長さ $\\pi r$」だけでなく「直径 $2r$」も足すことを忘れない。</p>"
-        },
-        "scene-answer": {
-          "problem_html": "<p><strong>【練習】</strong> 次の問いに答えなさい。</p><p>(1) $2(6x-5)-4(3x-2)$ を計算しなさい。</p><p>(2) 縦が $4\\text{cm}$ で、横が縦より $a\\text{cm}$ 長い長方形の面積を求めなさい。</p><p>(3) $x$ に $y$ の $2$ 乗を加えると $-5$ 以上になることを、不等式で表しなさい。</p>",
-          "hint_html": "<p>(2) 横の長さは $(4+a)\\text{cm}$ になるね。</p>",
-          "answer_html": "<p>(1) $12x-10-12x+8=$ <strong>$-2$</strong> (2) <strong>$4(4+a)\\text{cm}^2$</strong>（または $(16+4a)\\text{cm}^2$） (3) <strong>$x+y^2\\geqq -5$</strong></p>"
         },
         "scene-app": {
           "problem_html": "<p>アプリ（準備中）</p>",

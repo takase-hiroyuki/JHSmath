@@ -17,11 +17,6 @@
           "hint_html": "<p>加・減・乗・除をまとめて「四則」という。計算する順番に番号をつけて写そう。</p>",
           "answer_html": "<p><strong>板書確認：</strong> $9+(-2)\\times 8$ で先に $9+(-2)$ を計算しないよう注意する。</p>"
         },
-        "scene-answer": {
-          "problem_html": "<p><strong>【練習】</strong> 次の計算をしなさい。</p><p>(1) $5+2\\times(-3)$  (2) $14\\div(-5+3)$  (3) $8-(-4^2)\\div(-2)$</p>",
-          "hint_html": "<p>(3) $-4^2 = -16$ なので、$8 - (-16)\\div(-2) = 8 - 8$ となるよ。</p>",
-          "answer_html": "<p>(1) $5+(-6)=$ <strong>$-1$</strong> (2) $14\\div(-2)=$ <strong>$-7$</strong> (3) $8-8=$ <strong>$0$</strong></p>"
-        },
         "scene-app": {
           "problem_html": "<p>アプリ（準備中）</p>",
           "hint_html": "<p>ヒントは準備中です。</p>",
@@ -39,11 +34,6 @@
           "hint_html": "<p>分数の通分をなくす「広げる使い方（赤）」と、キリのよい数を作る「まとめる使い方（青）」の両方を押さえよう。</p>",
           "answer_html": "<p><strong>板書確認：</strong> $98\\times(-13) = (100-2)\\times(-13) = -1300+26 = -1274$ も分配法則の応用。</p>"
         },
-        "scene-answer": {
-          "problem_html": "<p><strong>【練習】</strong> 分配法則を利用して、次の計算をしなさい。</p><p>(1) $(-24)\\times\\left(\\dfrac{5}{6}-\\dfrac{11}{8}\\right)$  (2) $9\\times 14 - 59\\times 14$  (3) $102\\times(-32)$</p>",
-          "hint_html": "<p>(2) $(9-59)\\times 14$ に、(3) $(100+2)\\times(-32)$ になおして計算しよう。</p>",
-          "answer_html": "<p>(1) $-20+33=$ <strong>$13$</strong> (2) $(-50)\\times 14=$ <strong>$-700$</strong> (3) $-3200-64=$ <strong>$-3264$</strong></p>"
-        },
         "scene-app": {
           "problem_html": "<p>アプリ（準備中）</p>",
           "hint_html": "<p>ヒントは準備中です。</p>",
@@ -60,11 +50,6 @@
           "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 数の範囲と四則の可否をまとめよう。</p><svg viewBox='-80 0 360 135' width='360' height='135' style='display:block;margin:6px auto;max-width:100%;height:auto;'>\n<ellipse cx='100' cy='66' rx='90' ry='54' fill='none' stroke='#222' stroke-width='1.5'/>\n<foreignObject x='-20.0' y='102.5' width='240' height='24' style='overflow:visible;'>\n<div xmlns='http://www.w3.org/1999/xhtml' style='font-size:10px;line-height:1.2;color:#222;font-weight:bold;text-align:center;white-space:nowrap;'>数全体（分数・小数もOK → 四則すべて○）</div>\n</foreignObject>\n<ellipse cx='100' cy='58' rx='66' ry='38' fill='none' stroke='#1976d2' stroke-width='1.5'/>\n<foreignObject x='-20.0' y='78.5' width='240' height='24' style='overflow:visible;'>\n<div xmlns='http://www.w3.org/1999/xhtml' style='font-size:10px;line-height:1.2;color:#1976d2;font-weight:bold;text-align:center;white-space:nowrap;'>整数（負の整数・$0$ → 加・減・乗が○）</div>\n</foreignObject>\n<ellipse cx='100' cy='48' rx='40' ry='22' fill='none' stroke='#d32f2f' stroke-width='1.5'/>\n<foreignObject x='-20.0' y='42.5' width='240' height='24' style='overflow:visible;'>\n<div xmlns='http://www.w3.org/1999/xhtml' style='font-size:10px;line-height:1.2;color:#d32f2f;font-weight:bold;text-align:center;white-space:nowrap;'>自然数（加・乗のみ○）</div>\n</foreignObject>\n</svg><p><strong>【合言葉】</strong> 数の世界をひろげると計算がいつでもできる！</p></div>",
           "hint_html": "<p>自然数 $\\subset$ 整数 $\\subset$ 数全体 の包含関係と、いつでも計算できる演算をベン図で写そう。</p>",
           "answer_html": "<p><strong>板書確認：</strong> $0$ でわる除法はどの集合でも考えない。</p>"
-        },
-        "scene-answer": {
-          "problem_html": "<p><strong>【練習】</strong> 次の各集合の中で、いつでもできる計算（加法・減法・乗法・除法、ただし $0$ でわる除法は除く）をすべて答えなさい。</p><p>(1) 自然数の集合  (2) 整数の集合  (3) 数全体の集合</p>",
-          "hint_html": "<p>(2) 整数どうしでは $2\\div 3$ の答えが整数にならないため除法はできないね。</p>",
-          "answer_html": "<p>(1) <strong>加法・乗法</strong> (2) <strong>加法・減法・乗法</strong> (3) <strong>加法・減法・乗法・除法</strong></p>"
         },
         "scene-app": {
           "problem_html": "<p>アプリ（準備中）</p>",
@@ -87,11 +72,6 @@
           "problem_html": "<div class='note-sample'>\n<p><strong>【めあて】</strong> 基準との差を使って平均をくふうして求めよう。</p>\n<p style='margin:3px 0;'>平均 ＝ 基準 ＋（基準との差の平均）</p>\n<p style='margin:3px 0;'>例：基準 $177\\,\\mathrm{cm}$ との差（$6$ 人）</p>\n<p style='margin:3px 0;'>$(+3) + 0 + (-10) + (-1) + (+1) + (-5) = -12$</p>\n<p style='margin:3px 0;'>差の平均：$-12 \\div 6 = -2\\,\\mathrm{cm}$</p>\n<p style='margin:3px 0;'>平均身長：$= 177 + (-2) = 175\\,\\mathrm{cm}$</p>\n<p><strong>【合言葉】</strong> 基準を決めて、正負の差で打ち消し合う！</p>\n</div>",
           "hint_html": "<p>大きな数をそのまま全部たす代わりに、基準との「ちがい」の平均を求める公式を写そう。</p>",
           "answer_html": "<p><strong>板書確認：</strong> 基準はデータの真ん中あたりのキリのよい数（例：$175\\text{cm}$ や $100$ 個）に自分で決めてよい。</p>"
-        },
-        "scene-answer": {
-          "problem_html": "<p><strong>【練習】</strong> 月〜金曜日のパンの販売数（$125,\\ 93,\\ 89,\\ 107,\\ 91$ 個）の平均を、$100$ 個を基準にして求めなさい。</p>",
-          "hint_html": "<p>$100$ との差は $+25,\\ -7,\\ -11,\\ +7,\\ -9$。$-7$ と $+7$ が打ち消し合うね。</p>",
-          "answer_html": "<p>差の合計は $+25-7-11+7-9 = +5$、差の平均は $5\\div 5 = +1$</p><p>よって平均は $100 + 1 =$ <strong>$101$ 個</strong></p>"
         }
       }
     },
@@ -104,11 +84,6 @@
           "problem_html": "<div class='note-sample'>\n<p><strong>【めあて】</strong> $1$ 章「正負の数」の重要ポイントを確認しよう。</p>\n<p style='margin:3px 0;'>① 基準との差：平均 $70$ 点で $-15$ → $55$ 点</p>\n<p style='margin:3px 0;'>② 絶対値 $3$ 未満の整数：$-2,\\ -1,\\ 0,\\ 1,\\ 2$</p>\n<p style='margin:3px 0;'>③ 累乗の符号の違い：$(-2)^4 = +16$ 、$-2^4 = -16$</p>\n<p style='margin:3px 0;'>④ 反例：$3 + (-5) = -2$（負の数を加えると減る）</p>\n<p><strong>【合言葉】</strong> 符号・累乗・反例の $3$ つを確実に！</p>\n</div>",
           "hint_html": "<p>章の問題 A でよく出題される4つの定番パターンを1枚のカードにまとめておこう。</p>",
           "answer_html": "<p><strong>板書確認：</strong> 「$3$ に整数を加えると $3$ より大きくなる」は、負の整数や $0$ を加える場合が反例になる。</p>"
-        },
-        "scene-answer": {
-          "problem_html": "<p><strong>【練習】</strong> 次の問いに答えなさい。</p><p>(1) 絶対値が $3$ より小さい整数を、小さいほうから順にすべて書きなさい。</p><p>(2) $(-4)^2\\times(-5)$ を計算しなさい。</p><p>(3) $15+(-10)\\div(-2)$ を計算しなさい。</p>",
-          "hint_html": "<p>(1) 「$3$ より小さい」なので、$-3$ と $+3$ は入らないよ。</p>",
-          "answer_html": "<p>(1) <strong>$-2,\\ -1,\\ 0,\\ 1,\\ 2$</strong> (2) $16\\times(-5)=$ <strong>$-80$</strong> (3) $15+5=$ <strong>$20$</strong></p>"
         },
         "scene-app": {
           "problem_html": "<p>アプリ（準備中）</p>",

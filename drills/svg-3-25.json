@@ -32,11 +32,6 @@
           "hint_html": "<p>国勢調査は全数調査、視聴率調査や品質検査は標本調査。番号を重複や範囲外を除いて取り出す工夫を確認しよう。</p>",
           "answer_html": "<p><strong>板書確認：</strong> 母集団から無作為に抽出した標本をもとに、母集団全体の傾向を推測する。</p>"
         },
-        "scene-answer": {
-          "problem_html": "<p><strong>【練習】</strong> (1) 国勢調査は全数調査・標本調査のどちらですか。 (2) ある都市の有権者 $74358$ 人から $1000$ 人を選び出して世論調査を行ったとき、母集団と標本の大きさを答えよう。</p>",
-          "hint_html": "<p>(1) すべての人について調べる調査かどうか。 (2) 全体を調べる対象が母集団、取り出した個数が標本の大きさ。</p>",
-          "answer_html": "<p>(1) <strong>全数調査</strong> (2) 母集団：<strong>ある都市の有権者 $74358$ 人</strong>、標本の大きさ：<strong>$1000$</strong></p>"
-        },
         "scene-app": {
           "problem_html": "<p>アプリ（準備中）</p>",
           "hint_html": "<p>ヒントは準備中です。</p>",
@@ -70,11 +65,6 @@
           "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 標本における割合をもとに、母集団に含まれる数量や全体の大きさを推定しよう。</p><p><strong>【単元】</strong> 8章 標本調査 ／ １ 標本調査（教科書 p.220）</p><svg viewBox='0 0 260 105' width='364' height='147' style='display:block;margin:6px auto;max-width:100%;height:auto;'>\n<text x='130' y='30' font-size='10.5' text-anchor='middle' fill='#0f172a' font-weight='bold'>標本と母集団で割合がほぼ等しいとみる</text>\n<text x='130' y='54' font-size='11' text-anchor='middle' fill='#1976d2' font-weight='bold'>全体の個数 × (標本中の割合) ≒ 求める個数</text>\n<text x='130' y='78' font-size='10' text-anchor='middle' fill='#d32f2f' font-weight='bold'>捕獲再捕獲法：全体 N について m/n ≒ M/N</text>\n</svg><ul><li>標本から推定した割合（例：$500$ 個中 $3$ 個なら $\\frac{3}{500}$）を全体にかけて数量を推定できる。</li><li>印をつけて放した数と、再び捕獲した中の印つき数の割合から全体数を推定することもできる。</li></ul></div>",
           "hint_html": "<p>比例式（例：$28:32 = x:240$）や割合の積を使って、全体に対する個数を求めよう。</p>",
           "answer_html": "<p><strong>板書確認：</strong> 標本の割合が母集団の割合とほぼ等しいとみなすことで、全体の個数を推定できる。</p>"
-        },
-        "scene-answer": {
-          "problem_html": "<p><strong>【練習】</strong> アルミ缶とスチール缶が合わせて $240$ 個ある。この中から $32$ 個を無作為に抽出したところ、アルミ缶が $28$ 個あった。アルミ缶は全部でおよそ何個あると考えられるか求めよう。</p>",
-          "hint_html": "<p>抽出した $32$ 個のうちアルミ缶の割合は $\\frac{28}{32}=\\frac{7}{8}$。これを $240$ 個にかけよう。</p>",
-          "answer_html": "<p><strong>答え：</strong> $240 \\times \\frac{28}{32} =$ <strong>$210$ 個</strong></p>"
         },
         "scene-app": {
           "problem_html": "<p>アプリ（準備中）</p>",
@@ -114,11 +104,6 @@
           "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 全数調査と標本調査の区別や割合による推定、調査方法の妥当性についての章の問題Aに取り組もう。</p><p><strong>【単元】</strong> 8章 標本調査 ／ 章の問題 A（教科書 p.222）</p><svg viewBox='0 0 260 105' width='364' height='147' style='display:block;margin:6px auto;max-width:100%;height:auto;'>\n<rect x='22' y='24' width='104' height='58' rx='4' fill='#eff6ff' stroke='#1976d2' stroke-width='1.5'/>\n<text x='74' y='44' font-size='10' text-anchor='middle' fill='#0f172a' font-weight='bold'>章の問題 A の柱</text>\n<text x='74' y='60' font-size='9.5' text-anchor='middle' fill='#334155'>・全数／標本の判別</text>\n<text x='74' y='74' font-size='9.5' text-anchor='middle' fill='#334155'>・平均と割合からの推定</text>\n<rect x='142' y='24' width='96' height='58' rx='4' fill='#fef2f2' stroke='#d32f2f' stroke-width='1.5'/>\n<text x='190' y='44' font-size='10' text-anchor='middle' fill='#d32f2f' font-weight='bold'>調査の評価</text>\n<text x='190' y='62' font-size='9.5' text-anchor='middle' fill='#334155'>対象集団や抽出に</text>\n<text x='190' y='76' font-size='9.5' text-anchor='middle' fill='#334155'>かたよりがないか</text>\n</svg><ul><li>複数回の抽出結果の平均から標本中の割合を求め、全体の個数を推定する。</li><li>「日本に住んでいる人」を対象とする調査で若者の集まる場所だけで調べるなど、対象集団にかたよりがあるかを見抜く。</li></ul></div>",
           "hint_html": "<p>5回の赤球の個数（$19, 22, 21, 18, 20$）の平均を求め、$30$ 個あたりの割合に直してから $600$ 個にかけよう。</p>",
           "answer_html": "<p><strong>板書確認：</strong> 標本調査の計算手順と、調査方法のかたよりを批判的に見る視点をあわせて復習しよう。</p>"
-        },
-        "scene-answer": {
-          "problem_html": "<p><strong>【章の問題 A】</strong> (1) 袋から $30$ 個を無作為抽出する操作を $5$ 回行い、赤球が $19, 22, 21, 18, 20$ 個出たとき、赤球の個数の平均と、全 $600$ 個中の赤球のおよその個数を求めよう。 (2) 「日本に住んでいる人はどんな歌が好きか」を調べるのに、若者の集まる場所でアンケートをとる方法は適切か理由を答えよう。</p>",
-          "hint_html": "<p>(1) 赤球の平均は $(19+22+21+18+20)\\div 5 = 20$ 個。$30$ 個中 $20$ 個なので割合は $\\frac{20}{30}=\\frac{2}{3}$。</p>",
-          "answer_html": "<p>(1) 平均 <strong>$20$ 個</strong>、割合 <strong>$\\frac{2}{3}$</strong>、赤球はおよそ $600\\times\\frac{2}{3}=$ <strong>$400$ 個</strong> (2) <strong>適切ではない</strong>（若者に偏り、「日本に住んでいる人」全体の傾向を表しているとはいえないため）</p>"
         },
         "scene-app": {
           "problem_html": "<p>アプリ（準備中）</p>",

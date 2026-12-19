@@ -17,11 +17,6 @@
           "hint_html": "<p>教科書 p.102 を参照し、$\\angle a = 180^\\circ - \\angle b$ と $\\angle c = 180^\\circ - \\angle b$ から $\\angle a = \\angle c$ がいえる説明の流れを写そう。</p>",
           "answer_html": "<p><strong>板書確認：</strong> 同じように $\\angle b = 180^\\circ - \\angle a$、$\\angle d = 180^\\circ - \\angle a$ であることから $\\angle b = \\angle d$ も示せる。</p>"
         },
-        "scene-answer": {
-          "problem_html": "<p><strong>【練習】</strong> $2$ 直線が交わってできる角について、次の問いに答えなさい。</p><p>(1) 向かい合っている角を何といいますか。</p><p>(2) $2$ 直線が交わってできる $1$ つの角が $52^\\circ$ のとき、その対頂角ととなりの角の大きさをそれぞれ求めなさい。</p>",
-          "hint_html": "<p>(2) 対頂角は等しく、となりの角とは合わせて $180^\\circ$ になるよ。</p>",
-          "answer_html": "<p>(1) <strong>対頂角</strong> (2) 対頂角：<strong>$52^\\circ$</strong>、となりの角：<strong>$128^\\circ$</strong></p>"
-        },
         "scene-app": {
           "problem_html": "<p>アプリ（準備中）</p>",
           "hint_html": "<p>ヒントは準備中です。</p>",
@@ -38,11 +33,6 @@
           "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 対頂角と「直線は $180^\\circ$」を使って角を求めよう。</p><p style='margin:3px 0;'>30°</p><p style='margin:3px 0;'>45°</p><p style='margin:3px 0;'>a</p><p style='margin:3px 0;'>c</p><p style='margin:3px 0;'>$c = 45$°(対頂角)</p><p style='margin:3px 0;'>直線上で</p><p style='margin:3px 0;'>30° + $a + 45$° = 180°</p><p style='margin:3px 0;'>⇒ $a = 105$°</p><p><strong>【合言葉】</strong> まずは「対頂角」を移し、次に「一直線 $180^\\circ$」を作る！</p></div>",
           "hint_html": "<p>教科書 p.102 問2のように、同じ直線上に並ぶ角の和が $180^\\circ$ になることを使って未知の角を求めよう。</p>",
           "answer_html": "<p><strong>板書確認：</strong> 問2の図では $\\angle c = 45^\\circ$、$\\angle a = 180^\\circ - (30^\\circ + 45^\\circ) = 105^\\circ$、$\\angle d = 180^\\circ - 30^\\circ = 150^\\circ$、$\\angle b = 180^\\circ - 45^\\circ = 135^\\circ$ となる。</p>"
-        },
-        "scene-answer": {
-          "problem_html": "<p><strong>【練習】</strong> 教科書 p.102 問2の図において、$30^\\circ$ の角と $45^\\circ$ の角があるとき、次の角の大きさを求めなさい。</p><p>(1) $\\angle c$ の大きさ  (2) $\\angle a$ の大きさ</p>",
-          "hint_html": "<p>(1) $45^\\circ$ の角の対頂角が $\\angle c$ だよ。(2) $30^\\circ + \\angle a + 45^\\circ = 180^\\circ$ で求めよう。</p>",
-          "answer_html": "<p>(1) <strong>$45^\\circ$</strong> (2) <strong>$105^\\circ$</strong></p>"
         },
         "scene-app": {
           "problem_html": "<p>アプリ（準備中）</p>",

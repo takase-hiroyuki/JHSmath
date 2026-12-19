@@ -17,11 +17,6 @@
           "hint_html": "<p>教科書 p.103〜104 を参照し、同位角・錯角の位置と、「平行線の性質」「平行線になるための条件」の両方を写そう。</p>",
           "answer_html": "<p><strong>板書確認：</strong> 錯角が等しいことがわかれば、平行線になるための条件より2直線は平行といえる。</p>"
         },
-        "scene-answer": {
-          "problem_html": "<p><strong>【練習】</strong> $2$ 直線 $\\ell,\\ m$ に $1$ つの直線 $n$ が交わるとき、次の問いに答えなさい。</p><p>(1) $\\ell // m$ で、ある同位角が $50^\\circ$ のとき、その錯角の大きさは何度ですか。</p><p>(2) $2$ 直線の錯角が等しいとき、その $2$ 直線についてどんなことがいえますか。</p>",
-          "hint_html": "<p>(1) $\\ell // m$ なら、同位角も錯角も等しくなるよ。</p>",
-          "answer_html": "<p>(1) <strong>$50^\\circ$</strong> (2) <strong>その $2$ 直線は平行である</strong>（$\\ell // m$）</p>"
-        },
         "scene-app": {
           "problem_html": "<p>アプリ（準備中）</p>",
           "hint_html": "<p>ヒントは準備中です。</p>",
@@ -39,11 +34,6 @@
           "hint_html": "<p>教科書 p.105〜106 を参照し、辺 $AB$ に平行な線を引いて同位角・錯角を移す証明と、三角形の外角の性質を写そう。</p>",
           "answer_html": "<p><strong>板書確認：</strong> $44^\\circ$ と $\\angle x$ を内角にもつ三角形の外角が $131^\\circ$ のとき、$44^\\circ + \\angle x = 131^\\circ$ より $\\angle x = 87^\\circ$ となる。</p>"
         },
-        "scene-answer": {
-          "problem_html": "<p><strong>【練習】</strong> 次の $\\angle x$ の大きさを求めなさい。</p><p>(1) $\\triangle ABC$ の $2$ つの内角が $73^\\circ$ と $58^\\circ$ のとき、残りの内角 $\\angle x$ の大きさ</p><p>(2) 三角形の $1$ つの内角が $44^\\circ$ で、そのとなりにない外角が $131^\\circ$ のとき、もう $1$ つの内角 $\\angle x$ の大きさ</p>",
-          "hint_html": "<p>(1) $180^\\circ - (73^\\circ + 58^\\circ)$ で求めよう。(2) $44^\\circ + \\angle x = 131^\\circ$ になるね。</p>",
-          "answer_html": "<p>(1) <strong>$49^\\circ$</strong> (2) <strong>$87^\\circ$</strong></p>"
-        },
         "scene-app": {
           "problem_html": "<p>アプリ（準備中）</p>",
           "hint_html": "<p>ヒントは準備中です。</p>",
@@ -60,11 +50,6 @@
           "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 「補助線」をひいて角の大きさを求めよう。</p><svg viewBox='0 0 360 195' width='360' height='195' style='display:block;margin:6px auto;max-width:100%;height:auto;'>\n<line x1='30' y1='32' x2='290' y2='32' stroke='#222' stroke-width='1.8'/>\n<line x1='30' y1='124' x2='290' y2='124' stroke='#222' stroke-width='1.8'/>\n<line x1='30' y1='78' x2='290' y2='78' stroke='#d32f2f' stroke-width='1.6' stroke-dasharray='5,3'/>\n<polyline points='72,32 162,78 232,124' fill='none' stroke='#1976d2' stroke-width='2'/>\n<foreignObject x='88' y='10' width='40' height='20' style='overflow:visible;'>\n<div xmlns='http://www.w3.org/1999/xhtml' style='font-size:11px;line-height:1.2;color:#222;text-align:left;white-space:nowrap;'>$60^\\circ$</div>\n</foreignObject>\n<foreignObject x='218' y='102' width='40' height='20' style='overflow:visible;'>\n<div xmlns='http://www.w3.org/1999/xhtml' style='font-size:11px;line-height:1.2;color:#222;text-align:left;white-space:nowrap;'>$50^\\circ$</div>\n</foreignObject>\n<foreignObject x='128' y='56' width='40' height='20' style='overflow:visible;'>\n<div xmlns='http://www.w3.org/1999/xhtml' style='font-size:11px;line-height:1.2;color:#d32f2f;font-weight:bold;text-align:left;white-space:nowrap;'>$60^\\circ$</div>\n</foreignObject>\n<foreignObject x='184' y='56' width='40' height='20' style='overflow:visible;'>\n<div xmlns='http://www.w3.org/1999/xhtml' style='font-size:11px;line-height:1.2;color:#d32f2f;font-weight:bold;text-align:left;white-space:nowrap;'>$50^\\circ$</div>\n</foreignObject>\n<foreignObject x='298' y='67' width='56' height='22' style='overflow:visible;'>\n<div xmlns='http://www.w3.org/1999/xhtml' style='font-size:11px;line-height:1.2;color:#d32f2f;font-weight:bold;text-align:left;white-space:nowrap;'>補助線</div>\n</foreignObject>\n<foreignObject x='10' y='142' width='340' height='22' style='overflow:visible;'>\n<div xmlns='http://www.w3.org/1999/xhtml' style='font-size:12px;line-height:1.2;color:#d32f2f;font-weight:bold;text-align:center;white-space:nowrap;'>$\\angle x = 60^\\circ + 50^\\circ = 110^\\circ$</div>\n</foreignObject>\n<foreignObject x='10' y='166' width='340' height='22' style='overflow:visible;'>\n<div xmlns='http://www.w3.org/1999/xhtml' style='font-size:10px;line-height:1.2;color:#222;font-weight:normal;text-align:center;white-space:nowrap;'>平行線をひくと錯角・同位角が使える！</div>\n</foreignObject>\n</svg><p><strong>【合言葉】</strong> 折れ曲がった角は、頂点を通る「平行な補助線」をひく！</p></div>",
           "hint_html": "<p>教科書 p.107〜110 を参照し、性質を使いやすくするために図にかき加える線を「補助線」ということと、平行線の錯角で角を移す考え方を写そう。</p>",
           "answer_html": "<p><strong>板書確認：</strong> p.110 2番(1)では $\\ell // m$ のとき同位角で $\\angle x = 60^\\circ$、2番(2)では $40^\\circ$ の同位角（$40^\\circ$）と $\\angle x$ が一直線上の角になるため $\\angle x = 140^\\circ$ となる。</p>"
-        },
-        "scene-answer": {
-          "problem_html": "<p><strong>【練習】</strong> 平行な $2$ 直線 $\\ell,\\ m$ の間に点 $P$ があり、上側の直線 $\\ell$ との角が $60^\\circ$、下側の直線 $m$ との角が $50^\\circ$ になるように折れ線を作るとき、点 $P$ の角 $\\angle x$ の大きさを求めなさい。</p>",
-          "hint_html": "<p>点 $P$ を通り $\\ell,\\ m$ に平行な補助線をひくと、$\u0007ngle x$ が $60^\\circ$ と $50^\\circ$ の錯角に分かれるよ。</p>",
-          "answer_html": "<p><strong>$110^\\circ$</strong></p>"
         },
         "scene-app": {
           "problem_html": "<p>アプリ（準備中）</p>",

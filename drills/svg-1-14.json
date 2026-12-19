@@ -17,11 +17,6 @@
           "hint_html": "<p>左辺の $-5$ が右辺で $+5$ に、右辺の $2x$ が左辺で $-2x$ に変わる「移項」を赤で写そう。</p>",
           "answer_html": "<p><strong>板書確認：</strong> 移項は「両辺に同じ数をたす・ひく」という等式の性質を短くまとめた操作である。</p>"
         },
-        "scene-answer": {
-          "problem_html": "<p><strong>【練習】</strong> 次の方程式を解きなさい。</p><p>(1) $7x=5x-6$  (2) $5x-4=2x+8$  (3) $8x-10=9x-4$  (4) $5-x=x+9$</p>",
-          "hint_html": "<p>(3) $8x-9x = -4+10 \\rightarrow -x = 6$ となるね。両辺に $-1$ をかけよう。</p>",
-          "answer_html": "<p>(1) <strong>$x=-3$</strong> (2) <strong>$x=4$</strong> (3) <strong>$x=-6$</strong> (4) <strong>$x=-2$</strong></p>"
-        },
         "scene-app": {
           "problem_html": "<p>アプリ（準備中）</p>",
           "hint_html": "<p>ヒントは準備中です。</p>",
@@ -39,11 +34,6 @@
           "hint_html": "<p>小数を消すときは、整数だけの項（例：$0.7x+0.2=3$ の $3$）にも $10$ をかけ忘れないようにしよう。</p>",
           "answer_html": "<p><strong>板書確認：</strong> $-3(2-x)$ のようにかっこの前が負の数のときは、符号の変化に注意する。</p>"
         },
-        "scene-answer": {
-          "problem_html": "<p><strong>【練習】</strong> 次の方程式を解きなさい。</p><p>(1) $2x-3(2-x)=4$  (2) $7x+9=3(x-1)$  (3) $0.7x+0.2=3$  (4) $0.12x-0.28=0.8$</p>",
-          "hint_html": "<p>(3) 両辺に $10$ をかけると $7x+2=30$ に、(4) 両辺に $100$ をかけると $12x-28=80$ になるよ。</p>",
-          "answer_html": "<p>(1) <strong>$x=2$</strong> (2) <strong>$x=-3$</strong> (3) <strong>$x=4$</strong> (4) <strong>$x=9$</strong></p>"
-        },
         "scene-app": {
           "problem_html": "<p>アプリ（準備中）</p>",
           "hint_html": "<p>ヒントは準備中です。</p>",
@@ -60,11 +50,6 @@
           "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 「分母をはらう」方法で分数の方程式を解こう。</p><p style='margin:3px 0;'>分母の公倍数を「すべての項」にかけて分母を消す</p><p style='margin:3px 0;'>($1/3$)$x - 4$ = ($1/5$)x ← 両辺 × 15</p><p style='margin:3px 0;'>5x - 60 = 3x （※ -4 にも 15 をかける！）</p><p style='margin:3px 0;'>5x - 3x = 60 → 2x = 60 → $x = 30$</p><p style='margin:3px 0;'>※移項して (1次式)=0 ($ax+b=0$) になる式 → 1次方程式</p><p><strong>【合言葉】</strong> 分母の最小公倍数を「全部の項」にかける！</p></div>",
           "hint_html": "<p>整数の項 $-4$ にも $15$ をかけ忘れないこと、分子が多項式のときはかっこをつけることが大切だよ。</p>",
           "answer_html": "<p><strong>板書確認：</strong> $\\dfrac{2x-1}{3}=\\dfrac{x+3}{2}$ では両辺に $6$ をかけ、$2(2x-1)=3(x+3)$ として解く。</p>"
-        },
-        "scene-answer": {
-          "problem_html": "<p><strong>【練習】</strong> 次の方程式を解きなさい。</p><p>(1) $\\dfrac{1}{4}x = \\dfrac{1}{6}x + 1$  (2) $\\dfrac{x}{4} - \\dfrac{1}{2} = \\dfrac{x}{2} + \\dfrac{3}{4}$  (3) $\\dfrac{2x-1}{3} = \\dfrac{x+3}{2}$</p>",
-          "hint_html": "<p>(1) 両辺に $12$、(2) 両辺に $4$、(3) 両辺に $6$ をかけて分母をはらおう。</p>",
-          "answer_html": "<p>(1) $3x=2x+12 \\rightarrow$ <strong>$x=12$</strong> (2) $x-2=2x+3 \\rightarrow$ <strong>$x=-5$</strong> (3) $4x-2=3x+9 \\rightarrow$ <strong>$x=11$</strong></p>"
         },
         "scene-app": {
           "problem_html": "<p>アプリ（準備中）</p>",
@@ -87,11 +72,6 @@
           "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 図をかいて数量の関係を方程式に表そう。</p><div style='border:1.5px solid #1976d2;border-radius:6px;padding:8px 10px;margin:8px 0;'><p style='margin:3px 0;'>x</p><p style='margin:3px 0;'>x</p><p style='margin:3px 0;'>… (10個)</p><p style='margin:3px 0;'>全体の長さ 2300cm</p><p style='margin:3px 0;'>50 × 10 + (10 - 1)x = 2300</p><p style='margin:3px 0;'>9x = 1800 → x = 200（間隔 200cm）</p></div><p><strong>【合言葉】</strong> $n$ 個並べると、間の数は $(n-1)$ 個！</p></div>",
           "hint_html": "<p>プランター（赤）が $10$ 個のとき、間隔（青）は $9$ 個になることを図で確かめて写そう。</p>",
           "answer_html": "<p><strong>板書確認：</strong> $23\\text{m}$ を $2300\\text{cm}$ のように、式をつくる前に単位をそろえる。</p>"
-        },
-        "scene-answer": {
-          "problem_html": "<p><strong>【練習】</strong> 幅 $23\\text{m}$（$2300\\text{cm}$）の通路の端から端まで、今度は幅 $80\\text{cm}$ のプランターを $10$ 個等間隔に並べます。間隔を $x\\text{cm}$ として方程式をつくり、間隔を求めなさい。</p>",
-          "hint_html": "<p>$80\\times 10 + 9x = 2300$ という方程式ができるね。</p>",
-          "answer_html": "<p>$800 + 9x = 2300 \\rightarrow 9x = 1500 \\rightarrow x = \\dfrac{500}{3}$（答え：<strong>$\\dfrac{500}{3}\\text{cm}$</strong>、または $166\\dfrac{2}{3}\\text{cm}$）</p>"
         }
       }
     },
@@ -104,11 +84,6 @@
           "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 方程式で文章題を解く $4$ つの手順を覚えよう。</p><p style='margin:3px 0;'>① 文字を決める：オレンジ x 個 → りんご ($15-x$) 個</p><p style='margin:3px 0;'>② 方程式をつくる：90x + 140($15 - x$) = 1800</p><p style='margin:3px 0;'>③ 方程式を解く：90x + 2100 - 140x = 1800</p><p style='margin:3px 0;'>-50x = -300 → $x = 6$</p><p style='margin:3px 0;'>④ 解を確かめる：6個は問題に適している</p><p style='margin:3px 0;'>答：オレンジ 6個、りんご 9個</p><p><strong>【合言葉】</strong> 合わせて $15$ 個なら、片方は $(15-x)$ 個！</p></div>",
           "hint_html": "<p>「①文字を決める $\\rightarrow$ ②方程式をつくる $\\rightarrow$ ③解く $\\rightarrow$ ④解が問題に適しているか確かめる」の4段階を写そう。</p>",
           "answer_html": "<p><strong>板書確認：</strong> 実際に $90\\times 6 + 140\\times 9 = 540 + 1260 = 1800$ 円になるか検算する習慣をつけよう。</p>"
-        },
-        "scene-answer": {
-          "problem_html": "<p><strong>【練習】</strong> $1$ 個 $150$ 円のプリンと $1$ 個 $250$ 円のケーキを合わせて $10$ 個買い、代金の合計を $2000$ 円にします。プリンとケーキをそれぞれ何個買えばよいですか。</p>",
-          "hint_html": "<p>プリンを $x$ 個とすると、ケーキは $(10-x)$ 個。$150x + 250(10-x) = 2000$ を解こう。</p>",
-          "answer_html": "<p>$150x+2500-250x=2000 \\rightarrow -100x=-500 \\rightarrow x=5$</p><p><strong>答え：プリン $5$ 個、ケーキ $5$ 個</strong></p>"
         },
         "scene-app": {
           "problem_html": "<p>アプリ（準備中）</p>",
@@ -127,11 +102,6 @@
           "hint_html": "<p>兄が $x$ 分歩いたとき、$4$ 分早く出た弟は $(x+4)$ 分歩いていることを線分図で写そう。</p>",
           "answer_html": "<p><strong>板書確認：</strong> 方程式の解が出ても、道のりや個数の条件に合わなければ「問題に適していない」と判断する。</p>"
         },
-        "scene-answer": {
-          "problem_html": "<p><strong>【練習】</strong> 姉は $9$ 時に家を出発して分速 $60\\text{m}$ で駅に向かい、妹が $9$ 時 $10$ 分に家を出発して自転車で分速 $210\\text{m}$ で姉を追いかけました。</p><p>(1) 妹が姉に追いつくのは $9$ 時何分ですか。</p><p>(2) 家から駅までの道のりが $800\\text{m}$ のとき、(1)の答えは問題に適していますか。</p>",
-          "hint_html": "<p>(1) 妹が出発してから $x$ 分後に追いつくとすると、$60(x+10) = 210x$ になるよ。</p>",
-          "answer_html": "<p>(1) $150x=600 \\rightarrow x=4$（<strong>$9$ 時 $14$ 分</strong>）</p><p>(2) 追いつく地点は家から $210\\times 4 = 840\\text{m}$ で駅（$800\\text{m}$）を過ぎているため、<strong>問題に適していない</strong>。</p>"
-        },
         "scene-app": {
           "problem_html": "<p>アプリ（準備中）</p>",
           "hint_html": "<p>ヒントは準備中です。</p>",
@@ -148,11 +118,6 @@
           "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 「余る・たりない」を2通りの式で表そう。</p><p style='margin:3px 0;'>子どもの人数を x 人として折り紙の枚数を表す：</p><p style='margin:3px 0;'>① 4枚ずつだと9枚たりない → (4x - 9) 枚</p><p style='margin:3px 0;'>② 3枚ずつだと15枚余る   → (3x + 15) 枚</p><p style='margin:3px 0;'>4x - 9 = 3x + 15 → $x = 24$（24人）</p><p style='margin:3px 0;'>※折り紙の枚数は $3 \\times 24 + 15 = 87$枚</p><p><strong>【合言葉】</strong> 「たりない」はひき算、「余る」はたし算！</p></div>",
           "hint_html": "<p>配る人数 $x$ 人を文字におくと、全体の枚数を「$4x-9$」と「$3x+15$」の2通りで簡単に表せるよ。</p>",
           "answer_html": "<p><strong>板書確認：</strong> 逆にはるきさんのように全体の枚数を $x$ 枚とすると、人数が等しいことから $\\dfrac{x+9}{4}=\\dfrac{x-15}{3}$ となる。</p>"
-        },
-        "scene-answer": {
-          "problem_html": "<p><strong>【練習】</strong> 弟が同じ値段のカーネーションを買いに行きました。$5$ 本買うには持っていた金額では $150$ 円たりなかったので、$4$ 本買ったところ $80$ 円余りました。カーネーション $1$ 本の値段と弟が持っていた金額を求めなさい。</p>",
-          "hint_html": "<p>カーネーション $1$ 本の値段を $x$ 円とすると、持っていた金額は $5x-150$ 円と $4x+80$ 円の2通りで表せるよ。</p>",
-          "answer_html": "<p>$5x-150=4x+80 \\rightarrow x=230$（円）、持っていた金額は $4\\times 230+80=1000$（円）</p><p><strong>答え：$1$ 本 $230$ 円、持っていた金額 $1000$ 円</strong></p>"
         },
         "scene-app": {
           "problem_html": "<p>アプリ（準備中）</p>",

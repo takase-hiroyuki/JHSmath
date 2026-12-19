@@ -17,11 +17,6 @@
           "hint_html": "<p>教科書 p.11〜13 を参照し、素数の定義と、$1$ が素数ではないこと、$2$ が唯一の偶数の素数であることを写そう。</p>",
           "answer_html": "<p><strong>板書確認：</strong> $2$ 以外の偶数はすべて $2$ でわれる（約数に $2$ をもつ）ため、素数にはならない。</p>"
         },
-        "scene-answer": {
-          "problem_html": "<p><strong>【練習】</strong> $1$ から $10$ までの自然数のうち、素数をすべて選びなさい。</p>",
-          "hint_html": "<p>$1$ は素数ではなく、$4, 6, 8, 9, 10$ は $1$ とその数以外に約数があるよ。</p>",
-          "answer_html": "<p><strong>$2,\\ 3,\\ 5,\\ 7$</strong></p>"
-        },
         "scene-app": {
           "problem_html": "<p>アプリ（準備中）</p>",
           "hint_html": "<p>ヒントは準備中です。</p>",
@@ -39,11 +34,6 @@
           "hint_html": "<p>教科書 p.14〜15 を参照し、すだれ算（わり算の筆算を逆にした形）で素数でわっていく手順を写そう。</p>",
           "answer_html": "<p><strong>板書確認：</strong> どの素数からわっていっても、最後に並ぶ素数の積（指数で表した形）は必ず同じになる。</p>"
         },
-        "scene-answer": {
-          "problem_html": "<p><strong>【練習】</strong> 次の数を素因数分解して、指数を使って表しなさい。</p><p>(1) $12$  (2) $36$  (3) $72$</p>",
-          "hint_html": "<p>小さい素数 $2,\\ 3,\\ 5,\\ \\dots$ から順にわっていこう。</p>",
-          "answer_html": "<p>(1) <strong>$2^2\\times 3$</strong> (2) <strong>$2^2\\times 3^2$</strong> (3) <strong>$2^3\\times 3^2$</strong></p>"
-        },
         "scene-app": {
           "problem_html": "<p>アプリ（準備中）</p>",
           "hint_html": "<p>ヒントは準備中です。</p>",
@@ -60,11 +50,6 @@
           "problem_html": "<div class='note-sample'>\n<p><strong>【めあて】</strong> 素因数分解を使って「ある整数の $2$ 乗」を作ろう。</p>\n<p style='margin:3px 0;'>例題：$72$ にできるだけ小さい自然数をかけて、ある整数の $2$ 乗にするには、どんな数をかければよいか。</p>\n<p style='margin:3px 0;'>① まず $72$ を素因数分解する：$72 = 2^3 \\times 3^2$</p>\n<p style='margin:3px 0;'>② 同じ数のペア（$2$ 乗）を作る：$72 = (2^2 \\times 3^2) \\times 2 = (2 \\times 3)^2 \\times 2$</p>\n<p style='margin:3px 0;'>→ すべての素因数の指数が「偶数」になれば $(\\dots)^2$ の形になる！</p>\n<p style='margin:3px 0;'>③ 指数が奇数である $2^3$ を $2^4$ にするため、かける数は <strong>$2$</strong></p>\n<p style='margin:3px 0;'>（確かめ：$72 \\times 2 = 2^4 \\times 3^2 = (2^2 \\times 3)^2 = 12^2 = 144$）</p>\n<p><strong>【合言葉】</strong> 「ある数の $2$ 乗」は、素因数の指数をすべて「偶数」にそろえる！</p>\n</div>",
           "hint_html": "<p>教科書 p.17〜18 を参照し、素因数分解したときの各項の指数が偶数になると整数の2乗になる仕組みを写そう。</p>",
           "answer_html": "<p><strong>板書確認：</strong> $72\\times 2 = 144 = 12^2$ となり、$12$ の $2$ 乗になることが確かめられる。</p>"
-        },
-        "scene-answer": {
-          "problem_html": "<p><strong>【練習】</strong> $180$ にできるだけ小さい自然数 $n$ をかけて、ある整数の $2$ 乗にしたい。$n$ はいくつですか。</p>",
-          "hint_html": "<p>まず $180$ を素因数分解すると $180 = 2^2\\times 3^2\\times 5$ になるよ。指数が奇数になっている素因数はどれかな？</p>",
-          "answer_html": "<p><strong>$5$</strong>（$180\\times 5 = 900 = 30^2$）</p>"
         },
         "scene-app": {
           "problem_html": "<p>アプリ（準備中）</p>",

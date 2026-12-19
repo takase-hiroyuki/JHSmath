@@ -17,11 +17,6 @@
           "hint_html": "<p>直線上にある点 $O$ を通る垂線は、平角 $180^\\circ$ の「角の二等分線」の作図とまったく同じ手順になるよ。</p>",
           "answer_html": "<p><strong>板書確認：</strong> 三角形の高さは、頂点から向かい合う辺（またはその延長）にひいた垂線の長さになる。</p>"
         },
-        "scene-answer": {
-          "problem_html": "<p><strong>【練習】</strong> $\\triangle ABC$ で、辺 $BC$ を底辺とするときの高さを示す線分を作図したいとき、どの点からどの辺に垂線をひけばよいですか。</p>",
-          "hint_html": "<p>底辺 $BC$ の向かい側にある頂点に注目しよう。</p>",
-          "answer_html": "<p><strong>頂点 $A$ から辺 $BC$（またはその延長）に垂線をひく</strong></p>"
-        },
         "scene-app": {
           "problem_html": "<p>アプリ（準備中）</p>",
           "hint_html": "<p>ヒントは準備中です。</p>",
@@ -38,11 +33,6 @@
           "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 「点と直線の距離」の意味を知ろう。</p><svg viewBox='-80 0 360 135' width='360' height='135' style='display:block;margin:6px auto;max-width:100%;height:auto;'>\n<line x1='20' y1='85' x2='180' y2='85' stroke='#222' stroke-width='2'/>\n<foreignObject x='172.0' y='68.5' width='240' height='24' style='overflow:visible;'>\n<div xmlns='http://www.w3.org/1999/xhtml' style='font-size:10px;line-height:1.2;color:#222;font-weight:normal;text-align:left;white-space:nowrap;'>$l$</div>\n</foreignObject>\n<circle cx='100' cy='25' r='3.5' fill='#222'/>\n<foreignObject x='108.0' y='17.5' width='240' height='24' style='overflow:visible;'>\n<div xmlns='http://www.w3.org/1999/xhtml' style='font-size:10px;line-height:1.2;color:#222;font-weight:normal;text-align:left;white-space:nowrap;'>$P$</div>\n</foreignObject>\n<line x1='100' y1='25' x2='45' y2='85' stroke='#1976d2' stroke-width='1.5' stroke-dasharray='3,2'/>\n<line x1='100' y1='25' x2='100' y2='85' stroke='#d32f2f' stroke-width='2.5'/>\n<polyline points='100,77 108,77 108,85' fill='none' stroke='#d32f2f' stroke-width='1.5'/>\n<foreignObject x='-20.0' y='88.5' width='240' height='24' style='overflow:visible;'>\n<div xmlns='http://www.w3.org/1999/xhtml' style='font-size:10px;line-height:1.2;color:#d32f2f;font-weight:bold;text-align:center;white-space:nowrap;'>$Q$</div>\n</foreignObject>\n<foreignObject x='138.0' y='46.5' width='240' height='24' style='overflow:visible;'>\n<div xmlns='http://www.w3.org/1999/xhtml' style='font-size:10px;line-height:1.2;color:#d32f2f;font-weight:bold;text-align:left;white-space:nowrap;'>最短 ＝ 垂線 $PQ$</div>\n</foreignObject>\n<foreignObject x='-20.0' y='108.5' width='240' height='24' style='overflow:visible;'>\n<div xmlns='http://www.w3.org/1999/xhtml' style='font-size:10px;line-height:1.2;color:#222;font-weight:bold;text-align:center;white-space:nowrap;'>点$P$と直線 $l$ の距離 ＝ 垂線 $PQ$ の長さ</div>\n</foreignObject>\n</svg><p><strong>【合言葉】</strong> 最短距離はいつでも「まっすぐ垂直（$90^\\circ$）」！</p></div>",
           "hint_html": "<p>点 $P$ から直線 $l$ 上の点へ引いた線分のうち、いちばん短いのが垂線 $PQ$ であることを写そう。</p>",
           "answer_html": "<p><strong>板書確認：</strong> 平行な2直線 $l,\\ m$ では、$l$ 上のどこに点をとっても $m$ との距離は一定になる（平行な2直線の距離）。</p>"
-        },
-        "scene-answer": {
-          "problem_html": "<p><strong>【練習】</strong> 1マスが $1\\text{cm}$ の方眼紙に、横の直線 $l$ がひかれています。直線 $l$ から上に $2$ マスの位置にある点 $A$、上に $3$ マスの位置にある点 $B$、下に $1$ マスの位置にある点 $F$ について答えなさい。</p><p>(1) 点 $A,\\ B,\\ F$ のうち、直線 $l$ までの距離がもっとも短いのはどれですか。</p><p>(2) 点 $B$ と直線 $l$ との距離は何 $\\text{cm}$ ですか。</p>",
-          "hint_html": "<p>直線 $l$ までの垂直なマス目の数を比べよう。</p>",
-          "answer_html": "<p>(1) <strong>点 $F$</strong>（距離 $1\\text{cm}$） (2) <strong>$3\\text{cm}$</strong></p>"
         },
         "scene-app": {
           "problem_html": "<p>アプリ（準備中）</p>",

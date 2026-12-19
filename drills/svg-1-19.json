@@ -17,11 +17,6 @@
           "hint_html": "<p>反比例では $x=0$ のときは考えないこと、$a=xy$ で比例定数がすぐ求められることを写そう。</p>",
           "answer_html": "<p><strong>板書確認：</strong> $y=-\\dfrac{20}{x}$ のように、比例定数が負の数のときはマイナスを分数の前に出して書く。</p>"
         },
-        "scene-answer": {
-          "problem_html": "<p><strong>【練習】</strong> $y$ は $x$ に反比例するとき、次のそれぞれの場合について、$y$ を $x$ の式で表しなさい。</p><p>(1) $x=2$ のとき $y=-8$  (2) $x=5$ のとき $y=4$  (3) $x=-2$ のとき $y=6$</p>",
-          "hint_html": "<p>$a=xy$ を使ってそれぞれの比例定数を計算しよう。</p>",
-          "answer_html": "<p>(1) <strong>$y=-\\dfrac{16}{x}$</strong> (2) <strong>$y=\\dfrac{20}{x}$</strong> (3) <strong>$y=-\\dfrac{12}{x}$</strong></p>"
-        },
         "scene-app": {
           "problem_html": "<p>アプリ（準備中）</p>",
           "hint_html": "<p>ヒントは準備中です。</p>",
@@ -38,11 +33,6 @@
           "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 反比例のグラフ「双曲線」の特徴を知ろう。</p>```graph\nfn: 6/x\nx: -4, 4\ny: -4, 4\nsize: 232, 232\ngrid: true\ndots: (2, 3), (3, 2), (-2, -3), (-3, -2)\nlabels: (2, 3, y=6/x)\n```<p>$y = \\dfrac{6}{x}$：なめらかな $2$ つの曲線 → <strong>双曲線</strong><br>※ $x$ 軸・$y$ 軸には近づくが、絶対に交わらない！</p><p><strong>【合言葉】</strong> 直線で折れ曲がらず、軸にぶつからない滑らかな2本！</p></div>",
           "hint_html": "<p>点どうしを定規で折れ線に結んだり、$x$ 軸・$y$ 軸にぶつけたりする誤答（p.144）に気をつけて写そう。</p>",
           "answer_html": "<p><strong>板書確認：</strong> 反比例のグラフは原点を通りらない2つの対称な曲線（双曲線）になる。</p>"
-        },
-        "scene-answer": {
-          "problem_html": "<p><strong>【練習】</strong> 反比例 $y=\\dfrac{6}{x}$ のグラフについて、次の問いに答えなさい。</p><p>(1) このグラフの曲線の名前を何といいますか。</p><p>(2) 次の点のうち、このグラフ上にある点をすべて選びなさい。</p><p>ア：$(1,\\ 6)$  イ：$(0,\\ 6)$  ウ：$(-2,\\ -3)$  エ：$(3,\\ -2)$</p>",
-          "hint_html": "<p>$x$ 座標と $y$ 座標をかけた値 $xy$ が $6$ になる点を探そう。</p>",
-          "answer_html": "<p>(1) <strong>双曲線</strong> (2) <strong>ア、ウ</strong>（どちらも $xy=6$ になる）</p>"
         },
         "scene-app": {
           "problem_html": "<p>アプリ（準備中）</p>",
@@ -61,11 +51,6 @@
           "hint_html": "<p>比例とは増減が逆になり、$a\\gt 0$ のときは $x$ が増えると $y$ は減少し、$a\\lt 0$ のときは $y$ が増加することを写そう。</p>",
           "answer_html": "<p><strong>板書確認：</strong> 反比例では $x\\gt 0$ の範囲と $x\\lt 0$ の範囲を別々に分けて増減を考える。</p>"
         },
-        "scene-answer": {
-          "problem_html": "<p><strong>【練習】</strong> 反比例 $y=-\\dfrac{8}{x}$ について、次の問いに答えなさい。</p><p>(1) グラフは座標平面のどの部分にできますか（「右上と左下」または「左上と右下」で答えなさい）。</p><p>(2) $x\\gt 0$ のとき、$x$ の値が増加すると $y$ の値は増加しますか、減少しますか。</p>",
-          "hint_html": "<p>比例定数 $a=-8$ で負の数（$a\\lt 0$）だね。</p>",
-          "answer_html": "<p>(1) <strong>左上と右下</strong> (2) <strong>増加する</strong></p>"
-        },
         "scene-app": {
           "problem_html": "<p>アプリ（準備中）</p>",
           "hint_html": "<p>ヒントは準備中です。</p>",
@@ -82,11 +67,6 @@
           "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> グラフや表から反比例の式を求めよう。</p>```graph\nfn: 6/x\nx: -1, 5\ny: -1, 5\nsize: 224, 224\ngrid: true\nguides: (2, 3)\ndots: (2, 3)\nlabels: (2, 3, (2, 3))\n```<p>① グラフが通る整数座標 $(2, 3)$ を読む<br>② $a = xy = 2 \\times 3 = 6$<br>答：$y = \\dfrac{6}{x}$</p><p><strong>【合言葉】</strong> 曲線上の格子点 $(x, y)$ をかけて $a=xy$！</p></div>",
           "hint_html": "<p>表でもグラフでも、対応する $x$ と $y$ の積 $xy$ が比例定数 $a$ に等しくなることを使って式を作ろう。</p>",
           "answer_html": "<p><strong>板書確認：</strong> $(3,2)$ や $(-2,-3)$ を選んでも $3\\times 2 = 6$、$(-2)\\times(-3) = 6$ と同じ比例定数になる。</p>"
-        },
-        "scene-answer": {
-          "problem_html": "<p><strong>【練習】</strong> $y$ は $x$ に反比例し、$x=3$ のとき $y=-8$ です。</p><p>(1) $y$ を $x$ の式で表しなさい。</p><p>(2) $x=2$、$x=-4$ のときの $y$ の値をそれぞれ求めなさい。</p>",
-          "hint_html": "<p>(1) $a = 3\\times(-8) = -24$ になるね。</p>",
-          "answer_html": "<p>(1) <strong>$y=-\\dfrac{24}{x}$</strong> (2) $x=2$ のとき <strong>$-12$</strong>、$x=-4$ のとき <strong>$6$</strong></p>"
         },
         "scene-app": {
           "problem_html": "<p>アプリ（準備中）</p>",
@@ -109,11 +89,6 @@
           "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 2つの数量を「比例とみなして」予想しよう。</p><p style='margin:3px 0;'>行列が一定の速さで進むと仮定する：</p><p style='margin:3px 0;'>5分間で 20人 → 13人（7人進んだ）</p><p style='margin:3px 0;'>待ち時間 y 分は人数 x 人に比例：y = ($5/7$)x</p><p style='margin:3px 0;'>残り 13人 → $y = (5/7) \\times 13 = 65/7$ ≒ 9.3分</p><p style='margin:3px 0;'>※現実の現象を比例とみなすと見通しが立つ！</p><p><strong>【合言葉】</strong> 「一定の割合で進む」とみなせば比例が使える！</p></div>",
           "hint_html": "<p>現実には一人ずつ買う時間が少し違っても、「一定の速さ」と仮定することで比例の式が使えるよさを写そう。</p>",
           "answer_html": "<p><strong>板書確認：</strong> コピー用紙の枚数を重さから予想したり、歩数から距離を予想したりするのも「比例とみなす」考え方。</p>"
-        },
-        "scene-answer": {
-          "problem_html": "<p><strong>【練習】</strong> あるコピー用紙 $50$ 枚の重さをはかったら $200\\text{g}$ ありました。同じコピー用紙の束の重さをはかったら $1400\\text{g}$ ありました。この束はおよそ何枚ありますか。</p>",
-          "hint_html": "<p>枚数 $x$ 枚と重さ $y\\text{g}$ が比例するとみなすと、$1$ 枚あたり $200\\div 50 = 4\\text{g}$ だね。</p>",
-          "answer_html": "<p>$y=4x$ に $y=1400$ を代入して $x = 1400\\div 4 =$ <strong>$350$ 枚</strong></p>"
         }
       }
     },
@@ -126,11 +101,6 @@
           "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 積 $A = BC$ の関係から比例・反比例を見抜こう。</p><p style='margin:3px 0;'>曲の長さ $A = 1$枚の時間 B × 枚数 C</p><p style='margin:3px 0;'>① C(50枚)を固定 → A = 50B（AはBに比例）</p><p style='margin:3px 0;'>② A(200秒)を固定 → $BC = 200$（CはBに反比例）</p><p style='margin:3px 0;'>電子レンジ：出力 x W × 時間 y 秒 = 一定</p><p style='margin:3px 0;'>1500W × 30秒 = 45000 → $y = 45000 / x$</p><p><strong>【合言葉】</strong> 積が一定なら反比例、商が一定なら比例！</p></div>",
           "hint_html": "<p>スライドショーの曲の長さを $200$ 秒に固定すると、$1$ 枚の秒数を長くすれば枚数が減る反比例の関係になるよ。</p>",
           "answer_html": "<p><strong>板書確認：</strong> 電子レンジの温め時間は「出力 $\\times$ 時間」のエネルギー量が一定なので反比例する。</p>"
-        },
-        "scene-answer": {
-          "problem_html": "<p><strong>【練習】</strong> 電子レンジの出力が $1500\\text{W}$ のときに温める時間の目安が $30$ 秒の弁当があります（出力と温める時間は反比例します）。</p><p>(1) 出力を $x\\text{W}$、温める時間を $y$ 秒とするとき、$y$ を $x$ の式で表しなさい。</p><p>(2) 出力を $600\\text{W}$ にして温めるとき、何分何秒温めればよいですか。</p>",
-          "hint_html": "<p>(1) $xy = 1500\\times 30 = 45000$ になるね。(2) $x=600$ を代入して秒数を求め、分と秒になおそう。</p>",
-          "answer_html": "<p>(1) <strong>$y=\\dfrac{45000}{x}$</strong> (2) $y=45000\\div 600 = 75$ 秒 $=$ <strong>$1$ 分 $15$ 秒</strong></p>"
         },
         "scene-app": {
           "problem_html": "<p>アプリ（準備中）</p>",
@@ -149,11 +119,6 @@
           "hint_html": "<p>縦軸 $y=6000\\text{m}$ の目もりを横にたどると、先頭は $20$ 分、最後は $40$ 分に通過していることが読み取れるよ。</p>",
           "answer_html": "<p><strong>板書確認：</strong> $20$ 分後の距離の差は、縦軸 $x=20$ の目もりから $6000 - 3000 = 3000\\text{m}$ と読み取れる。</p>"
         },
-        "scene-answer": {
-          "problem_html": "<p><strong>【練習】</strong> 先頭の選手は分速 $300\\text{m}$（$y=300x$）、最後の選手は分速 $150\\text{m}$（$y=150x$）で走る車いすマラソンについて答えなさい。</p><p>(1) スタートから $6000\\text{m}$ の地点では、先頭の選手が通過してから何分後に最後の選手が通過しますか。</p><p>(2) スタートしてから $20$ 分後に、先頭の選手と最後の選手は何 $\\text{m}$ はなれていますか。</p>",
-          "hint_html": "<p>(1) $6000\\div 150$ と $6000\\div 300$ の差を求めよう。</p>",
-          "answer_html": "<p>(1) $40 - 20 =$ <strong>$20$ 分後</strong> (2) $6000 - 3000 =$ <strong>$3000\\text{m}$</strong></p>"
-        },
         "scene-app": {
           "problem_html": "<p>アプリ（準備中）</p>",
           "hint_html": "<p>ヒントは準備中です。</p>",
@@ -170,11 +135,6 @@
           "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 4章「比例と反比例」の重要ポイントを確認しよう。</p><p style='margin:3px 0;'>① 比例 $y=ax$：$x=0$ のとき $y=0$、$x=1$ で $y=a$</p><p style='margin:3px 0;'>② 反比例 $y=a/x$：積 xy が一定、$x=1$ で $y=a$</p><p style='margin:3px 0;'>③ 反比例でない例：周の長さ24cmの長方形</p><p style='margin:3px 0;'>縦 x、横 y → $x + y = 12$（$y = 12 - x$）</p><p style='margin:3px 0;'>※ 積 xy が一定ではないので反比例ではない！</p><p><strong>【合言葉】</strong> 「片方が増えると減る」だけでは反比例ではない！</p></div>",
           "hint_html": "<p>章の問題 A（p.154）の6番「周の長さ $24\\text{cm}$ の長方形の縦と横は反比例ではない理由」を確実に押さえよう。</p>",
           "answer_html": "<p><strong>板書確認：</strong> 縦 $x$ と横 $y$ の関係は $y=12-x$ であり、$x$ が $2$ 倍になっても $y$ は $\\dfrac{1}{2}$ 倍にならず、積 $xy$ も一定ではない。</p>"
-        },
-        "scene-answer": {
-          "problem_html": "<p><strong>【練習】</strong> 次の問いに答えなさい。</p><p>(1) $y$ は $x$ に反比例し、$x=-4$ のとき $y=-2$ です。$y$ を $x$ の式で表しなさい。</p><p>(2) $30\\text{L}$ 入る容器に毎分 $x\\text{L}$ ずつ水を入れるとき、いっぱいになるまでにかかる時間 $y$ 分を $x$ の式で表しなさい。</p><p>(3) 周の長さが $24\\text{cm}$ の長方形の縦 $x\\text{cm}$ と横 $y\\text{cm}$ の関係を式で表し、反比例しない理由を説明しなさい。</p>",
-          "hint_html": "<p>(1) $a = (-4)\\times(-2) = 8$ になるね。</p>",
-          "answer_html": "<p>(1) <strong>$y=\\dfrac{8}{x}$</strong> (2) <strong>$y=\\dfrac{30}{x}$</strong> (3) <strong>$y=12-x$</strong>（$y=\\dfrac{a}{x}$ の形にならず、$xy$ が一定でないため反比例しない）</p>"
         },
         "scene-app": {
           "problem_html": "<p>アプリ（準備中）</p>",

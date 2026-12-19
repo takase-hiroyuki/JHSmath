@@ -17,11 +17,6 @@
           "hint_html": "<p>省略されていた「$\\times$」を復活させ、負の数をかっこで囲んで代入する手順を写そう。</p>",
           "answer_html": "<p><strong>板書確認：</strong> $-a$ は「$a$ の符号を変えた数」なので、$a=-5$ なら $-a=+5$ になる。</p>"
         },
-        "scene-answer": {
-          "problem_html": "<p><strong>【練習】</strong> 次の式の値を求めなさい。</p><p>(1) $x=-4$ のとき、$5x+2$ と $3-2x$ の値</p><p>(2) $a=-5$ のとき、$-a$、$a^2$、$-a^2$ の値</p>",
-          "hint_html": "<p>(1) $3-2\\times(-4) = 3+8$ になるよ。(2) $-a^2$ は「$-(a^2)$」の意味だね。</p>",
-          "answer_html": "<p>(1) $5x+2=$ <strong>$-18$</strong>、$3-2x=$ <strong>$11$</strong> (2) $-a=$ <strong>$5$</strong>、$a^2=$ <strong>$25$</strong>、$-a^2=$ <strong>$-25$</strong></p>"
-        },
         "scene-app": {
           "problem_html": "<p>アプリ（準備中）</p>",
           "hint_html": "<p>ヒントは準備中です。</p>",
@@ -38,11 +33,6 @@
           "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 2つの文字に数を代入して計算しよう。</p><p style='margin:3px 0;'>例：$x = 2$, $y = -4$ のとき、3x + 2y の値</p><p style='margin:3px 0;'>= 3 ×</p><p style='margin:3px 0;'>2</p><p style='margin:3px 0;'>+ 2 ×</p><p style='margin:3px 0;'>(-4)</p><p style='margin:3px 0;'>= $6 - 8 = -2$</p><p style='margin:3px 0;'>注意：x の2倍と y の和 → 2x + y</p><p style='margin:3px 0;'>x と y の和の2倍 → 2($x + y$)</p><p><strong>【合言葉】</strong> どの文字にどの数を入れるか指さし確認！</p></div>",
           "hint_html": "<p>p.74 基本の問題 3 の「$2x+y$」と「$2(x+y)$」の日本語のちがいも一緒にメモしておこう。</p>",
           "answer_html": "<p><strong>板書確認：</strong> 分数 $\\dfrac{18}{a}$ に $a=-6$ を代入するときは、$18\\div(-6)=-3$ と計算する。</p>"
-        },
-        "scene-answer": {
-          "problem_html": "<p><strong>【練習】</strong> $x=-3,\\ y=5$ のとき、次の式の値を求めなさい。</p><p>(1) $2x+5y$  (2) $-x-3y$  (3) $x^2+3y$</p>",
-          "hint_html": "<p>(2) $-x = -(-3) = +3$、(3) $x^2 = (-3)^2 = +9$ になるよ。</p>",
-          "answer_html": "<p>(1) $-6+25=$ <strong>$19$</strong> (2) $3-15=$ <strong>$-12$</strong> (3) $9+15=$ <strong>$24$</strong></p>"
         },
         "scene-app": {
           "problem_html": "<p>アプリ（準備中）</p>",

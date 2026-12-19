@@ -17,11 +17,6 @@
           "hint_html": "<p>点を細かくたくさんとっていくと、正の側と負の側がつながった $1$ 本の直線になることを図で写そう。</p>",
           "answer_html": "<p><strong>板書確認：</strong> $y=2x$ と $y=-2x$ はどちらも原点 $O$ を通り、$y$ 軸（または $x$ 軸）について対称な直線になる。</p>"
         },
-        "scene-answer": {
-          "problem_html": "<p><strong>【練習】</strong> 比例 $y=-2x$ について、次の問に答えなさい。</p><p>(1) $x=-3,\\ -1,\\ 0,\\ 2,\\ 4$ に対応する $y$ の値をそれぞれ求めなさい。</p><p>(2) このグラフはどんな形になりますか。また、必ず通る点の座標を答えなさい。</p>",
-          "hint_html": "<p>(2) 比例のグラフはすべて共通して $(0,\\ 0)$ を通るね。</p>",
-          "answer_html": "<p>(1) $x=-3$ のとき <strong>$6$</strong>、$x=-1$ のとき <strong>$2$</strong>、$x=0$ のとき <strong>$0$</strong>、$x=2$ のとき <strong>$-4$</strong>、$x=4$ のとき <strong>$-8$</strong></p><p>(2) <strong>原点 $O(0,\\ 0)$ を通る直線</strong></p>"
-        },
         "scene-app": {
           "problem_html": "<p>アプリ（準備中）</p>",
           "hint_html": "<p>ヒントは準備中です。</p>",
@@ -38,11 +33,6 @@
           "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 比例定数 $a$ の符号とグラフの向きをまとめよう。</p><p style='margin:3px 0;'>① $a > 0$（右上がり）</p><p style='margin:3px 0;'>x が増加すると</p><p style='margin:3px 0;'>y も増加する</p><p style='margin:3px 0;'>② $a < 0$（右下がり）</p><p style='margin:3px 0;'>x が増加すると</p><p style='margin:3px 0;'>y は減少する</p><p><strong>【合言葉】</strong> $a\\gt 0$ は右上がり（増加）、$a\\lt 0$ は右下がり（減少）！</p></div>",
           "hint_html": "<p>グラフを左から右（$x$ が増加する向き）に見たとき、上に向かうか下に向かうかで整理して写そう。</p>",
           "answer_html": "<p><strong>板書確認：</strong> $x$ の値が $1$ ずつ増加すると、$y$ の値は $a$ ずつ変化する。</p>"
-        },
-        "scene-answer": {
-          "problem_html": "<p><strong>【練習】</strong> 次の比例の式について、グラフが右上がりになるものをすべて選びなさい。また、$x$ の値が増加するとき $y$ の値が減少するものをすべて選びなさい。</p><p>ア：$y=4x$  イ：$y=-3x$  ウ：$y=\\dfrac{2}{3}x$  エ：$y=-0.5x$</p>",
-          "hint_html": "<p>比例定数 $a$ が正の数なら右上がり、負の数なら右下がり（$y$ が減少）だよ。</p>",
-          "answer_html": "<p>・右上がり：<strong>ア、ウ</strong> ・$x$ が増加すると $y$ が減少：<strong>イ、エ</strong></p>"
         },
         "scene-app": {
           "problem_html": "<p>アプリ（準備中）</p>",
@@ -61,11 +51,6 @@
           "hint_html": "<p>比例定数が分数 $y=\\dfrac{2}{3}x$ のときは、分母と同じ $x=3$ を代入すると $y=2$ となり整数の点がとれるよ。</p>",
           "answer_html": "<p><strong>板書確認：</strong> 直線はとった $2$ 点の間だけで止めず、方眼の端までまっすぐ伸ばしてかく。</p>"
         },
-        "scene-answer": {
-          "problem_html": "<p><strong>【練習】</strong> 次の比例のグラフをかくとき、原点 $O(0,\\ 0)$ 以外にとるとかきやすい整数座標の点を $1$ つ答えなさい。</p><p>(1) $y=-5x$  (2) $y=-\\dfrac{1}{2}x$  (3) $y=1.5x$</p>",
-          "hint_html": "<p>(2) $x=2$ を代入すると $y=-1$、(3) $1.5 = \\dfrac{3}{2}$ なので $x=2$ を代入すると $y=3$ になるよ。</p>",
-          "answer_html": "<p>(1) <strong>$(1,\\ -5)$</strong>（または $(-1,\\ 5)$） (2) <strong>$(2,\\ -1)$</strong>（または $(-2,\\ 1)$） (3) <strong>$(2,\\ 3)$</strong></p>"
-        },
         "scene-app": {
           "problem_html": "<p>アプリ（準備中）</p>",
           "hint_html": "<p>ヒントは準備中です。</p>",
@@ -82,11 +67,6 @@
           "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 比例定数 $a$ が表・式・グラフのどこにあるか見よう。</p><p style='margin:3px 0;'>比例 y = -3x の比例定数「-3」の正体：</p><p style='margin:3px 0;'>① 表：x が 1 増えたときの y の増加量（-3）</p><p style='margin:3px 0;'>② 式：y = -3x の x の係数（-3）</p><p style='margin:3px 0;'>③ グラフ：$x = 1$ のときの y の値（点 (1, -3)）</p><p style='margin:3px 0;'>※どの見方でもすべて同じ値 -3 になる！</p><p><strong>【合言葉】</strong> 比例定数 $a$ は「$x=1$ のときの $y$ の値」！</p></div>",
           "hint_html": "<p>教科書 p.137 の「表・式・グラフ」の対応図を3つのポイントにまとめて写そう。</p>",
           "answer_html": "<p><strong>板書確認：</strong> 表から比例の式を求めるときは、$x=1$ のときの $y$ の値を読むか、$\\dfrac{y}{x}$ を計算する。</p>"
-        },
-        "scene-answer": {
-          "problem_html": "<p><strong>【練習】</strong> $y$ が $x$ に比例し、下の表のように変化するとき、$y$ を $x$ の式で表しなさい。</p><p>$x$：$-2,\\ -1,\\ 0,\\ 1,\\ 2$ ／ $y$：$6,\\ 3,\\ 0,\\ -3,\\ -6$</p>",
-          "hint_html": "<p>$x=1$ のときの $y$ の値を見れば、比例定数がすぐにわかるね。</p>",
-          "answer_html": "<p><strong>$y=-3x$</strong></p>"
         },
         "scene-app": {
           "problem_html": "<p>アプリ（準備中）</p>",
@@ -105,11 +85,6 @@
           "hint_html": "<p>$x=1$ のときの $y$ の値が分数で読み取りにくいときは、方眼の交点を通る整数座標 $(2,1)$ を使って $y=ax$ に代入しよう。</p>",
           "answer_html": "<p><strong>板書確認：</strong> $(4, 2)$ や $(-2, -1)$ を代入しても同じ $a=\\dfrac{1}{2}$ が求められる。</p>"
         },
-        "scene-answer": {
-          "problem_html": "<p><strong>【練習】</strong> 原点を通る直線（比例のグラフ）が次の点を通るとき、それぞれ比例の式を求めなさい。</p><p>(1) 点 $(3,\\ 4)$ を通る直線  (2) 点 $(-2,\\ 6)$ を通る直線</p>",
-          "hint_html": "<p>$y=ax$ に $x$ 座標と $y$ 座標を代入して $a$ を求めよう。</p>",
-          "answer_html": "<p>(1) $4=3a \\rightarrow$ <strong>$y=\\dfrac{4}{3}x$</strong> (2) $6=-2a \\rightarrow$ <strong>$y=-3x$</strong></p>"
-        },
         "scene-app": {
           "problem_html": "<p>アプリ（準備中）</p>",
           "hint_html": "<p>ヒントは準備中です。</p>",
@@ -127,11 +102,6 @@
           "hint_html": "<p>p.138 基本の問題 1 でひっかかりやすい「$-2$ 倍になる（誤り）」の理由を確認しておこう。</p>",
           "answer_html": "<p><strong>板書確認：</strong> $y=-2x$ で $x=1$ のとき $y=-2$、$x=2$ のとき $y=-4$ なので、$y$ の値も $-2\\times 2 = -4$ と $2$ 倍になっている。</p>"
         },
-        "scene-answer": {
-          "problem_html": "<p><strong>【練習】</strong> $y$ は $x$ に比例し、$x=4$ のとき $y=-8$ です。</p><p>(1) $y$ を $x$ の式で表しなさい。</p><p>(2) $x=3$、$x=-6$ のときの $y$ の値をそれぞれ求めなさい。</p>",
-          "hint_html": "<p>(1) $-8 = 4a$ から比例定数 $a$ を求めよう。</p>",
-          "answer_html": "<p>(1) <strong>$y=-2x$</strong> (2) $x=3$ のとき <strong>$-6$</strong>、$x=-6$ のとき <strong>$12$</strong></p>"
-        },
         "scene-app": {
           "problem_html": "<p>アプリ（準備中）</p>",
           "hint_html": "<p>ヒントは準備中です。</p>",
@@ -148,11 +118,6 @@
           "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> グラフの式と直線の傾き具合を確認しよう。</p>```graph\nfn: (-3/2)x\nx: -3, 4\ny: -4, 4\nsize: 224, 248\ngrid: true\ndots: (0, 0), (2, -3)\n```<p>点 $(2, -3)$ を通る比例の式<br>$-3 = 2a$ → $a = -\\dfrac{3}{2}$<br>式：$y = -\\dfrac{3}{2}x$</p><p><strong>【合言葉】</strong> 右下がりの直線なら比例定数 $a$ は必ずマイナス！</p></div>",
           "hint_html": "<p>p.138 基本の問題 5 の直線①が点 $(2,-3)$ を通ることを使って式を求める手順を写そう。</p>",
           "answer_html": "<p><strong>板書確認：</strong> グラフが右下がりなのに $a$ がプラスになっていたら計算ミスにすぐ気づける。</p>"
-        },
-        "scene-answer": {
-          "problem_html": "<p><strong>【練習】</strong> 次の比例のグラフについて答えなさい。</p><p>(1) $y=\\dfrac{3}{4}x$ のグラフが通る点のうち、$x$ 座標と $y$ 座標がともに正の整数である点を $1$ つ答えなさい。</p><p>(2) 原点と点 $(2,\\ -3)$ を通る直線の式を求めなさい。</p>",
-          "hint_html": "<p>(1) 分母の $4$ を約分できるように $x=4$ を代入してみよう。</p>",
-          "answer_html": "<p>(1) <strong>$(4,\\ 3)$</strong> (2) <strong>$y=-\\dfrac{3}{2}x$</strong></p>"
         },
         "scene-app": {
           "problem_html": "<p>アプリ（準備中）</p>",

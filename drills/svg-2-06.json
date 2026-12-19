@@ -21,11 +21,6 @@
           "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 「1次関数」の式 $y = ax + b$ の意味を知ろう。</p><div style='border:1.5px solid #1976d2;border-radius:6px;padding:8px 10px;margin:8px 0;'><p style='margin:3px 0;'>y = ax + b（a, b は定数）</p><p style='margin:3px 0;'>・y が x の関数で、y が x の1次式で表される関係</p><p style='margin:3px 0;'>・b = 0 のとき y = ax（比例は1次関数の特別な場合）</p><p style='margin:3px 0;'>・反比例 y = a/x や面積 y = $x^2$ は1次関数ではない</p></div><p><strong>【合言葉】</strong> 「最初の値 $b$ ＋ 増える分 $ax$」が $1$ 次関数の基本！</p></div>",
           "hint_html": "<p>教科書 p.57〜60 を参照し、$1$ 次関数 $y=ax+b$ の定義と、比例 $y=ax$ は $b=0$ の特別な場合であることを写そう。</p>",
           "answer_html": "<p><strong>板書確認：</strong> 1分あたり $15^\\circ\\text{C}$ ずつ上がるときは $y=15x+20$ となる。</p>"
-        },
-        "scene-answer": {
-          "problem_html": "<p><strong>【練習】</strong> やかんに $20^\\circ\\text{C}$ の水を入れ、一定の割合で熱したところ、$4$ 分後に $80^\\circ\\text{C}$ になりました。</p><p>(1) 水の温度は $1$ 分ごとに何 $^\\circ\\text{C}$ ずつ上がりますか。</p><p>(2) 熱し始めてから $x$ 分後の水の温度を $y^\\circ\\text{C}$ として、$y$ を $x$ の式で表しなさい。</p>",
-          "hint_html": "<p>(1) $4$ 分間で $80 - 20 = 60^\\circ\\text{C}$ 上がったね。</p>",
-          "answer_html": "<p>(1) <strong>$15^\\circ\\text{C}$</strong> (2) <strong>$y = 15x + 20$</strong></p>"
         }
       }
     },
@@ -38,11 +33,6 @@
           "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 数量の関係を式に表して「1次関数か」見分けよう。</p><p style='margin:3px 0;'>例1：深さ3cmの水そうに毎分2cmずつ水を入れる</p><p style='margin:3px 0;'>→ y = 2x + 3（$a=2$, $b=3$ の1次関数 ○）</p><p style='margin:3px 0;'>例2：16cmの線香が毎分0.5cmずつ短くなる</p><p style='margin:3px 0;'>→ $y = 16 - 0$.5x = -0.5x + 16（1次関数 ○）</p><p style='margin:3px 0;'>・正方形の周 y = 4x → 比例であり1次関数でもある ○</p><p style='margin:3px 0;'>・面積$24\\,\\mathrm{cm}^2$の長方形 $y = 24/x$ → 反比例で1次関数 ×</p><p><strong>【合言葉】</strong> 式を作って「$y=ax+b$」の形に整理できるか確かめる！</p></div>",
           "hint_html": "<p>教科書 p.61 を参照し、減っていく数量（$y=-0.5x+16$）や比例（$y=4x$）も $1$ 次関数であることを写そう。</p>",
           "answer_html": "<p><strong>板書確認：</strong> $1\\text{m}$ あたり $25\\text{g}$ の針金 $1000\\text{g}$ から $x\\text{m}$ 使った残りは $y = -25x + 1000$ と表せる。</p>"
-        },
-        "scene-answer": {
-          "problem_html": "<p><strong>【練習】</strong> 次の(1)〜(3)で、$y$ を $x$ の式で表し、$y$ が $x$ の1次関数であるものをすべて選びなさい。</p><p>(1) $1\\text{m}$ あたり $25\\text{g}$ の針金 $1000\\text{g}$ から $x\\text{m}$ 使った残りの重さ $y\\text{g}$</p><p>(2) $1$ 辺が $x\\text{cm}$ の正方形の周の長さ $y\\text{cm}$</p><p>(3) 面積が $24\\text{cm}^2$ の長方形の縦が $x\\text{cm}$ のときの横の長さ $y\\text{cm}$</p>",
-          "hint_html": "<p>それぞれ $y=\\dots$ の式を作ったあと、$y=ax+b$ の形になっているものを選ぼう。</p>",
-          "answer_html": "<p>式：(1) $y=-25x+1000$ (2) $y=4x$ (3) $y=\\dfrac{24}{x}$</p><p>1次関数であるもの：<strong>(1)、(2)</strong></p>"
         },
         "scene-app": {
           "problem_html": "<p>アプリ（準備中）</p>",
@@ -61,11 +51,6 @@
           "hint_html": "<p>教科書 p.62〜64 を参照し、$1$ 次関数ではどこからどこまで増えても変化の割合が常に $a$ に等しくなることを写そう。</p>",
           "answer_html": "<p><strong>板書確認：</strong> 反比例 $y=\\dfrac{24}{x}$ では、$x$ が $2\\to 6$ のとき変化の割合は $-2$、$4\\to 8$ のときは $-\\dfrac{3}{4}$ と変化する。</p>"
         },
-        "scene-answer": {
-          "problem_html": "<p><strong>【練習】</strong> 次の問いに答えなさい。</p><p>(1) 1次関数 $y=-3x-2$ で、$x$ の値が $-6$ から $-2$ まで増加したときの $x$ の増加量、$y$ の増加量、および変化の割合をそれぞれ求めなさい。</p><p>(2) 1次関数 $y=3x+5$ で、$x$ の増加量が $4$ のときの $y$ の増加量を求めなさい。</p>",
-          "hint_html": "<p>(1) $x$ の増加量は $-2 - (-6) = 4$ になるよ。$y$ の増加量は $a\\times(x\\text{の増加量})$ で求められるね。</p>",
-          "answer_html": "<p>(1) $x$ の増加量：<strong>$4$</strong>、$y$ の増加量：<strong>$-12$</strong>、変化の割合：<strong>$-3$</strong></p><p>(2) $3\\times 4 =$ <strong>$12$</strong></p>"
-        },
         "scene-app": {
           "problem_html": "<p>アプリ（準備中）</p>",
           "hint_html": "<p>ヒントは準備中です。</p>",
@@ -82,11 +67,6 @@
           "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 1次関数のグラフと「切片」の意味を知ろう。</p>```graph\nfn: x\nfn: x + 2\nx: -3, 3\ny: -3, 4\nsize: 224, 252\ngrid: true\ndots: (0, 2)\nlabels: (-1.2, 2, $(0, 2)$); (1.2, 0.2, $y=x$); (0.2, 3.2, $y=x+2$)\n```<p style='text-align:center;'>$y = x$ を $y$ 軸の正の方向に $2$ 平行移動 → $y = x + 2$<br><strong style='color:#d32f2f;'>$y$ 軸との交点 $(0, b)$ の $y$ 座標 $b$ ＝「切片」</strong></p><p><strong>【合言葉】</strong> $b$ がプラスなら上へ、マイナスなら下へ平行移動！</p></div>",
           "hint_html": "<p>教科書 p.65〜66 を参照し、$y=ax+b$ のグラフは $y=ax$ を $y$ 軸方向に $b$ だけ平行移動した直線で、$y$ 軸との交点 $(0, b)$ の $b$ を切片と呼ぶことを写そう。</p>",
           "answer_html": "<p><strong>板書確認：</strong> $y=2x-3$ のグラフは、$y=2x$ のグラフを $y$ 軸の負の方向に $3$ だけ平行移動した直線になる。</p>"
-        },
-        "scene-answer": {
-          "problem_html": "<p><strong>【練習】</strong> 次の問いに答えなさい。</p><p>(1) 1次関数 $y=2x+4$ のグラフについて、$y$ 軸と交わる点の座標と切片をそれぞれいいなさい。</p><p>(2) 1次関数 $y=2x-3$ のグラフは、比例 $y=2x$ のグラフをどのように移動させた直線ですか。</p>",
-          "hint_html": "<p>(1) $x=0$ を代入したときの $y$ の値が切片だよ。</p>",
-          "answer_html": "<p>(1) $y$ 軸との交点：<strong>$(0,\\ 4)$</strong>、切片：<strong>$4$</strong></p><p>(2) <strong>$y$ 軸の負の方向に $3$ だけ平行移動させた直線</strong>（$y$ 軸の正の方向に $-3$ でも可）</p>"
         },
         "scene-app": {
           "problem_html": "<p>アプリ（準備中）</p>",
@@ -105,11 +85,6 @@
           "hint_html": "<p>教科書 p.67〜68 を参照し、$a>0$ と $a<0$ のグラフの傾き方と $x,\\ y$ の増減の向きを対比して写そう。</p>",
           "answer_html": "<p><strong>板書確認：</strong> $y=-4x$ のように定数項がない場合、傾きは $-4$、切片は $0$（原点を通る直線）である。</p>"
         },
-        "scene-answer": {
-          "problem_html": "<p><strong>【練習】</strong> 次の1次関数について、グラフの傾きと切片をそれぞれいいなさい。</p><p>(1) $y = -2x - 1$  (2) $y = x - 2$  (3) $y = -4x$  (4) $y = \\dfrac{3}{2}x - 6$</p>",
-          "hint_html": "<p>$y = ax + b$ の $a$ が傾き、$b$ が切片だよ。(2) の $x$ の係数は $1$ だね。</p>",
-          "answer_html": "<p>(1) 傾き：<strong>$-2$</strong>、切片：<strong>$-1$</strong> (2) 傾き：<strong>$1$</strong>、切片：<strong>$-2$</strong></p><p>(3) 傾き：<strong>$-4$</strong>、切片：<strong>$0$</strong> (4) 傾き：<strong>$\\dfrac{3}{2}$</strong>、切片：<strong>$-6$</strong></p>"
-        },
         "scene-app": {
           "problem_html": "<p>アプリ（準備中）</p>",
           "hint_html": "<p>ヒントは準備中です。</p>",
@@ -126,11 +101,6 @@
           "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 切片と傾きを使って直線を手早くかこう。</p><p style='margin:3px 0;'>手順①：まず y軸上に切片の点 (0, b) をとる</p><p style='margin:3px 0;'>手順②：そこから傾き a に従って次の点をとる</p><p style='margin:3px 0;'>・y = -2x + 1 → (0,1)から右へ1, 下へ2 の点 (1,-1)</p><p style='margin:3px 0;'>・y = ($1/2$)$x + 1$ → (0,1)から右へ2, 上へ1 の点 (2,2)</p><p style='margin:3px 0;'>分数 $a = q/p$ の傾きは「右へp、上(下)へq」で整数点！</p><p style='margin:3px 0;'>手順③：2点を定規で結び、端までまっすぐ伸ばす</p><p><strong>【合言葉】</strong> 傾きが分数のときは「分母だけ右、分子だけ上下」！</p></div>",
           "hint_html": "<p>教科書 p.69 を参照し、傾きが $-\\dfrac{1}{3}$ のような分数のときは「右へ $3$、下へ $1$」進むと方眼の交点（格子点）を正確にとれることを写そう。</p>",
           "answer_html": "<p><strong>板書確認：</strong> 表・式・グラフでは、「$x=0$ のときの $y$ の値 ＝ 切片 $b$」「$x$ が $1$ 増加したときの $y$ の増加量 ＝ 変化の割合 ＝ 傾き $a$」がすべて一致する。</p>"
-        },
-        "scene-answer": {
-          "problem_html": "<p><strong>【練習】</strong> 次の1次関数のグラフをかくとき、切片の点 $(0,\\ b)$ に加えて通る整数の座標の点を1つ答えなさい。</p><p>(1) $y = 2x - 1$（切片 $(0,\\ -1)$ から右へ $1$ 進む点）</p><p>(2) $y = -\\dfrac{1}{3}x - 3$（切片 $(0,\\ -3)$ から右へ $3$ 進む点）</p>",
-          "hint_html": "<p>(2) 右へ $3$ 進むと、$y$ 座標は $1$ だけ下がるね。</p>",
-          "answer_html": "<p>(1) <strong>$(1,\\ 1)$</strong> (2) <strong>$(3,\\ -4)$</strong>（左へ $3$ なら $(-3,\\ -2)$ も可）</p>"
         },
         "scene-app": {
           "problem_html": "<p>アプリ（準備中）</p>",
@@ -149,11 +119,6 @@
           "hint_html": "<p>教科書 p.69 下段のまとめの図をもとに、式 $y=ax+b$ の $a$ と $b$ が表やグラフのどこに現れるかを1枚にまとめよう。</p>",
           "answer_html": "<p><strong>板書確認：</strong> グラフ上の点であるかどうかは、その点の $x,\\ y$ 座標を式に代入して等式が成り立つかで判定できる。</p>"
         },
-        "scene-answer": {
-          "problem_html": "<p><strong>【練習】</strong> 1次関数 $y=2x+3$ のグラフ上の点 $A(4,\\ \\square)$、$B(-5,\\ \\square)$ について、$\\square$ にあてはまる数をそれぞれ求めなさい。</p>",
-          "hint_html": "<p>$x=4$ と $x=-5$ をそれぞれ $y=2x+3$ に代入しよう。</p>",
-          "answer_html": "<p>・点 $A$：$2\\times 4 + 3 =$ <strong>$11$</strong> ・点 $B$：$2\\times(-5) + 3 =$ <strong>$-7$</strong></p>"
-        },
         "scene-app": {
           "problem_html": "<p>アプリ（準備中）</p>",
           "hint_html": "<p>ヒントは準備中です。</p>",
@@ -170,11 +135,6 @@
           "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 複数の直線を見比べて式を特定しよう。</p><p style='margin:3px 0;'>① まず y軸との交点（切片 b）の大小を比べる</p><p style='margin:3px 0;'>② 次に 傾き a の急さ（右上がり・右下がり）を見る</p><p style='margin:3px 0;'>・y = 3x + 2 と $y = x + 3$ の比較：</p><p style='margin:3px 0;'>$y = x + 3$ のほうが切片が上($3 > 2$)で、</p><p style='margin:3px 0;'>傾きはゆるやか($1 < 3$)になる！</p><p style='margin:3px 0;'>※傾き a が同じなら、2つの直線は「平行」になる</p><p><strong>【合言葉】</strong> 「切片の高さ」と「傾きの急さ」の2段階でチェック！</p></div>",
           "hint_html": "<p>教科書 p.68 問5のように、$y=3x+2$ と比べて切片が上にあるか下にあるか、傾きが急かゆるやかかを見比べるコツを写そう。</p>",
           "answer_html": "<p><strong>板書確認：</strong> 2つの直線が平行であるとき、傾き（変化の割合）$a$ は等しくなる。</p>"
-        },
-        "scene-answer": {
-          "problem_html": "<p><strong>【練習】</strong> 直線 $y=3x+2$ と比べて、切片が $1$ だけ大きく、傾きが $1$ である1次関数の式を答えなさい。</p>",
-          "hint_html": "<p>$y=3x+2$ の切片は $2$ なので、それより $1$ だけ大きい切片は $3$ になるね。</p>",
-          "answer_html": "<p><strong>$y = x + 3$</strong></p>"
         },
         "scene-app": {
           "problem_html": "<p>アプリ（準備中）</p>",

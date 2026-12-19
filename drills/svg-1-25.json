@@ -17,11 +17,6 @@
           "hint_html": "<p>角の二等分線上の点 $P$ から角の2辺 $OA,\\ OB$ までの距離（垂線の長さ）が等しくなる性質も一緒に写そう。</p>",
           "answer_html": "<p><strong>板書確認：</strong> $\\angle AOE = \\angle BOE = \\dfrac{1}{2}\\angle AOB$ となる。</p>"
         },
-        "scene-answer": {
-          "problem_html": "<p><strong>【練習】</strong> $\\angle AOB = 70^\\circ$ の二等分線 $OE$ を作図したとき、次の問いに答えなさい。</p><p>(1) $\\angle AOE$ の大きさは何度ですか。</p><p>(2) 半直線 $OE$ 上に点 $P$ をとり、$P$ から辺 $OA$ にひいた垂線の長さが $3\\text{cm}$ のとき、$P$ から辺 $OB$ までの距離は何 $\\text{cm}$ ですか。</p>",
-          "hint_html": "<p>(2) 角の二等分線上の点から角の2辺までの距離は等しいね。</p>",
-          "answer_html": "<p>(1) <strong>$35^\\circ$</strong> (2) <strong>$3\\text{cm}$</strong></p>"
-        },
         "scene-app": {
           "problem_html": "<p>アプリ（準備中）</p>",
           "hint_html": "<p>ヒントは準備中です。</p>",
@@ -38,11 +33,6 @@
           "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> $90^\\circ$ と $60^\\circ$ を組み合わせて $75^\\circ$ を作図しよう。</p><p style='margin:3px 0;'>基本の角：正三角形 → 60° ／ 垂線 → 90°</p><p style='margin:3px 0;'>角の二等分線：90°÷$2 = 45$° ／ 60°÷$2 = 30$° ／ 15°</p><p style='margin:3px 0;'>75° の作図方法（3パターン）：</p><p style='margin:3px 0;'>① 45° + 30° = 75°（90°の半分 + 60°の半分）</p><p style='margin:3px 0;'>② 60° + 15° = 75° ／ ③ (180° - 30°) ÷ $2 = 75$°</p><p><strong>【合言葉】</strong> 作図できる角は「$60^\\circ$・$90^\\circ$ の和・差・半分」！</p></div>",
           "hint_html": "<p>正三角形の1つの角が $60^\\circ$ になることを使って $60^\\circ$ を作図し、二等分線で $30^\\circ,\\ 15^\\circ$ を作れることを写そう。</p>",
           "answer_html": "<p><strong>板書確認：</strong> 同じ考え方で $105^\\circ$（$60^\\circ+45^\\circ$）や $135^\\circ$（$90^\\circ+45^\\circ$）も作図できる。</p>"
-        },
-        "scene-answer": {
-          "problem_html": "<p><strong>【練習】</strong> 定規とコンパスだけを使って作図できる角の大きさを、次のア〜エからすべて選びなさい。</p><p>ア：$15^\\circ$  イ：$20^\\circ$  ウ：$105^\\circ$  エ：$135^\\circ$</p>",
-          "hint_html": "<p>$60^\\circ$ や $90^\\circ$ を半分にしたり、たしたりひいたりして作れる角度を探そう（$15^\\circ$ の倍数になるよ）。</p>",
-          "answer_html": "<p><strong>ア、ウ、エ</strong>（ア：$60^\\circ\\div 4$、ウ：$60^\\circ+45^\\circ$、エ：$90^\\circ+45^\\circ$）</p>"
         },
         "scene-app": {
           "problem_html": "<p>アプリ（準備中）</p>",

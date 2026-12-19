@@ -17,11 +17,6 @@
           "hint_html": "<p>円柱・円錐・球は曲面があるので多面体ではないこと、角柱や角錐は平面だけで囲まれているので多面体であることを写そう。</p>",
           "answer_html": "<p><strong>板書確認：</strong> 三角柱は $5$ つの面でできているので五面体、三角錐は $4$ つの面でできているので四面体である。</p>"
         },
-        "scene-answer": {
-          "problem_html": "<p><strong>【練習】</strong> 次の立体は、それぞれ何面体ですか。また、多面体でないものは「多面体ではない」と答えなさい。</p><p>(1) 三角柱  (2) 三角錐  (3) 四角錐  (4) 円柱</p>",
-          "hint_html": "<p>底面の数と側面の数を合計した数が面の数になるよ。</p>",
-          "answer_html": "<p>(1) <strong>五面体</strong> (2) <strong>四面体</strong> (3) <strong>五面体</strong> (4) <strong>多面体ではない</strong>（曲面があるため）</p>"
-        },
         "scene-app": {
           "problem_html": "<p>アプリ（準備中）</p>",
           "hint_html": "<p>ヒントは準備中です。</p>",
@@ -38,11 +33,6 @@
           "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 「角柱」と「角錐」の特徴とちがいを比べよう。</p><p style='margin:3px 0;'>・角柱：底面2つ（平行・合同）／ 側面は長方形</p><p style='margin:3px 0;'>・角錐：底面1つ・頂点1つ ／ 側面は三角形</p><p style='margin:3px 0;'>正三角柱：底面が正三角形、側面が合同な長方形</p><p style='margin:3px 0;'>正三角錐：底面が正三角形、側面が合同な</p><p style='margin:3px 0;'>二等辺三角形</p><p><strong>【合言葉】</strong> 柱の側面は長方形、錐の側面は三角形！</p></div>",
           "hint_html": "<p>正角錐の側面は「正三角形」とは限らず、「すべて合同な二等辺三角形」になることに注意して写そう。</p>",
           "answer_html": "<p><strong>板書確認：</strong> 底面が $n$ 角形のとき、角柱の面の数は $(n+2)$ 個、角錐の面の数は $(n+1)$ 個になる。</p>"
-        },
-        "scene-answer": {
-          "problem_html": "<p><strong>【練習】</strong> 正三角柱と正三角錐について、次の問いに答えなさい。</p><p>(1) 底面の形はどちらもどんな三角形ですか。</p><p>(2) 側面の形は、正三角柱ではどんな四角形、正三角錐ではどんな三角形になりますか。</p>",
-          "hint_html": "<p>「正」がつく角柱・角錐なので、底面は正多角形になるね。</p>",
-          "answer_html": "<p>(1) <strong>正三角形</strong> (2) 正三角柱：<strong>合同な長方形</strong>、正三角錐：<strong>合同な二等辺三角形</strong></p>"
         },
         "scene-app": {
           "problem_html": "<p>アプリ（準備中）</p>",
@@ -61,11 +51,6 @@
           "hint_html": "<p>円柱と円錐は底面が円という共通点があり、円柱には合同な底面が $2$ つ、円錐には底面が $1$ つと頂点が $1$ つあることを写そう。</p>",
           "answer_html": "<p><strong>板書確認：</strong> 球は平らな面がなく、1つの曲面で囲まれていて、どの方向から見ても合同な円に見える。</p>"
         },
-        "scene-answer": {
-          "problem_html": "<p><strong>【練習】</strong> 円柱、円錐、球について、次のア〜ウにあてはまる立体をすべて答えなさい。</p><p>ア：底面が円である  イ：平らな面がない  ウ：とがった頂点が1つある</p>",
-          "hint_html": "<p>円柱と円錐には底面（平らな円）があるけれど、球には平らな面がないね。</p>",
-          "answer_html": "<p>ア：<strong>円柱、円錐</strong> イ：<strong>球</strong> ウ：<strong>円錐</strong></p>"
-        },
         "scene-app": {
           "problem_html": "<p>アプリ（準備中）</p>",
           "hint_html": "<p>ヒントは準備中です。</p>",
@@ -82,11 +67,6 @@
           "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> いろいろな立体を「観点」を決めて分類しよう。</p><p style='margin:3px 0;'>分類① 面の形（平面だけか、曲面があるか）</p><p style='margin:3px 0;'>・多面体：角柱、角錐 ／ 曲面あり：円柱、円錐、球</p><p style='margin:3px 0;'>分類② 全体のつくり（柱・錐・球）</p><p style='margin:3px 0;'>・柱体（底面2）：角柱、円柱</p><p style='margin:3px 0;'>・錐体（底面1）：角錐、円錐 ／ 球</p><p><strong>【合言葉】</strong> 着目するポイントを変えると分類が変わる！</p></div>",
           "hint_html": "<p>はるきさんの分類（多面体か曲面を含むか）と、あおいさんの分類（柱・錐・球）の2つの視点をまとめて写そう。</p>",
           "answer_html": "<p><strong>板書確認：</strong> 立体の特徴をとらえるには、面・辺・頂点の数や形に着目する。</p>"
-        },
-        "scene-answer": {
-          "problem_html": "<p><strong>【練習】</strong> 正五角柱について、次の数を答えなさい。</p><p>(1) 面の数  (2) 辺の数  (3) 頂点の数</p>",
-          "hint_html": "<p>底面が五角形なので、上と下の底面で辺は $5\\times 2$ 本、側面の縦の辺が $5$ 本あるね。</p>",
-          "answer_html": "<p>(1) <strong>$7$ 個</strong> (2) <strong>$15$ 本</strong> (3) <strong>$10$ 個</strong></p>"
         },
         "scene-app": {
           "problem_html": "<p>アプリ（準備中）</p>",

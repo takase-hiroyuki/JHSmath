@@ -32,11 +32,6 @@
           "hint_html": "<p>どれが斜辺（$90^\\circ$ の角の向かいの辺、$c$ にあたる辺）かを最初に確かめよう。</p>",
           "answer_html": "<p><strong>板書確認：</strong> 直角三角形の2辺がわかれば、三平方の定理 $a^2+b^2=c^2$ と $x&gt;0$ から残りの1辺の長さを求められる。</p>"
         },
-        "scene-answer": {
-          "problem_html": "<p><strong>【練習】</strong> $\\angle\\mathrm{C}=90^\\circ$ の直角三角形 $\\mathrm{ABC}$ で、次の辺の長さを求めよう。</p><p>(1) $\\mathrm{BC}=8\\text{cm},\\ \\mathrm{CA}=6\\text{cm}$ のとき $\\mathrm{AB}$ の長さ</p><p>(2) $\\mathrm{AB}=4\\text{cm},\\ \\mathrm{CA}=2\\text{cm}$ のとき $\\mathrm{BC}$ の長さ</p>",
-          "hint_html": "<p>(1) $\\mathrm{AB}$ が斜辺。 (2) $\\mathrm{AB}=4\\text{cm}$ が斜辺なので $2^2+x^2=4^2$ を解こう。</p>",
-          "answer_html": "<p>(1) $8^2+6^2=100$、$x&gt;0$ より <strong>$10\\text{cm}$</strong> (2) $2^2+x^2=16 \\implies x^2=12$、$x&gt;0$ より <strong>$2\\sqrt{3}\\text{cm}$</strong></p>"
-        },
         "scene-app": {
           "problem_html": "<p>アプリ（準備中）</p>",
           "hint_html": "<p>ヒントは準備中です。</p>",
@@ -75,11 +70,6 @@
           "problem_html": "<div class='note-sample'><p><span class='note-tag'>【めあて】</span> 三平方の定理とその逆を使って基本問題を解き、身のまわりの場面への活用をふり返ろう。</p><p><strong>【単元】</strong> 7章 三平方の定理 ／ 基本の問題（教科書 p.194）</p><svg viewBox='0 0 260 112' width='364' height='157' style='display:block;margin:6px auto;max-width:100%;height:auto;'>\n<polygon points='28,90 108,90 28,30' fill='#eff6ff' stroke='#0f172a' stroke-width='2'/>\n<polyline points='28,82 36,82 36,90' fill='none' stroke='#0f172a' stroke-width='1.5'/>\n<text x='68' y='104' font-size='11' text-anchor='middle' fill='#0f172a'>30m</text>\n<text x='14' y='62' font-size='11' fill='#0f172a'>40m</text>\n<text x='74' y='54' font-size='11' fill='#d32f2f' font-weight='bold'>50m</text>\n<text x='184' y='44' font-size='11.5' text-anchor='middle' fill='#0f172a' font-weight='bold'>数学のまど（巻尺の直角）</text>\n<text x='184' y='66' font-size='11' text-anchor='middle' fill='#334155'>30^2 + 40^2 = 900 + 1600 = 2500</text>\n<text x='184' y='84' font-size='11' text-anchor='middle' fill='#d32f2f' font-weight='bold'>50^2 = 2500 → 直角ができる</text>\n</svg><ul><li>直角三角形の辺を求める問題では、斜辺の位置を確認して $a^2+b^2=c^2$ にあてはめる。</li><li>直角三角形の判定では、最長辺の2乗 $c^2$ と他の2辺の2乗の和 $a^2+b^2$ を比較する。</li><li>サッカーコートの巻尺（$30\\text{m}, 40\\text{m}, 50\\text{m}$）では $30^2+40^2=50^2$ となるため直角がつくれる。</li></ul></div>",
           "hint_html": "<p>辺の長さを求めるときは $x&gt;0$、直角三角形を確かめるときは最長辺を $c$ とすることを忘れずに確認しよう。</p>",
           "answer_html": "<p><strong>板書確認：</strong> 三平方の定理（辺を求める）と逆（直角三角形を確かめる）の使い分けを整理しよう。</p>"
-        },
-        "scene-answer": {
-          "problem_html": "<p><strong>【基本の問題】</strong> 次の長さを3辺とする三角形のうち、直角三角形をすべて選ぼう。</p><p>(1) $5\\text{cm},\\ 7\\text{cm},\\ 9\\text{cm}$ (2) $\\sqrt{2}\\text{cm},\\ \\sqrt{3}\\text{cm},\\ \\sqrt{5}\\text{cm}$ (3) $0.6\\text{m},\\ 0.8\\text{m},\\ 1\\text{m}$ (4) $1\\text{cm},\\ 2\\text{cm},\\ \\sqrt{3}\\text{cm}$</p>",
-          "hint_html": "<p>(4) いちばん長い辺は $2\\text{cm}$。$1^2+(\\sqrt{3})^2$ と $2^2$ を比べてみよう。</p>",
-          "answer_html": "<p><strong>答え：</strong> <strong>(2), (3), (4)</strong>（(2) $(\\sqrt{2})^2+(\\sqrt{3})^2=5=(\\sqrt{5})^2$、 (3) $0.6^2+0.8^2=1=1^2$、 (4) $1^2+(\\sqrt{3})^2=4=2^2$）</p>"
         },
         "scene-app": {
           "problem_html": "<p>アプリ（準備中）</p>",

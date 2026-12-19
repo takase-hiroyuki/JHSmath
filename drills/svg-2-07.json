@@ -17,11 +17,6 @@
           "hint_html": "<p>教科書 p.70 を参照し、$x$ の変域の両端の値を代入して最小値と最大値を求め、不等号の向き（$\\lt$ か $\\le$ か）もそろえることを写そう。</p>",
           "answer_html": "<p><strong>板書確認：</strong> $a<0$ のときは $x$ が大きいほど $y$ は小さくなるため、単純に左と右をそのまま並べて $1\\le y\\le -5$ と書かないよう注意する。</p>"
         },
-        "scene-answer": {
-          "problem_html": "<p><strong>【練習】</strong> 次の1次関数について、$y$ の変域を求めなさい。</p><p>(1) $y = x - 3$ で、$x$ の変域が $1 &lt; x &lt; 3$ のとき</p><p>(2) $y = x - 3$ で、$x$ の変域が $-4 \\le x \\le 5$ のとき</p><p>(3) $y = -3x + 5$ で、$x$ の変域が $-3 \\le x \\le 2$ のとき</p>",
-          "hint_html": "<p>(3) 傾きが $-3$（右下がり）なので、$x=2$ のとき最小値、$x=-3$ のとき最大値になるよ。</p>",
-          "answer_html": "<p>(1) <strong>$-2 &lt; y &lt; 0$</strong> (2) <strong>$-7 \\le y \\le 2$</strong> (3) <strong>$-1 \\le y \\le 14$</strong></p>"
-        },
         "scene-app": {
           "problem_html": "<p>アプリ（準備中）</p>",
           "hint_html": "<p>ヒントは準備中です。</p>",
@@ -38,11 +33,6 @@
           "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> グラフの直線から $y = ax + b$ の式を求めよう。</p><p style='margin:3px 0;'>手順①：y軸との交点から「切片 b」を読み取る</p><p style='margin:3px 0;'>手順②：方眼の交点(格子点)をもう1つ見つける</p><p style='margin:3px 0;'>手順③：「傾き a ＝ (yの増加量) / (xの増加量)」</p><p style='margin:3px 0;'>例：切片が 1 で、右へ 2 進んで上へ 1 上がる直線</p><p style='margin:3px 0;'>→ $a = 1/2$, $b = 1$ より、式は y = ($1/2$)$x + 1$</p><p><strong>【合言葉】</strong> 切片 $b$ を読んでから、次の格子点まで「右にいくつ・上下にいくつ」！</p></div>",
           "hint_html": "<p>教科書 p.71 を参照し、直線が方眼の目盛りの交点（整数座標）をぴったり通る場所を見つけて傾きを分数で表す手順を写そう。</p>",
           "answer_html": "<p><strong>板書確認：</strong> 切片が整数で読み取れない直線の場合は、通る2点の座標から傾きを計算して式を求める。</p>"
-        },
-        "scene-answer": {
-          "problem_html": "<p><strong>【練習】</strong> 次の特徴をもつ直線の式を、$y=ax+b$ の形で答えなさい。</p><p>(1) $y$ 軸と点 $(0,\\ 2)$ で交わり、点 $(2,\\ 5)$ を通る直線</p><p>(2) $y$ 軸と点 $(0,\\ -4)$ で交わり、点 $(3,\\ -2)$ を通る直線</p>",
-          "hint_html": "<p>(1) 切片 $b=2$ で、$(0,\\ 2)$ から $(2,\\ 5)$ まで右へ $2$、上へ $3$ 進んでいるね。</p>",
-          "answer_html": "<p>(1) <strong>$y = \\dfrac{3}{2}x + 2$</strong> (2) <strong>$y = \\dfrac{2}{3}x - 4$</strong></p>"
         },
         "scene-app": {
           "problem_html": "<p>アプリ（準備中）</p>",
@@ -61,11 +51,6 @@
           "hint_html": "<p>教科書 p.72 を参照し、「傾きが $-2$」「変化の割合が $-2$」「直線 $y=-2x+5$ に平行」はすべて同じ $a=-2$ を表すことを写そう。</p>",
           "answer_html": "<p><strong>板書確認：</strong> 切片 $b=5$ と点 $(2,\\ 1)$ がわかっているときは、$y=ax+5$ に $x=2,\\ y=1$ を代入して $a=-2$ を求める。</p>"
         },
-        "scene-answer": {
-          "problem_html": "<p><strong>【練習】</strong> 次の条件をみたす1次関数の式を求めなさい。</p><p>(1) グラフの傾きが $-3$ で、点 $(1,\\ 2)$ を通る。</p><p>(2) 変化の割合が $-1$ で、$x=-2$ のとき $y=-3$ である。</p><p>(3) グラフが直線 $y=2x+5$ に平行で、点 $(2,\\ 0)$ を通る。</p>",
-          "hint_html": "<p>(3) 直線 $y=2x+5$ に平行ということは、傾き $a=2$ だよ。</p>",
-          "answer_html": "<p>(1) <strong>$y = -3x + 5$</strong> (2) <strong>$y = -x - 5$</strong> (3) <strong>$y = 2x - 4$</strong></p>"
-        },
         "scene-app": {
           "problem_html": "<p>アプリ（準備中）</p>",
           "hint_html": "<p>ヒントは準備中です。</p>",
@@ -82,11 +67,6 @@
           "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 「2点の座標」から1次関数の式を求めよう。</p><p style='margin:3px 0;'>例：2点 (2, 3), (5, 9) を通る直線の式</p><p style='margin:3px 0;'>方法1：先に傾き a を計算する</p><p style='margin:3px 0;'>$a = (9 - 3)/(5 - 2) = 6/3 = 2$ → y = 2x + b</p><p style='margin:3px 0;'>(2, 3)を代入：$3 = 2 \\times 2 + b$ → $b = -1$ → y = 2x - 1</p><p style='margin:3px 0;'>方法2：$y = ax + b$ に2点を代入して連立方程式</p><p style='margin:3px 0;'>⎧ 3 = 2a + b,  ⎩ 9 = 5a + b → $a = 2$, $b = -1$</p><p><strong>【合言葉】</strong> 傾き $a = \\dfrac{y_2 - y_1}{x_2 - x_1}$ を出せば、あとは1点のときと同じ！</p></div>",
           "hint_html": "<p>教科書 p.73 を参照し、2点の座標から傾き $a$ を先に求める方法と、連立方程式を作って解く方法の両方を理解しよう。</p>",
           "answer_html": "<p><strong>板書確認：</strong> 傾き $a$ を計算するときは、分子（$y$ の差）と分母（$x$ の差）のひく順番を必ずそろえる。</p>"
-        },
-        "scene-answer": {
-          "problem_html": "<p><strong>【練習】</strong> 次の条件をみたす1次関数の式を求めなさい。</p><p>(1) グラフが2点 $(-3,\\ 5)$、$(3,\\ -1)$ を通る。</p><p>(2) $x=2$ のとき $y=-3$、$x=4$ のとき $y=-9$ である。</p>",
-          "hint_html": "<p>(1) 傾き $a = \\dfrac{-1 - 5}{3 - (-3)} = \\dfrac{-6}{6} = -1$ になるよ。</p>",
-          "answer_html": "<p>(1) <strong>$y = -x + 2$</strong> (2) <strong>$y = -3x + 3$</strong></p>"
         },
         "scene-app": {
           "problem_html": "<p>アプリ（準備中）</p>",
@@ -105,11 +85,6 @@
           "hint_html": "<p>教科書 p.74 基本の問題 1〜3 を振り返り、文章中の数値から傾き $a$ と切片 $b$ を読み取る手順を整理しよう。</p>",
           "answer_html": "<p><strong>板書確認：</strong> 変化の割合は $y=4x+1$ なら $4$、傾きと切片は $y=5x-3$ なら傾き $5$、切片 $-3$ である。</p>"
         },
-        "scene-answer": {
-          "problem_html": "<p><strong>【練習】</strong> 水が $2\\text{L}$ 入っている水そうに一定の割合で水を入れたところ、$3$ 分後に水の量は $11\\text{L}$ になりました。</p><p>(1) $1$ 分間ごとに水の量は何 $\\text{L}$ ずつ増えましたか。</p><p>(2) 水を入れ始めてから $x$ 分後の水の量を $y\\text{L}$ として、$y$ を $x$ の式で表しなさい。</p>",
-          "hint_html": "<p>(1) $3$ 分間で増えた水の量は $11 - 2 = 9\\text{L}$ だね。</p>",
-          "answer_html": "<p>(1) <strong>$3\\text{L}$</strong> (2) <strong>$y = 3x + 2$</strong></p>"
-        },
         "scene-app": {
           "problem_html": "<p>アプリ（準備中）</p>",
           "hint_html": "<p>ヒントは準備中です。</p>",
@@ -126,11 +101,6 @@
           "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 1次関数の式の決定の総復習をしよう。</p><p style='margin:3px 0;'>① 変化の割合が 2 で、$x = 1$ のとき $y = -1$</p><p style='margin:3px 0;'>y = 2x + b に代入 → $-1 = 2 + b$ → $b = -3$</p><p style='margin:3px 0;'>→ y = 2x - 3</p><p style='margin:3px 0;'>② 2点 (-3, 3), (3, 5) を通る直線</p><p style='margin:3px 0;'>$a = (5 - 3)$/{$3 - (-3)$} = $2/6 = 1/3$,  $b = 4$</p><p style='margin:3px 0;'>→ y = ($1/3$)$x + 4$</p><p><strong>【合言葉】</strong> 分数の傾きになっても計算手順はまったく同じ！</p></div>",
           "hint_html": "<p>教科書 p.74 基本の問題 6 のように、傾きが分数 $\\dfrac{1}{3}$ になる場合も約分を丁寧に行って式を求めよう。</p>",
           "answer_html": "<p><strong>板書確認：</strong> 求めた式にもう一方の点の座標を代入して成り立つか確かめると確実に検算できる。</p>"
-        },
-        "scene-answer": {
-          "problem_html": "<p><strong>【練習】</strong> 次の条件をみたす1次関数の式を求めなさい。</p><p>(1) 変化の割合が $2$ で、$x=1$ のとき $y=-1$ である。</p><p>(2) グラフが2点 $(-3,\\ 3)$、$(3,\\ 5)$ を通る。</p>",
-          "hint_html": "<p>(2) $x$ の増加量は $3 - (-3) = 6$、$y$ の増加量は $5 - 3 = 2$ だよ。</p>",
-          "answer_html": "<p>(1) <strong>$y = 2x - 3$</strong> (2) <strong>$y = \\dfrac{1}{3}x + 4$</strong></p>"
         },
         "scene-app": {
           "problem_html": "<p>アプリ（準備中）</p>",

@@ -21,11 +21,6 @@
           "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 「変数」と「関数」の意味を知ろう。</p><svg viewBox='-80 0 360 135' width='360' height='135' style='display:block;margin:6px auto;max-width:100%;height:auto;'>\n<rect x='14' y='24' width='46' height='36' rx='4' fill='none' stroke='#1976d2' stroke-width='2'/>\n<foreignObject x='-83.0' y='34.6' width='240' height='24' style='overflow:visible;'>\n<div xmlns='http://www.w3.org/1999/xhtml' style='font-size:12px;line-height:1.2;color:#1976d2;font-weight:bold;text-align:center;white-space:nowrap;'>入力 $x$</div>\n</foreignObject>\n<line x1='60' y1='42' x2='136' y2='42' stroke='#222' stroke-width='2'/>\n<polygon points='136,42 128,38 128,46' fill='#222'/>\n<foreignObject x='-22.0' y='25.5' width='240' height='24' style='overflow:visible;'>\n<div xmlns='http://www.w3.org/1999/xhtml' style='font-size:10px;line-height:1.2;color:#222;font-weight:normal;text-align:center;white-space:nowrap;'>ただ$1$つ決まる</div>\n</foreignObject>\n<rect x='138' y='24' width='48' height='36' rx='4' fill='none' stroke='#d32f2f' stroke-width='2'/>\n<foreignObject x='42.0' y='34.6' width='240' height='24' style='overflow:visible;'>\n<div xmlns='http://www.w3.org/1999/xhtml' style='font-size:12px;line-height:1.2;color:#d32f2f;font-weight:bold;text-align:center;white-space:nowrap;'>出力 $y$</div>\n</foreignObject>\n<foreignObject x='14.0' y='73.5' width='240' height='24' style='overflow:visible;'>\n<div xmlns='http://www.w3.org/1999/xhtml' style='font-size:11px;line-height:1.2;color:#222;font-weight:bold;text-align:left;white-space:nowrap;'>・変数：いろいろな値をとる文字（$x, y$）</div>\n</foreignObject>\n<foreignObject x='14.0' y='97.5' width='240' height='24' style='overflow:visible;'>\n<div xmlns='http://www.w3.org/1999/xhtml' style='font-size:11px;line-height:1.2;color:#d32f2f;font-weight:bold;text-align:left;white-space:nowrap;'>・関数：$x$ を決めると $y$ がただ$1$つ決まる関係</div>\n</foreignObject>\n</svg><p><strong>【合言葉】</strong> $x$ が決まれば $y$ も $1$ つに決まるのが「関数」！</p></div>",
           "hint_html": "<p>入力 $x$（青）に対して出力 $y$（赤）がただ1つに決まる対応図をノートに写そう。</p>",
           "answer_html": "<p><strong>板書確認：</strong> 長方形の縦の長さだけを決めても横の長さが分からなければ面積は決まらないので、面積は縦の長さの関数ではない。</p>"
-        },
-        "scene-answer": {
-          "problem_html": "<p><strong>【練習】</strong> 次の(1)〜(3)で、$y$ は $x$ の関数であるといえますか。</p><p>(1) 半径 $x\\text{cm}$ の円の面積は $y\\text{cm}^2$ である。</p><p>(2) $20\\text{km}$ はなれた目的地へ時速 $x\\text{km}$ で行くと $y$ 時間かかる。</p><p>(3) $x$ 歳の人の身長は $y\\text{cm}$ である。</p>",
-          "hint_html": "<p>(3) 同じ年齢でも人によって身長はさまざまなので、$1$ つには決まらないね。</p>",
-          "answer_html": "<p>(1) <strong>いえる</strong> (2) <strong>いえる</strong> (3) <strong>いえない</strong></p>"
         }
       }
     },
@@ -38,11 +33,6 @@
           "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 「変域」を不等号と数直線で表そう。</p><svg viewBox='-80 0 360 135' width='360' height='135' style='display:block;margin:6px auto;max-width:100%;height:auto;'>\n<foreignObject x='14.0' y='11.6' width='240' height='24' style='overflow:visible;'>\n<div xmlns='http://www.w3.org/1999/xhtml' style='font-size:11px;line-height:1.2;color:#222;font-weight:bold;text-align:left;white-space:nowrap;'>変域：変数のとりうる値の範囲</div>\n</foreignObject>\n<line x1='24' y1='46' x2='176' y2='46' stroke='#222' stroke-width='1.5'/>\n<line x1='54' y1='46' x2='146' y2='46' stroke='#d32f2f' stroke-width='4'/>\n<circle cx='54' cy='46' r='4.5' fill='#fff' stroke='#d32f2f' stroke-width='2'/>\n<circle cx='146' cy='46' r='4.5' fill='#d32f2f'/>\n<foreignObject x='-66.0' y='53.5' width='240' height='24' style='overflow:visible;'>\n<div xmlns='http://www.w3.org/1999/xhtml' style='font-size:11px;line-height:1.2;color:#222;font-weight:normal;text-align:center;white-space:nowrap;'>$0$</div>\n</foreignObject>\n<foreignObject x='26.0' y='53.5' width='240' height='24' style='overflow:visible;'>\n<div xmlns='http://www.w3.org/1999/xhtml' style='font-size:11px;line-height:1.2;color:#222;font-weight:normal;text-align:center;white-space:nowrap;'>$5$</div>\n</foreignObject>\n<foreignObject x='-20.0' y='72.6' width='240' height='24' style='overflow:visible;'>\n<div xmlns='http://www.w3.org/1999/xhtml' style='font-size:12px;line-height:1.2;color:#d32f2f;font-weight:bold;text-align:center;white-space:nowrap;'>$0 &lt; x \\leqq  5$（$0$より大きく$5$以下）</div>\n</foreignObject>\n<foreignObject x='14.0' y='96.5' width='240' height='24' style='overflow:visible;'>\n<div xmlns='http://www.w3.org/1999/xhtml' style='font-size:10px;line-height:1.2;color:#1976d2;font-weight:bold;text-align:left;white-space:nowrap;'>・端の数を含む（$\\leqq , \\geqq$ ）→ 黒丸 ●</div>\n</foreignObject>\n<foreignObject x='14.0' y='112.5' width='240' height='24' style='overflow:visible;'>\n<div xmlns='http://www.w3.org/1999/xhtml' style='font-size:10px;line-height:1.2;color:#d32f2f;font-weight:bold;text-align:left;white-space:nowrap;'>・端の数を含まない（$&lt;, &gt;$）→ 白丸 ○</div>\n</foreignObject>\n</svg><p><strong>【合言葉】</strong> 含むなら黒丸 $\\bullet$、含まないなら白丸 $\\circ$！</p></div>",
           "hint_html": "<p>数直線の端で「その数を含むとき（$\\leqq,\\ \\geqq$）は $\\bullet$」「含まないとき（$\\lt,\\ \\gt$）は $\\circ$」を使うルールを写そう。</p>",
           "answer_html": "<p><strong>板書確認：</strong> 水そうが $0$ 分から $60$ 分で満水になるときの時間の変域は $0\\leqq x\\leqq 60$、水の深さの変域は $0\\leqq y\\leqq 180$ となる。</p>"
-        },
-        "scene-answer": {
-          "problem_html": "<p><strong>【練習】</strong> 次の変域を、不等号を使って表しなさい。</p><p>(1) 変数 $x$ が $4$ 未満の範囲の値をとるとき</p><p>(2) 変数 $x$ が $0$ より大きく $5$ 以下の範囲の値をとるとき</p><p>(3) 空の水そうに $180\\text{cm}$ の深さまで水を入れるときの水の深さ $y\\text{cm}$ の変域</p>",
-          "hint_html": "<p>(1)「未満」はその数を含まないよ。(3) 最初は $0\\text{cm}$、満水は $180\\text{cm}$ だね。</p>",
-          "answer_html": "<p>(1) <strong>$x\\lt 4$</strong> (2) <strong>$0\\lt x\\leqq 5$</strong> (3) <strong>$0\\leqq y\\leqq 180$</strong></p>"
         },
         "scene-app": {
           "problem_html": "<p>アプリ（準備中）</p>",
@@ -61,11 +51,6 @@
           "hint_html": "<p>一定の数やそれを表す文字を「定数」といい、比例の式 $y=ax$ の $a$ を「比例定数」というよ。</p>",
           "answer_html": "<p><strong>板書確認：</strong> 時速 $4\\text{km}$ で $x$ 時間歩いた道のり $y\\text{km}$ は $y=4x$ で、比例定数 $4$ は「歩く速さ」を表している。</p>"
         },
-        "scene-answer": {
-          "problem_html": "<p><strong>【練習】</strong> 次の(1)(2)について、$y$ を $x$ の式で表し、$y$ が $x$ に比例することを示しなさい。また、その比例定数をいいなさい。</p><p>(1) 底辺が $12\\text{cm}$、高さが $x\\text{cm}$ の平行四辺形の面積は $y\\text{cm}^2$ である。</p><p>(2) 時速 $4\\text{km}$ で $x$ 時間歩いたら $y\\text{km}$ 進んだ。</p>",
-          "hint_html": "<p>$y=ax$ の形で表されることを示し、$x$ の前の数が比例定数になるよ。</p>",
-          "answer_html": "<p>(1) <strong>$y=12x$</strong>（$y=ax$ の形なので比例する／比例定数：<strong>$12$</strong>）</p><p>(2) <strong>$y=4x$</strong>（$y=ax$ の形なので比例する／比例定数：<strong>$4$</strong>）</p>"
-        },
         "scene-app": {
           "problem_html": "<p>アプリ（準備中）</p>",
           "hint_html": "<p>ヒントは準備中です。</p>",
@@ -83,11 +68,6 @@
           "hint_html": "<p>反比例の式 $y=\\dfrac{a}{x}$ の分子 $a$ も「比例定数」と呼ぶこと、$x$ と $y$ の積 $xy$ が一定になることを写そう。</p>",
           "answer_html": "<p><strong>板書確認：</strong> 比例は「商 $\\dfrac{y}{x}$ が一定」、反比例は「積 $xy$ が一定」と対比して覚えると見分けやすい。</p>"
         },
-        "scene-answer": {
-          "problem_html": "<p><strong>【練習】</strong> 次の(1)(2)について、$y$ を $x$ の式で表し、$y$ が $x$ に反比例することを示しなさい。また、その比例定数をいいなさい。</p><p>(1) 面積が $8\\text{cm}^2$ の平行四辺形の底辺を $x\\text{cm}$ とすると、高さは $y\\text{cm}$ になる。</p><p>(2) $120\\text{cm}$ のひもを $x$ 等分すると、$1$ 本の長さは $y\\text{cm}$ になる。</p>",
-          "hint_html": "<p>(1) 底辺 $\\times$ 高さ $=$ 面積 より $xy=8$ となるね。</p>",
-          "answer_html": "<p>(1) <strong>$y=\\dfrac{8}{x}$</strong>（$y=\\dfrac{a}{x}$ の形なので反比例する／比例定数：<strong>$8$</strong>）</p><p>(2) <strong>$y=\\dfrac{120}{x}$</strong>（$y=\\dfrac{a}{x}$ の形なので反比例する／比例定数：<strong>$120$</strong>）</p>"
-        },
         "scene-app": {
           "problem_html": "<p>アプリ（準備中）</p>",
           "hint_html": "<p>ヒントは準備中です。</p>",
@@ -104,11 +84,6 @@
           "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 比例・反比例・その他の関数を見分けよう。</p><p style='margin:3px 0;'>① 比例：$y = ax$（直径xcmの円周 → y = πx）</p><p style='margin:3px 0;'>② 反比例：$y = a/x$（1200mを分速xm → $y = 1200/x$）</p><p style='margin:3px 0;'>③ 関数だが比例・反比例ではない例：</p><p style='margin:3px 0;'>縦4cm・横xcmの長方形の周 → y = 2x + 8</p><p style='margin:3px 0;'>（$x=0$ で $y=8$ なので比例ではない）</p><p><strong>【合言葉】</strong> 式を作って $y=ax$ か $y=\\dfrac{a}{x}$ の形か確認！</p></div>",
           "hint_html": "<p>p.126 基本の問題 2・3・4 の3つの代表パターンを並べて整理しておこう。</p>",
           "answer_html": "<p><strong>板書確認：</strong> 直径 $x\\text{cm}$ の円の周の長さは $y=\\pi x$ となり、比例定数は円周率 $\\pi$ である。</p>"
-        },
-        "scene-answer": {
-          "problem_html": "<p><strong>【練習】</strong> 次の問いに答えなさい。</p><p>(1) 縦が $4\\text{cm}$、横が $x\\text{cm}$ の長方形の周の長さを $y\\text{cm}$ とするとき、$y$ を $x$ の式で表しなさい。</p><p>(2) 直径が $x\\text{cm}$ の円の周の長さを $y\\text{cm}$ とするとき、$y$ を $x$ の式で表し、比例定数をいいなさい。</p><p>(3) $1200\\text{m}$ の道のりを分速 $x\\text{m}$ で歩くときにかかる時間 $y$ 分を、$x$ の式で表しなさい。</p>",
-          "hint_html": "<p>(1) 長方形の周の長さは $(\\text{縦}+\\text{横})\\times 2$ だよ。</p>",
-          "answer_html": "<p>(1) <strong>$y=2x+8$</strong>（または $y=8+2x$） (2) <strong>$y=\\pi x$</strong>、比例定数：<strong>$\\pi$</strong> (3) <strong>$y=\\dfrac{1200}{x}$</strong></p>"
         },
         "scene-app": {
           "problem_html": "<p>アプリ（準備中）</p>",

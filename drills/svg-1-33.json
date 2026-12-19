@@ -17,11 +17,6 @@
           "hint_html": "<p>角柱や円柱は「底面を垂直な方向に平行移動させた立体」、円柱や円錐は「平面図形を1回転させた回転体」とみることができるよ。</p>",
           "answer_html": "<p><strong>板書確認：</strong> 半円を直径を軸として $1$ 回転させると「球」ができる。</p>"
         },
-        "scene-answer": {
-          "problem_html": "<p><strong>【練習】</strong> 次の平面図形を、指定した直線を軸として $1$ 回転させてできる立体の名前を答えなさい。</p><p>(1) 長方形の1辺を軸として1回転させた立体</p><p>(2) 直角三角形の直角をはさむ1辺を軸として1回転させた立体</p><p>(3) 半円の直径を軸として1回転させた立体</p>",
-          "hint_html": "<p>回転の軸から最も離れた辺や曲線が、立体の側面や表面をつくるよ。</p>",
-          "answer_html": "<p>(1) <strong>円柱</strong> (2) <strong>円錐</strong> (3) <strong>球</strong></p>"
-        },
         "scene-app": {
           "problem_html": "<p>アプリ（準備中）</p>",
           "hint_html": "<p>ヒントは準備中です。</p>",
@@ -38,11 +33,6 @@
           "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 「回転体の切り口」の性質を覚えよう。</p><p style='margin:3px 0;'>① 回転の軸を含む平面で切る：</p><p style='margin:3px 0;'>→ 回転の軸を対称の軸とする「線対称な図形」</p><p style='margin:3px 0;'>（円柱→長方形、円錐→二等辺三角形、球→円）</p><p style='margin:3px 0;'>② 回転の軸に垂直な平面で切る：</p><p style='margin:3px 0;'>→ 切り口はいつでも「円」になる</p><p><strong>【合言葉】</strong> 軸に沿って切ると「線対称」、輪切りにすると「円」！</p></div>",
           "hint_html": "<p>台形を垂直な辺を軸に回転させるとプリン型（円錐台）になり、軸を含む平面で切ると等脚台形が現れるよ。</p>",
           "answer_html": "<p><strong>板書確認：</strong> 球を平面で切るとき、球の中心を通るように切ると切り口の円がもっとも大きくなる。</p>"
-        },
-        "scene-answer": {
-          "problem_html": "<p><strong>【練習】</strong> 円錐を次の平面で切ったとき、その切り口はどんな図形になりますか。</p><p>(1) 回転の軸を含む平面で切ったとき</p><p>(2) 回転の軸に垂直な平面で切ったとき</p>",
-          "hint_html": "<p>(1) 頂点を通り底面に垂直に真っ二つに切ったときの断面を想像しよう。</p>",
-          "answer_html": "<p>(1) <strong>二等辺三角形</strong> (2) <strong>円</strong></p>"
         },
         "scene-app": {
           "problem_html": "<p>アプリ（準備中）</p>",

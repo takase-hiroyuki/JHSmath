@@ -17,11 +17,6 @@
           "hint_html": "<p>一定の方向に一定の距離だけずらす移動が「平行移動」。青の破線3本がすべて平行で同じ長さになることを写そう。</p>",
           "answer_html": "<p><strong>板書確認：</strong> 平行は記号 $//$（$AA' // BB'$）、長さが等しいことは $=$（$AA' = BB'$）で表す。</p>"
         },
-        "scene-answer": {
-          "problem_html": "<p><strong>【練習】</strong> $\\triangle ABC$ を平行移動させて $\\triangle A'B'C'$ に重ね合わせるとき、次の空らんにあてはまる記号や関係を入れなさい。</p><p>(1) 線分 $AA'$ と線分 $BB'$ は平行である $\\rightarrow$ $AA'$（ ① ）$BB'$</p><p>(2) 線分 $AA'$ と線分 $CC'$ の長さは等しい $\\rightarrow$ $AA'$（ ② ）$CC'$</p>",
-          "hint_html": "<p>平行を表す記号と、長さが等しいことを表す記号を思い出そう。</p>",
-          "answer_html": "<p>(1) ① <strong>$//$</strong> (2) ② <strong>$=$</strong></p>"
-        },
         "scene-app": {
           "problem_html": "<p>アプリ（準備中）</p>",
           "hint_html": "<p>ヒントは準備中です。</p>",
@@ -38,11 +33,6 @@
           "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 矢印のとおりに平行移動した図形をかこう。</p><svg viewBox='-80 0 360 135' width='360' height='135' style='display:block;margin:6px auto;max-width:100%;height:auto;'>\n<line x1='40' y1='35' x2='150' y2='20' stroke='#d32f2f' stroke-width='2'/>\n<polygon points='150,20 142,18 144,24' fill='#d32f2f'/>\n<foreignObject x='-25.0' y='10.5' width='240' height='24' style='overflow:visible;'>\n<div xmlns='http://www.w3.org/1999/xhtml' style='font-size:10px;line-height:1.2;color:#d32f2f;font-weight:bold;text-align:center;white-space:nowrap;'>右へ$5$マス・上へ$1$マス</div>\n</foreignObject>\n<polygon points='40,35 25,85 65,95' fill='none' stroke='#222' stroke-width='2'/>\n<foreignObject x='32.0' y='22.5' width='240' height='24' style='overflow:visible;'>\n<div xmlns='http://www.w3.org/1999/xhtml' style='font-size:10px;line-height:1.2;color:#222;font-weight:normal;text-align:left;white-space:nowrap;'>$A$</div>\n</foreignObject>\n<foreignObject x='18.0' y='82.5' width='240' height='24' style='overflow:visible;'>\n<div xmlns='http://www.w3.org/1999/xhtml' style='font-size:10px;line-height:1.2;color:#222;font-weight:normal;text-align:left;white-space:nowrap;'>$B$</div>\n</foreignObject>\n<foreignObject x='68.0' y='93.5' width='240' height='24' style='overflow:visible;'>\n<div xmlns='http://www.w3.org/1999/xhtml' style='font-size:10px;line-height:1.2;color:#222;font-weight:normal;text-align:left;white-space:nowrap;'>$C$</div>\n</foreignObject>\n<polygon points='150,20 135,70 175,80' fill='none' stroke='#1976d2' stroke-width='2'/>\n<foreignObject x='155.0' y='7.5' width='240' height='24' style='overflow:visible;'>\n<div xmlns='http://www.w3.org/1999/xhtml' style='font-size:10px;line-height:1.2;color:#1976d2;font-weight:normal;text-align:left;white-space:nowrap;'>$A'$</div>\n</foreignObject>\n<foreignObject x='128.0' y='68.5' width='240' height='24' style='overflow:visible;'>\n<div xmlns='http://www.w3.org/1999/xhtml' style='font-size:10px;line-height:1.2;color:#1976d2;font-weight:normal;text-align:left;white-space:nowrap;'>$B'$</div>\n</foreignObject>\n<foreignObject x='178.0' y='78.5' width='240' height='24' style='overflow:visible;'>\n<div xmlns='http://www.w3.org/1999/xhtml' style='font-size:10px;line-height:1.2;color:#1976d2;font-weight:normal;text-align:left;white-space:nowrap;'>$C'$</div>\n</foreignObject>\n<foreignObject x='-20.0' y='110.5' width='240' height='24' style='overflow:visible;'>\n<div xmlns='http://www.w3.org/1999/xhtml' style='font-size:10px;line-height:1.2;color:#222;font-weight:normal;text-align:center;white-space:nowrap;'>① すべての頂点を同じ向き・距離だけ移す → ② 結ぶ</div>\n</foreignObject>\n</svg><p><strong>【合言葉】</strong> 3つの頂点を同じだけずらして結ぶ！</p></div>",
           "hint_html": "<p>三角定規で平行線をひきコンパスで同じ長さをとる方法と、方眼のマス目を数える方法の両方を押さえよう。</p>",
           "answer_html": "<p><strong>板書確認：</strong> 頂点 $A$ が右へ $5$、上へ $1$ 動いたら、頂点 $B$ と $C$ もまったく同じ向きと距離だけ動かす。</p>"
-        },
-        "scene-answer": {
-          "problem_html": "<p><strong>【練習】</strong> 方眼紙上で、頂点 $A(1,\\ 2)$、$B(0,\\ 0)$、$C(3,\\ 0)$ の $\\triangle ABC$ を、頂点 $A$ が点 $A'(5,\\ 4)$ に移るように平行移動させました。移動後の頂点 $B'$、$C'$ の座標を求めなさい。</p>",
-          "hint_html": "<p>$A(1,\\ 2) \\rightarrow A'(5,\\ 4)$ より、右へ $4$、上へ $2$ だけ平行移動しているね。</p>",
-          "answer_html": "<p><strong>$B'(4,\\ 2)$</strong>、<strong>$C'(7,\\ 2)$</strong></p>"
         },
         "scene-app": {
           "problem_html": "<p>アプリ（準備中）</p>",
