@@ -70,6 +70,7 @@
     const guides = [];
     const labels = [];
     let grid = true;
+    let labelSize = 12;
 
     for (const raw of lines) {
       const line = raw.trim();
@@ -89,6 +90,9 @@
       } else if (key === "size") {
         const parts = val.split(",").map(Number);
         if (parts.length === 2 && parts.every(Number.isFinite)) [width, height] = parts;
+      } else if (key === "labelsize") {
+        const ls = Number(val);
+        if (Number.isFinite(ls) && ls > 0) labelSize = ls;
       } else if (key === "grid") {
         grid = val.toLowerCase() !== "false" && val !== "0";
       } else if (key === "dots" || key === "dot") {
@@ -214,7 +218,7 @@
       if (lx >= xMin && lx <= xMax && ly >= yMin && ly <= yMax) {
         const px = (mapX(lx) + 6).toFixed(1);
         const py = (mapY(ly) - 6).toFixed(1);
-        svg.push(`<foreignObject x="${px}" y="${(mapY(ly) - 18).toFixed(1)}" width="120" height="24" style="overflow:visible;"><div xmlns="http://www.w3.org/1999/xhtml" style="font-size:12px;line-height:1.2;color:#222;font-weight:bold;white-space:nowrap;">${escapeXml(text)}</div></foreignObject>`);
+        svg.push(`<foreignObject x="${px}" y="${(mapY(ly) - 18).toFixed(1)}" width="120" height="24" style="overflow:visible;"><div xmlns="http://www.w3.org/1999/xhtml" style="font-size:${labelSize}px;line-height:1.2;color:#222;font-weight:bold;white-space:nowrap;">${escapeXml(text)}</div></foreignObject>`);
       }
     }
 
