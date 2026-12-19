@@ -191,8 +191,8 @@
   {
     "id": "svg-3-08",
     "grade": 3,
-    "unit": "4章 関数y=ax^2",
-    "keyword": "関数y=ax^2のグラフ（放物線）",
+    "unit": "4章 関数 $y=ax^2$",
+    "keyword": "関数 $y=ax^2$のグラフ（放物線）",
     "hours": 8,
     "motif": "原点を通るy軸対称のU字型曲線",
     "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' width='48' height='48'><rect width='64' height='64' rx='12' fill='#faf5ff'/><line x1='10' y1='48' x2='54' y2='48' stroke='#64748b' stroke-width='1.5'/><line x1='32' y1='10' x2='32' y2='54' stroke='#64748b' stroke-width='1.5'/><path d='M 14 14 Q 32 82, 50 14' fill='none' stroke='#9333ea' stroke-width='2.8' stroke-linecap='round'/><circle cx='32' cy='48' r='3' fill='#2563eb'/></svg>",
@@ -218,7 +218,7 @@
   {
     "id": "svg-3-09",
     "grade": 3,
-    "unit": "4章 関数y=ax^2",
+    "unit": "4章 関数 $y=ax^2$",
     "keyword": "放物線の変化の割合と変域",
     "hours": 9,
     "motif": "放物線上の2点を結ぶ直線の傾きと変域",

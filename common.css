@@ -784,3 +784,82 @@ body[data-page="drill"] .card h2 {
     padding: 0.35rem 0.6rem;
   }
 }
+
+/* ワークシート（A4縦・中央縦線・左右2分割） */
+.ws-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0;
+  width: 100%;
+  border-top: 1.5px solid #0f172a;
+}
+.ws-left {
+  padding: 0.75rem 1.2rem 0.75rem 0.4rem;
+  border-right: 1px solid #0f172a;
+}
+.ws-right {
+  padding: 0.75rem 0.4rem 0.75rem 1.2rem;
+}
+
+@media print {
+  @page {
+    size: A4 portrait;
+    margin: 10mm;
+  }
+  #hintArea {
+    display: none !important;
+  }
+  .panel,
+  .viewer-panel,
+  body[data-page="drill"] .card {
+    border: none !important;
+    border-radius: 0 !important;
+    padding: 0 !important;
+    background: transparent !important;
+    box-shadow: none !important;
+  }
+  #sectionTitle {
+    font-size: 10.5pt !important;
+    font-weight: normal !important;
+    margin: 0 0 2mm 0 !important;
+    line-height: 1.2 !important;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+  .ws-grid {
+    font-size: 10pt;
+    line-height: 1.35;
+    border: none !important;
+    box-shadow: none !important;
+    min-height: 235mm;
+    align-items: stretch;
+  }
+  .ws-left,
+  .ws-right {
+    display: flex;
+    flex-direction: column;
+    border-top: none !important;
+    border-bottom: none !important;
+    border-left: none !important;
+    border-right: none !important;
+    padding-top: 0.2rem;
+    padding-bottom: 0.2rem;
+  }
+  .ws-left {
+    border-right: 1px solid #94a3b8 !important;
+  }
+  .ws-vfill {
+    flex-grow: 1;
+    min-height: 6mm;
+  }
+  .ws-grid h2,
+  .ws-grid h3,
+  .ws-grid .section-title {
+    font-size: 11pt;
+    margin: 0.5rem 0 0.2rem;
+  }
+  .ws-grid p {
+    margin: 0.2rem 0;
+  }
+}

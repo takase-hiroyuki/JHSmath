@@ -538,15 +538,15 @@
   {
     "unit_id": "svg-3-08",
     "grade": 3,
-    "unit": "4章 関数y=ax^2",
-    "title": "関数y=ax^2のグラフ（放物線）",
+    "unit": "4章 関数 $y=ax^2$",
+    "title": "関数 $y=ax^2$のグラフ（放物線）",
     "hours": 8,
     "status": "done"
   },
   {
     "unit_id": "svg-3-09",
     "grade": 3,
-    "unit": "4章 関数y=ax^2",
+    "unit": "4章 関数 $y=ax^2$",
     "title": "放物線の変化の割合と変域",
     "hours": 9,
     "status": "done"

@@ -110,8 +110,8 @@
         "aliases": [
           "label"
         ],
-        "format": "(x, y, text); (x, y, text); ...",
-        "description": "指定座標の右上に HTML (<foreignObject>) 経由でテキストを描画。KaTeX 数式（例: $y=x+2$）に対応（テキスト内にカンマを含められるようセミコロン区切り）"
+        "format": "(x, y, text[, dx, dy[, align]]); ...",
+        "description": "指定座標に HTML (<foreignObject>) 経由でテキストを描画。KaTeX 数式（例: $y=x+2$）に対応（セミコロン区切り）。任意でピクセル単位のオフセット dx, dy（既定: 6, -18）および text-align（left | right | center、既定: left）を指定可能"
       },
       "labelSize": {
         "required": false,
@@ -171,7 +171,8 @@
       "05bdea7: fix: convert ^ to Math.pow in compileMathExpr to avoid unary minus SyntaxError",
       "3b521bf (JHSmath): Add guides and labels to renderGraphBlock and migrate svg-1-17.json",
       "JHSmath: Render graph labels with foreignObject for KaTeX and adjust svg-2-06 hour 4",
-      "JHSmath: Add labelSize option (default 12) and resize svg-2-06.json slope graphs to 320x320"
+      "JHSmath: Add labelSize option (default 12) and resize svg-2-06.json slope graphs to 320x320",
+      "JHSmath: Add optional dx, dy, align parameters to labels in renderGraphBlock and update svg-3-24.json"
     ],
     "compileMathExpr": [
       "// 数式文字列を安全なJS関数に変換（x の多項式・分数・累乗に対応）",
@@ -245,8 +246,32 @@
       "      for (const item of items) {",
       "        const lm = item.trim().match(/^\\(\\s*([^,]+)\\s*,\\s*([^,]+)\\s*,\\s*(.+)\\s*\\)$/);",
       "        if (lm) {",
-      "          const lx = Number(lm[1]), ly = Number(lm[2]), text = lm[3].trim();",
-      "          if (Number.isFinite(lx) && Number.isFinite(ly) && text) labels.push([lx, ly, text]);",
+      "          const lx = Number(lm[1]), ly = Number(lm[2]);",
+      "          let rest = lm[3].trim();",
+      "          let dx = 6, dy = -18, align = \"left\";",
+      "          const parts = rest.split(\",\");",
+      "          if (parts.length >= 3) {",
+      "            const last = parts[parts.length - 1].trim().toLowerCase();",
+      "            const hasAlign = (last === \"left\" || last === \"right\" || last === \"center\");",
+      "            if (hasAlign && parts.length >= 4) {",
+      "              const pDy = Number(parts[parts.length - 2].trim());",
+      "              const pDx = Number(parts[parts.length - 3].trim());",
+      "              if (Number.isFinite(pDx) && Number.isFinite(pDy)) {",
+      "                dx = pDx; dy = pDy; align = last;",
+      "                rest = parts.slice(0, -3).join(\",\").trim();",
+      "              }",
+      "            } else {",
+      "              const pDy = Number(parts[parts.length - 1].trim());",
+      "              const pDx = Number(parts[parts.length - 2].trim());",
+      "              if (Number.isFinite(pDx) && Number.isFinite(pDy)) {",
+      "                dx = pDx; dy = pDy;",
+      "                rest = parts.slice(0, -2).join(\",\").trim();",
+      "              }",
+      "            }",
+      "          }",
+      "          if (Number.isFinite(lx) && Number.isFinite(ly) && rest) {",
+      "            labels.push([lx, ly, rest, dx, dy, align]);",
+      "          }",
       "        }",
       "      }",
       "    }",
@@ -347,11 +372,13 @@
       "    }",
       "  }",
       "",
-      "  for (const [lx, ly, text] of labels) {",
+      "  for (const [lx, ly, text, dx = 6, dy = -18, align = \"left\"] of labels) {",
       "    if (lx >= xMin && lx <= xMax && ly >= yMin && ly <= yMax) {",
-      "      const px = (mapX(lx) + 6).toFixed(1);",
-      "      const py = (mapY(ly) - 6).toFixed(1);",
-      "      svg.push(`<foreignObject x=\"${px}\" y=\"${(mapY(ly) - 18).toFixed(1)}\" width=\"120\" height=\"24\" style=\"overflow:visible;\"><div xmlns=\"http://www.w3.org/1999/xhtml\" style=\"font-size:${labelSize}px;line-height:1.2;color:#222;font-weight:bold;white-space:nowrap;\">${escapeXml(text)}</div></foreignObject>`);",
+      "      const baseX = mapX(lx) + dx;",
+      "      const baseY = mapY(ly) + dy;",
+      "      const foW = 120;",
+      "      const foX = align === \"right\" ? baseX - foW : (align === \"center\" ? baseX - foW / 2 : baseX);",
+      "      svg.push(`<foreignObject x=\"${foX.toFixed(1)}\" y=\"${baseY.toFixed(1)}\" width=\"${foW}\" height=\"24\" style=\"overflow:visible;\"><div xmlns=\"http://www.w3.org/1999/xhtml\" style=\"font-size:${labelSize}px;line-height:1.2;color:#222;font-weight:bold;text-align:${align};white-space:nowrap;\">${escapeXml(text)}</div></foreignObject>`);",
       "    }",
       "  }",
       "",
@@ -384,6 +411,31 @@
       "  }",
       "  continue;",
       "}"
+    ],
+    "recent_updates": [
+      "JHSmath: axisLabelSize を Math.max(11, Math.min(64, Math.round(Math.min(width, height) * 0.09))) に確定",
+      "JHSmath: SVG要素に clipping 防止のため style=\"overflow:visible;\" を適用済み"
     ]
+  },
+  "worksheet_and_answer_files": {
+    "format": "Markdown (.md)",
+    "total_hours": 348,
+    "questions": {
+      "dir": "worksheets/{id}/",
+      "filename": "{id}-Q{hour:02d}.md",
+      "example": "worksheets/svg-1-01/svg-1-01-Q01.md",
+      "layout": "A4縦・中央縦線・左右2分割（タイトルはページタイトルと同一）",
+      "column_markup": {
+        "left": "<div class=\"ws-left\">...</div>",
+        "right": "<div class=\"ws-right\">...</div>",
+        "reason": "common.js の renderSimpleMarkdown と note_editor.py の formatHtmlForEditor の既存仕様（<div> / </div> の扱い）にそのまま適合するため"
+      }
+    },
+    "answers": {
+      "dir": "answers/{id}/",
+      "filename": "{id}-A{hour:02d}.md",
+      "example": "answers/svg-1-01/svg-1-01-A01.md",
+      "layout": "複数ページ可"
+    }
   }
 }
