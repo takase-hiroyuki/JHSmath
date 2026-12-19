@@ -21,6 +21,11 @@
           "problem_html": "<p><strong>【練習】</strong> $2$ 直線 $\\ell,\\ m$ に $1$ つの直線 $n$ が交わるとき、次の問いに答えなさい。</p><p>(1) $\\ell // m$ で、ある同位角が $50^\\circ$ のとき、その錯角の大きさは何度ですか。</p><p>(2) $2$ 直線の錯角が等しいとき、その $2$ 直線についてどんなことがいえますか。</p>",
           "hint_html": "<p>(1) $\\ell // m$ なら、同位角も錯角も等しくなるよ。</p>",
           "answer_html": "<p>(1) <strong>$50^\\circ$</strong> (2) <strong>その $2$ 直線は平行である</strong>（$\\ell // m$）</p>"
+        },
+        "scene-app": {
+          "problem_html": "<p>アプリ（準備中）</p>",
+          "hint_html": "<p>ヒントは準備中です。</p>",
+          "answer_html": "<p>解説は準備中です。</p>"
         }
       }
     },
@@ -38,6 +43,11 @@
           "problem_html": "<p><strong>【練習】</strong> 次の $\\angle x$ の大きさを求めなさい。</p><p>(1) $\\triangle ABC$ の $2$ つの内角が $73^\\circ$ と $58^\\circ$ のとき、残りの内角 $\\angle x$ の大きさ</p><p>(2) 三角形の $1$ つの内角が $44^\\circ$ で、そのとなりにない外角が $131^\\circ$ のとき、もう $1$ つの内角 $\\angle x$ の大きさ</p>",
           "hint_html": "<p>(1) $180^\\circ - (73^\\circ + 58^\\circ)$ で求めよう。(2) $44^\\circ + \\angle x = 131^\\circ$ になるね。</p>",
           "answer_html": "<p>(1) <strong>$49^\\circ$</strong> (2) <strong>$87^\\circ$</strong></p>"
+        },
+        "scene-app": {
+          "problem_html": "<p>アプリ（準備中）</p>",
+          "hint_html": "<p>ヒントは準備中です。</p>",
+          "answer_html": "<p>解説は準備中です。</p>"
         }
       }
     },
@@ -55,6 +65,11 @@
           "problem_html": "<p><strong>【練習】</strong> 平行な $2$ 直線 $\\ell,\\ m$ の間に点 $P$ があり、上側の直線 $\\ell$ との角が $60^\\circ$、下側の直線 $m$ との角が $50^\\circ$ になるように折れ線を作るとき、点 $P$ の角 $\\angle x$ の大きさを求めなさい。</p>",
           "hint_html": "<p>点 $P$ を通り $\\ell,\\ m$ に平行な補助線をひくと、$\u0007ngle x$ が $60^\\circ$ と $50^\\circ$ の錯角に分かれるよ。</p>",
           "answer_html": "<p><strong>$110^\\circ$</strong></p>"
+        },
+        "scene-app": {
+          "problem_html": "<p>アプリ（準備中）</p>",
+          "hint_html": "<p>ヒントは準備中です。</p>",
+          "answer_html": "<p>解説は準備中です。</p>"
         }
       }
     }

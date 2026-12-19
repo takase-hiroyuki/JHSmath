@@ -36,6 +36,11 @@
           "problem_html": "<p><strong>【練習】</strong> (1) 1辺が $3\\text{cm}$ の正方形の対角線の長さを求めよう。 (2) 1辺が $4\\text{cm}$ の正三角形の高さを求めよう。</p>",
           "hint_html": "<p>(1) $45^\\circ, 45^\\circ, 90^\\circ$ の辺の比 $1:1:\\sqrt{2}$ を使う。 (2) 頂点から底辺に垂線をひくと $30^\\circ, 60^\\circ, 90^\\circ$ の直角三角形ができる。</p>",
           "answer_html": "<p>(1) <strong>$3\\sqrt{2}\\text{cm}$</strong> (2) 底辺の半分が $2\\text{cm}$ なので高さは <strong>$2\\sqrt{3}\\text{cm}$</strong></p>"
+        },
+        "scene-app": {
+          "problem_html": "<p>アプリ（準備中）</p>",
+          "hint_html": "<p>ヒントは準備中です。</p>",
+          "answer_html": "<p>解説は準備中です。</p>"
         }
       }
     },
@@ -53,6 +58,11 @@
           "problem_html": "<p><strong>【練習】</strong> (1) 2点 $\\mathrm{A}(5, 4),\\ \\mathrm{B}(-1, -3)$ の間の距離を求めよう。 (2) 半径が $7\\text{cm}$ の円 $\\mathrm{O}$ で、中心 $\\mathrm{O}$ からの距離が $2\\text{cm}$ である弦 $\\mathrm{AB}$ の長さを求めよう。</p>",
           "hint_html": "<p>(1) 横の差は $5-(-1)=6$、縦の差は $4-(-3)=7$。 (2) 垂線の足を $\\mathrm{H}$ とすると $\\triangle\\mathrm{OAH}$ で $\\mathrm{AH}$ を求め、2倍しよう。</p>",
           "answer_html": "<p>(1) $\\sqrt{6^2+7^2}=$ <strong>$\\sqrt{85}$</strong> (2) $\\mathrm{AH}=\\sqrt{7^2-2^2}=3\\sqrt{5}$ より $\\mathrm{AB}=$ <strong>$6\\sqrt{5}\\text{cm}$</strong></p>"
+        },
+        "scene-app": {
+          "problem_html": "<p>アプリ（準備中）</p>",
+          "hint_html": "<p>ヒントは準備中です。</p>",
+          "answer_html": "<p>解説は準備中です。</p>"
         }
       }
     },
@@ -70,6 +80,11 @@
           "problem_html": "<p><strong>【練習】</strong> (1) $\\mathrm{GH}=2\\text{cm},\\ \\mathrm{FG}=4\\text{cm},\\ \\mathrm{BF}=3\\text{cm}$ の直方体の対角線 $\\mathrm{BH}$ の長さを求めよう。 (2) 底面の半径が $3\\text{cm}$、母線の長さが $5\\text{cm}$ の円錐の体積を求めよう。</p>",
           "hint_html": "<p>(1) $\\sqrt{4^2+2^2+3^2}$ を計算しよう。 (2) 高さ $h=\\sqrt{5^2-3^2}=4\\text{cm}$ を求めてから $\\frac{1}{3}\\pi r^2 h$ に代入しよう。</p>",
           "answer_html": "<p>(1) <strong>$\\sqrt{29}\\text{cm}$</strong> (2) $\\frac{1}{3}\\times\\pi\\times 3^2\\times 4=$ <strong>$12\\pi\\text{cm}^3$</strong></p>"
+        },
+        "scene-app": {
+          "problem_html": "<p>アプリ（準備中）</p>",
+          "hint_html": "<p>ヒントは準備中です。</p>",
+          "answer_html": "<p>解説は準備中です。</p>"
         }
       }
     }

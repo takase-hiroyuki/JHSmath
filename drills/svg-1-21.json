@@ -21,6 +21,11 @@
           "problem_html": "<p><strong>【練習】</strong> $\\triangle ABC$ を平行移動させて $\\triangle A'B'C'$ に重ね合わせるとき、次の空らんにあてはまる記号や関係を入れなさい。</p><p>(1) 線分 $AA'$ と線分 $BB'$ は平行である $\\rightarrow$ $AA'$（ ① ）$BB'$</p><p>(2) 線分 $AA'$ と線分 $CC'$ の長さは等しい $\\rightarrow$ $AA'$（ ② ）$CC'$</p>",
           "hint_html": "<p>平行を表す記号と、長さが等しいことを表す記号を思い出そう。</p>",
           "answer_html": "<p>(1) ① <strong>$//$</strong> (2) ② <strong>$=$</strong></p>"
+        },
+        "scene-app": {
+          "problem_html": "<p>アプリ（準備中）</p>",
+          "hint_html": "<p>ヒントは準備中です。</p>",
+          "answer_html": "<p>解説は準備中です。</p>"
         }
       }
     },
@@ -38,6 +43,11 @@
           "problem_html": "<p><strong>【練習】</strong> 方眼紙上で、頂点 $A(1,\\ 2)$、$B(0,\\ 0)$、$C(3,\\ 0)$ の $\\triangle ABC$ を、頂点 $A$ が点 $A'(5,\\ 4)$ に移るように平行移動させました。移動後の頂点 $B'$、$C'$ の座標を求めなさい。</p>",
           "hint_html": "<p>$A(1,\\ 2) \\rightarrow A'(5,\\ 4)$ より、右へ $4$、上へ $2$ だけ平行移動しているね。</p>",
           "answer_html": "<p><strong>$B'(4,\\ 2)$</strong>、<strong>$C'(7,\\ 2)$</strong></p>"
+        },
+        "scene-app": {
+          "problem_html": "<p>アプリ（準備中）</p>",
+          "hint_html": "<p>ヒントは準備中です。</p>",
+          "answer_html": "<p>解説は準備中です。</p>"
         }
       }
     }

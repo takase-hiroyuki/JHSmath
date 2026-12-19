@@ -21,6 +21,11 @@
           "problem_html": "<p><strong>【練習】</strong> $\\triangle ABC$ を、直線 $l$ を対称の軸として対称移動させた図形を $\\triangle A'B'C'$ とし、線分 $AA'$ と直線 $l$ の交点を $M$ とします。</p><p>(1) 線分 $AA'$ と直線 $l$ が垂直であることを、記号を使って表しなさい。</p><p>(2) 点 $M$ が線分 $AA'$ の中点であるとき、$AM=4\\text{cm}$ ならば $AA'$ の長さは何 $\\text{cm}$ ですか。</p>",
           "hint_html": "<p>(1) 垂直を表す記号は $\\perp$ だよ。(2) $M$ は真ん中の点なので $AA' = 2\\times AM$ だね。</p>",
           "answer_html": "<p>(1) <strong>$AA'\\perp l$</strong>（または $l\\perp AA'$） (2) <strong>$8\\text{cm}$</strong></p>"
+        },
+        "scene-app": {
+          "problem_html": "<p>アプリ（準備中）</p>",
+          "hint_html": "<p>ヒントは準備中です。</p>",
+          "answer_html": "<p>解説は準備中です。</p>"
         }
       }
     },
@@ -38,6 +43,11 @@
           "problem_html": "<p><strong>【練習】</strong> 次の問いに答えなさい。</p><p>(1) 頂点 $A(0,\\ 3)$、$B(0,\\ 0)$、$C(4,\\ 0)$ の直角三角形 $\\triangle ABC$ を、$y$ 軸を対称の軸として対称移動させました。移動後の頂点 $C'$ の座標を求めなさい。</p><p>(2) 二等辺三角形 $ABC$（$AB=AC$）を対称移動させて自分自身に重ねるとき、対称の軸となる直線はどんな線ですか。</p>",
           "hint_html": "<p>(1) $y$ 軸を折り目にして折り返すと、$C(4,\\ 0)$ は左側に移るね。</p>",
           "answer_html": "<p>(1) <strong>$C'(-4,\\ 0)$</strong> (2) <strong>$\\angle A$ の二等分線（または辺 $BC$ の垂直二等分線）</strong></p>"
+        },
+        "scene-app": {
+          "problem_html": "<p>アプリ（準備中）</p>",
+          "hint_html": "<p>ヒントは準備中です。</p>",
+          "answer_html": "<p>解説は準備中です。</p>"
         }
       }
     }

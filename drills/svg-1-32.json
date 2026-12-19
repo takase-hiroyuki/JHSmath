@@ -21,6 +21,11 @@
           "problem_html": "<p><strong>【練習】</strong> 直方体 $ABCD-EFGH$（上の面が $ABCD$、下の面が $EFGH$）について、次の問いに答えなさい。</p><p>(1) 辺 $AE$ と平行な辺をすべて答えなさい。</p><p>(2) 辺 $AE$ とねじれの位置にある辺をすべて答えなさい。</p>",
           "hint_html": "<p>(2) 辺 $AE$ と交わる $4$ 辺（$AB, AD, EF, EH$）と平行な $3$ 辺を除いた残りの $4$ 辺を答えよう。</p>",
           "answer_html": "<p>(1) <strong>辺 $BF$、辺 $CG$、辺 $DH$</strong> (2) <strong>辺 $BC$、辺 $CD$、辺 $FG$、辺 $GH$</strong></p>"
+        },
+        "scene-app": {
+          "problem_html": "<p>アプリ（準備中）</p>",
+          "hint_html": "<p>ヒントは準備中です。</p>",
+          "answer_html": "<p>解説は準備中です。</p>"
         }
       }
     },
@@ -38,6 +43,11 @@
           "problem_html": "<p><strong>【練習】</strong> 長方形の紙を半分に折って机の面 $P$ に立てたとき、折り目の直線 $EF$ が底辺の直線 $FB$ と直線 $FC$ の両方に垂直になっています。</p><p>(1) 直線 $EF$ は平面 $P$ とどんな関係にありますか。</p><p>(2) 直線 $EF$ を含む面 $ABFE$ と平面 $P$ のつくる角は何度ですか。</p>",
           "hint_html": "<p>(1) 交点 $F$ を通る平面 $P$ 上の異なる2直線 $FB,\\ FC$ に垂直だね。</p>",
           "answer_html": "<p>(1) <strong>垂直である（$EF\\perp P$）</strong> (2) <strong>$90^\\circ$（垂直）</strong></p>"
+        },
+        "scene-app": {
+          "problem_html": "<p>アプリ（準備中）</p>",
+          "hint_html": "<p>ヒントは準備中です。</p>",
+          "answer_html": "<p>解説は準備中です。</p>"
         }
       }
     },
@@ -55,6 +65,11 @@
           "problem_html": "<p><strong>【練習】</strong> 次の空らんにあてはまることばを答えなさい。</p><p>(1) 点 $A$ から平面 $P$ にひいた垂線と $P$ との交点を $H$ とするとき、線分 $AH$ の長さを、点 $A$ と平面 $P$ との（ ① ）という。</p><p>(2) 角錐や円錐では、底面とそれに対する（ ② ）との距離が、その立体の高さである。</p>",
           "hint_html": "<p>どちらも「垂直に測った最短の長さ」を表すことばが入るよ。</p>",
           "answer_html": "<p>① <strong>距離</strong> ② <strong>頂点</strong></p>"
+        },
+        "scene-app": {
+          "problem_html": "<p>アプリ（準備中）</p>",
+          "hint_html": "<p>ヒントは準備中です。</p>",
+          "answer_html": "<p>解説は準備中です。</p>"
         }
       }
     }

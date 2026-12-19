@@ -21,6 +21,11 @@
           "problem_html": "<p><strong>【練習】</strong> $\\triangle ABC$ を、点 $O$ を中心として反時計回りに $60^\\circ$ だけ回転移動させた図形を $\\triangle A'B'C'$ とするとき、次の問いに答えなさい。</p><p>(1) 線分 $OA$ と長さが等しい線分はどれですか。</p><p>(2) $\\angle AOA'$ と $\\angle BOB'$ の大きさはそれぞれ何度ですか。</p><p>(3) 点 $A$ が動いたあとは、どんな図形になりますか。</p>",
           "hint_html": "<p>(3) 中心が $O$ で、中心角が $60^\\circ$ の円の一部だね。</p>",
           "answer_html": "<p>(1) <strong>線分 $OA'$</strong> (2) <strong>ともに $60^\\circ$</strong> (3) <strong>点 $O$ を中心とする半径 $OA$ の円周の一部（中心角 $60^\\circ$ の弧）</strong></p>"
+        },
+        "scene-app": {
+          "problem_html": "<p>アプリ（準備中）</p>",
+          "hint_html": "<p>ヒントは準備中です。</p>",
+          "answer_html": "<p>解説は準備中です。</p>"
         }
       }
     }

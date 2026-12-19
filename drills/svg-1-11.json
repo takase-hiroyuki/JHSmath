@@ -43,6 +43,11 @@
           "problem_html": "<p><strong>【練習】</strong> 次の計算をしなさい。</p><p>(1) $-9a+6a$  (2) $5y-y$  (3) $8x+6-3x-3$  (4) $a+5-7a-5$</p>",
           "hint_html": "<p>(4) $a-7a = -6a$、$+5-5 = 0$ になるよ。</p>",
           "answer_html": "<p>(1) <strong>$-3a$</strong> (2) <strong>$4y$</strong> (3) <strong>$5x+3$</strong> (4) <strong>$-6a$</strong></p>"
+        },
+        "scene-app": {
+          "problem_html": "<p>アプリ（準備中）</p>",
+          "hint_html": "<p>ヒントは準備中です。</p>",
+          "answer_html": "<p>解説は準備中です。</p>"
         }
       }
     },
@@ -60,6 +65,11 @@
           "problem_html": "<p><strong>【練習】</strong> 次の計算をしなさい。</p><p>(1) $(5x-9)+(x-9)$  (2) $(6x-3)-(4x+5)$  (3) $(5a-4)-(4-3a)$</p>",
           "hint_html": "<p>(2) $-4x-5$ に、(3) $-4+3a$ に符号を変えてかっこを外そう。</p>",
           "answer_html": "<p>(1) <strong>$6x-18$</strong> (2) <strong>$2x-8$</strong> (3) <strong>$8a-8$</strong></p>"
+        },
+        "scene-app": {
+          "problem_html": "<p>アプリ（準備中）</p>",
+          "hint_html": "<p>ヒントは準備中です。</p>",
+          "answer_html": "<p>解説は準備中です。</p>"
         }
       }
     },
@@ -77,6 +87,11 @@
           "problem_html": "<p><strong>【練習】</strong> 次の計算をしなさい。</p><p>(1) $4x\\div\\dfrac{2}{3}$  (2) $(2x-5)\\times(-3)$  (3) $-(6a-9)$  (4) $(16a-8)\\div(-8)$</p>",
           "hint_html": "<p>(1) $4x\\times\\dfrac{3}{2}$ に、(4) $(16a-8)\\times\\left(-\\dfrac{1}{8}\\right)$ になおそう。</p>",
           "answer_html": "<p>(1) <strong>$6x$</strong> (2) <strong>$-6x+15$</strong> (3) <strong>$-6a+9$</strong> (4) <strong>$-2a+1$</strong></p>"
+        },
+        "scene-app": {
+          "problem_html": "<p>アプリ（準備中）</p>",
+          "hint_html": "<p>ヒントは準備中です。</p>",
+          "answer_html": "<p>解説は準備中です。</p>"
         }
       }
     },
@@ -94,6 +109,11 @@
           "problem_html": "<p><strong>【練習】</strong> 次の計算をしなさい。</p><p>(1) $\\dfrac{2x+3}{5}\\times 10$  (2) $\\dfrac{5a-3}{3}\\times(-15)$  (3) $6(x+2)-5(2x-3)$</p>",
           "hint_html": "<p>(1) $(2x+3)\\times 2$、(2) $(5a-3)\\times(-5)$ になるよ。</p>",
           "answer_html": "<p>(1) <strong>$4x+6$</strong> (2) <strong>$-25a+15$</strong> (3) $6x+12-10x+15=$ <strong>$-4x+27$</strong></p>"
+        },
+        "scene-app": {
+          "problem_html": "<p>アプリ（準備中）</p>",
+          "hint_html": "<p>ヒントは準備中です。</p>",
+          "answer_html": "<p>解説は準備中です。</p>"
         }
       }
     },
@@ -111,6 +131,11 @@
           "problem_html": "<p><strong>【練習】</strong> 次の計算をしなさい。</p><p>(1) $x-6-2x+8$  (2) $(15x+9)\\div(-3)$  (3) $2(a-1)-3(a+4)$</p>",
           "hint_html": "<p>(3) $2a-2-3a-12$ になるね。</p>",
           "answer_html": "<p>(1) <strong>$-x+2$</strong> (2) <strong>$-5x-3$</strong> (3) <strong>$-a-14$</strong></p>"
+        },
+        "scene-app": {
+          "problem_html": "<p>アプリ（準備中）</p>",
+          "hint_html": "<p>ヒントは準備中です。</p>",
+          "answer_html": "<p>解説は準備中です。</p>"
         }
       }
     }

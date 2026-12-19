@@ -36,6 +36,11 @@
           "problem_html": "<p><strong>【練習】</strong> 縦 $4\\text{cm}$、横 $5\\text{cm}$、高さ $3\\text{cm}$ の直方体 $\\mathrm{ABCD\text{-}EFGH}$ で、面 $\\mathrm{BCGF}$ と面 $\\mathrm{CDHG}$ を辺 $\\mathrm{CG}$ を折り目としてひらいた展開図上で、点 $\\mathrm{B}$ から点 $\\mathrm{H}$ までの直線距離を求めよう。</p>",
           "hint_html": "<p>面 $\\mathrm{BCGF}$ の横は $5\\text{cm}$、面 $\\mathrm{CDHG}$ の横は $4\\text{cm}$、高さは $3\\text{cm}$ になるね。</p>",
           "answer_html": "<p><strong>答え：</strong> $\\sqrt{(5+4)^2+3^2}=\\sqrt{81+9}=$ <strong>$\\sqrt{90}=3\\sqrt{10}\\text{cm}$</strong></p>"
+        },
+        "scene-app": {
+          "problem_html": "<p>アプリ（準備中）</p>",
+          "hint_html": "<p>ヒントは準備中です。</p>",
+          "answer_html": "<p>解説は準備中です。</p>"
         }
       }
     },
@@ -53,6 +58,11 @@
           "problem_html": "<p><strong>【練習】</strong> 縦 $4\\text{cm}$、横 $8\\text{cm}$ の長方形 $\\mathrm{ABCD}$ を対角線 $\\mathrm{BD}$ を折り目として折り返し、辺 $\\mathrm{AD}$ との交点を $\\mathrm{F}$ とする。$\\mathrm{AF}=x\\text{cm}$ として $\\mathrm{BF}$ を $x$ で表し、$\\mathrm{AF}$ と $\\mathrm{BF}$ の長さを求めよう。</p>",
           "hint_html": "<p>$\\mathrm{FD}=8-x$、$\\mathrm{BF}=\\mathrm{FD}=8-x$ となり、直角三角形 $\\triangle\\mathrm{ABF}$ で $4^2+x^2=(8-x)^2$ が成り立つよ。</p>",
           "answer_html": "<p><strong>答え：</strong> $\\mathrm{BF}=(8-x)\\text{cm}$、$16+x^2=64-16x+x^2 \\implies 16x=48 \\implies x=3$ より <strong>$\\mathrm{AF}=3\\text{cm},\\ \\mathrm{BF}=5\\text{cm}$</strong></p>"
+        },
+        "scene-app": {
+          "problem_html": "<p>アプリ（準備中）</p>",
+          "hint_html": "<p>ヒントは準備中です。</p>",
+          "answer_html": "<p>解説は準備中です。</p>"
         }
       }
     },
@@ -70,6 +80,11 @@
           "problem_html": "<p><strong>【基本の問題】</strong> 次の(1)、(2)を求めよう。</p><p>(1) 1辺が $10\\text{cm}$ の正方形の対角線の長さ (2) 縦 $3\\text{cm}$、横 $4\\text{cm}$、高さ $12\\text{cm}$ の直方体の対角線の長さ</p>",
           "hint_html": "<p>(1) $10\\times\\sqrt{2}$。 (2) $\\sqrt{3^2+4^2+12^2}$ を計算しよう。</p>",
           "answer_html": "<p>(1) <strong>$10\\sqrt{2}\\text{cm}$</strong> (2) $\\sqrt{9+16+144}=\\sqrt{169}=$ <strong>$13\\text{cm}$</strong></p>"
+        },
+        "scene-app": {
+          "problem_html": "<p>アプリ（準備中）</p>",
+          "hint_html": "<p>ヒントは準備中です。</p>",
+          "answer_html": "<p>解説は準備中です。</p>"
         }
       }
     },
@@ -87,6 +102,11 @@
           "problem_html": "<p><strong>【章の問題 A】</strong> (1) 3辺の長さが $1.5\\text{cm},\\ 2\\text{cm},\\ 2.5\\text{cm}$ の三角形は直角三角形か調べよう。 (2) 関数 $y=2x^2$ のグラフ上の点 $\\mathrm{A}, \\mathrm{B}$ の $x$ 座標がそれぞれ $-1$ と $2$ のとき、線分 $\\mathrm{AB}$ の長さを求めよう。</p>",
           "hint_html": "<p>(1) $1.5^2+2^2$ と $2.5^2$ を比べよう。 (2) $\\mathrm{A}(-1, 2),\\ \\mathrm{B}(2, 8)$ の座標の差を求めよう。</p>",
           "answer_html": "<p>(1) $2.25+4=6.25=2.5^2$ より <strong>直角三角形である</strong> (2) $\\sqrt{3^2+6^2}=\\sqrt{45}=$ <strong>$3\\sqrt{5}$</strong></p>"
+        },
+        "scene-app": {
+          "problem_html": "<p>アプリ（準備中）</p>",
+          "hint_html": "<p>ヒントは準備中です。</p>",
+          "answer_html": "<p>解説は準備中です。</p>"
         }
       }
     }

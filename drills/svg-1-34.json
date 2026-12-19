@@ -21,6 +21,11 @@
           "problem_html": "<p><strong>【練習】</strong> 底面の半径が $4\\text{cm}$、母線の長さが $8\\text{cm}$ の円錐の展開図について、次の問いに答えなさい。</p><p>(1) 側面になるおうぎ形の半径と弧の長さを求めなさい。</p><p>(2) 側面になるおうぎ形の中心角は何度ですか。</p>",
           "hint_html": "<p>(1) おうぎ形の半径は母線と同じ $8\\text{cm}$、弧の長さは半径 $4\\text{cm}$ の円周と同じだね。</p>",
           "answer_html": "<p>(1) 半径：<strong>$8\\text{cm}$</strong>、弧の長さ：<strong>$8\\pi\\text{cm}$</strong> (2) $360^\\circ\\times\\dfrac{4}{8} =$ <strong>$180^\\circ$</strong></p>"
+        },
+        "scene-app": {
+          "problem_html": "<p>アプリ（準備中）</p>",
+          "hint_html": "<p>ヒントは準備中です。</p>",
+          "answer_html": "<p>解説は準備中です。</p>"
         }
       }
     },
@@ -38,6 +43,11 @@
           "problem_html": "<p><strong>【練習】</strong> 次の立体の体積を求めなさい。</p><p>(1) 底面が縦 $3\\text{cm}$、横 $4\\text{cm}$ の長方形で、高さが $8\\text{cm}$ の四角柱</p><p>(2) 底面の半径が $5\\text{cm}$、高さが $10\\text{cm}$ の円柱</p>",
           "hint_html": "<p>(2) 円柱の底面積は $\\pi\\times 5^2 = 25\\pi\\text{cm}^2$ だね。</p>",
           "answer_html": "<p>(1) $(3\\times 4)\\times 8 =$ <strong>$96\\text{cm}^3$</strong> (2) $25\\pi\\times 10 =$ <strong>$250\\pi\\text{cm}^3$</strong></p>"
+        },
+        "scene-app": {
+          "problem_html": "<p>アプリ（準備中）</p>",
+          "hint_html": "<p>ヒントは準備中です。</p>",
+          "answer_html": "<p>解説は準備中です。</p>"
         }
       }
     },
@@ -55,6 +65,11 @@
           "problem_html": "<p><strong>【練習】</strong> 次の立体の体積を求めなさい。</p><p>(1) 底面が $1$ 辺 $4\\text{cm}$ の正方形で、高さが $7\\text{cm}$ の正四角錐</p><p>(2) 底面の半径が $5\\text{cm}$、高さが $9\\text{cm}$ の円錐</p>",
           "hint_html": "<p>(1) $\\dfrac{1}{3}\\times (4\\times 4)\\times 7$ を計算しよう。</p>",
           "answer_html": "<p>(1) <strong>$\\dfrac{112}{3}\\text{cm}^3$</strong> (2) <strong>$75\\pi\\text{cm}^3$</strong></p>"
+        },
+        "scene-app": {
+          "problem_html": "<p>アプリ（準備中）</p>",
+          "hint_html": "<p>ヒントは準備中です。</p>",
+          "answer_html": "<p>解説は準備中です。</p>"
         }
       }
     },
@@ -72,6 +87,11 @@
           "problem_html": "<p><strong>【練習】</strong> 次の立体の表面積を求めなさい。</p><p>(1) 底面が $1$ 辺 $4\\text{m}$ の正方形で、側面の二等辺三角形の高さが $2.8\\text{m}$ の正四角錐</p><p>(2) 底面の半径が $4\\text{cm}$、高さが $6\\text{cm}$ の円柱</p>",
           "hint_html": "<p>(1) 側面は底辺 $4\\text{m}$・高さ $2.8\\text{m}$ の三角形が $4$ 枚あるよ。(2) 底面は $2$ つあることに注意しよう。</p>",
           "answer_html": "<p>(1) $(4\\times 2.8\\div 2)\\times 4 + 4\\times 4 = 22.4 + 16 =$ <strong>$38.4\\text{m}^2$</strong> (2) $6\\times 8\\pi + 16\\pi\\times 2 =$ <strong>$80\\pi\\text{cm}^2$</strong></p>"
+        },
+        "scene-app": {
+          "problem_html": "<p>アプリ（準備中）</p>",
+          "hint_html": "<p>ヒントは準備中です。</p>",
+          "answer_html": "<p>解説は準備中です。</p>"
         }
       }
     },
@@ -89,6 +109,11 @@
           "problem_html": "<p><strong>【練習】</strong> 底面の半径が $3\\text{cm}$、母線の長さが $9\\text{cm}$ の円錐について、次の問いに答えなさい。</p><p>(1) 側面積を求めなさい。</p><p>(2) 表面積を求めなさい。</p>",
           "hint_html": "<p>(1) 展開図のおうぎ形の割合は $\\dfrac{3}{9} = \\dfrac{1}{3}$ になるね。</p>",
           "answer_html": "<p>(1) $\\pi\\times 9^2\\times\\dfrac{1}{3} =$ <strong>$27\\pi\\text{cm}^2$</strong> (2) $27\\pi + \\pi\\times 3^2 =$ <strong>$36\\pi\\text{cm}^2$</strong></p>"
+        },
+        "scene-app": {
+          "problem_html": "<p>アプリ（準備中）</p>",
+          "hint_html": "<p>ヒントは準備中です。</p>",
+          "answer_html": "<p>解説は準備中です。</p>"
         }
       }
     },
@@ -106,6 +131,11 @@
           "problem_html": "<p><strong>【練習】</strong> 次の問いに答えなさい。</p><p>(1) 半径が $3\\text{cm}$ の球の体積と表面積を求めなさい。</p><p>(2) 半径が $6\\text{cm}$、中心角が $90^\\circ$ のおうぎ形（四分円）を、半径を軸として $1$ 回転させてできる半球の体積と表面積を求めなさい。</p>",
           "hint_html": "<p>(2) 半球の表面積は「球の表面積の半分 $+$ 底面の円の面積」だよ。</p>",
           "answer_html": "<p>(1) 体積：<strong>$36\\pi\\text{cm}^3$</strong>、表面積：<strong>$36\\pi\\text{cm}^2$</strong></p><p>(2) 体積：<strong>$144\\pi\\text{cm}^3$</strong>、表面積：$72\\pi + 36\\pi =$ <strong>$108\\pi\\text{cm}^2$</strong></p>"
+        },
+        "scene-app": {
+          "problem_html": "<p>アプリ（準備中）</p>",
+          "hint_html": "<p>ヒントは準備中です。</p>",
+          "answer_html": "<p>解説は準備中です。</p>"
         }
       }
     }

@@ -21,6 +21,11 @@
           "problem_html": "<p><strong>【練習】</strong> 次の問いに答えなさい。</p><p>(1) 方程式 $3x-4y=12$ を $y$ について解き、そのグラフの傾きと切片を答えなさい。</p><p>(2) 方程式 $2x-3y=-12$ のグラフと、$x$ 軸、$y$ 軸との交点の座標をそれぞれ求めなさい。</p><p>(3) 方程式 $-3y+3=0$ と $2x=-4$ のグラフは、それぞれどちらの軸に平行な直線ですか。</p>",
           "hint_html": "<p>(2) $x$ 軸との交点は $y=0$ を、$y$ 軸との交点は $x=0$ を代入しよう。</p>",
           "answer_html": "<p>(1) $y = \\dfrac{3}{4}x - 3$（傾き：<strong>$\\dfrac{3}{4}$</strong>、切片：<strong>$-3$</strong>）</p><p>(2) $x$ 軸との交点：<strong>$(-6,\\ 0)$</strong>、$y$ 軸との交点：<strong>$(0,\\ 4)$</strong></p><p>(3) $-3y+3=0$（$y=1$）：<strong>$x$ 軸に平行</strong> ／ $2x=-4$（$x=-2$）：<strong>$y$ 軸に平行</strong></p>"
+        },
+        "scene-app": {
+          "problem_html": "<p>アプリ（準備中）</p>",
+          "hint_html": "<p>ヒントは準備中です。</p>",
+          "answer_html": "<p>解説は準備中です。</p>"
         }
       }
     },
@@ -38,6 +43,11 @@
           "problem_html": "<p><strong>【練習】</strong> 次の問いに答えなさい。</p><p>(1) 連立方程式 $\\begin{cases} 2x+y=1 \\\\ x-y=-4 \\end{cases}$ の解（2直線の交点の座標）を求めなさい。</p><p>(2) 直線 $y=2x-3$ が $x$ 軸と交わる点 $A$ の座標を求めなさい。</p><p>(3) 連立方程式 $\\begin{cases} x-2y=4 \\\\ -3x+6y=6 \\end{cases}$ に解がない理由を、グラフの特徴から説明しなさい。</p>",
           "hint_html": "<p>(3) どちらも $y=\\dots$ の形に直して傾きを比べてみよう。</p>",
           "answer_html": "<p>(1) $x=-1,\\ y=3$（交点 <strong>$(-1,\\ 3)$</strong>） (2) <strong>$\\left(\\dfrac{3}{2},\\ 0\\right)$</strong></p><p>(3) <strong>$2$ つの直線がともに傾き $\\dfrac{1}{2}$ で平行になり、交点をもたないため。</strong></p>"
+        },
+        "scene-app": {
+          "problem_html": "<p>アプリ（準備中）</p>",
+          "hint_html": "<p>ヒントは準備中です。</p>",
+          "answer_html": "<p>解説は準備中です。</p>"
         }
       }
     },
@@ -77,6 +87,11 @@
           "problem_html": "<p><strong>【練習】</strong> 縦 $3\\text{cm}$、横 $4\\text{cm}$ の長方形 $ABCD$ で、点 $P$ は $A$ を出発して辺上を $B,\\ C$ を通って $D$ まで動きます。$P$ が $A$ から $x\\text{cm}$ 動いたときの $\\triangle APD$ の面積を $y\\text{cm}^2$ とするとき、次の変域ごとに $y$ を $x$ の式で表しなさい。</p><p>(1) 点 $P$ が辺 $AB$ 上にあるとき（$0 \\le x \\le 3$）</p><p>(2) 点 $P$ が辺 $BC$ 上にあるとき（$3 \\le x \\le 7$）</p><p>(3) 点 $P$ が辺 $CD$ 上にあるとき（$7 \\le x \\le 10$）</p>",
           "hint_html": "<p>(3) 底辺は $AD=4\\text{cm}$、高さは $PD = 10-x\\text{cm}$ だよ。</p>",
           "answer_html": "<p>(1) <strong>$y = 2x$</strong> (2) <strong>$y = 6$</strong> (3) <strong>$y = -2x + 20$</strong></p>"
+        },
+        "scene-app": {
+          "problem_html": "<p>アプリ（準備中）</p>",
+          "hint_html": "<p>ヒントは準備中です。</p>",
+          "answer_html": "<p>解説は準備中です。</p>"
         }
       }
     },
@@ -94,6 +109,11 @@
           "problem_html": "<p><strong>【練習】</strong> 次の問いに答えなさい。</p><p>(1) 1次関数 $y=-3x+5$ で、$x$ の変域が $-3 \\le x \\le 2$ のときの $y$ の変域を求めなさい。</p><p>(2) グラフが直線 $y=-3x-5$ に平行で、点 $(-1,\\ 5)$ を通る1次関数の式を求めなさい。</p><p>(3) 2つの直線 $y=-2x+5$ と $y=x-1$ の交点の座標を求めなさい。</p>",
           "hint_html": "<p>(3) $-2x+5 = x-1$ を解いて $x$ 座標を先に求めよう。</p>",
           "answer_html": "<p>(1) <strong>$-1 \\le y \\le 14$</strong> (2) <strong>$y = -3x + 2$</strong> (3) <strong>$(2,\\ 1)$</strong></p>"
+        },
+        "scene-app": {
+          "problem_html": "<p>アプリ（準備中）</p>",
+          "hint_html": "<p>ヒントは準備中です。</p>",
+          "answer_html": "<p>解説は準備中です。</p>"
         }
       }
     }

@@ -21,6 +21,11 @@
           "problem_html": "<p><strong>【練習】</strong> 次の計算をしなさい。</p><p>(1) $8x\\times(-4y)$  (2) $ab\\times 4ab^2$  (3) $(-4m)^2$  (4) $(-a)^3\\times 2b$</p>",
           "hint_html": "<p>(4) $(-a)^3 = (-a)\\times(-a)\\times(-a) = -a^3$ になるよ。</p>",
           "answer_html": "<p>(1) <strong>$-32xy$</strong> (2) <strong>$4a^2b^3$</strong> (3) <strong>$16m^2$</strong> (4) <strong>$-2a^3b$</strong></p>"
+        },
+        "scene-app": {
+          "problem_html": "<p>アプリ（準備中）</p>",
+          "hint_html": "<p>ヒントは準備中です。</p>",
+          "answer_html": "<p>解説は準備中です。</p>"
         }
       }
     },
@@ -38,6 +43,11 @@
           "problem_html": "<p><strong>【練習】</strong> 次の問いに答えなさい。</p><p>(1) $\\dfrac{1}{2}a^2b\\div\\dfrac{2}{3}a$ を計算しなさい。</p><p>(2) $6a^3b\\div 2a^2\\times 3b$ を計算しなさい。</p><p>(3) $a=-2,\\ b=\\dfrac{1}{3}$ のとき、$12ab^2\\div 2ab$ の値を求めなさい。</p>",
           "hint_html": "<p>(3) 先に $12ab^2\\div 2ab$ を計算すると $6b$ になるよ。そこに $b=\\dfrac{1}{3}$ を代入しよう。</p>",
           "answer_html": "<p>(1) <strong>$\\dfrac{3}{4}ab$</strong> (2) <strong>$9ab^2$</strong> (3) $6\\times\\dfrac{1}{3} =$ <strong>$2$</strong></p>"
+        },
+        "scene-app": {
+          "problem_html": "<p>アプリ（準備中）</p>",
+          "hint_html": "<p>ヒントは準備中です。</p>",
+          "answer_html": "<p>解説は準備中です。</p>"
         }
       }
     },
@@ -55,6 +65,11 @@
           "problem_html": "<p><strong>【練習】</strong> 「$5$ つの続いた整数の和は $5$ の倍数になる」ことを説明するとき、次の空らんにあてはまる式やことばを答えなさい。</p><p>もっとも小さい整数を $n$ とすると、$5$ つの続いた整数は $n,\\ n+1,\\ n+2,\\ n+3,\\ n+4$ と表される。</p><p>それらの和は $n+(n+1)+(n+2)+(n+3)+(n+4) = 5n+10 =$（ ① ）。</p><p>（ ② ）は整数だから、①は $5$ の倍数である。</p>",
           "hint_html": "<p>$5n+10$ を $5\\times(\\text{整数})$ の形に変形しよう。</p>",
           "answer_html": "<p>① <strong>$5(n+2)$</strong> ② <strong>$n+2$</strong></p>"
+        },
+        "scene-app": {
+          "problem_html": "<p>アプリ（準備中）</p>",
+          "hint_html": "<p>ヒントは準備中です。</p>",
+          "answer_html": "<p>解説は準備中です。</p>"
         }
       }
     },
@@ -72,6 +87,11 @@
           "problem_html": "<p><strong>【練習】</strong> 2けたの自然数と、その数の十の位の数字と一の位の数字を入れかえた数の<strong>差</strong>（大きいほうから小さいほうをひいた差）は、いつでも何の倍数になりますか。十の位を $x$、一の位を $y$（$x\\gt y$）として式を変形して答えなさい。</p>",
           "hint_html": "<p>$(10x+y)-(10y+x)$ を計算して、共通な数でくくろう。</p>",
           "answer_html": "<p>$(10x+y)-(10y+x) = 9x-9y = 9(x-y)$ より、いつでも <strong>$9$ の倍数</strong>になる。</p>"
+        },
+        "scene-app": {
+          "problem_html": "<p>アプリ（準備中）</p>",
+          "hint_html": "<p>ヒントは準備中です。</p>",
+          "answer_html": "<p>解説は準備中です。</p>"
         }
       }
     },
@@ -89,6 +109,11 @@
           "problem_html": "<p><strong>【練習】</strong> 直線部分の長さが $a\\text{m}$、半円部分の半径が $r\\text{m}$ で、レーンの幅が $x\\text{m}$ の陸上トラックがあります。</p><p>(1) 第1レーンと第2レーンの1周の長さの差を、文字を使った式で表しなさい。</p><p>(2) レーンの幅が $x=1.2\\text{m}$ のとき、第1レーンと第2レーンのスタート地点の差は何 $\\text{m}$ にすればよいですか（$\\pi$ を使って答えなさい）。</p>",
           "hint_html": "<p>(1) 第2レーンの半円の半径は $(r+x)\\text{m}$ になるね。</p>",
           "answer_html": "<p>(1) <strong>$2\\pi x\\text{m}$</strong> (2) $2\\pi\\times 1.2 =$ <strong>$2.4\\pi\\text{m}$</strong></p>"
+        },
+        "scene-app": {
+          "problem_html": "<p>アプリ（準備中）</p>",
+          "hint_html": "<p>ヒントは準備中です。</p>",
+          "answer_html": "<p>解説は準備中です。</p>"
         }
       }
     },
@@ -106,6 +131,11 @@
           "problem_html": "<p><strong>【練習】</strong> 次の等式を〔 〕の中の文字について解きなさい。</p><p>(1) $3x-6y=5$ 〔$x$〕  (2) $l=2(a+b)$ 〔$a$〕  (3) $V=\\dfrac{1}{3}a^2h$ 〔$h$〕</p>",
           "hint_html": "<p>(2) $2(a+b)=l$ と両辺を入れかえてから、かっこを外すか両辺を $2$ でわろう。</p>",
           "answer_html": "<p>(1) <strong>$x=\\dfrac{5+6y}{3}$</strong>（または $x=\\dfrac{5}{3}+2y$） (2) <strong>$a=\\dfrac{l-2b}{2}$</strong>（または $a=\\dfrac{l}{2}-b$） (3) <strong>$h=\\dfrac{3V}{a^2}$</strong></p>"
+        },
+        "scene-app": {
+          "problem_html": "<p>アプリ（準備中）</p>",
+          "hint_html": "<p>ヒントは準備中です。</p>",
+          "answer_html": "<p>解説は準備中です。</p>"
         }
       }
     },
@@ -123,6 +153,11 @@
           "problem_html": "<p><strong>【練習】</strong> 次の問いに答えなさい。</p><p>(1) $5x^2y\\div\\dfrac{x}{3}$ を計算しなさい。</p><p>(2) 等式 $m=\\dfrac{a+b}{2}$ を〔$a$〕について解きなさい。</p><p>(3) 「$3$ つの続いた偶数の和は $6$ の倍数になる」ことを説明するとき、整数 $n$ を使って $3$ つの続いた偶数を表し、その和を $6(\\text{整数})$ の形に変形しなさい。</p>",
           "hint_html": "<p>(2) まず両辺に $2$ をかけて分母をはらおう。</p>",
           "answer_html": "<p>(1) <strong>$15xy$</strong> (2) <strong>$a=2m-b$</strong> (3) 偶数を $2n,\\ 2n+2,\\ 2n+4$ とすると、和は <strong>$6(n+1)$</strong></p>"
+        },
+        "scene-app": {
+          "problem_html": "<p>アプリ（準備中）</p>",
+          "hint_html": "<p>ヒントは準備中です。</p>",
+          "answer_html": "<p>解説は準備中です。</p>"
         }
       }
     }

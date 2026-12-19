@@ -43,6 +43,11 @@
           "problem_html": "<p><strong>【練習】</strong> 次の計算をしなさい。</p><p>(1) $-(-5)$  (2) $(-5)\\times 17\\times(-2)$  (3) $(-4)\\times(-9)\\times 25$</p>",
           "hint_html": "<p>(2) $(-5)\\times(-2)=10$、(3) $(-4)\\times 25=-100$ を先に作ろう。</p>",
           "answer_html": "<p>(1) <strong>$5$</strong> (2) <strong>$170$</strong> (3) <strong>$900$</strong></p>"
+        },
+        "scene-app": {
+          "problem_html": "<p>アプリ（準備中）</p>",
+          "hint_html": "<p>ヒントは準備中です。</p>",
+          "answer_html": "<p>解説は準備中です。</p>"
         }
       }
     },
@@ -60,6 +65,11 @@
           "problem_html": "<p><strong>【練習】</strong> 次の計算をしなさい。</p><p>(1) $2\\times(-3)\\times 9$  (2) $(-2)\\times(-7)\\times 5\\times(-4)$  (3) $\\left(-\\dfrac{5}{3}\\right)\\times(-6)\\times\\left(-\\dfrac{2}{5}\\right)$</p>",
           "hint_html": "<p>(1) 負は1個（奇数）で $-$、(2)(3) 負は3個（奇数）で $-$ になるよ。</p>",
           "answer_html": "<p>(1) <strong>$-54$</strong> (2) <strong>$-280$</strong> (3) <strong>$-4$</strong></p>"
+        },
+        "scene-app": {
+          "problem_html": "<p>アプリ（準備中）</p>",
+          "hint_html": "<p>ヒントは準備中です。</p>",
+          "answer_html": "<p>解説は準備中です。</p>"
         }
       }
     },
@@ -77,6 +87,11 @@
           "problem_html": "<p><strong>【練習】</strong> 次の計算をしなさい。</p><p>(1) $(-2)^3$  (2) $-5^2$  (3) $(-3)\\times(-4)^2$  (4) $(-3)\\times(-4^2)$</p>",
           "hint_html": "<p>(3) $(-4)^2 = +16$、(4) $-4^2 = -16$ になることに注意しよう。</p>",
           "answer_html": "<p>(1) <strong>$-8$</strong> (2) <strong>$-25$</strong> (3) <strong>$-48$</strong> (4) <strong>$48$</strong></p>"
+        },
+        "scene-app": {
+          "problem_html": "<p>アプリ（準備中）</p>",
+          "hint_html": "<p>ヒントは準備中です。</p>",
+          "answer_html": "<p>解説は準備中です。</p>"
         }
       }
     },
@@ -94,6 +109,11 @@
           "problem_html": "<p><strong>【練習】</strong> 次の計算をしなさい。</p><p>(1) $(-32)\\div(-4)$  (2) $(+36)\\div(-6)$  (3) $0\\div(-7)$  (4) $(-96)\\div 8$</p>",
           "hint_html": "<p>(1) 同符号なので $+$、(2)(4) 異符号なので $-$ になるよ。</p>",
           "answer_html": "<p>(1) <strong>$8$</strong> (2) <strong>$-6$</strong> (3) <strong>$0$</strong> (4) <strong>$-12$</strong></p>"
+        },
+        "scene-app": {
+          "problem_html": "<p>アプリ（準備中）</p>",
+          "hint_html": "<p>ヒントは準備中です。</p>",
+          "answer_html": "<p>解説は準備中です。</p>"
         }
       }
     },
@@ -111,6 +131,11 @@
           "problem_html": "<p><strong>【練習】</strong> 次の問いに答えなさい。</p><p>(1) $-\\dfrac{15}{4}$ の逆数をいいなさい。 (2) $-6$ の逆数をいいなさい。</p><p>(3) $\\dfrac{9}{8}\\div\\left(-\\dfrac{3}{4}\\right)$ を計算しなさい。 (4) $6\\div\\left(-\\dfrac{3}{2}\\right)$ を計算しなさい。</p>",
           "hint_html": "<p>(2) $-6 = -\\dfrac{6}{1}$ と考えて分母・分子を入れかえよう。</p>",
           "answer_html": "<p>(1) <strong>$-\\dfrac{4}{15}$</strong> (2) <strong>$-\\dfrac{1}{6}$</strong> (3) <strong>$-\\dfrac{3}{2}$</strong> (4) <strong>$-4$</strong></p>"
+        },
+        "scene-app": {
+          "problem_html": "<p>アプリ（準備中）</p>",
+          "hint_html": "<p>ヒントは準備中です。</p>",
+          "answer_html": "<p>解説は準備中です。</p>"
         }
       }
     },
@@ -128,6 +153,11 @@
           "problem_html": "<p><strong>【練習】</strong> 次の計算をしなさい。</p><p>(1) $(-12)\\div\\dfrac{3}{4}\\times(-8)$  (2) $(-6)\\div 4\\times(-14)$  (3) $28\\div\\dfrac{7}{10}\\times(-2)$</p>",
           "hint_html": "<p>(3) $28\\times\\dfrac{10}{7}\\times(-2)$ になおしてから約分しよう。</p>",
           "answer_html": "<p>(1) <strong>$128$</strong> (2) <strong>$21$</strong> (3) <strong>$-80$</strong></p>"
+        },
+        "scene-app": {
+          "problem_html": "<p>アプリ（準備中）</p>",
+          "hint_html": "<p>ヒントは準備中です。</p>",
+          "answer_html": "<p>解説は準備中です。</p>"
         }
       }
     }

@@ -43,6 +43,11 @@
           "problem_html": "<p><strong>【練習】</strong> 次の(1)〜(3)で、$y$ を $x$ の式で表し、$y$ が $x$ の1次関数であるものをすべて選びなさい。</p><p>(1) $1\\text{m}$ あたり $25\\text{g}$ の針金 $1000\\text{g}$ から $x\\text{m}$ 使った残りの重さ $y\\text{g}$</p><p>(2) $1$ 辺が $x\\text{cm}$ の正方形の周の長さ $y\\text{cm}$</p><p>(3) 面積が $24\\text{cm}^2$ の長方形の縦が $x\\text{cm}$ のときの横の長さ $y\\text{cm}$</p>",
           "hint_html": "<p>それぞれ $y=\\dots$ の式を作ったあと、$y=ax+b$ の形になっているものを選ぼう。</p>",
           "answer_html": "<p>式：(1) $y=-25x+1000$ (2) $y=4x$ (3) $y=\\dfrac{24}{x}$</p><p>1次関数であるもの：<strong>(1)、(2)</strong></p>"
+        },
+        "scene-app": {
+          "problem_html": "<p>アプリ（準備中）</p>",
+          "hint_html": "<p>ヒントは準備中です。</p>",
+          "answer_html": "<p>解説は準備中です。</p>"
         }
       }
     },
@@ -60,6 +65,11 @@
           "problem_html": "<p><strong>【練習】</strong> 次の問いに答えなさい。</p><p>(1) 1次関数 $y=-3x-2$ で、$x$ の値が $-6$ から $-2$ まで増加したときの $x$ の増加量、$y$ の増加量、および変化の割合をそれぞれ求めなさい。</p><p>(2) 1次関数 $y=3x+5$ で、$x$ の増加量が $4$ のときの $y$ の増加量を求めなさい。</p>",
           "hint_html": "<p>(1) $x$ の増加量は $-2 - (-6) = 4$ になるよ。$y$ の増加量は $a\\times(x\\text{の増加量})$ で求められるね。</p>",
           "answer_html": "<p>(1) $x$ の増加量：<strong>$4$</strong>、$y$ の増加量：<strong>$-12$</strong>、変化の割合：<strong>$-3$</strong></p><p>(2) $3\\times 4 =$ <strong>$12$</strong></p>"
+        },
+        "scene-app": {
+          "problem_html": "<p>アプリ（準備中）</p>",
+          "hint_html": "<p>ヒントは準備中です。</p>",
+          "answer_html": "<p>解説は準備中です。</p>"
         }
       }
     },
@@ -77,6 +87,11 @@
           "problem_html": "<p><strong>【練習】</strong> 次の問いに答えなさい。</p><p>(1) 1次関数 $y=2x+4$ のグラフについて、$y$ 軸と交わる点の座標と切片をそれぞれいいなさい。</p><p>(2) 1次関数 $y=2x-3$ のグラフは、比例 $y=2x$ のグラフをどのように移動させた直線ですか。</p>",
           "hint_html": "<p>(1) $x=0$ を代入したときの $y$ の値が切片だよ。</p>",
           "answer_html": "<p>(1) $y$ 軸との交点：<strong>$(0,\\ 4)$</strong>、切片：<strong>$4$</strong></p><p>(2) <strong>$y$ 軸の負の方向に $3$ だけ平行移動させた直線</strong>（$y$ 軸の正の方向に $-3$ でも可）</p>"
+        },
+        "scene-app": {
+          "problem_html": "<p>アプリ（準備中）</p>",
+          "hint_html": "<p>ヒントは準備中です。</p>",
+          "answer_html": "<p>解説は準備中です。</p>"
         }
       }
     },
@@ -94,6 +109,11 @@
           "problem_html": "<p><strong>【練習】</strong> 次の1次関数について、グラフの傾きと切片をそれぞれいいなさい。</p><p>(1) $y = -2x - 1$  (2) $y = x - 2$  (3) $y = -4x$  (4) $y = \\dfrac{3}{2}x - 6$</p>",
           "hint_html": "<p>$y = ax + b$ の $a$ が傾き、$b$ が切片だよ。(2) の $x$ の係数は $1$ だね。</p>",
           "answer_html": "<p>(1) 傾き：<strong>$-2$</strong>、切片：<strong>$-1$</strong> (2) 傾き：<strong>$1$</strong>、切片：<strong>$-2$</strong></p><p>(3) 傾き：<strong>$-4$</strong>、切片：<strong>$0$</strong> (4) 傾き：<strong>$\\dfrac{3}{2}$</strong>、切片：<strong>$-6$</strong></p>"
+        },
+        "scene-app": {
+          "problem_html": "<p>アプリ（準備中）</p>",
+          "hint_html": "<p>ヒントは準備中です。</p>",
+          "answer_html": "<p>解説は準備中です。</p>"
         }
       }
     },
@@ -111,6 +131,11 @@
           "problem_html": "<p><strong>【練習】</strong> 次の1次関数のグラフをかくとき、切片の点 $(0,\\ b)$ に加えて通る整数の座標の点を1つ答えなさい。</p><p>(1) $y = 2x - 1$（切片 $(0,\\ -1)$ から右へ $1$ 進む点）</p><p>(2) $y = -\\dfrac{1}{3}x - 3$（切片 $(0,\\ -3)$ から右へ $3$ 進む点）</p>",
           "hint_html": "<p>(2) 右へ $3$ 進むと、$y$ 座標は $1$ だけ下がるね。</p>",
           "answer_html": "<p>(1) <strong>$(1,\\ 1)$</strong> (2) <strong>$(3,\\ -4)$</strong>（左へ $3$ なら $(-3,\\ -2)$ も可）</p>"
+        },
+        "scene-app": {
+          "problem_html": "<p>アプリ（準備中）</p>",
+          "hint_html": "<p>ヒントは準備中です。</p>",
+          "answer_html": "<p>解説は準備中です。</p>"
         }
       }
     },
@@ -128,6 +153,11 @@
           "problem_html": "<p><strong>【練習】</strong> 1次関数 $y=2x+3$ のグラフ上の点 $A(4,\\ \\square)$、$B(-5,\\ \\square)$ について、$\\square$ にあてはまる数をそれぞれ求めなさい。</p>",
           "hint_html": "<p>$x=4$ と $x=-5$ をそれぞれ $y=2x+3$ に代入しよう。</p>",
           "answer_html": "<p>・点 $A$：$2\\times 4 + 3 =$ <strong>$11$</strong> ・点 $B$：$2\\times(-5) + 3 =$ <strong>$-7$</strong></p>"
+        },
+        "scene-app": {
+          "problem_html": "<p>アプリ（準備中）</p>",
+          "hint_html": "<p>ヒントは準備中です。</p>",
+          "answer_html": "<p>解説は準備中です。</p>"
         }
       }
     },
@@ -145,6 +175,11 @@
           "problem_html": "<p><strong>【練習】</strong> 直線 $y=3x+2$ と比べて、切片が $1$ だけ大きく、傾きが $1$ である1次関数の式を答えなさい。</p>",
           "hint_html": "<p>$y=3x+2$ の切片は $2$ なので、それより $1$ だけ大きい切片は $3$ になるね。</p>",
           "answer_html": "<p><strong>$y = x + 3$</strong></p>"
+        },
+        "scene-app": {
+          "problem_html": "<p>アプリ（準備中）</p>",
+          "hint_html": "<p>ヒントは準備中です。</p>",
+          "answer_html": "<p>解説は準備中です。</p>"
         }
       }
     }

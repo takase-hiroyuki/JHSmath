@@ -43,6 +43,11 @@
           "problem_html": "<p><strong>【練習】</strong> 次のア〜エの $x,\\ y$ の値の組のうち、連立方程式 $\\begin{cases} 2x+y=11 \\\\ x-2y=3 \\end{cases}$ の解はどれですか。</p><p>ア：$x=6,\\ y=-1$  イ：$x=5,\\ y=1$  ウ：$x=7,\\ y=2$  エ：$x=4,\\ y=2$</p>",
           "hint_html": "<p>上の式 $2x+y=11$ と下の式 $x-2y=3$ の両方に代入して確認しよう。</p>",
           "answer_html": "<p><strong>イ（$x=5,\\ y=1$）</strong>（$2\\times 5+1=11$ かつ $5-2\\times 1=3$）</p>"
+        },
+        "scene-app": {
+          "problem_html": "<p>アプリ（準備中）</p>",
+          "hint_html": "<p>ヒントは準備中です。</p>",
+          "answer_html": "<p>解説は準備中です。</p>"
         }
       }
     },
@@ -60,6 +65,11 @@
           "problem_html": "<p><strong>【練習】</strong> 次の連立方程式を解きなさい。</p><p>(1) $\\begin{cases} 2x+4y=18 \\\\ 2x-3y=4 \\end{cases}$  (2) $\\begin{cases} 3x+y=11 \\\\ 3x-2y=5 \\end{cases}$</p>",
           "hint_html": "<p>(1) 上の式から下の式をひくと $4y-(-3y) = 7y$ になることに注意しよう。</p>",
           "answer_html": "<p>(1) <strong>$x=5,\\ y=2$</strong> (2) <strong>$x=3,\\ y=2$</strong></p>"
+        },
+        "scene-app": {
+          "problem_html": "<p>アプリ（準備中）</p>",
+          "hint_html": "<p>ヒントは準備中です。</p>",
+          "answer_html": "<p>解説は準備中です。</p>"
         }
       }
     },
@@ -77,6 +87,11 @@
           "problem_html": "<p><strong>【練習】</strong> 次の連立方程式を解きなさい。</p><p>(1) $\\begin{cases} 4x-3y=11 \\\\ 5x+3y=7 \\end{cases}$  (2) $\\begin{cases} x+y=-3 \\\\ x-y=7 \\end{cases}$</p>",
           "hint_html": "<p>どちらも $y$ の係数が異符号になっているので、2つの式をそのまま足し合わせよう。</p>",
           "answer_html": "<p>(1) <strong>$x=2,\\ y=-1$</strong> (2) <strong>$x=2,\\ y=-5$</strong></p>"
+        },
+        "scene-app": {
+          "problem_html": "<p>アプリ（準備中）</p>",
+          "hint_html": "<p>ヒントは準備中です。</p>",
+          "answer_html": "<p>解説は準備中です。</p>"
         }
       }
     },
@@ -94,6 +109,11 @@
           "problem_html": "<p><strong>【練習】</strong> 次の連立方程式を解きなさい。</p><p>(1) $\\begin{cases} x+2y=5 \\\\ 2x+3y=8 \\end{cases}$  (2) $\\begin{cases} 2x-y=7 \\\\ 5x+3y=1 \\end{cases}$  (3) $\\begin{cases} 6x-7y=12 \\\\ 3x-2y=-3 \\end{cases}$</p>",
           "hint_html": "<p>(2) 上の式を $3$ 倍して $y$ の係数をそろえよう。(3) 下の式を $2$ 倍して $x$ の係数をそろえよう。</p>",
           "answer_html": "<p>(1) <strong>$x=1,\\ y=2$</strong> (2) <strong>$x=2,\\ y=-3$</strong> (3) <strong>$x=-5,\\ y=-6$</strong></p>"
+        },
+        "scene-app": {
+          "problem_html": "<p>アプリ（準備中）</p>",
+          "hint_html": "<p>ヒントは準備中です。</p>",
+          "answer_html": "<p>解説は準備中です。</p>"
         }
       }
     },
@@ -111,6 +131,11 @@
           "problem_html": "<p><strong>【練習】</strong> 次の連立方程式を解きなさい。</p><p>(1) $\\begin{cases} 5x+3y=2 \\\\ 9x-2y=11 \\end{cases}$  (2) $\\begin{cases} 4x+7y=-13 \\\\ 5x+2y=4 \\end{cases}$  (3) $\\begin{cases} -3x+7y=-1 \\\\ 5x-4y=-6 \\end{cases}$</p>",
           "hint_html": "<p>(1) $y$ の係数を $6$ にそろえると、$10x+6y=4$ と $27x-6y=33$ をたして解けるよ。</p>",
           "answer_html": "<p>(1) <strong>$x=1,\\ y=-1$</strong> (2) <strong>$x=2,\\ y=-3$</strong> (3) <strong>$x=-2,\\ y=-1$</strong></p>"
+        },
+        "scene-app": {
+          "problem_html": "<p>アプリ（準備中）</p>",
+          "hint_html": "<p>ヒントは準備中です。</p>",
+          "answer_html": "<p>解説は準備中です。</p>"
         }
       }
     },
@@ -128,6 +153,11 @@
           "problem_html": "<p><strong>【練習】</strong> 次の連立方程式を解きなさい。</p><p>(1) $\\begin{cases} 4x-5y=21 \\\\ 3x-2y=21 \\end{cases}$  (2) $\\begin{cases} 3x-7y-1=0 \\\\ 2x+3y+7=0 \\end{cases}$</p>",
           "hint_html": "<p>(2) 定数項を右辺に移項すると $\\begin{cases} 3x-7y=1 \\\\ 2x+3y=-7 \\end{cases}$ になるね。</p>",
           "answer_html": "<p>(1) <strong>$x=9,\\ y=3$</strong> (2) <strong>$x=-2,\\ y=-1$</strong></p>"
+        },
+        "scene-app": {
+          "problem_html": "<p>アプリ（準備中）</p>",
+          "hint_html": "<p>ヒントは準備中です。</p>",
+          "answer_html": "<p>解説は準備中です。</p>"
         }
       }
     }

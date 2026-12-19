@@ -21,6 +21,11 @@
           "problem_html": "<p><strong>【練習】</strong> 次の計算をしなさい。</p><p>(1) $4x+7y+2x-5y$  (2) $5x^2+2x-4x-3x^2$  (3) $a^2-5a-a-3a^2+3$</p>",
           "hint_html": "<p>(3) $a^2-3a^2 = -2a^2$、$-5a-a = -6a$、数の項 $+3$ はそのまま残すよ。</p>",
           "answer_html": "<p>(1) <strong>$6x+2y$</strong> (2) <strong>$2x^2-2x$</strong> (3) <strong>$-2a^2-6a+3$</strong></p>"
+        },
+        "scene-app": {
+          "problem_html": "<p>アプリ（準備中）</p>",
+          "hint_html": "<p>ヒントは準備中です。</p>",
+          "answer_html": "<p>解説は準備中です。</p>"
         }
       }
     },
@@ -38,6 +43,11 @@
           "problem_html": "<p><strong>【練習】</strong> 次の計算をしなさい。</p><p>(1) $(-5x-9-3y)+(6+5x-8y)$</p><p>(2) $(a^2-3a+4)-(2a^2+5-a)$</p><p>(3) $a+4b$ から $4a-2b$ をひいた差を求めなさい。</p>",
           "hint_html": "<p>(2) $-2a^2-5+a$ と符号を変えて同類項をまとめよう。</p>",
           "answer_html": "<p>(1) <strong>$-11y-3$</strong> (2) <strong>$-a^2-2a-1$</strong> (3) $(a+4b)-(4a-2b) =$ <strong>$-3a+6b$</strong></p>"
+        },
+        "scene-app": {
+          "problem_html": "<p>アプリ（準備中）</p>",
+          "hint_html": "<p>ヒントは準備中です。</p>",
+          "answer_html": "<p>解説は準備中です。</p>"
         }
       }
     },
@@ -55,6 +65,11 @@
           "problem_html": "<p><strong>【練習】</strong> 次の計算をしなさい。</p><p>(1) $-3(2a-4b-3)$  (2) $6\\left(\\dfrac{a}{3}-\\dfrac{b}{2}\\right)$  (3) $(15x^2-5x+30)\\div(-5)$</p>",
           "hint_html": "<p>(3) $(15x^2-5x+30)\\times\\left(-\\dfrac{1}{5}\\right)$ と考えて各項を $-5$ でわろう。</p>",
           "answer_html": "<p>(1) <strong>$-6a+12b+9$</strong> (2) <strong>$2a-3b$</strong> (3) <strong>$-3x^2+x-6$</strong></p>"
+        },
+        "scene-app": {
+          "problem_html": "<p>アプリ（準備中）</p>",
+          "hint_html": "<p>ヒントは準備中です。</p>",
+          "answer_html": "<p>解説は準備中です。</p>"
         }
       }
     },
@@ -72,6 +87,11 @@
           "problem_html": "<p><strong>【練習】</strong> 次の計算をしなさい。</p><p>(1) $3(3x-y)-5(2x-y)$</p><p>(2) $3(x^2+4x-2)-2(6x-1)$</p><p>(3) $2x-4y$ の $3$ 倍から、$x+3y$ の $4$ 倍をひいた差を求めなさい。</p>",
           "hint_html": "<p>(2) $+12x$ と $-12x$ が打ち消し合って消えるよ。</p>",
           "answer_html": "<p>(1) <strong>$-x+2y$</strong> (2) <strong>$3x^2-4$</strong> (3) $3(2x-4y)-4(x+3y) =$ <strong>$2x-24y$</strong></p>"
+        },
+        "scene-app": {
+          "problem_html": "<p>アプリ（準備中）</p>",
+          "hint_html": "<p>ヒントは準備中です。</p>",
+          "answer_html": "<p>解説は準備中です。</p>"
         }
       }
     },
@@ -89,6 +109,11 @@
           "problem_html": "<p><strong>【練習】</strong> 次の計算をしなさい。</p><p>(1) $\\dfrac{2a+b}{3}-\\dfrac{a-2b}{6}$  (2) $\\dfrac{x-y}{5}+\\dfrac{2x+y}{3}$  (3) $x-2y-\\dfrac{x-6y}{3}$</p>",
           "hint_html": "<p>(1) 分母を $6$ に通分すると $\\dfrac{2(2a+b)-(a-2b)}{6}$ になるよ。(3) $x-2y$ を $\\dfrac{3(x-2y)}{3}$ にしよう。</p>",
           "answer_html": "<p>(1) <strong>$\\dfrac{3a+4b}{6}$</strong>（または $\\dfrac{1}{2}a+\\dfrac{2}{3}b$） (2) <strong>$\\dfrac{13x+2y}{15}$</strong> (3) $\\dfrac{3x-6y-x+6y}{3} =$ <strong>$\\dfrac{2}{3}x$</strong></p>"
+        },
+        "scene-app": {
+          "problem_html": "<p>アプリ（準備中）</p>",
+          "hint_html": "<p>ヒントは準備中です。</p>",
+          "answer_html": "<p>解説は準備中です。</p>"
         }
       }
     },
@@ -106,6 +131,11 @@
           "problem_html": "<p><strong>【練習】</strong> 次の計算をしなさい。</p><p>(1) $\\dfrac{x+y}{4}+\\dfrac{x-3y}{10}$  (2) $\\dfrac{x-5y}{2}-\\dfrac{3x-11y}{6}$</p>",
           "hint_html": "<p>(2) 分母を $6$ に通分すると、分子は $3(x-5y)-(3x-11y)$ になるね。</p>",
           "answer_html": "<p>(1) <strong>$\\dfrac{7x-y}{20}$</strong>（または $\\dfrac{7}{20}x-\\dfrac{1}{20}y$） (2) $\\dfrac{-4y}{6} =$ <strong>$-\\dfrac{2}{3}y$</strong></p>"
+        },
+        "scene-app": {
+          "problem_html": "<p>アプリ（準備中）</p>",
+          "hint_html": "<p>ヒントは準備中です。</p>",
+          "answer_html": "<p>解説は準備中です。</p>"
         }
       }
     }

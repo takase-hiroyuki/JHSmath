@@ -43,6 +43,11 @@
           "problem_html": "<p><strong>【練習】</strong> $n$ が整数のとき、次の式はどんな数を表していますか。</p><p>(1) $5n$  (2) $7n$  (3) $2n+1$</p>",
           "hint_html": "<p>(1) $5\\times(\\text{整数})$ の形になっているね。</p>",
           "answer_html": "<p>(1) <strong>$5$ の倍数</strong> (2) <strong>$7$ の倍数</strong> (3) <strong>奇数</strong></p>"
+        },
+        "scene-app": {
+          "problem_html": "<p>アプリ（準備中）</p>",
+          "hint_html": "<p>ヒントは準備中です。</p>",
+          "answer_html": "<p>解説は準備中です。</p>"
         }
       }
     },
@@ -60,6 +65,11 @@
           "problem_html": "<p><strong>【練習】</strong> 次の数量の間の関係を、等式または不等式で表しなさい。</p><p>(1) $1$ 冊 $x$ 円のノート $3$ 冊と $60$ 円の鉛筆 $1$ 本の代金の合計は $600$ 円だった。</p><p>(2) $a$ 人いたバスの乗客のうち $7$ 人降りたので、残りは $5$ 人以下になった。</p><p>(3) $a$ から $b$ をひいた差は $9$ 以上である。</p>",
           "hint_html": "<p>(2)「以下」なので $\\leqq$、(3)「以上」なので $\\geqq$ を使おう。</p>",
           "answer_html": "<p>(1) <strong>$3x+60=600$</strong> (2) <strong>$a-7\\leqq 5$</strong> (3) <strong>$a-b\\geqq 9$</strong></p>"
+        },
+        "scene-app": {
+          "problem_html": "<p>アプリ（準備中）</p>",
+          "hint_html": "<p>ヒントは準備中です。</p>",
+          "answer_html": "<p>解説は準備中です。</p>"
         }
       }
     },
@@ -77,6 +87,11 @@
           "problem_html": "<p><strong>【練習】</strong> 次の問いに答えなさい。</p><p>(1) $2(6x-5)-4(3x-2)$ を計算しなさい。</p><p>(2) 縦が $4\\text{cm}$ で、横が縦より $a\\text{cm}$ 長い長方形の面積を求めなさい。</p><p>(3) $x$ に $y$ の $2$ 乗を加えると $-5$ 以上になることを、不等式で表しなさい。</p>",
           "hint_html": "<p>(2) 横の長さは $(4+a)\\text{cm}$ になるね。</p>",
           "answer_html": "<p>(1) $12x-10-12x+8=$ <strong>$-2$</strong> (2) <strong>$4(4+a)\\text{cm}^2$</strong>（または $(16+4a)\\text{cm}^2$） (3) <strong>$x+y^2\\geqq -5$</strong></p>"
+        },
+        "scene-app": {
+          "problem_html": "<p>アプリ（準備中）</p>",
+          "hint_html": "<p>ヒントは準備中です。</p>",
+          "answer_html": "<p>解説は準備中です。</p>"
         }
       }
     }

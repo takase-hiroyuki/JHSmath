@@ -43,6 +43,11 @@
           "problem_html": "<p><strong>【練習】</strong> 次の変域を、不等号を使って表しなさい。</p><p>(1) 変数 $x$ が $4$ 未満の範囲の値をとるとき</p><p>(2) 変数 $x$ が $0$ より大きく $5$ 以下の範囲の値をとるとき</p><p>(3) 空の水そうに $180\\text{cm}$ の深さまで水を入れるときの水の深さ $y\\text{cm}$ の変域</p>",
           "hint_html": "<p>(1)「未満」はその数を含まないよ。(3) 最初は $0\\text{cm}$、満水は $180\\text{cm}$ だね。</p>",
           "answer_html": "<p>(1) <strong>$x\\lt 4$</strong> (2) <strong>$0\\lt x\\leqq 5$</strong> (3) <strong>$0\\leqq y\\leqq 180$</strong></p>"
+        },
+        "scene-app": {
+          "problem_html": "<p>アプリ（準備中）</p>",
+          "hint_html": "<p>ヒントは準備中です。</p>",
+          "answer_html": "<p>解説は準備中です。</p>"
         }
       }
     },
@@ -60,6 +65,11 @@
           "problem_html": "<p><strong>【練習】</strong> 次の(1)(2)について、$y$ を $x$ の式で表し、$y$ が $x$ に比例することを示しなさい。また、その比例定数をいいなさい。</p><p>(1) 底辺が $12\\text{cm}$、高さが $x\\text{cm}$ の平行四辺形の面積は $y\\text{cm}^2$ である。</p><p>(2) 時速 $4\\text{km}$ で $x$ 時間歩いたら $y\\text{km}$ 進んだ。</p>",
           "hint_html": "<p>$y=ax$ の形で表されることを示し、$x$ の前の数が比例定数になるよ。</p>",
           "answer_html": "<p>(1) <strong>$y=12x$</strong>（$y=ax$ の形なので比例する／比例定数：<strong>$12$</strong>）</p><p>(2) <strong>$y=4x$</strong>（$y=ax$ の形なので比例する／比例定数：<strong>$4$</strong>）</p>"
+        },
+        "scene-app": {
+          "problem_html": "<p>アプリ（準備中）</p>",
+          "hint_html": "<p>ヒントは準備中です。</p>",
+          "answer_html": "<p>解説は準備中です。</p>"
         }
       }
     },
@@ -77,6 +87,11 @@
           "problem_html": "<p><strong>【練習】</strong> 次の(1)(2)について、$y$ を $x$ の式で表し、$y$ が $x$ に反比例することを示しなさい。また、その比例定数をいいなさい。</p><p>(1) 面積が $8\\text{cm}^2$ の平行四辺形の底辺を $x\\text{cm}$ とすると、高さは $y\\text{cm}$ になる。</p><p>(2) $120\\text{cm}$ のひもを $x$ 等分すると、$1$ 本の長さは $y\\text{cm}$ になる。</p>",
           "hint_html": "<p>(1) 底辺 $\\times$ 高さ $=$ 面積 より $xy=8$ となるね。</p>",
           "answer_html": "<p>(1) <strong>$y=\\dfrac{8}{x}$</strong>（$y=\\dfrac{a}{x}$ の形なので反比例する／比例定数：<strong>$8$</strong>）</p><p>(2) <strong>$y=\\dfrac{120}{x}$</strong>（$y=\\dfrac{a}{x}$ の形なので反比例する／比例定数：<strong>$120$</strong>）</p>"
+        },
+        "scene-app": {
+          "problem_html": "<p>アプリ（準備中）</p>",
+          "hint_html": "<p>ヒントは準備中です。</p>",
+          "answer_html": "<p>解説は準備中です。</p>"
         }
       }
     },
@@ -94,6 +109,11 @@
           "problem_html": "<p><strong>【練習】</strong> 次の問いに答えなさい。</p><p>(1) 縦が $4\\text{cm}$、横が $x\\text{cm}$ の長方形の周の長さを $y\\text{cm}$ とするとき、$y$ を $x$ の式で表しなさい。</p><p>(2) 直径が $x\\text{cm}$ の円の周の長さを $y\\text{cm}$ とするとき、$y$ を $x$ の式で表し、比例定数をいいなさい。</p><p>(3) $1200\\text{m}$ の道のりを分速 $x\\text{m}$ で歩くときにかかる時間 $y$ 分を、$x$ の式で表しなさい。</p>",
           "hint_html": "<p>(1) 長方形の周の長さは $(\\text{縦}+\\text{横})\\times 2$ だよ。</p>",
           "answer_html": "<p>(1) <strong>$y=2x+8$</strong>（または $y=8+2x$） (2) <strong>$y=\\pi x$</strong>、比例定数：<strong>$\\pi$</strong> (3) <strong>$y=\\dfrac{1200}{x}$</strong></p>"
+        },
+        "scene-app": {
+          "problem_html": "<p>アプリ（準備中）</p>",
+          "hint_html": "<p>ヒントは準備中です。</p>",
+          "answer_html": "<p>解説は準備中です。</p>"
         }
       }
     }

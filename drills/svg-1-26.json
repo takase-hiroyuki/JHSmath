@@ -21,6 +21,11 @@
           "problem_html": "<p><strong>【練習】</strong> $\\triangle ABC$ で、辺 $BC$ を底辺とするときの高さを示す線分を作図したいとき、どの点からどの辺に垂線をひけばよいですか。</p>",
           "hint_html": "<p>底辺 $BC$ の向かい側にある頂点に注目しよう。</p>",
           "answer_html": "<p><strong>頂点 $A$ から辺 $BC$（またはその延長）に垂線をひく</strong></p>"
+        },
+        "scene-app": {
+          "problem_html": "<p>アプリ（準備中）</p>",
+          "hint_html": "<p>ヒントは準備中です。</p>",
+          "answer_html": "<p>解説は準備中です。</p>"
         }
       }
     },
@@ -38,6 +43,11 @@
           "problem_html": "<p><strong>【練習】</strong> 1マスが $1\\text{cm}$ の方眼紙に、横の直線 $l$ がひかれています。直線 $l$ から上に $2$ マスの位置にある点 $A$、上に $3$ マスの位置にある点 $B$、下に $1$ マスの位置にある点 $F$ について答えなさい。</p><p>(1) 点 $A,\\ B,\\ F$ のうち、直線 $l$ までの距離がもっとも短いのはどれですか。</p><p>(2) 点 $B$ と直線 $l$ との距離は何 $\\text{cm}$ ですか。</p>",
           "hint_html": "<p>直線 $l$ までの垂直なマス目の数を比べよう。</p>",
           "answer_html": "<p>(1) <strong>点 $F$</strong>（距離 $1\\text{cm}$） (2) <strong>$3\\text{cm}$</strong></p>"
+        },
+        "scene-app": {
+          "problem_html": "<p>アプリ（準備中）</p>",
+          "hint_html": "<p>ヒントは準備中です。</p>",
+          "answer_html": "<p>解説は準備中です。</p>"
         }
       }
     }

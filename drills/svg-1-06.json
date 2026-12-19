@@ -21,6 +21,11 @@
           "problem_html": "<p><strong>【練習】</strong> 次の計算をしなさい。</p><p>(1) $(-8)+(-12)$  (2) $(+6)+(-5)$  (3) $(-19)+(+19)$  (4) $0+(-10)$</p>",
           "hint_html": "<p>(1) どちらも負の数なので、符号は「$-$」で絶対値の $8$ と $12$ をたそう。</p>",
           "answer_html": "<p>(1) <strong>$-20$</strong> (2) <strong>$+1$</strong> (3) <strong>$0$</strong> (4) <strong>$-10$</strong></p>"
+        },
+        "scene-app": {
+          "problem_html": "<p>アプリ（準備中）</p>",
+          "hint_html": "<p>ヒントは準備中です。</p>",
+          "answer_html": "<p>解説は準備中です。</p>"
         }
       }
     },
@@ -38,6 +43,11 @@
           "problem_html": "<p><strong>【練習】</strong> 次の計算をしなさい。</p><p>(1) $(+2)-(+5)$  (2) $(-7)-(-3)$  (3) $(-5)-(-10)$  (4) $0-(-7)$</p>",
           "hint_html": "<p>すべて「ひく数の符号を変えてたし算」に直してから計算しよう。</p>",
           "answer_html": "<p>(1) <strong>$-3$</strong> (2) <strong>$-4$</strong> (3) <strong>$+5$</strong> (4) <strong>$+7$</strong></p>"
+        },
+        "scene-app": {
+          "problem_html": "<p>アプリ（準備中）</p>",
+          "hint_html": "<p>ヒントは準備中です。</p>",
+          "answer_html": "<p>解説は準備中です。</p>"
         }
       }
     },
@@ -55,6 +65,11 @@
           "problem_html": "<p><strong>【練習】</strong> 次の計算をしなさい。</p><p>(1) $5-6$  (2) $-4+9$  (3) $-14+8-2$  (4) $7-10-(-2)$</p>",
           "hint_html": "<p>(3) 負の項 $-14$ と $-2$ をまとめると $-16+8$ になるね。</p>",
           "answer_html": "<p>(1) <strong>$-1$</strong> (2) <strong>$+5$</strong>（または $5$） (3) <strong>$-8$</strong> (4) <strong>$-1$</strong></p>"
+        },
+        "scene-app": {
+          "problem_html": "<p>アプリ（準備中）</p>",
+          "hint_html": "<p>ヒントは準備中です。</p>",
+          "answer_html": "<p>解説は準備中です。</p>"
         }
       }
     },
@@ -72,6 +87,11 @@
           "problem_html": "<p><strong>【練習】</strong> 次の計算をしなさい。</p><p>(1) $(-7)-(-12)$  (2) $(-8)-(+8)$  (3) $4-8-(-6)+(-3)$</p>",
           "hint_html": "<p>(3) まずは $-(-6)$ を $+6$、$+(-3)$ を $-3$ に直そう。</p>",
           "answer_html": "<p>(1) <strong>$+5$</strong>（または $5$） (2) <strong>$-16$</strong> (3) <strong>$-1$</strong></p>"
+        },
+        "scene-app": {
+          "problem_html": "<p>アプリ（準備中）</p>",
+          "hint_html": "<p>ヒントは準備中です。</p>",
+          "answer_html": "<p>解説は準備中です。</p>"
         }
       }
     }

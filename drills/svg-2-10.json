@@ -21,6 +21,11 @@
           "problem_html": "<p><strong>【練習】</strong> $2$ 直線が交わってできる角について、次の問いに答えなさい。</p><p>(1) 向かい合っている角を何といいますか。</p><p>(2) $2$ 直線が交わってできる $1$ つの角が $52^\\circ$ のとき、その対頂角ととなりの角の大きさをそれぞれ求めなさい。</p>",
           "hint_html": "<p>(2) 対頂角は等しく、となりの角とは合わせて $180^\\circ$ になるよ。</p>",
           "answer_html": "<p>(1) <strong>対頂角</strong> (2) 対頂角：<strong>$52^\\circ$</strong>、となりの角：<strong>$128^\\circ$</strong></p>"
+        },
+        "scene-app": {
+          "problem_html": "<p>アプリ（準備中）</p>",
+          "hint_html": "<p>ヒントは準備中です。</p>",
+          "answer_html": "<p>解説は準備中です。</p>"
         }
       }
     },
@@ -38,6 +43,11 @@
           "problem_html": "<p><strong>【練習】</strong> 教科書 p.102 問2の図において、$30^\\circ$ の角と $45^\\circ$ の角があるとき、次の角の大きさを求めなさい。</p><p>(1) $\\angle c$ の大きさ  (2) $\\angle a$ の大きさ</p>",
           "hint_html": "<p>(1) $45^\\circ$ の角の対頂角が $\\angle c$ だよ。(2) $30^\\circ + \\angle a + 45^\\circ = 180^\\circ$ で求めよう。</p>",
           "answer_html": "<p>(1) <strong>$45^\\circ$</strong> (2) <strong>$105^\\circ$</strong></p>"
+        },
+        "scene-app": {
+          "problem_html": "<p>アプリ（準備中）</p>",
+          "hint_html": "<p>ヒントは準備中です。</p>",
+          "answer_html": "<p>解説は準備中です。</p>"
         }
       }
     }

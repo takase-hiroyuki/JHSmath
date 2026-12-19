@@ -21,6 +21,11 @@
           "problem_html": "<p><strong>【練習】</strong> $1$ から $10$ までの自然数のうち、素数をすべて選びなさい。</p>",
           "hint_html": "<p>$1$ は素数ではなく、$4, 6, 8, 9, 10$ は $1$ とその数以外に約数があるよ。</p>",
           "answer_html": "<p><strong>$2,\\ 3,\\ 5,\\ 7$</strong></p>"
+        },
+        "scene-app": {
+          "problem_html": "<p>アプリ（準備中）</p>",
+          "hint_html": "<p>ヒントは準備中です。</p>",
+          "answer_html": "<p>解説は準備中です。</p>"
         }
       }
     },
@@ -38,6 +43,11 @@
           "problem_html": "<p><strong>【練習】</strong> 次の数を素因数分解して、指数を使って表しなさい。</p><p>(1) $12$  (2) $36$  (3) $72$</p>",
           "hint_html": "<p>小さい素数 $2,\\ 3,\\ 5,\\ \\dots$ から順にわっていこう。</p>",
           "answer_html": "<p>(1) <strong>$2^2\\times 3$</strong> (2) <strong>$2^2\\times 3^2$</strong> (3) <strong>$2^3\\times 3^2$</strong></p>"
+        },
+        "scene-app": {
+          "problem_html": "<p>アプリ（準備中）</p>",
+          "hint_html": "<p>ヒントは準備中です。</p>",
+          "answer_html": "<p>解説は準備中です。</p>"
         }
       }
     },
@@ -55,6 +65,11 @@
           "problem_html": "<p><strong>【練習】</strong> $180$ にできるだけ小さい自然数 $n$ をかけて、ある整数の $2$ 乗にしたい。$n$ はいくつですか。</p>",
           "hint_html": "<p>まず $180$ を素因数分解すると $180 = 2^2\\times 3^2\\times 5$ になるよ。指数が奇数になっている素因数はどれかな？</p>",
           "answer_html": "<p><strong>$5$</strong>（$180\\times 5 = 900 = 30^2$）</p>"
+        },
+        "scene-app": {
+          "problem_html": "<p>アプリ（準備中）</p>",
+          "hint_html": "<p>ヒントは準備中です。</p>",
+          "answer_html": "<p>解説は準備中です。</p>"
         }
       }
     }
