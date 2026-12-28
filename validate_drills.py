@@ -22,8 +22,8 @@ for path in sorted(drills_dir.glob("svg-*.json")):
         if not l.get("topic"):
             errors.append(f"{path.name} 第{h}時: topicが未設定")
         scenes = l.get("scenes", {})
-        if "scene-note" not in scenes:
-            errors.append(f"{path.name} 第{h}時: 必須の scene-note が欠落")
+        if "scene-point" not in scenes:
+            errors.append(f"{path.name} 第{h}時: 必須の scene-point が欠落")
 
         for sc_name, sc_body in scenes.items():
             for field, html in sc_body.items():
