@@ -1,10 +1,10 @@
 [
   {
     "id": "scene-app",
-    "scene_name": "キーワードから探す",
+    "scene_name": "図形・グラフを動かして確かめる",
     "badge_label": "アプリ",
     "accent_color": "#0284c7",
-    "motif": "検索バーと虫眼鏡の明確なイラスト",
+    "motif": "操作スライダーと回転矢印の明確なイラスト",
     "icon_slot": {
       "x": 20,
       "y": 42,
@@ -20,14 +20,14 @@
       "sub_x": 152,
       "sub_y": 134
     },
-    "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 760 180' width='760' height='180'><rect x='2' y='2' width='756' height='176' rx='16' fill='#ffffff'/><path d='M 2 18 A 16 16 0 0 1 18 2 L 136 2 L 136 178 L 18 178 A 16 16 0 0 1 2 162 Z' fill='#e0f2fe'/><line x1='136' y1='2' x2='136' y2='178' stroke='#bae6fd' stroke-width='1.5'/><path d='M 624 2 L 742 2 A 16 16 0 0 1 758 18 L 758 162 A 16 16 0 0 1 742 178 L 624 178 Z' fill='#f0f9ff'/><line x1='624' y1='14' x2='624' y2='166' stroke='#bae6fd' stroke-width='1.5' stroke-dasharray='4,4'/><rect x='640' y='36' width='102' height='24' rx='12' fill='#ffffff' stroke='#0284c7' stroke-width='2.5'/><line x1='652' y1='48' x2='696' y2='48' stroke='#7dd3fc' stroke-width='4' stroke-linecap='round'/><circle cx='684' cy='102' r='24' fill='#ffffff' stroke='#0284c7' stroke-width='5'/><line x1='702' y1='120' x2='726' y2='144' stroke='#0284c7' stroke-width='7' stroke-linecap='round'/><rect x='2' y='2' width='756' height='176' rx='16' fill='none' stroke='#0284c7' stroke-width='3'/></svg>"
+    "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 760 180' width='760' height='180'><rect x='2' y='2' width='756' height='176' rx='16' fill='#ffffff'/><path d='M 2 18 A 16 16 0 0 1 18 2 L 136 2 L 136 178 L 18 178 A 16 16 0 0 1 2 162 Z' fill='#e0f2fe'/><line x1='136' y1='2' x2='136' y2='178' stroke='#bae6fd' stroke-width='1.5'/><path d='M 624 2 L 742 2 A 16 16 0 0 1 758 18 L 758 162 A 16 16 0 0 1 742 178 L 624 178 Z' fill='#f0f9ff'/><line x1='624' y1='14' x2='624' y2='166' stroke='#bae6fd' stroke-width='1.5' stroke-dasharray='4,4'/><path d='M 662 68 A 30 30 0 1 1 718 84' fill='none' stroke='#0284c7' stroke-width='4.5' stroke-linecap='round'/><polyline points='708,78 718,86 726,75' fill='none' stroke='#0284c7' stroke-width='4.5' stroke-linecap='round' stroke-linejoin='round'/><polygon points='690,56 674,88 706,88' fill='#bae6fd' stroke='#0284c7' stroke-width='2.5' stroke-linejoin='round'/><line x1='644' y1='132' x2='738' y2='132' stroke='#7dd3fc' stroke-width='6' stroke-linecap='round'/><line x1='644' y1='132' x2='698' y2='132' stroke='#0284c7' stroke-width='6' stroke-linecap='round'/><circle cx='698' cy='132' r='10' fill='#ffffff' stroke='#0284c7' stroke-width='4'/><rect x='2' y='2' width='756' height='176' rx='16' fill='none' stroke='#0284c7' stroke-width='3'/></svg>"
   },
   {
     "id": "scene-problem",
-    "scene_name": "図形・グラフを動かして確かめる",
+    "scene_name": "問題に取り組む",
     "badge_label": "問題",
     "accent_color": "#7c3aed",
-    "motif": "操作スライダーと回転矢印の明確なイラスト",
+    "motif": "問題用紙とQマークのイラスト",
     "icon_slot": {
       "x": 20,
       "y": 42,
@@ -43,7 +43,7 @@
       "sub_x": 152,
       "sub_y": 134
     },
-    "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 760 180' width='760' height='180'><rect x='2' y='2' width='756' height='176' rx='16' fill='#ffffff'/><path d='M 2 18 A 16 16 0 0 1 18 2 L 136 2 L 136 178 L 18 178 A 16 16 0 0 1 2 162 Z' fill='#f3e8ff'/><line x1='136' y1='2' x2='136' y2='178' stroke='#e9d5ff' stroke-width='1.5'/><path d='M 624 2 L 742 2 A 16 16 0 0 1 758 18 L 758 162 A 16 16 0 0 1 742 178 L 624 178 Z' fill='#faf5ff'/><line x1='624' y1='14' x2='624' y2='166' stroke='#e9d5ff' stroke-width='1.5' stroke-dasharray='4,4'/><path d='M 662 68 A 30 30 0 1 1 718 84' fill='none' stroke='#7c3aed' stroke-width='4.5' stroke-linecap='round'/><polyline points='708,78 718,86 726,75' fill='none' stroke='#7c3aed' stroke-width='4.5' stroke-linecap='round' stroke-linejoin='round'/><polygon points='690,56 674,88 706,88' fill='#ddd6fe' stroke='#7c3aed' stroke-width='2.5' stroke-linejoin='round'/><line x1='644' y1='132' x2='738' y2='132' stroke='#c4b5fd' stroke-width='6' stroke-linecap='round'/><line x1='644' y1='132' x2='698' y2='132' stroke='#7c3aed' stroke-width='6' stroke-linecap='round'/><circle cx='698' cy='132' r='10' fill='#ffffff' stroke='#7c3aed' stroke-width='4'/><rect x='2' y='2' width='756' height='176' rx='16' fill='none' stroke='#7c3aed' stroke-width='3'/></svg>"
+    "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 760 180' width='760' height='180'><rect x='2' y='2' width='756' height='176' rx='16' fill='#ffffff'/><path d='M 2 18 A 16 16 0 0 1 18 2 L 136 2 L 136 178 L 18 178 A 16 16 0 0 1 2 162 Z' fill='#f3e8ff'/><line x1='136' y1='2' x2='136' y2='178' stroke='#e9d5ff' stroke-width='1.5'/><path d='M 624 2 L 742 2 A 16 16 0 0 1 758 18 L 758 162 A 16 16 0 0 1 742 178 L 624 178 Z' fill='#faf5ff'/><line x1='624' y1='14' x2='624' y2='166' stroke='#e9d5ff' stroke-width='1.5' stroke-dasharray='4,4'/><rect x='648' y='30' width='84' height='118' rx='8' fill='#ffffff' stroke='#7c3aed' stroke-width='3'/><line x1='664' y1='52' x2='716' y2='52' stroke='#c4b5fd' stroke-width='4' stroke-linecap='round'/><line x1='664' y1='68' x2='700' y2='68' stroke='#c4b5fd' stroke-width='4' stroke-linecap='round'/><circle cx='690' cy='106' r='26' fill='#ede9fe' stroke='#7c3aed' stroke-width='3'/><text x='690' y='117' text-anchor='middle' font-family='sans-serif' font-size='32' font-weight='700' fill='#7c3aed'>Q</text><rect x='2' y='2' width='756' height='176' rx='16' fill='none' stroke='#7c3aed' stroke-width='3'/></svg>"
   },
   {
     "id": "scene-point",
@@ -70,10 +70,10 @@
   },
   {
     "id": "scene-answer",
-    "scene_name": "練習問題に挑戦する",
+    "scene_name": "答え・解説を確かめる",
     "badge_label": "答え",
     "accent_color": "#c2410c",
-    "motif": "問題カードと正解チェックマークの明確なイラスト",
+    "motif": "解答用紙とAマークのイラスト",
     "icon_slot": {
       "x": 20,
       "y": 42,
@@ -89,12 +89,58 @@
       "sub_x": 152,
       "sub_y": 134
     },
-    "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 760 180' width='760' height='180'><rect x='2' y='2' width='756' height='176' rx='16' fill='#ffffff'/><path d='M 2 18 A 16 16 0 0 1 18 2 L 136 2 L 136 178 L 18 178 A 16 16 0 0 1 2 162 Z' fill='#ffedd5'/><line x1='136' y1='2' x2='136' y2='178' stroke='#fed7aa' stroke-width='1.5'/><path d='M 624 2 L 742 2 A 16 16 0 0 1 758 18 L 758 162 A 16 16 0 0 1 742 178 L 624 178 Z' fill='#fff7ed'/><line x1='624' y1='14' x2='624' y2='166' stroke='#fed7aa' stroke-width='1.5' stroke-dasharray='4,4'/><rect x='644' y='34' width='80' height='104' rx='8' fill='#ffffff' stroke='#c2410c' stroke-width='3'/><rect x='656' y='52' width='14' height='14' rx='3' fill='#ffedd5' stroke='#c2410c' stroke-width='2'/><line x1='678' y1='59' x2='712' y2='59' stroke='#fdba74' stroke-width='4' stroke-linecap='round'/><rect x='656' y='80' width='14' height='14' rx='3' fill='#ffedd5' stroke='#c2410c' stroke-width='2'/><line x1='678' y1='87' x2='712' y2='87' stroke='#fdba74' stroke-width='4' stroke-linecap='round'/><circle cx='714' cy='124' r='24' fill='#ea580c'/><polyline points='702,124 710,132 727,115' fill='none' stroke='#ffffff' stroke-width='5' stroke-linecap='round' stroke-linejoin='round'/><rect x='2' y='2' width='756' height='176' rx='16' fill='none' stroke='#c2410c' stroke-width='3'/></svg>"
+    "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 760 180' width='760' height='180'><rect x='2' y='2' width='756' height='176' rx='16' fill='#ffffff'/><path d='M 2 18 A 16 16 0 0 1 18 2 L 136 2 L 136 178 L 18 178 A 16 16 0 0 1 2 162 Z' fill='#ffedd5'/><line x1='136' y1='2' x2='136' y2='178' stroke='#fed7aa' stroke-width='1.5'/><path d='M 624 2 L 742 2 A 16 16 0 0 1 758 18 L 758 162 A 16 16 0 0 1 742 178 L 624 178 Z' fill='#fff7ed'/><line x1='624' y1='14' x2='624' y2='166' stroke='#fed7aa' stroke-width='1.5' stroke-dasharray='4,4'/><rect x='648' y='30' width='84' height='118' rx='8' fill='#ffffff' stroke='#c2410c' stroke-width='3'/><line x1='664' y1='52' x2='716' y2='52' stroke='#fdba74' stroke-width='4' stroke-linecap='round'/><line x1='664' y1='68' x2='700' y2='68' stroke='#fdba74' stroke-width='4' stroke-linecap='round'/><circle cx='690' cy='106' r='26' fill='#ffedd5' stroke='#ea580c' stroke-width='3'/><text x='690' y='117' text-anchor='middle' font-family='sans-serif' font-size='32' font-weight='700' fill='#c2410c'>A</text><rect x='2' y='2' width='756' height='176' rx='16' fill='none' stroke='#c2410c' stroke-width='3'/></svg>"
   },
   {
     "id": "scene-drill",
-    "scene_name": "画面を提示して説明する",
+    "scene_name": "練習問題に挑戦する",
     "badge_label": "ドリル",
+    "accent_color": "#1d4ed8",
+    "motif": "問題カードと正解チェックマークの明確なイラスト",
+    "icon_slot": {
+      "x": 20,
+      "y": 42,
+      "scale": 1.5
+    },
+    "text_slot": {
+      "badge_x": 152,
+      "badge_y": 24,
+      "unit_x": 286,
+      "unit_y": 41,
+      "title_x": 152,
+      "title_y": 92,
+      "sub_x": 152,
+      "sub_y": 134
+    },
+    "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 760 180' width='760' height='180'><rect x='2' y='2' width='756' height='176' rx='16' fill='#ffffff'/><path d='M 2 18 A 16 16 0 0 1 18 2 L 136 2 L 136 178 L 18 178 A 16 16 0 0 1 2 162 Z' fill='#dbeafe'/><line x1='136' y1='2' x2='136' y2='178' stroke='#bfdbfe' stroke-width='1.5'/><path d='M 624 2 L 742 2 A 16 16 0 0 1 758 18 L 758 162 A 16 16 0 0 1 742 178 L 624 178 Z' fill='#eff6ff'/><line x1='624' y1='14' x2='624' y2='166' stroke='#bfdbfe' stroke-width='1.5' stroke-dasharray='4,4'/><rect x='644' y='34' width='80' height='104' rx='8' fill='#ffffff' stroke='#1d4ed8' stroke-width='3'/><rect x='656' y='52' width='14' height='14' rx='3' fill='#dbeafe' stroke='#1d4ed8' stroke-width='2'/><line x1='678' y1='59' x2='712' y2='59' stroke='#93c5fd' stroke-width='4' stroke-linecap='round'/><rect x='656' y='80' width='14' height='14' rx='3' fill='#dbeafe' stroke='#1d4ed8' stroke-width='2'/><line x1='678' y1='87' x2='712' y2='87' stroke='#93c5fd' stroke-width='4' stroke-linecap='round'/><circle cx='714' cy='124' r='24' fill='#2563eb'/><polyline points='702,124 710,132 727,115' fill='none' stroke='#ffffff' stroke-width='5' stroke-linecap='round' stroke-linejoin='round'/><rect x='2' y='2' width='756' height='176' rx='16' fill='none' stroke='#1d4ed8' stroke-width='3'/></svg>"
+  },
+  {
+    "id": "scene-search",
+    "scene_name": "キーワードから探す",
+    "badge_label": "検索",
+    "accent_color": "#0284c7",
+    "motif": "検索バーと虫眼鏡の明確なイラスト",
+    "icon_slot": {
+      "x": 20,
+      "y": 42,
+      "scale": 1.5
+    },
+    "text_slot": {
+      "badge_x": 152,
+      "badge_y": 24,
+      "unit_x": 258,
+      "unit_y": 41,
+      "title_x": 152,
+      "title_y": 92,
+      "sub_x": 152,
+      "sub_y": 134
+    },
+    "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 760 180' width='760' height='180'><rect x='2' y='2' width='756' height='176' rx='16' fill='#ffffff'/><path d='M 2 18 A 16 16 0 0 1 18 2 L 136 2 L 136 178 L 18 178 A 16 16 0 0 1 2 162 Z' fill='#e0f2fe'/><line x1='136' y1='2' x2='136' y2='178' stroke='#bae6fd' stroke-width='1.5'/><path d='M 624 2 L 742 2 A 16 16 0 0 1 758 18 L 758 162 A 16 16 0 0 1 742 178 L 624 178 Z' fill='#f0f9ff'/><line x1='624' y1='14' x2='624' y2='166' stroke='#bae6fd' stroke-width='1.5' stroke-dasharray='4,4'/><rect x='640' y='36' width='102' height='24' rx='12' fill='#ffffff' stroke='#0284c7' stroke-width='2.5'/><line x1='652' y1='48' x2='696' y2='48' stroke='#7dd3fc' stroke-width='4' stroke-linecap='round'/><circle cx='684' cy='102' r='24' fill='#ffffff' stroke='#0284c7' stroke-width='5'/><line x1='702' y1='120' x2='726' y2='144' stroke='#0284c7' stroke-width='7' stroke-linecap='round'/><rect x='2' y='2' width='756' height='176' rx='16' fill='none' stroke='#0284c7' stroke-width='3'/></svg>"
+  },
+  {
+    "id": "scene-teacher",
+    "scene_name": "画面を提示して説明する",
+    "badge_label": "教師用",
     "accent_color": "#1d4ed8",
     "motif": "発表モニターと吹き出し・ポインターの明確なイラスト",
     "icon_slot": {
