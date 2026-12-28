@@ -331,7 +331,7 @@
     const leftX = 158;
     const badgeX = Math.min(Number(t.badge_x) || leftX, leftX);
     const badgeY = Number(t.badge_y) || 24;
-    const unitX = leftX + 104;
+    const unitX = leftX;
     const unitY = Number(t.unit_y) || 38;
     const titleX = leftX;
     const titleY = Number(t.title_y) || 74;
@@ -347,7 +347,6 @@
     return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 180" width="760" height="180">
   ${baseInner}
   <g transform="translate(${x}, ${y}) scale(${scale})">${iconInner}</g>
-  <text x="${badgeCenterX}" y="${badgeTextY}" text-anchor="middle" font-family="'Hiragino Sans', 'Noto Sans JP', sans-serif" font-size="13" font-weight="700" fill="#ffffff">${escapeXml(scene.badge_label)}</text>
   <text x="${unitX}" y="${unitY}" font-family="'Hiragino Sans', 'Noto Sans JP', sans-serif" font-size="12.5" font-weight="700" fill="#475569">${escapeXml(unitText)}</text>
   <text x="${titleX}" y="${titleY}" font-family="'Hiragino Sans', 'Noto Sans JP', sans-serif" font-size="${titleSize}" font-weight="700" fill="#0f172a">${escapeXml(titleText)}</text>
   <line x1="${leftX}" y1="104" x2="558" y2="104" stroke="#e2e8f0" stroke-width="1.5"/>
@@ -621,7 +620,8 @@
           ]
         : null;
 
-      if (definedSceneIds && !definedSceneIds.includes(currentSceneId)) {
+      const isMdChecking = (window.__wsExistsCache[wsPathForCheck] === null) || (window.__ansExistsCache[ansPathForCheck] === null);
+      if (!isMdChecking && definedSceneIds && !definedSceneIds.includes(currentSceneId)) {
         const orderedEnabled = orderScenes(scenes).map(s => s.id).filter(id => definedSceneIds.includes(id));
         currentSceneId = orderedEnabled[0] || definedSceneIds[0];
         syncUrl();
