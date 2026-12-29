@@ -133,11 +133,12 @@ python3 validate_drills.py
 
 「どの時限で、教科書のどのページのどの問題を取り扱うか」の紐づけデータは、現時点では本リポジトリ（`~/JHSmath`）外で管理している。
 
-- `/home/hiro/JHSmath_source/extracted_344_hours.json`：全344時間（中1：129、中2：96、中3：119）のシラバス（`unit_id` / `lesson_id` 付与済み）
-- `/home/hiro/JHSmath_source2/blocks.json`：教科書TeXソースから抽出した全5,583ブロック（21種）
+- `/home/hiro/JHSmath_source/extracted_344_hours_balanced.json`：全344時間（中1：129、中2：96、中3：119）の平準化済みシラバス（`unit_id` / `lesson_id` 付与済み、元の `pages` は `pages_orig` として保持）
+- `/home/hiro/JHSmath_source2/blocks.json`：教科書TeXソースから抽出した全5,235ブロック
 - `/home/hiro/JHSmath_source2/lesson_block_map.json`：時限とブロックの紐づけデータ
-  - 割り当て済み：3,175ブロック / 未割り当て：2,408ブロック / 複数時限にまたがるブロック（`multi_lesson_blocks`）：1,762ブロック
+  - 割り当て済み（一意）：3,286ブロック / 未割り当て：1,949ブロック（本編範囲内：0、本編範囲外：1,949） / 複数時限にまたがる重複：0ブロック
+- `/home/hiro/JHSmath_source2/lesson_balance_report.html`：平準化レポートHTML
 
-### 未確定事項・検討方針
-- 重複ページ上の問題（`multi_lesson_blocks`）をどの時限に1対1で割り当てるかのルールは未確定
-- 過去の検討方針：多数の細かいJSONブロックを、まず **2段階（大小）または3段階（大中小）** の階層にまとめて扱い、授業の切れ目や問題抽出で例外が生じた場合のみ階層を追加する
+### 検証状況（2026-12-29更新）
+- 章境界をまたがない動的計画法（DP）による分散最小化でページ割り当てを平準化済み
+- 各学年のページ欠落・重複はいずれも0件
