@@ -4,29 +4,12 @@
   "unit": "2章 文字と式",
   "title": "文字式の利用（数の表し方・等式と不等式）",
   "subtitle": "立方体をつなげた棒の本数、偶数・奇数の文字式、等式と不等式の表し方を理解する",
-  "total_hours": 4,
+  "total_hours": 3,
   "stage_type": "jxg",
   "lessons": [
     {
       "hour": 1,
-      "pages": "p.83〜84",
-      "topic": "文字式の利用（立方体をつなげた棒の本数）",
-      "scenes": {
-        "scene-app": {
-          "problem_html": "<p><strong>【課題】</strong> 1段の本棚を作るため、立方体を横に $x$ 個つなげるとき、棒は何本必要でしょうか。</p><p>正方形のときと同じように、「左端の正方形 $4$ 本 ＋ コの字の立体 $8$ 本 $\\times x$ 個」と考えると、どんな式で表せますか。</p>",
-          "hint_html": "<p>立方体 $1$ 個は $12$ 本（$4+8\\times 1$）、$2$ 個つなげると $4+8\\times 2 = 20$ 本になるね。</p>",
-          "answer_html": "<p><strong>答え：</strong> <strong>$(4+8x)$ 本</strong>（または $8x+4$ 本）</p><p>$10$ 個つなげると $4+8\\times 10 = 84$ 本、$20$ 個つなげると $4+8\\times 20 = 164$ 本必要。</p>"
-        },
-        "scene-point": {
-          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 立方体をつなげた棒の本数を文字式で表そう。</p><div style='border:1.5px solid #1976d2;border-radius:6px;padding:8px 10px;margin:8px 0;'><p style='margin:3px 0;'>左端4本</p><p style='margin:3px 0;'>8本 × x個（奥行き含む）</p><p style='margin:3px 0;'>… x個</p><p style='margin:3px 0;'>1段の本棚：(4 + 8x) 本</p><p style='margin:3px 0;'>※2段にした本棚は (7 + 13x) 本</p></div><p><strong>【合言葉】</strong> 正方形のときと同じ「まとまり」に着目！</p></div>",
-          "hint_html": "<p>左端の枠 $4$ 本（赤）と、$1$ 列増えるごとに増える $8$ 本（青）の構造を写そう。</p>",
-          "answer_html": "<p><strong>板書確認：</strong> ゆうまさんの「$12x - 4(x-1)$」を計算しても $12x-4x+4 = 8x+4$ となり一致する。</p>"
-        }
-      }
-    },
-    {
-      "hour": 2,
-      "pages": "p.85",
+      "pages": "p.88",
       "topic": "数の表し方（倍数・偶数・奇数・続いた整数）",
       "scenes": {
         "scene-point": {
@@ -42,8 +25,8 @@
       }
     },
     {
-      "hour": 3,
-      "pages": "p.86〜87",
+      "hour": 2,
+      "pages": "p.89",
       "topic": "数量の間の関係の表し方（等式と不等式）",
       "scenes": {
         "scene-point": {
@@ -59,8 +42,8 @@
       }
     },
     {
-      "hour": 4,
-      "pages": "p.88",
+      "hour": 3,
+      "pages": "p.90",
       "topic": "2章 文字と式 章の問題 A（総まとめ）",
       "scenes": {
         "scene-point": {

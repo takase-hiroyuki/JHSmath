@@ -4,12 +4,12 @@
   "unit": "1章 正負の数",
   "title": "正負の数の加法・減法",
   "subtitle": "同符号・異符号の加法と計算法則、および減法（ひく数の符号を変えてたす）の計算を身につける",
-  "total_hours": 4,
+  "total_hours": 8,
   "stage_type": "jxg",
   "lessons": [
     {
       "hour": 1,
-      "pages": "p.30〜33",
+      "pages": "p.29〜31",
       "topic": "正負の数の加法（同符号・異符号と交換・結合法則）",
       "scenes": {
         "scene-point": {
@@ -26,7 +26,13 @@
     },
     {
       "hour": 2,
-      "pages": "p.34〜36",
+      "pages": "p.32〜33",
+      "topic": "正負の数の加法（交換法則・結合法則）",
+      "scenes": []
+    },
+    {
+      "hour": 3,
+      "pages": "p.34〜35",
       "topic": "正負の数の減法（ひく数の符号を変えてたす）",
       "scenes": {
         "scene-point": {
@@ -42,8 +48,14 @@
       }
     },
     {
-      "hour": 3,
-      "pages": "p.37〜39",
+      "hour": 4,
+      "pages": "p.36",
+      "topic": "正負の数の減法（加法になおす計算）",
+      "scenes": []
+    },
+    {
+      "hour": 5,
+      "pages": "p.37",
       "topic": "加減の混じった計算と項の和の形",
       "scenes": {
         "scene-point": {
@@ -59,8 +71,14 @@
       }
     },
     {
-      "hour": 4,
-      "pages": "p.40〜41",
+      "hour": 6,
+      "pages": "p.38",
+      "topic": "加法と減法の混じった計算",
+      "scenes": []
+    },
+    {
+      "hour": 7,
+      "pages": "p.39〜40",
       "topic": "1章 1節 基本の問題（加法・減法の総仕上げ）",
       "scenes": {
         "scene-point": {
@@ -74,6 +92,12 @@
           "answer_html": "<p>解説は準備中です。</p>"
         }
       }
+    },
+    {
+      "hour": 8,
+      "pages": "p.41〜42",
+      "topic": "正負の数のかけ算はどうなるのかな？",
+      "scenes": []
     }
   ]
 }

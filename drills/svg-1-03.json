@@ -4,7 +4,7 @@
   "unit": "1章 正負の数",
   "title": "正の数・負の数",
   "subtitle": "0より小さい数の意味と、反対の性質や基準との違いを表す正負の数の使い方を理解する",
-  "total_hours": 2,
+  "total_hours": 3,
   "stage_type": "jxg",
   "lessons": [
     {
@@ -26,7 +26,7 @@
     },
     {
       "hour": 2,
-      "pages": "p.22〜24",
+      "pages": "p.22〜23",
       "topic": "基準との違いと正負の数の利用",
       "scenes": {
         "scene-point": {
@@ -40,6 +40,12 @@
           "answer_html": "<p>解説は準備中です。</p>"
         }
       }
+    },
+    {
+      "hour": 3,
+      "pages": "p.24〜25",
+      "topic": "数の大小",
+      "scenes": []
     }
   ]
 }

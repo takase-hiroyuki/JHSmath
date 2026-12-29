@@ -4,12 +4,12 @@
   "unit": "2章 文字と式",
   "title": "文字を使った式",
   "subtitle": "文字式の積・商の表し方のきまりと、数量・単位・割合の表し方を身につける",
-  "total_hours": 6,
+  "total_hours": 7,
   "stage_type": "jxg",
   "lessons": [
     {
       "hour": 1,
-      "pages": "p.63〜67",
+      "pages": "p.63〜66",
       "topic": "文字の使用（正方形をつなげた棒の本数）",
       "scenes": {
         "scene-app": {
@@ -26,7 +26,7 @@
     },
     {
       "hour": 2,
-      "pages": "p.68〜69",
+      "pages": "p.67〜68",
       "topic": "積の表し方のきまり（×を省く・数の位置・指数）",
       "scenes": {
         "scene-point": {
@@ -43,7 +43,7 @@
     },
     {
       "hour": 3,
-      "pages": "p.70",
+      "pages": "p.69〜70",
       "topic": "商の表し方のきまり（分数の形）",
       "scenes": {
         "scene-point": {
@@ -60,7 +60,7 @@
     },
     {
       "hour": 4,
-      "pages": "p.71",
+      "pages": "p.71〜72",
       "topic": "単位の換算・割合・速さの表し方",
       "scenes": {
         "scene-point": {
@@ -77,7 +77,7 @@
     },
     {
       "hour": 5,
-      "pages": "p.72",
+      "pages": "p.73",
       "topic": "円周率πの表し方と式が表す数量の意味",
       "scenes": {
         "scene-point": {
@@ -94,7 +94,7 @@
     },
     {
       "hour": 6,
-      "pages": "p.72",
+      "pages": "p.74",
       "topic": "文字式の表し方の習熟（クイックチェック）",
       "scenes": {
         "scene-point": {
@@ -108,6 +108,12 @@
           "answer_html": "<p>解説は準備中です。</p>"
         }
       }
+    },
+    {
+      "hour": 7,
+      "pages": "p.75〜76",
+      "topic": "代入と式の値",
+      "scenes": []
     }
   ]
 }
