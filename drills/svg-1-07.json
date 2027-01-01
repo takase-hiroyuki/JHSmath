@@ -9,8 +9,8 @@
   "lessons": [
     {
       "hour": 1,
-      "pages": "p.41〜43",
-      "topic": "正負の数の乗法（東西の移動と同符号・異符号の積）",
+      "pages": "p.43",
+      "topic": "正負の数の乗法（同符号・異符号の積）",
       "scenes": {
         "scene-app": {
           "problem_html": "<p><strong>【課題】</strong> 東西にのびる道で、東への移動を正の数、西への移動を負の数で表し、現在より後の時間を正の数、前の時間を負の数で表そう。</p><p>西へ向かって時速 $4\\text{km}$（$-4$）で歩いている人が、現在地点にいるとき、<strong>$2$ 時間前（$-2$）</strong>にはどちらへ何 $\\text{km}$ の位置にいましたか。</p>",
@@ -18,21 +18,19 @@
           "answer_html": "<p><strong>答え：</strong> 東へ $8\\text{km}$（<strong>$+8$</strong>）</p><p>式で表すと $(-4)\\times(-2)=+8$ となり、負の数どうしの積は正の数になる。</p>"
         },
         "scene-point": {
-          "problem_html": "<div class='note-sample'>\n<p><strong>【めあて】</strong> 正負の数のかけ算（乗法）の符号を決めよう。</p>\n<div style='border:1.5px solid #d32f2f;border-radius:6px;padding:7px 10px;margin:6px 0;'>\n<p style='color:#d32f2f;font-weight:bold;margin:0 0 4px;'>① 同符号の積 → 正の符号（$+$）</p>\n<p style='margin:2px 0;'>・$(+5) \\times (+4) = +20$</p>\n<p style='margin:2px 0;'>・$(-5) \\times (-4) = +20$</p>\n</div>\n<div style='border:1.5px solid #1976d2;border-radius:6px;padding:7px 10px;margin:6px 0;'>\n<p style='color:#1976d2;font-weight:bold;margin:0 0 4px;'>② 異符号の積 → 負の符号（$-$）</p>\n<p style='margin:2px 0;'>・$(+5) \\times (-4) = -20$</p>\n<p style='margin:2px 0;'>・$(-5) \\times (+4) = -20$</p>\n</div>\n<p><strong>【合言葉】</strong> 同符号は $+$、異符号は $-$です</p>\n</div>",
-          "hint_html": "<p>加法とちがい、乗法では「$(-)\\times(-)$ が $(+)$ になる」ことを赤枠で確認しよう。</p>",
-          "answer_html": "<p><strong>板書確認：</strong> かけ算（乗法）の結果を「積」という。まず符号を決め、次に絶対値どうしをかける。</p>"
+          "type": "point",
+          "problem_html": "【めあて】正負の数のかけ算（乗法）の符号を決めよう。<br>・同符号の積は $+$、異符号の積は $-$。<br>【合言葉】同符号は $+$、異符号は $-$！"
         }
       }
     },
     {
       "hour": 2,
-      "pages": "p.44〜45",
-      "topic": "-1との積と乗法の交換法則・結合法則",
+      "pages": "p.44",
+      "topic": "-1との積・1や0との積",
       "scenes": {
         "scene-point": {
-          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> $-1$ をかける意味と計算法則を使おう。</p><p style='margin:3px 0;'>・(-1)をかけると符号が変わる</p><p style='margin:3px 0;'>-(-3) = (-1)×(-3) = +3</p><p style='margin:3px 0;'>・交換・結合法則で計算をくふう</p><p style='margin:3px 0;'>(-15) × $13 \\times (-2)$</p><p style='margin:3px 0;'>= 13 × {(-15)×(-2)} = $13 \\times 30 = 390$</p><p><strong>【合言葉】</strong> $-1$ をかけると符号が反転する。</p></div>",
-          "hint_html": "<p>$(-15)\\times(-2)=30$ のように、かけるとキリのよい数になるペアを先に計算しよう。</p>",
-          "answer_html": "<p><strong>板書確認：</strong> どんな数に $0$ をかけても積は $0$ になる（$a\\times 0=0$）。</p>"
+          "type": "point",
+          "problem_html": "【めあて】$-1$、$1$、$0$ をかけたときの性質を知ろう。<br>・$-1$ との積は符号が変わり、$1$ との積はそのまま、$0$ との積は $0$。<br>【合言葉】$-1$ をかけると符号が反転する！"
         },
         "scene-app": {
           "problem_html": "<p>アプリ（準備中）</p>",
@@ -43,13 +41,12 @@
     },
     {
       "hour": 3,
-      "pages": "p.46",
-      "topic": "いくつかの数の乗法（負の数の個数と積の符号）",
+      "pages": "p.45～46",
+      "topic": "乗法の交換・結合法則と負の数の個数",
       "scenes": {
         "scene-point": {
-          "problem_html": "<div class='note-sample'>\n<p><strong>【めあて】</strong> 3つ以上の数の積の符号をすぐ決めよう。</p>\n<div style='border:1.5px solid #1976d2;border-radius:6px;padding:7px 10px;margin:6px 0;'>\n<p style='color:#1976d2;font-weight:bold;margin:0 0 4px;'>負の数が 奇数個（$1, 3, 5, \\dots$）→ 負（$-$）</p>\n<p style='margin:0;'>$(-1) \\times (-2) \\times (-3) = -6$（$3$ 個で $-$）</p>\n</div><div style='border:1.5px solid #d32f2f;border-radius:6px;padding:7px 10px;margin:6px 0;'>\n<p style='color:#d32f2f;font-weight:bold;margin:0 0 4px;'>負の数が 偶数個（$2, 4, 6, \\dots$）→ 正（$+$）</p>\n<p style='margin:0;'>$(-1) \\times (-2) \\times (-3) \\times (-4) = +24$（$4$ 個で $+$）</p>\n</div><p><strong>【合言葉】</strong> 負が奇数個なら $-$、偶数個なら $+$です</p>\n</div>",
-          "hint_html": "<p>計算を始める前に、式の中に「$-$」の数が何個あるかを数えるのがポイントだよ。</p>",
-          "answer_html": "<p><strong>板書確認：</strong> 符号を決めたあとは、すべての数の絶対値をかけ合わせる。</p>"
+          "type": "point",
+          "problem_html": "【めあて】乗法の法則を使ってくふうし、3つ以上の数の積の符号を決めよう。<br>・負の数が奇数個なら $-$、偶数個なら $+$。<br>【合言葉】負の数が奇数個なら $-$、偶数個なら $+$！"
         },
         "scene-app": {
           "problem_html": "<p>アプリ（準備中）</p>",
@@ -60,13 +57,12 @@
     },
     {
       "hour": 4,
-      "pages": "p.47",
-      "topic": "負の数の累乗（(-3)^2 と -3^2 のちがい）",
+      "pages": "p.47～48",
+      "topic": "負の数の累乗と除法の導入",
       "scenes": {
         "scene-point": {
-          "problem_html": "<div class='note-sample'>\n<p><strong>【めあて】</strong> $(-3)^2$ と $-3^2$ のちがいを見分けよう。</p>\n<div style='border:1.5px solid #d32f2f;border-radius:6px;padding:7px 10px;margin:6px 0;'>\n<p style='color:#d32f2f;font-weight:bold;margin:0 0 4px;'>かっこの外に指数：$-3$ を $2$ 回かける</p>\n<p style='margin:0;'>$(-3)^2 = (-3) \\times (-3) = +9$</p>\n</div><div style='border:1.5px solid #1976d2;border-radius:6px;padding:7px 10px;margin:6px 0;'>\n<p style='color:#1976d2;font-weight:bold;margin:0 0 4px;'>数字の右上に指数：$3$ だけを $2$ 回かける</p>\n<p style='margin:0;'>$-3^2 = -(3 \\times 3) = -9$</p>\n</div><p><strong>【合言葉】</strong> 指数のすぐ左にあるものだけを繰り返します</p>\n</div>",
-          "hint_html": "<p>指数の $2$ が「かっこ全体」についているか、「数字の $3$」だけについているかを色分けしよう。</p>",
-          "answer_html": "<p><strong>板書確認：</strong> $(-2)^3 = (-2)\\times(-2)\\times(-2) = -8$ のように、負の数の奇数乗は負になる。</p>"
+          "type": "point",
+          "problem_html": "【めあて】$(-3)^2$ と $-3^2$ のちがいを見分け、除法の意味を知ろう。<br>・$(-3)^2 = 9$、$-3^2 = -9$。<br>【合言葉】指数のすぐ左にあるものだけを繰り返す！"
         },
         "scene-app": {
           "problem_html": "<p>アプリ（準備中）</p>",
@@ -77,13 +73,12 @@
     },
     {
       "hour": 5,
-      "pages": "p.48〜49",
+      "pages": "p.49",
       "topic": "正負の数の除法（商の符号と負の分数）",
       "scenes": {
         "scene-point": {
-          "problem_html": "<div class='note-sample'>\n<p><strong>【めあて】</strong> 正負の数のわり算（除法）を計算しよう。</p>\n<p style='margin:3px 0;'>・同符号の商 → ＋：(-12)÷(-4) = +3</p>\n<p style='margin:3px 0;'>・異符号の商 → −：(+12)÷(-4) = -3</p>\n<p style='margin:3px 0;'>・0をわる：$0 \\div (-7) = 0$（※0でわるのは×）</p>\n<p style='margin:3px 0;'>分数の符号： (-3)/$5 = 3/(-5)$ = - $3/5$</p>\n<p><strong>【合言葉】</strong> 商の符号ルールは乗法とまったく同じです</p>\n</div>",
-          "hint_html": "<p>負の分数では、マイナス符号を分数の前に出して書くことを覚えておこう。</p>",
-          "answer_html": "<p><strong>板書確認：</strong> わり算（除法）の結果を「商」という。$0$ でわる除法は考えない。</p>"
+          "type": "point",
+          "problem_html": "【めあて】正負の数のわり算（除法）を計算しよう。<br>・同符号の商は $+$、異符号の商は $-$。<br>【合言葉】商の符号ルールは乗法とまったく同じ！"
         },
         "scene-app": {
           "problem_html": "<p>アプリ（準備中）</p>",
@@ -94,13 +89,12 @@
     },
     {
       "hour": 6,
-      "pages": "p.50",
-      "topic": "正負の数の逆数と除法",
+      "pages": "p.50～51",
+      "topic": "逆数と除法・乗除の混じった計算",
       "scenes": {
         "scene-point": {
-          "problem_html": "<div class='note-sample'>\n<p><strong>【めあて】</strong> 逆数を使って除法を乗法になおそう。</p>\n<p style='margin:3px 0;'>積が 1 になる2数 → 逆数（符号はそのまま）</p>\n<p style='margin:3px 0;'>$-2/5$ の逆数は $-5/2$ ／ -3 の逆数は $-1/3$</p>\n<p style='margin:3px 0;'>わる数の逆数をかける：</p>\n<p style='margin:3px 0;'>$8/9 \\div (-2/3) = 8/9 \\times (-3/2) = -4/3$</p>\n<p><strong>【合言葉】</strong> 逆数にしても「符号は変えない」</p>\n</div>",
-          "hint_html": "<p>減法とちがい、逆数にするときは「分母と分子を入れかえるだけ」で符号はそのままにするよ。</p>",
-          "answer_html": "<p><strong>板書確認：</strong> $0$ に何をかけても $1$ にならないので、$0$ の逆数はない。</p>"
+          "type": "point",
+          "problem_html": "【めあて】逆数を使って除法を乗法になおし、乗除の混じった式を計算しよう。<br>・積が $1$ になる2数が逆数。<br>【合言葉】全部かけ算になおし、1つの分数で約分！"
         },
         "scene-app": {
           "problem_html": "<p>アプリ（準備中）</p>",
@@ -111,13 +105,12 @@
     },
     {
       "hour": 7,
-      "pages": "p.51",
-      "topic": "乗法と除法の混じった計算",
+      "pages": "p.52",
+      "topic": "四則の混じった計算",
       "scenes": {
         "scene-point": {
-          "problem_html": "<div class='note-sample'>\n<p><strong>【めあて】</strong> 乗除の混じった式を乗法だけで計算しよう。</p>\n<p style='margin:3px 0;'>$8 \\div (-14/5) \\times (-7)$</p>\n<p style='margin:3px 0;'>= $8 \\times (-5/14) \\times (-7)$</p>\n<p style='margin:3px 0;'>= + ( $8 \\times 5/14 \\times 7$ )</p>\n<p style='margin:3px 0;'>= +20（＝ 20）</p>\n<p style='margin:3px 0;'>※わり算の後ろだけを逆数にしてから約分</p>\n<p><strong>【合言葉】</strong> 全部かけ算になおし、1つの分数で約分</p>\n</div>",
-          "hint_html": "<p>わり算より先に後ろのかけ算を計算してしまう誤答（p.51 問8）に気をつけよう。</p>",
-          "answer_html": "<p><strong>板書確認：</strong> 乗法だけの式になおせば、負の数の個数で符号を決め、一気に約分できる。</p>"
+          "type": "point",
+          "problem_html": "【めあて】四則の混じった計算の順序を確認しよう。<br>・累乗 → かっこ → 乗除 → 加減の順に計算する。<br>【合言葉】累乗・かっこ・乗除が先、加減は最後！"
         },
         "scene-app": {
           "problem_html": "<p>アプリ（準備中）</p>",

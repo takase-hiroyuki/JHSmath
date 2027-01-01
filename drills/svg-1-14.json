@@ -9,13 +9,11 @@
   "lessons": [
     {
       "hour": 1,
-      "pages": "p.98〜99",
+      "pages": "p.100～101",
       "topic": "移項の考えと方程式の解き方の手順",
       "scenes": {
         "scene-point": {
-          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 「移項」を使って方程式を効率よく解こう。</p><p style='margin:3px 0;'>9x - 5 = 2x + 23</p><p style='margin:3px 0;'>9x - 2x = $23 + 5$ ← ① 移項（符号を変える）</p><p style='margin:3px 0;'>7x = 28     ← ② $ax = b$ の形にする</p><p style='margin:3px 0;'>$x = 4$      ← ③ 両辺を係数 7 でわる</p><p style='margin:3px 0;'>※＝（イコール）を縦にそろえて書く！</p><p><strong>【合言葉】</strong> 「$=$」の橋を渡ったら符号が反転する！</p></div>",
-          "hint_html": "<p>左辺の $-5$ が右辺で $+5$ に、右辺の $2x$ が左辺で $-2x$ に変わる「移項」を赤で写そう。</p>",
-          "answer_html": "<p><strong>板書確認：</strong> 移項は「両辺に同じ数をたす・ひく」という等式の性質を短くまとめた操作である。</p>"
+          "problem_html": "<div class='note-sample'><p>【めあて】 「移項」を使って方程式を効率よく解こう。</p><p style='margin:3px 0;'>9x - 5 = 2x + 23</p><p style='margin:3px 0;'>9x - 2x = $23 + 5$ ← ① 移項（符号を変える）</p><p style='margin:3px 0;'>7x = 28     ← ② $ax = b$ の形にする</p><p style='margin:3px 0;'>$x = 4$      ← ③ 両辺を係数 7 でわる</p><p style='margin:3px 0;'>※＝（イコール）を縦にそろえて書く！</p><p>【合言葉】 「$=$」の橋を渡ったら符号が反転する！</p></div>"
         },
         "scene-app": {
           "problem_html": "<p>アプリ（準備中）</p>",
@@ -26,13 +24,11 @@
     },
     {
       "hour": 2,
-      "pages": "p.100",
+      "pages": "p.102～103",
       "topic": "かっこや小数をふくむ方程式",
       "scenes": {
         "scene-point": {
-          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> かっこ・小数の方程式を整数に直して解こう。</p><p style='margin:3px 0;'>① かっこ：まず分配法則でかっこを外す</p><p style='margin:3px 0;'>5($x+4$) - 3x = 10 → 5x + 20 - 3x = 10 → $x = -5$</p><p style='margin:3px 0;'>② 小数：両辺のすべての項に 10 や 100 をかける</p><p style='margin:3px 0;'>0.4x - $1.8 = 0.6$ ← 両辺 × 10</p><p style='margin:3px 0;'>4x - $18 = 6$ → 4x = 24 → $x = 6$</p><p><strong>【合言葉】</strong> 小数は $10$ 倍・$100$ 倍で整数に変身！</p></div>",
-          "hint_html": "<p>小数を消すときは、整数だけの項（例：$0.7x+0.2=3$ の $3$）にも $10$ をかけ忘れないようにしよう。</p>",
-          "answer_html": "<p><strong>板書確認：</strong> $-3(2-x)$ のようにかっこの前が負の数のときは、符号の変化に注意する。</p>"
+          "problem_html": "<div class='note-sample'><p>【めあて】 かっこ・小数の方程式を整数に直して解こう。</p><p style='margin:3px 0;'>① かっこ：まず分配法則でかっこを外す</p><p style='margin:3px 0;'>5($x+4$) - 3x = 10 → 5x + 20 - 3x = 10 → $x = -5$</p><p style='margin:3px 0;'>② 小数：両辺のすべての項に 10 や 100 をかける</p><p style='margin:3px 0;'>0.4x - $1.8 = 0.6$ ← 両辺 × 10</p><p style='margin:3px 0;'>4x - $18 = 6$ → 4x = 24 → $x = 6$</p><p>【合言葉】 小数は $10$ 倍・$100$ 倍で整数に変身！</p></div>"
         },
         "scene-app": {
           "problem_html": "<p>アプリ（準備中）</p>",
@@ -43,13 +39,11 @@
     },
     {
       "hour": 3,
-      "pages": "p.101〜102",
+      "pages": "p.104～105",
       "topic": "分数をふくむ方程式（分母をはらう）と1次方程式",
       "scenes": {
         "scene-point": {
-          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 「分母をはらう」方法で分数の方程式を解こう。</p><p style='margin:3px 0;'>分母の公倍数を「すべての項」にかけて分母を消す</p><p style='margin:3px 0;'>($1/3$)$x - 4$ = ($1/5$)x ← 両辺 × 15</p><p style='margin:3px 0;'>5x - 60 = 3x （※ -4 にも 15 をかける！）</p><p style='margin:3px 0;'>5x - 3x = 60 → 2x = 60 → $x = 30$</p><p style='margin:3px 0;'>※移項して (1次式)=0 ($ax+b=0$) になる式 → 1次方程式</p><p><strong>【合言葉】</strong> 分母の最小公倍数を「全部の項」にかける！</p></div>",
-          "hint_html": "<p>整数の項 $-4$ にも $15$ をかけ忘れないこと、分子が多項式のときはかっこをつけることが大切だよ。</p>",
-          "answer_html": "<p><strong>板書確認：</strong> $\\dfrac{2x-1}{3}=\\dfrac{x+3}{2}$ では両辺に $6$ をかけ、$2(2x-1)=3(x+3)$ として解く。</p>"
+          "problem_html": "<div class='note-sample'><p>【めあて】 「分母をはらう」方法で分数の方程式を解こう。</p><p style='margin:3px 0;'>分母の公倍数を「すべての項」にかけて分母を消す</p><p style='margin:3px 0;'>($1/3$)$x - 4$ = ($1/5$)x ← 両辺 × 15</p><p style='margin:3px 0;'>5x - 60 = 3x （※ -4 にも 15 をかける！）</p><p style='margin:3px 0;'>5x - 3x = 60 → 2x = 60 → $x = 30$</p><p style='margin:3px 0;'>※移項して (1次式)=0 ($ax+b=0$) になる式 → 1次方程式</p><p>【合言葉】 分母の最小公倍数を「全部の項」にかける！</p></div>"
         },
         "scene-app": {
           "problem_html": "<p>アプリ（準備中）</p>",
@@ -60,7 +54,7 @@
     },
     {
       "hour": 4,
-      "pages": "p.103〜104",
+      "pages": "p.106～108",
       "topic": "1次方程式の利用（プランターの間隔）",
       "scenes": {
         "scene-app": {
@@ -69,21 +63,17 @@
           "answer_html": "<p>間の数は <strong>$9$ 箇所</strong>、方程式：<strong>$50\\times 10 + (10-1)x = 2300$</strong></p><p>$500 + 9x = 2300 \\rightarrow 9x = 1800 \\rightarrow x = 200$（答え：<strong>$200\\text{cm}$</strong>）</p>"
         },
         "scene-point": {
-          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 図をかいて数量の関係を方程式に表そう。</p><div style='border:1.5px solid #1976d2;border-radius:6px;padding:8px 10px;margin:8px 0;'><p style='margin:3px 0;'>x</p><p style='margin:3px 0;'>x</p><p style='margin:3px 0;'>… (10個)</p><p style='margin:3px 0;'>全体の長さ 2300cm</p><p style='margin:3px 0;'>50 × 10 + (10 - 1)x = 2300</p><p style='margin:3px 0;'>9x = 1800 → x = 200（間隔 200cm）</p></div><p><strong>【合言葉】</strong> $n$ 個並べると、間の数は $(n-1)$ 個！</p></div>",
-          "hint_html": "<p>プランター（赤）が $10$ 個のとき、間隔（青）は $9$ 個になることを図で確かめて写そう。</p>",
-          "answer_html": "<p><strong>板書確認：</strong> $23\\text{m}$ を $2300\\text{cm}$ のように、式をつくる前に単位をそろえる。</p>"
+          "problem_html": "<div class='note-sample'><p>【めあて】 図をかいて数量の関係を方程式に表そう。</p><div style='border:1.5px solid #1976d2;border-radius:6px;padding:8px 10px;margin:8px 0;'><p style='margin:3px 0;'>x</p><p style='margin:3px 0;'>x</p><p style='margin:3px 0;'>… (10個)</p><p style='margin:3px 0;'>全体の長さ 2300cm</p><p style='margin:3px 0;'>50 × 10 + (10 - 1)x = 2300</p><p style='margin:3px 0;'>9x = 1800 → x = 200（間隔 200cm）</p></div><p>【合言葉】 $n$ 個並べると、間の数は $(n-1)$ 個！</p></div>"
         }
       }
     },
     {
       "hour": 5,
-      "pages": "p.105",
+      "pages": "p.109～110",
       "topic": "個数と代金の文章題（方程式で解く4つの手順）",
       "scenes": {
         "scene-point": {
-          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 方程式で文章題を解く $4$ つの手順を覚えよう。</p><p style='margin:3px 0;'>① 文字を決める：オレンジ x 個 → りんご ($15-x$) 個</p><p style='margin:3px 0;'>② 方程式をつくる：90x + 140($15 - x$) = 1800</p><p style='margin:3px 0;'>③ 方程式を解く：90x + 2100 - 140x = 1800</p><p style='margin:3px 0;'>-50x = -300 → $x = 6$</p><p style='margin:3px 0;'>④ 解を確かめる：6個は問題に適している</p><p style='margin:3px 0;'>答：オレンジ 6個、りんご 9個</p><p><strong>【合言葉】</strong> 合わせて $15$ 個なら、片方は $(15-x)$ 個！</p></div>",
-          "hint_html": "<p>「①文字を決める $\\rightarrow$ ②方程式をつくる $\\rightarrow$ ③解く $\\rightarrow$ ④解が問題に適しているか確かめる」の4段階を写そう。</p>",
-          "answer_html": "<p><strong>板書確認：</strong> 実際に $90\\times 6 + 140\\times 9 = 540 + 1260 = 1800$ 円になるか検算する習慣をつけよう。</p>"
+          "problem_html": "<div class='note-sample'><p>【めあて】 方程式で文章題を解く $4$ つの手順を覚えよう。</p><p style='margin:3px 0;'>① 文字を決める：オレンジ x 個 → りんご ($15-x$) 個</p><p style='margin:3px 0;'>② 方程式をつくる：90x + 140($15 - x$) = 1800</p><p style='margin:3px 0;'>③ 方程式を解く：90x + 2100 - 140x = 1800</p><p style='margin:3px 0;'>-50x = -300 → $x = 6$</p><p style='margin:3px 0;'>④ 解を確かめる：6個は問題に適している</p><p style='margin:3px 0;'>答：オレンジ 6個、りんご 9個</p><p>【合言葉】 合わせて $15$ 個なら、片方は $(15-x)$ 個！</p></div>"
         },
         "scene-app": {
           "problem_html": "<p>アプリ（準備中）</p>",
@@ -94,13 +84,11 @@
     },
     {
       "hour": 6,
-      "pages": "p.106〜107",
+      "pages": "p.111",
       "topic": "追いつく速さの問題と解の吟味",
       "scenes": {
         "scene-point": {
-          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 追いつく問題と「解が適するか」を確かめよう。</p><p style='margin:3px 0;'>兄が出発して x 分後に弟に追いつくとき：</p><p style='margin:3px 0;'>弟：分速50m × ($4 + x$)分</p><p style='margin:3px 0;'>兄：分速70m × x分</p><p style='margin:3px 0;'>50($x + 4$) = 70x → 20x = 200 → $x = 10$</p><p style='margin:3px 0;'>※追いつく地点は家から $70 \\times 10$ = 700m</p><p style='margin:3px 0;'>→ 学校まで 600m なら、着く前に追いつけない（不適）</p><p><strong>【合言葉】</strong> 追いつくときは「2人の進んだ道のりが等しい」！</p></div>",
-          "hint_html": "<p>兄が $x$ 分歩いたとき、$4$ 分早く出た弟は $(x+4)$ 分歩いていることを線分図で写そう。</p>",
-          "answer_html": "<p><strong>板書確認：</strong> 方程式の解が出ても、道のりや個数の条件に合わなければ「問題に適していない」と判断する。</p>"
+          "problem_html": "<div class='note-sample'><p>【めあて】 追いつく問題と「解が適するか」を確かめよう。</p><p style='margin:3px 0;'>兄が出発して x 分後に弟に追いつくとき：</p><p style='margin:3px 0;'>弟：分速50m × ($4 + x$)分</p><p style='margin:3px 0;'>兄：分速70m × x分</p><p style='margin:3px 0;'>50($x + 4$) = 70x → 20x = 200 → $x = 10$</p><p style='margin:3px 0;'>※追いつく地点は家から $70 \\times 10$ = 700m</p><p style='margin:3px 0;'>→ 学校まで 600m なら、着く前に追いつけない（不適）</p><p>【合言葉】 追いつくときは「2人の進んだ道のりが等しい」！</p></div>"
         },
         "scene-app": {
           "problem_html": "<p>アプリ（準備中）</p>",
@@ -111,13 +99,11 @@
     },
     {
       "hour": 7,
-      "pages": "p.108",
+      "pages": "p.112～113",
       "topic": "過不足の問題（1つの数量を2通りの式で表す）",
       "scenes": {
         "scene-point": {
-          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 「余る・たりない」を2通りの式で表そう。</p><p style='margin:3px 0;'>子どもの人数を x 人として折り紙の枚数を表す：</p><p style='margin:3px 0;'>① 4枚ずつだと9枚たりない → (4x - 9) 枚</p><p style='margin:3px 0;'>② 3枚ずつだと15枚余る   → (3x + 15) 枚</p><p style='margin:3px 0;'>4x - 9 = 3x + 15 → $x = 24$（24人）</p><p style='margin:3px 0;'>※折り紙の枚数は $3 \\times 24 + 15 = 87$枚</p><p><strong>【合言葉】</strong> 「たりない」はひき算、「余る」はたし算！</p></div>",
-          "hint_html": "<p>配る人数 $x$ 人を文字におくと、全体の枚数を「$4x-9$」と「$3x+15$」の2通りで簡単に表せるよ。</p>",
-          "answer_html": "<p><strong>板書確認：</strong> 逆にはるきさんのように全体の枚数を $x$ 枚とすると、人数が等しいことから $\\dfrac{x+9}{4}=\\dfrac{x-15}{3}$ となる。</p>"
+          "problem_html": "<div class='note-sample'><p>【めあて】 「余る・たりない」を2通りの式で表そう。</p><p style='margin:3px 0;'>子どもの人数を x 人として折り紙の枚数を表す：</p><p style='margin:3px 0;'>① 4枚ずつだと9枚たりない → (4x - 9) 枚</p><p style='margin:3px 0;'>② 3枚ずつだと15枚余る   → (3x + 15) 枚</p><p style='margin:3px 0;'>4x - 9 = 3x + 15 → $x = 24$（24人）</p><p style='margin:3px 0;'>※折り紙の枚数は $3 \\times 24 + 15 = 87$枚</p><p>【合言葉】 「たりない」はひき算、「余る」はたし算！</p></div>"
         },
         "scene-app": {
           "problem_html": "<p>アプリ（準備中）</p>",

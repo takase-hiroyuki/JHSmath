@@ -360,6 +360,49 @@
     });
   }
 
+  function renderSimpleMarkdown(md) {
+    const lines = String(md || "").split(/\r?\n/);
+    const out = [];
+    let inGraph = false;
+    let graphLines = [];
+    let inSvg = false;
+    const isTableRow = (s) => /^\|.*\|$/.test(s);
+    const isTableSep = (s) => /^\|[\s:\-\|]+\|$/.test(s);
+    const parseRow = (s) => s.slice(1, -1).split("|").map(c => c.trim());
+    for (let i = 0; i < lines.length; i++) {
+      const raw = lines[i];
+      const line = raw.trim();
+      if (line === "```graph") { inGraph = true; graphLines = []; continue; }
+      if (inGraph) {
+        if (line === "```") { inGraph = false; out.push(renderGraphBlock(graphLines)); }
+        else { graphLines.push(raw); }
+        continue;
+      }
+      if (line.startsWith("<svg")) { inSvg = true; out.push(raw); if (line.includes("</svg>")) inSvg = false; continue; }
+      if (inSvg) { out.push(raw); if (line.includes("</svg>")) inSvg = false; continue; }
+      if (line.startsWith("<div") || line === "</div>") { out.push(raw); continue; }
+      if (isTableRow(line) && i + 1 < lines.length && isTableSep(lines[i + 1].trim())) {
+        const headers = parseRow(line);
+        let tableHtml = '<table class="ws-table"><thead><tr>' + headers.map(c => `<th>${c}</th>`).join("") + "</tr></thead><tbody>";
+        i += 2;
+        while (i < lines.length && isTableRow(lines[i].trim())) {
+          const cells = parseRow(lines[i].trim());
+          tableHtml += "<tr>" + cells.map(c => `<td>${c}</td>`).join("") + "</tr>";
+          i++;
+        }
+        i--;
+        tableHtml += "</tbody></table>";
+        out.push(tableHtml);
+        continue;
+      }
+      if (line.startsWith("## ")) { out.push(`<h3 class="section-title">${line.slice(3)}</h3>`); continue; }
+      if (line.startsWith("# ")) { out.push(`<h2 class="section-title">${line.slice(2)}</h2>`); continue; }
+      if (line === "") { continue; }
+      out.push(`<p>${raw}</p>`);
+    }
+    return out.join("\n");
+  }
+
   window.NoteRenderer = {
     escapeHtml,
     escapeXml,
@@ -370,6 +413,7 @@
     compileMathExpr,
     renderGraphBlock,
     expandGraph,
+    renderSimpleMarkdown,
     renderMath
   };
 })();

@@ -9,13 +9,12 @@
   "lessons": [
     {
       "hour": 1,
-      "pages": "p.75〜79",
-      "topic": "2元1次方程式 ax + by = c のグラフ（yについて解く・座標軸との交点・軸に平行な直線）",
+      "pages": "p.84～85",
+      "topic": "1次関数とみなすこと（保冷バッグ・富士山）",
       "scenes": {
         "scene-point": {
-          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 2元1次方程式 $ax + by = c$ のグラフ（<strong>方程式のグラフ</strong>）をかこう。</p><p style='margin:3px 0;'>方法1：y について解く → 3x - 4y = 12 ⇒ y = ($3/4$)$x - 3$</p><p style='margin:3px 0;'>方法2：$x=0$ と $y=0$ を代入して座標軸との2交点を結ぶ</p><p style='margin:3px 0;'>2x - 3y = -12 → (0, 4) と (-6, 0) を通る直線</p><p style='margin:3px 0;'>特別な直線（$a = 0$ や $b = 0$ のとき）：</p><p style='margin:3px 0;'>・$y = 3$ (2y=6)：点(0,3)を通り x軸に平行な横線</p><p style='margin:3px 0;'>・$x = 2$：点(2,0)を通り y軸に平行な縦線</p><p><strong>【合言葉】</strong> 「$y=k$ は横線（$x$ 軸平行）」「$x=h$ は縦線（$y$ 軸平行）」！</p></div>",
-          "hint_html": "<p>教科書 p.76〜79 を参照し、$y$ について解く方法、$x=0,\\ y=0$ の2交点を求める方法、および $x$ 軸・$y$ 軸に平行な直線の特徴を写そう。</p>",
-          "answer_html": "<p><strong>板書確認：</strong> 方程式 $x-2y=4$ のグラフ上の点かどうかは、座標を代入して左辺が $4$ になるかで確かめる（$B(5.2,\\ 0.6)$ は $5.2 - 1.2 = 4$ なのでグラフ上の点）。</p>"
+          "type": "point",
+          "problem_html": "【めあて】実測データの表やグラフから、1次関数とみなして値を予想しよう。<br>・変化の割合がほぼ一定なら直線でとらえる。<br>【合言葉】測定誤差があっても「傾向」を直線でとらえる！"
         },
         "scene-app": {
           "problem_html": "<p>アプリ（準備中）</p>",
@@ -26,13 +25,12 @@
     },
     {
       "hour": 2,
-      "pages": "p.80〜82",
-      "topic": "連立方程式の解とグラフの交点（解がない場合を含む）",
+      "pages": "p.86～87",
+      "topic": "1次関数のグラフの利用（フェリー・追いつき）",
       "scenes": {
         "scene-point": {
-          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 連立方程式の解と「2直線の交点」の関係を知ろう。</p><div style='border:1.5px solid #1976d2;border-radius:6px;padding:8px 10px;margin:8px 0;'><p style='margin:3px 0;'>連立方程式の解 ＝ 2つの直線の交点の座標</p><p style='margin:3px 0;'>・交点の座標の求め方：2直線の式を連立して解く</p><p style='margin:3px 0;'>・x軸との交点：y = 0 を代入して x を求める</p><p style='margin:3px 0;'>※2直線が「平行」で交わらないとき、連立方程式は解なし！</p></div><p><strong>【合言葉】</strong> 「交点の座標」と聞かれたら、迷わず「連立方程式」！</p></div>",
-          "hint_html": "<p>教科書 p.80〜82 を参照し、連立方程式の解がグラフの交点の座標と一致すること、また p.75 の $\\begin{cases} x-2y=4 \\\\ -3x+6y=6 \\end{cases}$ は2直線が平行（どちらも傾き $\\dfrac{1}{2}$）になるため交点（解）がないことを写そう。</p>",
-          "answer_html": "<p><strong>板書確認：</strong> 直線 $y=2x-3$ と $x$ 軸との交点 $A$ は、$y=0$ を代入して $0=2x-3 \\rightarrow x=\\dfrac{3}{2}$ より $A\\left(\\dfrac{3}{2},\\ 0\\right)$ となる。</p>"
+          "type": "point",
+          "problem_html": "【めあて】時刻表や移動グラフから、すれ違いや追いつきを読みとろう。<br>・グラフの交点が追いつく瞬間。<br>【合言葉】グラフの交点が「出会う・追いつく」瞬間！"
         },
         "scene-app": {
           "problem_html": "<p>アプリ（準備中）</p>",
@@ -43,8 +41,8 @@
     },
     {
       "hour": 3,
-      "pages": "p.83〜87",
-      "topic": "1次関数とみなすこと・ダイヤグラム（グラフの利用）",
+      "pages": "p.88～91",
+      "topic": "1次関数と図形（動点）・ダイヤグラム・気象予報士",
       "scenes": {
         "scene-app": {
           "problem_html": "<p><strong>【課題】</strong> 保冷バッグに入れた飲み物の温度は、$20$ 分後 $5.2^\\circ\\text{C}$、$30$ 分後 $5.8^\\circ\\text{C}$、$40$ 分後 $6.5^\\circ\\text{C}$、$50$ 分後 $7.0^\\circ\\text{C}$、$60$ 分後 $7.6^\\circ\\text{C}$ でした。この変化を1次関数とみなして、$10^\\circ\\text{C}$ になるまでの時間を予想しましょう。</p>",
@@ -52,21 +50,19 @@
           "answer_html": "<p>$y = 0.06x + 4$ に $y=10$ を代入すると $10 = 0.06x + 4 \\rightarrow x = 100$ より、<strong>約 $100$ 分後（約 $1$ 時間 $40$ 分後）</strong>と予想できる。</p>"
         },
         "scene-point": {
-          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 身のまわりの変化を1次関数とみなして解決しよう。</p><svg viewBox='0 0 360 195' width='360' height='195' style='display:block;margin:6px auto;max-width:100%;height:auto;'>\n<foreignObject x='10' y='6' width='340' height='24' style='overflow:visible;'>\n<div xmlns='http://www.w3.org/1999/xhtml' style='font-size:11px;line-height:1.2;color:#1976d2;font-weight:bold;text-align:left;white-space:nowrap;'>① 変化の割合がほぼ一定・点がほぼ一直線 → $1$次関数とみなす</div>\n</foreignObject>\n<line x1='40' y1='132' x2='310' y2='132' stroke='#222' stroke-width='1.5'/>\n<line x1='40' y1='132' x2='40' y2='42' stroke='#222' stroke-width='1.5'/>\n<polyline points='40,132 110,92 165,92 270,42' fill='none' stroke='#d32f2f' stroke-width='2.5'/>\n<foreignObject x='95' y='66' width='86' height='24' style='overflow:visible;'>\n<div xmlns='http://www.w3.org/1999/xhtml' style='font-size:11px;line-height:1.2;color:#d32f2f;font-weight:bold;text-align:center;white-space:nowrap;'>停止(水平)</div>\n</foreignObject>\n<foreignObject x='76' y='96' width='50' height='22' style='overflow:visible;'>\n<div xmlns='http://www.w3.org/1999/xhtml' style='font-size:10px;line-height:1.2;color:#222;text-align:left;white-space:nowrap;'>行き</div>\n</foreignObject>\n<foreignObject x='228' y='68' width='60' height='22' style='overflow:visible;'>\n<div xmlns='http://www.w3.org/1999/xhtml' style='font-size:10px;line-height:1.2;color:#222;text-align:left;white-space:nowrap;'>再出発</div>\n</foreignObject>\n<foreignObject x='10' y='142' width='340' height='24' style='overflow:visible;'>\n<div xmlns='http://www.w3.org/1999/xhtml' style='font-size:11px;line-height:1.2;color:#222;font-weight:bold;text-align:center;white-space:nowrap;'>② ダイヤグラム：水平線＝停止中、傾き＝速さ</div>\n</foreignObject>\n<foreignObject x='10' y='165' width='340' height='24' style='overflow:visible;'>\n<div xmlns='http://www.w3.org/1999/xhtml' style='font-size:11px;line-height:1.2;color:#1976d2;font-weight:bold;text-align:center;white-space:nowrap;'>・$2$つのグラフの交点 ＝ 出会う（追いつく）時刻と場所</div>\n</foreignObject>\n</svg><p><strong>【合言葉】</strong> 移動グラフの「水平線は休憩（停止）」「交点は出会い」！</p></div>",
-          "hint_html": "<p>教科書 p.83〜87 を参照し、進み方のグラフでは「速さ＝傾き」「停止中＝横軸に平行な線分」「すれ違いや追いつき＝グラフの交点」を表すことを写そう。</p>",
-          "answer_html": "<p><strong>板書確認：</strong> p.87 問1では、最初の $5$ 分で $400\\text{m}$ 進むので分速 $80\\text{m}$、$2$ 分間買い物で停止したあと $6$ 分間で残り $600\\text{m}$ 進むので分速 $100\\text{m}$ となる。</p>"
+          "type": "point",
+          "problem_html": "【めあて】動点と面積の変化を式・グラフで表そう。<br>・変域ごとに式が変わる。<br>【合言葉】「変域ごとに式が変わる」のが動点グラフ！"
         }
       }
     },
     {
       "hour": 4,
-      "pages": "p.88",
-      "topic": "1次関数と図形（動点と三角形の面積の変化）",
+      "pages": "p.92",
+      "topic": "3章 章の問題 A・ふり返りレポート",
       "scenes": {
         "scene-point": {
-          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 辺上を動く点 $P$ と三角形の面積の変化を式にしよう。</p><svg viewBox='0 0 360 195' width='360' height='195' style='display:block;margin:6px auto;max-width:100%;height:auto;'>\n<foreignObject x='10' y='6' width='340' height='24' style='overflow:visible;'>\n<div xmlns='http://www.w3.org/1999/xhtml' style='font-size:11px;line-height:1.2;color:#222;font-weight:bold;text-align:left;white-space:nowrap;'>長方形$ABCD$ ($AB=3\\,\\mathrm{cm}, AD=4\\,\\mathrm{cm}$) で $P$ が $A$→$B$→$C$→$D$ と動く：</div>\n</foreignObject>\n<foreignObject x='12' y='32' width='336' height='24' style='overflow:visible;'>\n<div xmlns='http://www.w3.org/1999/xhtml' style='font-size:11px;line-height:1.2;color:#1976d2;font-weight:bold;text-align:left;white-space:nowrap;'>① 辺$AB$上 ($0 \\leqq x \\leqq 3$)：底辺$4$, 高さ$x$ → $y = 2x$</div>\n</foreignObject>\n<foreignObject x='12' y='56' width='336' height='24' style='overflow:visible;'>\n<div xmlns='http://www.w3.org/1999/xhtml' style='font-size:11px;line-height:1.2;color:#d32f2f;font-weight:bold;text-align:left;white-space:nowrap;'>② 辺$BC$上 ($3 \\leqq x \\leqq 7$)：底辺$4$, 高さ$3$ → $y = 6$ (一定)</div>\n</foreignObject>\n<foreignObject x='12' y='80' width='336' height='24' style='overflow:visible;'>\n<div xmlns='http://www.w3.org/1999/xhtml' style='font-size:11px;line-height:1.2;color:#222;font-weight:bold;text-align:left;white-space:nowrap;'>③ 辺$CD$上 ($7 \\leqq x \\leqq 10$)：高さ $10-x$ → $y = -2x + 20$</div>\n</foreignObject>\n<polyline points='65,162 125,126 235,126 295,162' fill='none' stroke='#d32f2f' stroke-width='2.5'/>\n<line x1='45' y1='162' x2='315' y2='162' stroke='#222' stroke-width='1.2'/>\n<foreignObject x='10' y='168' width='340' height='22' style='overflow:visible;'>\n<div xmlns='http://www.w3.org/1999/xhtml' style='font-size:11px;line-height:1.2;color:#d32f2f;font-weight:bold;text-align:center;white-space:nowrap;'>台形のグラフ（増加 → 一定 → 減少）</div>\n</foreignObject>\n</svg><p><strong>【合言葉】</strong> 辺が切り替わる角ごとに「$x$ の変域」を $3$ つに分ける！</p></div>",
-          "hint_html": "<p>教科書 p.88 を参照し、点 $P$ が辺 $CD$ 上にあるときの高さ $PD$ は「道のりの合計 $3+4+3=10\\text{cm}$ から動いた長さ $x\\text{cm}$ をひいた $(10-x)\\text{cm}$」になることを写そう。</p>",
-          "answer_html": "<p><strong>板書確認：</strong> 辺 $CD$ 上のときの面積は $y = \\dfrac{1}{2}\\times 4\\times(10-x) = -2x+20$ となる。</p>"
+          "type": "point",
+          "problem_html": "【めあて】3章「1次関数」の基本問題を解いて仕上げよう。<br>・略図をかいてから計算する。<br>【合言葉】略図をかいてから計算するとミスが減る！"
         },
         "scene-app": {
           "problem_html": "<p>アプリ（準備中）</p>",
@@ -77,13 +73,12 @@
     },
     {
       "hour": 5,
-      "pages": "p.92〜94",
-      "topic": "3章 1次関数 章の問題 A（総まとめ）",
+      "pages": "p.93～94",
+      "topic": "3章 章の問題 B（1〜4番：動点・交点・ドローン）",
       "scenes": {
         "scene-point": {
-          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 3章「1次関数」の総仕上げをしよう。</p><p style='margin:3px 0;'>① 変域：y = -3x + 5 (-3 ≦ x ≦ 2) → -1 ≦ y ≦ 14</p><p style='margin:3px 0;'>② 平行条件：y = -3x - 5 に平行で (-1, 5) を通る</p><p style='margin:3px 0;'>→ $a = -3$ を代入：$5 = -3 \\times (-1) + b$ → y = -3x + 2</p><p style='margin:3px 0;'>③ 交点：2直線 y = -2x + 5 と $y = x - 1$ の交点</p><p style='margin:3px 0;'>→ -2x + $5 = x - 1$ → $x = 2$, $y = 1$ → (2, 1)</p><p style='margin:3px 0;'>④ 追いつき：グラフの交点（10時35分, 4500m地点）</p><p><strong>【合言葉】</strong> 「傾き・切片・変域・式の決定・交点」を自在に使いこなそう！</p></div>",
-          "hint_html": "<p>章の問題 A（p.92）の1番・3番・5番・6番の代表パターンを1枚にまとめておこう。</p>",
-          "answer_html": "<p><strong>板書確認：</strong> p.92 6番では、弟は $25$ 分で $5000\\text{m}$（分速 $200\\text{m}$）、その後 $25$ 分間で $2000\\text{m}$（分速 $80\\text{m}$）進み、$10$ 時 $20$ 分に分速 $300\\text{m}$ で出発した姉は $15$ 分後の $10$ 時 $35$ 分に $4500\\text{m}$ 地点で追いつく。</p>"
+          "type": "point",
+          "problem_html": "【めあて】1次関数の応用問題を解こう。<br>・条件を座標と式に置き換えて段階的に解く。<br>【合言葉】条件を座標と式に置き換えて段階的に解く！"
         },
         "scene-app": {
           "problem_html": "<p>アプリ（準備中）</p>",

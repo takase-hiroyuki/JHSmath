@@ -9,13 +9,11 @@
   "lessons": [
     {
       "hour": 1,
-      "pages": "p.73",
+      "pages": "p.77",
       "topic": "代入と式の値（負の数の代入と符号・累乗）",
       "scenes": {
         "scene-point": {
-          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 負の数を代入して式の値を求めよう。</p><p style='margin:3px 0;'>例：$x = -3$ のとき、5 - 4x の値</p><p style='margin:3px 0;'>= $5 - 4 \\times (-3)$ ← 負の数はかっこをつける！</p><p style='margin:3px 0;'>= $5 + 12 = 17$</p><p style='margin:3px 0;'>$a = -5$ のとき：-a = -(-5) = +5</p><p style='margin:3px 0;'>$a^2 = (-5)^2$ = 25 ／ -$a^2$ = -$(-5)^2$ = -25</p><p><strong>【合言葉】</strong> 負の数の代入は「かっこ」をつけて変身！</p></div>",
-          "hint_html": "<p>省略されていた「$\\times$」を復活させ、負の数をかっこで囲んで代入する手順を写そう。</p>",
-          "answer_html": "<p><strong>板書確認：</strong> $-a$ は「$a$ の符号を変えた数」なので、$a=-5$ なら $-a=+5$ になる。</p>"
+          "problem_html": "<div class='note-sample'><p>【めあて】 負の数を代入して式の値を求めよう。</p><p style='margin:3px 0;'>例：$x = -3$ のとき、5 - 4x の値</p><p style='margin:3px 0;'>= $5 - 4 \\times (-3)$ ← 負の数はかっこをつける！</p><p style='margin:3px 0;'>= $5 + 12 = 17$</p><p style='margin:3px 0;'>$a = -5$ のとき：-a = -(-5) = +5</p><p style='margin:3px 0;'>$a^2 = (-5)^2$ = 25 ／ -$a^2$ = -$(-5)^2$ = -25</p><p>【合言葉】 負の数の代入は「かっこ」をつけて変身！</p></div>"
         },
         "scene-app": {
           "problem_html": "<p>アプリ（準備中）</p>",
@@ -26,13 +24,11 @@
     },
     {
       "hour": 2,
-      "pages": "p.74",
+      "pages": "p.78",
       "topic": "2種類の文字への代入と1節 基本の問題",
       "scenes": {
         "scene-point": {
-          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 2つの文字に数を代入して計算しよう。</p><p style='margin:3px 0;'>例：$x = 2$, $y = -4$ のとき、3x + 2y の値</p><p style='margin:3px 0;'>= 3 ×</p><p style='margin:3px 0;'>2</p><p style='margin:3px 0;'>+ 2 ×</p><p style='margin:3px 0;'>(-4)</p><p style='margin:3px 0;'>= $6 - 8 = -2$</p><p style='margin:3px 0;'>注意：x の2倍と y の和 → 2x + y</p><p style='margin:3px 0;'>x と y の和の2倍 → 2($x + y$)</p><p><strong>【合言葉】</strong> どの文字にどの数を入れるか指さし確認！</p></div>",
-          "hint_html": "<p>p.74 基本の問題 3 の「$2x+y$」と「$2(x+y)$」の日本語のちがいも一緒にメモしておこう。</p>",
-          "answer_html": "<p><strong>板書確認：</strong> 分数 $\\dfrac{18}{a}$ に $a=-6$ を代入するときは、$18\\div(-6)=-3$ と計算する。</p>"
+          "problem_html": "<div class='note-sample'><p>【めあて】 2つの文字に数を代入して計算しよう。</p><p style='margin:3px 0;'>例：$x = 2$, $y = -4$ のとき、3x + 2y の値</p><p style='margin:3px 0;'>= 3 ×</p><p style='margin:3px 0;'>2</p><p style='margin:3px 0;'>+ 2 ×</p><p style='margin:3px 0;'>(-4)</p><p style='margin:3px 0;'>= $6 - 8 = -2$</p><p style='margin:3px 0;'>注意：x の2倍と y の和 → 2x + y</p><p style='margin:3px 0;'>x と y の和の2倍 → 2($x + y$)</p><p>【合言葉】 どの文字にどの数を入れるか指さし確認！</p></div>"
         },
         "scene-app": {
           "problem_html": "<p>アプリ（準備中）</p>",

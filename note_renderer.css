@@ -1,0 +1,41 @@
+.ws-table,
+.tex-table {
+  border-collapse: collapse;
+  margin: 8px 0;
+  font-size: 0.95em;
+}
+.ws-table th,
+.ws-table td,
+.tex-table th,
+.tex-table td {
+  border: 1px solid #333;
+  padding: 6px 10px;
+  text-align: center;
+}
+.ws-table th,
+.tex-table th {
+  background-color: #f4f6f8;
+  font-weight: normal;
+}
+.anchor-chip {
+  display: inline-block;
+  padding: 2px 6px;
+  border-radius: 4px;
+  background: #dbeafe;
+  color: #1d4ed8;
+  font-size: 16px;
+}
+.svg-wrap {
+  margin: 8px 0;
+  text-align: center;
+}
+.svg-wrap img {
+  max-width: 100%;
+  height: auto;
+  cursor: pointer;
+}
+.svg-cap {
+  font-size: 0.85em;
+  color: #555;
+  margin-top: 2px;
+}

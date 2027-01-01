@@ -862,4 +862,20 @@ body[data-page="drill"] .card h2 {
   .ws-grid p {
     margin: 0.2rem 0;
   }
+
+  body[data-page="drill"]::after {
+    content: "      年      組      番・氏名               ";
+    white-space: pre;
+    position: fixed;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    height: 16mm;
+    line-height: 16mm;
+    border-bottom: 1px solid #94a3b8;
+    font-size: 12pt;
+    letter-spacing: 0.08em;
+    text-align: center;
+    background: #ffffff;
+  }
 }

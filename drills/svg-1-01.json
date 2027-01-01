@@ -9,13 +9,12 @@
   "lessons": [
     {
       "hour": 1,
-      "pages": "p.11〜13",
-      "topic": "整数と素数の意味",
+      "pages": "p.11～13",
+      "topic": "九九表のきまりを見つけよう",
       "scenes": {
         "scene-point": {
-          "problem_html": "<div class='note-sample'>\n<p><strong>【めあて】</strong> 「素数」と「自然数」の意味を知ろう。</p>\n<p style='margin:3px 0;'>・自然数：正の整数（$1,\\ 2,\\ 3,\\ 4,\\ \\dots$）</p>\n<p style='margin:3px 0;'>・素数：$1$ より大きい自然数のうち、$1$ とその数自身以外に約数がない数（約数がちょうど $2$ 個ある自然数）</p>\n<p style='margin:3px 0;'>素数の例：$2,\\ 3,\\ 5,\\ 7,\\ 11,\\ 13,\\ \\dots$</p>\n<p style='margin:3px 0;'>※ $1$ は素数ではない（約数が $1$ 個しかないため）</p>\n<p style='margin:3px 0;'>※ $2$ はただ $1$ つの偶数の素数（$4$ 以上の偶数はすべて $2$ でわれるため）</p>\n<p><strong>【合言葉】</strong> 約数が「$1$ とその数自身だけ」の数が素数です。 $1$ は素数ではありません。</p>\n</div>",
-          "hint_html": "<p>教科書 p.11〜13 を参照し、素数の定義と、$1$ が素数ではないこと、$2$ が唯一の偶数の素数であることを写そう。</p>",
-          "answer_html": "<p><strong>板書確認：</strong> $2$ 以外の偶数はすべて $2$ でわれる（約数に $2$ をもつ）ため、素数にはならない。</p>"
+          "type": "point",
+          "problem_html": "【めあて】九九表の中からいろいろなきまりを見つけよう。<br>・横に見る：各段の倍数が並び、一定の増え方になっている。<br>・斜めに見る：$1$ と $81$ を結ぶ線を境に同じ数が並ぶ。<br>・縦2ます×横2ますの正方形で囲むと、斜めの数どうしの和や積にきまりがかくれています。<br>【合言葉】表を「横・縦・斜め・正方形」で見てきまりを発見しよう！"
         },
         "scene-app": {
           "problem_html": "<p>アプリ（準備中）</p>",
@@ -26,13 +25,12 @@
     },
     {
       "hour": 2,
-      "pages": "p.14〜15",
-      "topic": "素因数分解のやり方",
+      "pages": "p.14",
+      "topic": "九九表のきまりが成り立つ理由",
       "scenes": {
         "scene-point": {
-          "problem_html": "<div class='note-sample'>\n<p><strong>【めあて】</strong> 自然数を「素数の積」で表そう。</p>\n<p style='margin:3px 0;'>自然数を素数だけの積で表すこと＝素因数分解</p>\n<div style='margin:6px 0 6px 12px;line-height:1.7;'>\n  <p style='margin:0;'><span style='display:inline-block;border-bottom:1.5px solid #333;padding:0 12px 1px 4px;'>$2$ ）$60$</span></p>\n  <p style='margin:0;'><span style='display:inline-block;border-bottom:1.5px solid #333;padding:0 12px 1px 4px;'>$2$ ）$30$</span></p>\n  <p style='margin:0;'><span style='display:inline-block;border-bottom:1.5px solid #333;padding:0 12px 1px 4px;'>$3$ ）$15$</span></p>\n  <p style='margin:0;padding-left:2.4em;'>$5$ ← 商が素数になったらストップ！</p>\n</div>\n<p style='margin:3px 0;'>$60 = 2^2 \\times 3 \\times 5$</p>\n<p><strong>【合言葉】</strong> 素数でわり続けて、商が「素数」になったら終わり！</p>\n</div>",
-          "hint_html": "<p>教科書 p.14〜15 を参照し、すだれ算（わり算の筆算を逆にした形）で素数でわっていく手順を写そう。</p>",
-          "answer_html": "<p><strong>板書確認：</strong> どの素数からわっていっても、最後に並ぶ素数の積（指数で表した形）は必ず同じになる。</p>"
+          "type": "point",
+          "problem_html": "【めあて】九九表を縦2ます×横2ますで囲んだとき、斜めの数どうしの積が等しくなる理由を説明しよう。<br>・例：$8,\\ 10,\\ 12,\\ 15$ をもとの九九にもどすと $8 \\times 15 = 10 \\times 12$<br>・どちらも同じ素因数の積で表せるから、斜めの積は等しくなる。<br>【合言葉】かけ算の式を細かく分解すると、きまりが成り立つ理由が見える！"
         },
         "scene-app": {
           "problem_html": "<p>アプリ（準備中）</p>",
@@ -43,13 +41,12 @@
     },
     {
       "hour": 3,
-      "pages": "p.17〜18",
-      "topic": "素因数分解の利用（ある数の2乗になる工夫）",
+      "pages": "p.15～16",
+      "topic": "自然数・素数・素因数分解・累乗と指数",
       "scenes": {
         "scene-point": {
-          "problem_html": "<div class='note-sample'>\n<p><strong>【めあて】</strong> 素因数分解を使って「ある整数の $2$ 乗」を作ろう。</p>\n<p style='margin:3px 0;'>例題：$72$ にできるだけ小さい自然数をかけて、ある整数の $2$ 乗にするには、どんな数をかければよいか。</p>\n<p style='margin:3px 0;'>① まず $72$ を素因数分解する：$72 = 2^3 \\times 3^2$</p>\n<p style='margin:3px 0;'>② 同じ数のペア（$2$ 乗）を作る：$72 = (2^2 \\times 3^2) \\times 2 = (2 \\times 3)^2 \\times 2$</p>\n<p style='margin:3px 0;'>→ すべての素因数の指数が「偶数」になれば $(\\dots)^2$ の形になる！</p>\n<p style='margin:3px 0;'>③ 指数が奇数である $2^3$ を $2^4$ にするため、かける数は <strong>$2$</strong></p>\n<p style='margin:3px 0;'>（確かめ：$72 \\times 2 = 2^4 \\times 3^2 = (2^2 \\times 3)^2 = 12^2 = 144$）</p>\n<p><strong>【合言葉】</strong> 「ある数の $2$ 乗」は、素因数の指数をすべて「偶数」にそろえる！</p>\n</div>",
-          "hint_html": "<p>教科書 p.17〜18 を参照し、素因数分解したときの各項の指数が偶数になると整数の2乗になる仕組みを写そう。</p>",
-          "answer_html": "<p><strong>板書確認：</strong> $72\\times 2 = 144 = 12^2$ となり、$12$ の $2$ 乗になることが確かめられる。</p>"
+          "type": "point",
+          "problem_html": "【めあて】「自然数」「素数」「素因数分解」「累乗と指数」の意味を知ろう。<br>・自然数：$1$ 以上の整数（$1,\\ 2,\\ 3,\\ \\dots$）<br>・素数：$1$ とその数自身のほかに約数がない自然数（$2,\\ 3,\\ 5,\\ 7,\\ \\dots$）<br>・素因数分解：自然数を素数だけの積で表すこと（例：$24 = 2^3 \\times 3$）<br>【合言葉】素数でわり続けて、同じ数をかけた積は「指数」でコンパクトに表す！"
         },
         "scene-app": {
           "problem_html": "<p>アプリ（準備中）</p>",

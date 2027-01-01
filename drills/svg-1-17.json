@@ -9,13 +9,11 @@
   "lessons": [
     {
       "hour": 1,
-      "pages": "p.127〜129",
+      "pages": "p.127～128",
       "topic": "負の数にひろげた比例の性質と比例の式の求め方",
       "scenes": {
         "scene-point": {
-          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 負の数の比例の性質と式の求め方を学ぼう。</p><p style='margin:3px 0;'>負の変域・負の比例定数でも同じ性質が成り立つ：</p><p style='margin:3px 0;'>・x が 2倍, 3倍… になると y も 2倍, 3倍… になる</p><p style='margin:3px 0;'>例：y は x に比例し、$x = 2$ のとき $y = -6$</p><p style='margin:3px 0;'>$y = ax$ に $x = 2$, $y = -6$ を代入すると</p><p style='margin:3px 0;'>-6 = 2a → $a = -3$</p><p style='margin:3px 0;'>答：y = -3x</p><p><strong>【合言葉】</strong> 「$y$ は $x$ に比例」と見たらまず $y=ax$ とおく！</p></div>",
-          "hint_html": "<p>比例定数 $a$ が負の数（例：$y=-2x$）であっても、$x$ が $2$ 倍・$3$ 倍になると $y$ も $2$ 倍・$3$ 倍になることを押さえよう。</p>",
-          "answer_html": "<p><strong>板書確認：</strong> $a=\\dfrac{y}{x}$ の関係から、$a=\\dfrac{-6}{2}=-3$ と直接比例定数を求めてもよい。</p>"
+          "problem_html": "<div class='note-sample'><p>【めあて】 負の数の比例の性質と式の求め方を学ぼう。</p><p style='margin:3px 0;'>負の変域・負の比例定数でも同じ性質が成り立つ：</p><p style='margin:3px 0;'>・x が 2倍, 3倍… になると y も 2倍, 3倍… になる</p><p style='margin:3px 0;'>例：y は x に比例し、$x = 2$ のとき $y = -6$</p><p style='margin:3px 0;'>$y = ax$ に $x = 2$, $y = -6$ を代入すると</p><p style='margin:3px 0;'>-6 = 2a → $a = -3$</p><p style='margin:3px 0;'>答：y = -3x</p><p>【合言葉】 「$y$ は $x$ に比例」と見たらまず $y=ax$ とおく！</p></div>"
         },
         "scene-app": {
           "problem_html": "<p>アプリ（準備中）</p>",
@@ -26,13 +24,11 @@
     },
     {
       "hour": 2,
-      "pages": "p.130〜131",
+      "pages": "p.129～130",
       "topic": "座標軸と点の座標の読み方・とり方",
       "scenes": {
         "scene-point": {
-          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 「座標」を使って平面上の点の位置を表そう。</p>```graph\nx: -1, 5\ny: -1, 4\nsize: 224, 196\ngrid: true\nguides: (4, 3)\ndots: (4, 3)\nlabels: (4, 3, P(4, 3)); (4, 0, x座標); (0, 3, y座標)\n```<p><strong>【合言葉】</strong> 座標は $(x\\text{座標},\\ y\\text{座標})$ で「横 $\\rightarrow$ 縦」の順！</p></div>",
-          "hint_html": "<p>横の数直線を $x$ 軸、縦の数直線を $y$ 軸、交点 $O(0,0)$ を原点と呼ぶことを図とともに写そう。</p>",
-          "answer_html": "<p><strong>板書確認：</strong> $x$ 軸上の点は $y$ 座標が $0$（例：$(4,0)$）、$y$ 軸上の点は $x$ 座標が $0$（例：$(0,-2)$）になる。</p>"
+          "problem_html": "<div class='note-sample'><p>【めあて】 「座標」を使って平面上の点の位置を表そう。</p>```graph\nx: -1, 5\ny: -1, 4\nsize: 224, 196\ngrid: true\nguides: (4, 3)\ndots: (4, 3)\nlabels: (4, 3, P(4, 3)); (4, 0, x座標); (0, 3, y座標)\n```<p>【合言葉】 座標は $(x\\text{座標},\\ y\\text{座標})$ で「横 $\\rightarrow$ 縦」の順！</p></div>"
         },
         "scene-app": {
           "problem_html": "<p>アプリ（準備中）</p>",

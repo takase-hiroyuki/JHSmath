@@ -9,7 +9,7 @@
   "lessons": [
     {
       "hour": 1,
-      "pages": "p.75〜76",
+      "pages": "p.79",
       "topic": "項と係数・1次式（ゆうまさん・りおさんの式）",
       "scenes": {
         "scene-app": {
@@ -18,21 +18,17 @@
           "answer_html": "<p>どちらも計算して簡単にするといずれも <strong>$3x+1$（$1+3x$）</strong> になり、同じ数量を表している。</p>"
         },
         "scene-point": {
-          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 1次式の「項」と「係数」の意味を知ろう。</p><div style='border:1.5px solid #1976d2;border-radius:6px;padding:8px 10px;margin:8px 0;'><p style='margin:3px 0;'>式： x  -  3y  +  5</p><p style='margin:3px 0;'>x</p><p style='margin:3px 0;'>-3y</p><p style='margin:3px 0;'>+5</p><p style='margin:3px 0;'>・x の係数は 1（1x の 1 が隠れている）</p><p style='margin:3px 0;'>・y の係数は -3（数の部分）</p><p style='margin:3px 0;'>※文字が1つだけの項（1次の項）の式 → 1次式</p></div><p><strong>【合言葉】</strong> 係数は「文字の前にある数の部分」！</p></div>",
-          "hint_html": "<p>符号の前で区切って $3$ つの項に分け、$x$ の係数が $1$ であることを赤で強調して写そう。</p>",
-          "answer_html": "<p><strong>板書確認：</strong> $-\\dfrac{b}{4}$ は $-\\dfrac{1}{4}b$ のことなので、$b$ の係数は $-\\dfrac{1}{4}$ になる。</p>"
+          "problem_html": "<div class='note-sample'><p>【めあて】 1次式の「項」と「係数」の意味を知ろう。</p><div style='border:1.5px solid #1976d2;border-radius:6px;padding:8px 10px;margin:8px 0;'><p style='margin:3px 0;'>式： x  -  3y  +  5</p><p style='margin:3px 0;'>x</p><p style='margin:3px 0;'>-3y</p><p style='margin:3px 0;'>+5</p><p style='margin:3px 0;'>・x の係数は 1（1x の 1 が隠れている）</p><p style='margin:3px 0;'>・y の係数は -3（数の部分）</p><p style='margin:3px 0;'>※文字が1つだけの項（1次の項）の式 → 1次式</p></div><p>【合言葉】 係数は「文字の前にある数の部分」！</p></div>"
         }
       }
     },
     {
       "hour": 2,
-      "pages": "p.77",
+      "pages": "p.80",
       "topic": "同類項をまとめる計算",
       "scenes": {
         "scene-point": {
-          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 文字の部分が同じ項を1つにまとめよう。</p><p style='margin:3px 0;'>7x + 3 - 5x - 6</p><p style='margin:3px 0;'>= 7x - 5x</p><p style='margin:3px 0;'>+ $3 - 6$ ← 同じ仲間を集める</p><p style='margin:3px 0;'>= ($7 - 5$)$x + (3 - 6)$</p><p style='margin:3px 0;'>= 2x - 3</p><p style='margin:3px 0;'>※ 2x と -3 はこれ以上まとめられない！</p><p><strong>【合言葉】</strong> 文字は文字どうし、数は数どうしで計算！</p></div>",
-          "hint_html": "<p>文字の部分が同じ項（同類項）は係数どうしをたしひきしてまとめ、数の項と混ぜないよう注意しよう。</p>",
-          "answer_html": "<p><strong>板書確認：</strong> $5y - y = (5-1)y = 4y$ のように、$-y$ の係数 $-1$ を忘れないようにする。</p>"
+          "problem_html": "<div class='note-sample'><p>【めあて】 文字の部分が同じ項を1つにまとめよう。</p><p style='margin:3px 0;'>7x + 3 - 5x - 6</p><p style='margin:3px 0;'>= 7x - 5x</p><p style='margin:3px 0;'>+ $3 - 6$ ← 同じ仲間を集める</p><p style='margin:3px 0;'>= ($7 - 5$)$x + (3 - 6)$</p><p style='margin:3px 0;'>= 2x - 3</p><p style='margin:3px 0;'>※ 2x と -3 はこれ以上まとめられない！</p><p>【合言葉】 文字は文字どうし、数は数どうしで計算！</p></div>"
         },
         "scene-app": {
           "problem_html": "<p>アプリ（準備中）</p>",
@@ -43,13 +39,11 @@
     },
     {
       "hour": 3,
-      "pages": "p.78",
+      "pages": "p.81",
       "topic": "1次式の加法と減法",
       "scenes": {
         "scene-point": {
-          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> かっこのある1次式のたし算・ひき算をしよう。</p><p style='margin:3px 0;'>・加法：そのままかっこを外す</p><p style='margin:3px 0;'>(3a+2) + (6a-5) = 3a+2+6a-5 = 9a-3</p><p style='margin:3px 0;'>・減法：ひく式のすべての項の符号を変える</p><p style='margin:3px 0;'>($a+7$) - (5a-3)</p><p style='margin:3px 0;'>= $a + 7$ - 5a + 3 = -4a + 10</p><p><strong>【合言葉】</strong> ひき算は「後ろの符号を全部チェンジ」！</p></div>",
-          "hint_html": "<p>$- (5a-3)$ で、後ろの $-3$ も $+3$ に変わることを赤で強調して写そう。</p>",
-          "answer_html": "<p><strong>板書確認：</strong> りおさんの式 $4x-(x-1)$ も $4x-x+1 = 3x+1$ と計算できる。</p>"
+          "problem_html": "<div class='note-sample'><p>【めあて】 かっこのある1次式のたし算・ひき算をしよう。</p><p style='margin:3px 0;'>・加法：そのままかっこを外す</p><p style='margin:3px 0;'>(3a+2) + (6a-5) = 3a+2+6a-5 = 9a-3</p><p style='margin:3px 0;'>・減法：ひく式のすべての項の符号を変える</p><p style='margin:3px 0;'>($a+7$) - (5a-3)</p><p style='margin:3px 0;'>= $a + 7$ - 5a + 3 = -4a + 10</p><p>【合言葉】 ひき算は「後ろの符号を全部チェンジ」！</p></div>"
         },
         "scene-app": {
           "problem_html": "<p>アプリ（準備中）</p>",
@@ -60,13 +54,11 @@
     },
     {
       "hour": 4,
-      "pages": "p.79〜80",
+      "pages": "p.82",
       "topic": "1次式と数の乗法・除法（単項式・分配法則）",
       "scenes": {
         "scene-point": {
-          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 1次式と数のかけ算・わり算をしよう。</p><p style='margin:3px 0;'>① 単項式：2a×6 = 12a ／ 8x÷2 = 8x×$1/2$ = 4x</p><p style='margin:3px 0;'>② 分配法則：かっこ内のすべての項にかける</p><p style='margin:3px 0;'>(3x - 5) × (-2) = -6x + 10</p><p style='margin:3px 0;'>③ 除法：逆数をかける（または分数でわる）</p><p style='margin:3px 0;'>(12a + 6) ÷ $3 = (12a+6) \\times 1/3$ = 4a + 2</p><p><strong>【合言葉】</strong> 分配法則は「後ろの項にもかけ忘れない」！</p></div>",
-          "hint_html": "<p>$(3x-5)\\times(-2)$ で、$-5\\times(-2)=+10$ と符号が変わることに注意しよう。</p>",
-          "answer_html": "<p><strong>板書確認：</strong> $-(4a-5)$ は $(-1)\\times(4a-5) = -4a+5$ となる。</p>"
+          "problem_html": "<div class='note-sample'><p>【めあて】 1次式と数のかけ算・わり算をしよう。</p><p style='margin:3px 0;'>① 単項式：2a×6 = 12a ／ 8x÷2 = 8x×$1/2$ = 4x</p><p style='margin:3px 0;'>② 分配法則：かっこ内のすべての項にかける</p><p style='margin:3px 0;'>(3x - 5) × (-2) = -6x + 10</p><p style='margin:3px 0;'>③ 除法：逆数をかける（または分数でわる）</p><p style='margin:3px 0;'>(12a + 6) ÷ $3 = (12a+6) \\times 1/3$ = 4a + 2</p><p>【合言葉】 分配法則は「後ろの項にもかけ忘れない」！</p></div>"
         },
         "scene-app": {
           "problem_html": "<p>アプリ（準備中）</p>",
@@ -77,13 +69,11 @@
     },
     {
       "hour": 5,
-      "pages": "p.81",
+      "pages": "p.83～85",
       "topic": "分数の形の1次式と数の乗法・かっこをはずす計算",
       "scenes": {
         "scene-point": {
-          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 分数の約分とかっこをはずす計算をしよう。</p><p style='margin:3px 0;'>① 分数は先に約分し、分子にかっこをつける！</p><p style='margin:3px 0;'>(2x+1)/$3 \\times 6 = (2x+1) \\times 2$ = 4x + 2</p><p style='margin:3px 0;'>② かっこをはずして同類項をまとめる</p><p style='margin:3px 0;'>2($x+3$) - 3(2x-1)</p><p style='margin:3px 0;'>= 2x + 6 - 6x + 3 = -4x + 9</p><p><strong>【合言葉】</strong> 約分したら分子に「かっこ」をつける！</p></div>",
-          "hint_html": "<p>約分したあと $2x+1\\times 2$ としてしまうミスを防ぐため、$(2x+1)\\times 2$ とかっこをつける手順を写そう。</p>",
-          "answer_html": "<p><strong>板書確認：</strong> $-3(2x-1) = -6x+3$ の符号変化を丁寧に書く。</p>"
+          "problem_html": "<div class='note-sample'><p>【めあて】 分数の約分とかっこをはずす計算をしよう。</p><p style='margin:3px 0;'>① 分数は先に約分し、分子にかっこをつける！</p><p style='margin:3px 0;'>(2x+1)/$3 \\times 6 = (2x+1) \\times 2$ = 4x + 2</p><p style='margin:3px 0;'>② かっこをはずして同類項をまとめる</p><p style='margin:3px 0;'>2($x+3$) - 3(2x-1)</p><p style='margin:3px 0;'>= 2x + 6 - 6x + 3 = -4x + 9</p><p>【合言葉】 約分したら分子に「かっこ」をつける！</p></div>"
         },
         "scene-app": {
           "problem_html": "<p>アプリ（準備中）</p>",
@@ -94,13 +84,11 @@
     },
     {
       "hour": 6,
-      "pages": "p.82",
+      "pages": "p.86～87",
       "topic": "2節 文字式の計算 基本の問題",
       "scenes": {
         "scene-point": {
-          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 1次式の計算の総仕上げをしよう。</p><p style='margin:3px 0;'>例：5(4x - 2) - 2(5x - 4)</p><p style='margin:3px 0;'>= 20x - 10 - 10x + 8 ← 分配法則</p><p style='margin:3px 0;'>= 20x - 10x - $10 + 8$ ← 仲間を集める</p><p style='margin:3px 0;'>= 10x - 2</p><p><strong>【合言葉】</strong> かっこを外す $\\rightarrow$ 並べる $\\rightarrow$ まとめる！</p></div>",
-          "hint_html": "<p>途中の $1$ 行を省かず「かっこを外す行」を必ず書くことで符号ミスをゼロにしよう。</p>",
-          "answer_html": "<p><strong>板書確認：</strong> 江戸時代の数学書では文字の代わりに「甲・乙」などの漢字を使っていた（p.82 数学のまど）。</p>"
+          "problem_html": "<div class='note-sample'><p>【めあて】 1次式の計算の総仕上げをしよう。</p><p style='margin:3px 0;'>例：5(4x - 2) - 2(5x - 4)</p><p style='margin:3px 0;'>= 20x - 10 - 10x + 8 ← 分配法則</p><p style='margin:3px 0;'>= 20x - 10x - $10 + 8$ ← 仲間を集める</p><p style='margin:3px 0;'>= 10x - 2</p><p>【合言葉】 かっこを外す $\\rightarrow$ 並べる $\\rightarrow$ まとめる！</p></div>"
         },
         "scene-app": {
           "problem_html": "<p>アプリ（準備中）</p>",

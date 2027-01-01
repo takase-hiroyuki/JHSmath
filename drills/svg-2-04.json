@@ -9,7 +9,7 @@
   "lessons": [
     {
       "hour": 1,
-      "pages": "p.35〜38",
+      "pages": "p.35～38",
       "topic": "2元1次方程式とその解（3点シュートと2点シュート）",
       "scenes": {
         "scene-app": {
@@ -18,21 +18,18 @@
           "answer_html": "<p>等式：<strong>$3x+2y=21$</strong></p><p>$0$ 以上の整数の解の組：<strong>$(x, y) = (1, 9),\\ (3, 6),\\ (5, 3),\\ (7, 0)$</strong></p>"
         },
         "scene-point": {
-          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 「2元1次方程式」とその「解」の意味を知ろう。</p><div style='border:1.5px solid #1976d2;border-radius:6px;padding:8px 10px;margin:8px 0;'><p style='margin:3px 0;'>3x + 2y = 21</p><p style='margin:3px 0;'>・2元1次方程式：2つの文字を含む1次方程式</p><p style='margin:3px 0;'>・解：方程式を成り立たせる文字の値の組 (x, y)</p><p style='margin:3px 0;'>※1つだけだと解は無数にある（例：x=3, y=6 など）</p></div><p><strong>【合言葉】</strong> 文字が $2$ つだから「$2$ 元」、解は「$x$ と $y$ のペア」！</p></div>",
-          "hint_html": "<p>1年で学んだ $3x+1=5x$ のように文字が1つの方程式を「1元1次方程式」、文字が2つの方程式を「2元1次方程式」と呼ぶことを写そう。</p>",
-          "answer_html": "<p><strong>板書確認：</strong> 2元1次方程式の解は、文字に負の数や小数などの制限がなければ無数に存在する。</p>"
+          "problem_html": "<div class='note-sample'><p>【めあて】 「2元1次方程式」とその「解」の意味を知ろう。</p><div style='border:1.5px solid #1976d2;border-radius:6px;padding:8px 10px;margin:8px 0;'><p style='margin:3px 0;'>3x + 2y = 21</p><p style='margin:3px 0;'>・2元1次方程式：2つの文字を含む1次方程式</p><p style='margin:3px 0;'>・解：方程式を成り立たせる文字の値の組 (x, y)</p><p style='margin:3px 0;'>※1つだけだと解は無数にある（例：x=3, y=6 など）</p></div><p>【合言葉】 文字が $2$ つだから「$2$ 元」、解は「$x$ と $y$ のペア」！</p></div>"
         }
       }
     },
     {
       "hour": 2,
-      "pages": "p.39",
-      "topic": "連立方程式とその解の意味",
+      "pages": "p.39～40",
+      "topic": "連立方程式とその解・解き方の導入",
       "scenes": {
         "scene-point": {
-          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 「連立方程式」とその「解」の意味を知ろう。</p><p style='margin:3px 0;'>⎧ 3x + 2y = 21  … ①</p><p style='margin:3px 0;'>⎩ $x + y = 9$       … ②</p><p style='margin:3px 0;'>・連立方程式：2つ以上の方程式を組み合わせた式</p><p style='margin:3px 0;'>・連立方程式の解：どちらの式も成り立たせる組</p><p style='margin:3px 0;'>→ 共通の解は「$x = 3$, $y = 6$」の1組だけ！</p><p><strong>【合言葉】</strong> 両方の式に代入して「両方とも成り立つ」のが解！</p></div>",
-          "hint_html": "<p>2つの式を中かっこ $\\{$ でつないだ形が連立方程式であり、その解を「連立方程式を解く」ことで求めることを写そう。</p>",
-          "answer_html": "<p><strong>板書確認：</strong> 連立方程式の解は $x=3,\\ y=6$ のように書く。</p>"
+          "type": "point",
+          "problem_html": "【めあて】連立方程式の解の意味を知り、文字を1つ消す考え方を学ぼう。<br>・2つの方程式をともに成り立たせる組が解。<br>【合言葉】両方とも成り立つ組が解！文字を1つ消せば1年の式に戻せる！"
         },
         "scene-app": {
           "problem_html": "<p>アプリ（準備中）</p>",
@@ -43,13 +40,12 @@
     },
     {
       "hour": 3,
-      "pages": "p.40〜41",
-      "topic": "文字を消去する考え方（係数の絶対値が等しい加減法①）",
+      "pages": "p.41～42",
+      "topic": "加減法（係数の絶対値をそろえる・例1〜2）",
       "scenes": {
         "scene-point": {
-          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 2つの式をひいて文字を「消去」しよう。</p><p style='margin:3px 0;'>りんご x 円、オレンジ y 円（2x+5y=600, 2x+3y=480）</p><p style='margin:3px 0;'>2x + 5y = 600</p><p style='margin:3px 0;'>-)  2x + 3y = 480</p><p style='margin:3px 0;'>2y = 120 → $y = 60$（x を消去！）</p><p style='margin:3px 0;'>$y = 60$ を②に代入 → 2x + $180 = 480$ → $x = 150$</p><p><strong>【合言葉】</strong> 同じ符号の項は「ひき算（$-$）」で消去する！</p></div>",
-          "hint_html": "<p>$2x$ と $2x$ のように係数と符号がまったく同じときは、左辺どうし・右辺どうしをひくと $2x-2x=0$ となり $x$ を消去できるよ。</p>",
-          "answer_html": "<p><strong>板書確認：</strong> 1つの文字の値が求まったら、もとの簡単なほうの式に代入してもう1つの文字の値を求める。</p>"
+          "type": "point",
+          "problem_html": "【めあて】左辺どうし・右辺どうしをたしたりひいたりして文字を消去しよう。<br>・同符号はひく、異符号はたす。<br>【合言葉】符号が同じならひく、逆ならたす！"
         },
         "scene-app": {
           "problem_html": "<p>アプリ（準備中）</p>",
@@ -60,13 +56,12 @@
     },
     {
       "hour": 4,
-      "pages": "p.41",
-      "topic": "係数の絶対値が等しい加減法②（符号が逆ならたす）",
+      "pages": "p.43～44",
+      "topic": "加減法（例3）と代入法の導入（例4）",
       "scenes": {
         "scene-point": {
-          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 符号が逆のときは2つの式を「たして」消去しよう。</p><p style='margin:3px 0;'>3x - 2y = 4</p><p style='margin:3px 0;'>+)  5x + 2y = 12</p><p style='margin:3px 0;'>8x      = 16 → $x = 2$（y を消去！）</p><p style='margin:3px 0;'>・同符号（+2y と +2y）→ ひく（-）</p><p style='margin:3px 0;'>・異符号（-2y と +2y）→ たす（+）</p><p><strong>【合言葉】</strong> 同符号なら「ひく」、異符号なら「たす」！</p></div>",
-          "hint_html": "<p>$-2y$ と $+2y$ のように絶対値が同じで符号が反対のときは、2つの式をたすと $-2y+2y=0$ となり $y$ を消去できるよ。</p>",
-          "answer_html": "<p><strong>板書確認：</strong> ひき算で符号ミスをしやすい人は、下の式の符号をすべて変えて「たし算」にして計算してもよい。</p>"
+          "type": "point",
+          "problem_html": "【めあて】両方の式を何倍かする加減法と、代入して消去する考え方を身につけよう。<br>・最小公倍数にそろえるか、代入して文字を消す。<br>【合言葉】代入するときは必ず「かっこ」をつける！"
         },
         "scene-app": {
           "problem_html": "<p>アプリ（準備中）</p>",
@@ -77,13 +72,12 @@
     },
     {
       "hour": 5,
-      "pages": "p.42",
-      "topic": "一方の式を何倍かして係数をそろえる加減法",
+      "pages": "p.45",
+      "topic": "代入法と連立方程式の解き方のふり返り",
       "scenes": {
         "scene-point": {
-          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 片方の式を何倍かして係数をそろえよう。</p><p style='margin:3px 0;'>例：⎧ x + 2y = 4  … ① （①の両辺を 4倍 する）</p><p style='margin:3px 0;'>⎩ 4x + 3y = 1 … ②</p><p style='margin:3px 0;'>①×4：  4x + 8y = 16  ← 右辺の 4 も忘れず ×4！</p><p style='margin:3px 0;'>②  ：-) 4x + 3y = 1</p><p style='margin:3px 0;'>5y = 15 → $y = 3$,  $x = -2$</p><p><strong>【合言葉】</strong> 両辺を何倍かするときは「右辺の定数」も忘れずにかける！</p></div>",
-          "hint_html": "<p>どちらかの文字の係数の絶対値をそろえて、加えたりひいたりして消去する解き方を「加減法」と呼ぶことを写そう。</p>",
-          "answer_html": "<p><strong>板書確認：</strong> $x+2y=4$ の左辺だけ4倍して右辺の $4$ をかけ忘れるミスが最も多いので注意する。</p>"
+          "type": "point",
+          "problem_html": "【めあて】式の形に応じて加減法と代入法を使い分けよう。<br>・$y=2x$ などは代入法、$ax+by=c$ などは加減法。<br>【合言葉】どちらも目的は「文字を1つ消去すること」！"
         },
         "scene-app": {
           "problem_html": "<p>アプリ（準備中）</p>",
@@ -94,13 +88,12 @@
     },
     {
       "hour": 6,
-      "pages": "p.43",
-      "topic": "両方の式を何倍かして係数をそろえる加減法",
+      "pages": "p.46～47",
+      "topic": "いろいろな連立方程式（かっこ・分数・小数・A=B=C）",
       "scenes": {
         "scene-point": {
-          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 2つの式の両方を何倍かして係数をそろえよう。</p><p style='margin:3px 0;'>例：⎧ 3x - 4y = -15 … ①（最小公倍数 6 でそろえる）</p><p style='margin:3px 0;'>⎩ 2x + 3y = 7   … ②</p><p style='margin:3px 0;'>①×2：  6x - 8y = -30</p><p style='margin:3px 0;'>②×3：-)6x + 9y = 21</p><p style='margin:3px 0;'>-17y = -51 → $y = 3$,  $x = -1$</p><p><strong>【合言葉】</strong> 係数の「最小公倍数」にそろえて消去する！</p></div>",
-          "hint_html": "<p>$x$ を消去するなら $3$ と $2$ の最小公倍数 $6$ に、$y$ を消去するなら $4$ と $3$ の最小公倍数 $12$ にそろえることを写そう。</p>",
-          "answer_html": "<p><strong>板書確認：</strong> $y$ を消去する場合は、①$\\times 3$ と ②$\\times 4$ を「たす」ことで $-12y+12y=0$ となり符号ミスを減らせる。</p>"
+          "type": "point",
+          "problem_html": "【めあて】複雑な連立方程式を整理してから解こう。<br>・$A=B=C$ は2つの等式を組み合わせて連立方程式にする。<br>【合言葉】まず基本の形 $ax+by=c$ に整える！"
         },
         "scene-app": {
           "problem_html": "<p>アプリ（準備中）</p>",
@@ -111,13 +104,12 @@
     },
     {
       "hour": 7,
-      "pages": "p.43",
-      "topic": "加減法の総練習（並べ替えが必要な連立方程式）",
+      "pages": "p.48～49",
+      "topic": "1節 基本の問題・文字が3つ・2節導入",
       "scenes": {
         "scene-point": {
-          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 項を移項して形をそろえてから加減法を使おう。</p><p style='margin:3px 0;'>⎧ 3x - 7y - $1 = 0$ → ⎧ 3x - 7y = 1  … ①</p><p style='margin:3px 0;'>⎩ 2x + 3y + $7 = 0$ → ⎩ 2x + 3y = -7 … ②</p><p style='margin:3px 0;'>①×2：  6x - 14y = 2</p><p style='margin:3px 0;'>②×3：-)6x + 9y  = -21</p><p style='margin:3px 0;'>-23y = 23 → $y = -1$,  $x = -2$</p><p><strong>【合言葉】</strong> まず「$ax+by=c$」の形に縦をそろえる！</p></div>",
-          "hint_html": "<p>定数項が左辺にあるときは、右辺に移項して $x$ の項・$y$ の項・$=$・定数項の縦の位置をそろえてから加減法を使おう。</p>",
-          "answer_html": "<p><strong>板書確認：</strong> 解が求まったら、もとの2つの式に代入して暗算で検算するとケアレスミスを防げる。</p>"
+          "type": "point",
+          "problem_html": "【めあて】連立方程式の計算を定着させ、文章題の立式へ進もう。<br>・代入して検算する。<br>【合言葉】代入して検算すればケアレスミスを防げる！"
         },
         "scene-app": {
           "problem_html": "<p>アプリ（準備中）</p>",

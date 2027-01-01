@@ -9,13 +9,11 @@
   "lessons": [
     {
       "hour": 1,
-      "pages": "p.234〜236",
+      "pages": "p.238～239",
       "topic": "代表値（平均値・中央値・最頻値）と範囲（レンジ）",
       "scenes": {
         "scene-point": {
-          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> $3$ つの「代表値」と「範囲」の求め方を覚えよう。</p><p style='margin:3px 0;'>① 平均値 ＝ データの値の合計 ÷ データの総数</p><p style='margin:3px 0;'>② 中央値(メジアン) ＝ 大きさ順に並べた真ん中</p><p style='margin:3px 0;'>（※偶数個のときは中央の2つの値の平均）</p><p style='margin:3px 0;'>③ 最頻値(モード) ＝ 最も多く出る値（階級値）</p><p style='margin:3px 0;'>・範囲(レンジ) ＝ 最大値 － 最小値</p><p><strong>【合言葉】</strong> 中央値は必ず「小さい順（または大きい順）」に並べてから！</p></div>",
-          "hint_html": "<p>極端に大きかったり小さかったりする値（外れ値）があるときは、平均値よりも中央値や最頻値のほうが代表値として適していることがあるよ。</p>",
-          "answer_html": "<p><strong>板書確認：</strong> 度数分布表から最頻値を求めるときは、度数がもっとも多い階級の真ん中の値（階級値）を答える。</p>"
+          "problem_html": "<div class='note-sample'><p>【めあて】 $3$ つの「代表値」と「範囲」の求め方を覚えよう。</p><p style='margin:3px 0;'>① 平均値 ＝ データの値の合計 ÷ データの総数</p><p style='margin:3px 0;'>② 中央値(メジアン) ＝ 大きさ順に並べた真ん中</p><p style='margin:3px 0;'>（※偶数個のときは中央の2つの値の平均）</p><p style='margin:3px 0;'>③ 最頻値(モード) ＝ 最も多く出る値（階級値）</p><p style='margin:3px 0;'>・範囲(レンジ) ＝ 最大値 － 最小値</p><p>【合言葉】 中央値は必ず「小さい順（または大きい順）」に並べてから！</p></div>"
         },
         "scene-app": {
           "problem_html": "<p>アプリ（準備中）</p>",
@@ -26,13 +24,11 @@
     },
     {
       "hour": 2,
-      "pages": "p.237〜240",
+      "pages": "p.240～241",
       "topic": "データの活用と批判的思考（平均値と最頻値のズレ）",
       "scenes": {
         "scene-point": {
-          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 代表値やグラフから「正しく判断」しよう。</p><svg viewBox='-80 0 360 135' width='360' height='135' style='display:block;margin:6px auto;max-width:100%;height:auto;'>\n<foreignObject x='12.0' y='12.5' width='240' height='24' style='overflow:visible;'>\n<div xmlns='http://www.w3.org/1999/xhtml' style='font-size:10px;line-height:1.2;color:#222;font-weight:bold;text-align:left;white-space:nowrap;'>スマホ使用時間($300$人)：平均$186$分, 中央$165$分, 最頻$90$分</div>\n</foreignObject>\n<path d='M 24 85 Q 48 22 72 58 Q 110 82 176 85' fill='none' stroke='#d32f2f' stroke-width='2'/>\n<line x1='16' y1='85' x2='184' y2='85' stroke='#222' stroke-width='1.5'/>\n<line x1='52' y1='35' x2='52' y2='85' stroke='#1976d2' stroke-width='1.5' stroke-dasharray='3,2'/>\n<foreignObject x='-68.0' y='89.5' width='240' height='24' style='overflow:visible;'>\n<div xmlns='http://www.w3.org/1999/xhtml' style='font-size:9px;line-height:1.2;color:#1976d2;font-weight:bold;text-align:center;white-space:nowrap;'>最頻$90$分</div>\n</foreignObject>\n<line x1='96' y1='68' x2='96' y2='85' stroke='#d32f2f' stroke-width='1.5' stroke-dasharray='3,2'/>\n<foreignObject x='-16.0' y='89.5' width='240' height='24' style='overflow:visible;'>\n<div xmlns='http://www.w3.org/1999/xhtml' style='font-size:9px;line-height:1.2;color:#d32f2f;font-weight:bold;text-align:center;white-space:nowrap;'>平均$186$分</div>\n</foreignObject>\n<foreignObject x='-20.0' y='108.5' width='240' height='24' style='overflow:visible;'>\n<div xmlns='http://www.w3.org/1999/xhtml' style='font-size:10px;line-height:1.2;color:#222;font-weight:bold;text-align:center;white-space:nowrap;'>山が左右非対称だと「平均値＝多い人」とは限らない！</div>\n</foreignObject>\n</svg><p><strong>【合言葉】</strong> 平均値だけで決めつけず、中央値・最頻値・分布の形も見る！</p></div>",
-          "hint_html": "<p>一部の人の使用時間がとても長い（最大450分）と平均値が右に引っ張られるため、「平均186分くらい利用している人が多い」とは言えないよ。</p>",
-          "answer_html": "<p><strong>板書確認：</strong> データの分析は「問題(Problem) $\\rightarrow$ 計画(Plan) $\\rightarrow$ データ(Data) $\\rightarrow$ 分析(Analysis) $\\rightarrow$ 結論(Conclusion)」のPPDACサイクルで進める。</p>"
+          "problem_html": "<div class='note-sample'><p>【めあて】 代表値やグラフから「正しく判断」しよう。</p><svg viewBox='-80 0 360 135' width='360' height='135' style='display:block;margin:6px auto;max-width:100%;height:auto;'>\n<foreignObject x='12.0' y='12.5' width='240' height='24' style='overflow:visible;'>\n<div xmlns='http://www.w3.org/1999/xhtml' style='font-size:10px;line-height:1.2;color:#222;font-weight:bold;text-align:left;white-space:nowrap;'>スマホ使用時間($300$人)：平均$186$分, 中央$165$分, 最頻$90$分</div>\n</foreignObject>\n<path d='M 24 85 Q 48 22 72 58 Q 110 82 176 85' fill='none' stroke='#d32f2f' stroke-width='2'/>\n<line x1='16' y1='85' x2='184' y2='85' stroke='#222' stroke-width='1.5'/>\n<line x1='52' y1='35' x2='52' y2='85' stroke='#1976d2' stroke-width='1.5' stroke-dasharray='3,2'/>\n<foreignObject x='-68.0' y='89.5' width='240' height='24' style='overflow:visible;'>\n<div xmlns='http://www.w3.org/1999/xhtml' style='font-size:9px;line-height:1.2;color:#1976d2;font-weight:bold;text-align:center;white-space:nowrap;'>最頻$90$分</div>\n</foreignObject>\n<line x1='96' y1='68' x2='96' y2='85' stroke='#d32f2f' stroke-width='1.5' stroke-dasharray='3,2'/>\n<foreignObject x='-16.0' y='89.5' width='240' height='24' style='overflow:visible;'>\n<div xmlns='http://www.w3.org/1999/xhtml' style='font-size:9px;line-height:1.2;color:#d32f2f;font-weight:bold;text-align:center;white-space:nowrap;'>平均$186$分</div>\n</foreignObject>\n<foreignObject x='-20.0' y='108.5' width='240' height='24' style='overflow:visible;'>\n<div xmlns='http://www.w3.org/1999/xhtml' style='font-size:10px;line-height:1.2;color:#222;font-weight:bold;text-align:center;white-space:nowrap;'>山が左右非対称だと「平均値＝多い人」とは限らない！</div>\n</foreignObject>\n</svg><p>【合言葉】 平均値だけで決めつけず、中央値・最頻値・分布の形も見る！</p></div>"
         },
         "scene-app": {
           "problem_html": "<p>アプリ（準備中）</p>",
@@ -43,13 +39,11 @@
     },
     {
       "hour": 3,
-      "pages": "p.241〜243",
+      "pages": "p.242～243",
       "topic": "ことがらの起こりやすさと確率（多数回試行の相対度数）",
       "scenes": {
         "scene-point": {
-          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 多数回くり返した実験の相対度数と「確率」を知ろう。</p><svg viewBox='-80 0 360 135' width='360' height='135' style='display:block;margin:6px auto;max-width:100%;height:auto;'>\n<line x1='24' y1='82' x2='184' y2='82' stroke='#222' stroke-width='1.5'/>\n<line x1='24' y1='82' x2='24' y2='16' stroke='#222' stroke-width='1.5'/>\n<line x1='24' y1='46' x2='184' y2='46' stroke='#1976d2' stroke-width='1.5' stroke-dasharray='4,3'/>\n<foreignObject x='158.0' y='32.5' width='240' height='24' style='overflow:visible;'>\n<div xmlns='http://www.w3.org/1999/xhtml' style='font-size:9px;line-height:1.2;color:#1976d2;font-weight:bold;text-align:left;white-space:nowrap;'>一定の値 $p$</div>\n</foreignObject>\n<polyline points='34,24 54,72 74,36 94,54 114,43 134,48 154,45 174,46' fill='none' stroke='#d32f2f' stroke-width='2'/>\n<foreignObject x='-20.0' y='87.5' width='240' height='24' style='overflow:visible;'>\n<div xmlns='http://www.w3.org/1999/xhtml' style='font-size:9px;line-height:1.2;color:#222;font-weight:normal;text-align:center;white-space:nowrap;'>投げた回数（$200$ → $1000$ → $2000$回）</div>\n</foreignObject>\n<foreignObject x='-20.0' y='106.5' width='240' height='24' style='overflow:visible;'>\n<div xmlns='http://www.w3.org/1999/xhtml' style='font-size:10px;line-height:1.2;color:#d32f2f;font-weight:bold;text-align:center;white-space:nowrap;'>多数回くり返すとき近づく相対度数の値 ＝ 確率</div>\n</foreignObject>\n</svg><p><strong>【合言葉】</strong> 回数を増やすほど相対度数は一定の値「確率」に近づく！</p></div>",
-          "hint_html": "<p>ペットボトルキャップを $2000$ 回投げたとき、最初は大きく上下していた表向きの相対度数が $0.21$ 付近に落ち着いていくグラフを写そう。</p>",
-          "answer_html": "<p><strong>板書確認：</strong> 確率が $p$ であるとは、同じ実験を多数回くり返すとき、そのことがらの起こる相対度数が $p$ に限りなく近づくという意味をもつ。</p>"
+          "problem_html": "<div class='note-sample'><p>【めあて】 多数回くり返した実験の相対度数と「確率」を知ろう。</p><svg viewBox='-80 0 360 135' width='360' height='135' style='display:block;margin:6px auto;max-width:100%;height:auto;'>\n<line x1='24' y1='82' x2='184' y2='82' stroke='#222' stroke-width='1.5'/>\n<line x1='24' y1='82' x2='24' y2='16' stroke='#222' stroke-width='1.5'/>\n<line x1='24' y1='46' x2='184' y2='46' stroke='#1976d2' stroke-width='1.5' stroke-dasharray='4,3'/>\n<foreignObject x='158.0' y='32.5' width='240' height='24' style='overflow:visible;'>\n<div xmlns='http://www.w3.org/1999/xhtml' style='font-size:9px;line-height:1.2;color:#1976d2;font-weight:bold;text-align:left;white-space:nowrap;'>一定の値 $p$</div>\n</foreignObject>\n<polyline points='34,24 54,72 74,36 94,54 114,43 134,48 154,45 174,46' fill='none' stroke='#d32f2f' stroke-width='2'/>\n<foreignObject x='-20.0' y='87.5' width='240' height='24' style='overflow:visible;'>\n<div xmlns='http://www.w3.org/1999/xhtml' style='font-size:9px;line-height:1.2;color:#222;font-weight:normal;text-align:center;white-space:nowrap;'>投げた回数（$200$ → $1000$ → $2000$回）</div>\n</foreignObject>\n<foreignObject x='-20.0' y='106.5' width='240' height='24' style='overflow:visible;'>\n<div xmlns='http://www.w3.org/1999/xhtml' style='font-size:10px;line-height:1.2;color:#d32f2f;font-weight:bold;text-align:center;white-space:nowrap;'>多数回くり返すとき近づく相対度数の値 ＝ 確率</div>\n</foreignObject>\n</svg><p>【合言葉】 回数を増やすほど相対度数は一定の値「確率」に近づく！</p></div>"
         },
         "scene-app": {
           "problem_html": "<p>アプリ（準備中）</p>",
@@ -60,13 +54,11 @@
     },
     {
       "hour": 4,
-      "pages": "p.244〜245",
+      "pages": "p.244～245",
       "topic": "起こりやすさの傾向を読みとって判断する（上ばきの仕入れ）",
       "scenes": {
         "scene-point": {
-          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 過去の相対度数から将来の数量を予測しよう。</p><p style='margin:3px 0;'>① データの総数を増やすほど傾向が安定する</p><p style='margin:3px 0;'>（1年分 53人 ＜ 過去3年分の合計 191人）</p><p style='margin:3px 0;'>② 予測数 ＝ 全体の人数 × その階級の相対度数</p><p style='margin:3px 0;'>新入生 216人 × 0.209（24.0cmの割合）</p><p style='margin:3px 0;'>＝ 45.144 → 約 45足 仕入れる</p><p><strong>【合言葉】</strong> 同じ傾向が続くなら「新人数 $\\times$ 過去の相対度数」で予測！</p></div>",
-          "hint_html": "<p>1年分だけのデータよりも、複数年分を合わせた多くのデータから求めた相対度数のほうが偶然の偏りが減って信頼できるよ。</p>",
-          "answer_html": "<p><strong>板書確認：</strong> 天気予報の降水確率 $30\\%$ も、過去の膨大な気象データから「同じ条件なら $100$ 回中 $30$ 回雨が降る」と予測したもの。</p>"
+          "problem_html": "<div class='note-sample'><p>【めあて】 過去の相対度数から将来の数量を予測しよう。</p><p style='margin:3px 0;'>① データの総数を増やすほど傾向が安定する</p><p style='margin:3px 0;'>（1年分 53人 ＜ 過去3年分の合計 191人）</p><p style='margin:3px 0;'>② 予測数 ＝ 全体の人数 × その階級の相対度数</p><p style='margin:3px 0;'>新入生 216人 × 0.209（24.0cmの割合）</p><p style='margin:3px 0;'>＝ 45.144 → 約 45足 仕入れる</p><p>【合言葉】 同じ傾向が続くなら「新人数 $\\times$ 過去の相対度数」で予測！</p></div>"
         },
         "scene-app": {
           "problem_html": "<p>アプリ（準備中）</p>",
@@ -81,9 +73,7 @@
       "topic": "7章 データの分析と活用 章の問題 A（総まとめ）",
       "scenes": {
         "scene-point": {
-          "problem_html": "<div class='note-sample'><p><strong>【めあて】</strong> 7章「データの分析と活用」の総仕上げをしよう。</p><p style='margin:3px 0;'>① 8.0秒の記録 → 「8.0秒以上 8.5秒未満」に入る</p><p style='margin:3px 0;'>② 最頻値 → 度数最大の階級の真ん中(階級値)</p><p style='margin:3px 0;'>③ 8.0秒未満の割合の比較（A中20人 vs B中100人）：</p><p style='margin:3px 0;'>A中：$9 \\div 20 = 0.45$ ／ B中：$30 \\div 100 = 0.30$</p><p style='margin:3px 0;'>④ 王冠2000回で表742回 → 相対度数 0.371 (約0.37)</p><p><strong>【合言葉】</strong> 割合（相対度数）で比べれば人数がちがっても大丈夫！</p></div>",
-          "hint_html": "<p>章の問題 A（p.246）の1番・3番・4番のポイントを1枚にまとめておこう。</p>",
-          "answer_html": "<p><strong>板書確認：</strong> 王冠投げで表の相対度数が約 $0.37$ なら、裏の相対度数は $1 - 0.37 = 0.63$ となるため、裏が出るほうが起こりやすい。</p>"
+          "problem_html": "<div class='note-sample'><p>【めあて】 7章「データの分析と活用」の総仕上げをしよう。</p><p style='margin:3px 0;'>① 8.0秒の記録 → 「8.0秒以上 8.5秒未満」に入る</p><p style='margin:3px 0;'>② 最頻値 → 度数最大の階級の真ん中(階級値)</p><p style='margin:3px 0;'>③ 8.0秒未満の割合の比較（A中20人 vs B中100人）：</p><p style='margin:3px 0;'>A中：$9 \\div 20 = 0.45$ ／ B中：$30 \\div 100 = 0.30$</p><p style='margin:3px 0;'>④ 王冠2000回で表742回 → 相対度数 0.371 (約0.37)</p><p>【合言葉】 割合（相対度数）で比べれば人数がちがっても大丈夫！</p></div>"
         },
         "scene-app": {
           "problem_html": "<p>アプリ（準備中）</p>",

@@ -22,7 +22,7 @@
   // =========================================
   const $ = id => document.getElementById(id);
 
-  const { escapeXml, compileMathExpr, renderGraphBlock } = window.NoteRenderer;
+  const { escapeXml, compileMathExpr, renderGraphBlock, expandGraph, renderSimpleMarkdown, renderMath } = window.NoteRenderer;
 
   function extractInnerSvg(svgString) {
     const doc = new DOMParser().parseFromString(svgString, 'image/svg+xml');
@@ -459,31 +459,6 @@
 
       if (drillData) {
         statusEl.textContent = `個別教材データ読み込み済み: ./drills/${unitId}.json（第${currentHour}時・${currentSceneId}）`;
-        const expandGraph = (html) => String(html || '').replace(/```graph\s*([\s\S]*?)```/g, (_, body) => renderGraphBlock(body.split(/\r?\n/)));
-        const renderSimpleMarkdown = (md) => {
-          const lines = String(md || '').split(/\r?\n/);
-          const out = [];
-          let inGraph = false;
-          let graphLines = [];
-          let inSvg = false;
-          for (const raw of lines) {
-            const line = raw.trim();
-            if (line === '```graph') { inGraph = true; graphLines = []; continue; }
-            if (inGraph) {
-              if (line === '```') { inGraph = false; out.push(renderGraphBlock(graphLines)); }
-              else { graphLines.push(raw); }
-              continue;
-            }
-            if (line.startsWith('<svg')) { inSvg = true; out.push(raw); if (line.includes('</svg>')) inSvg = false; continue; }
-            if (inSvg) { out.push(raw); if (line.includes('</svg>')) inSvg = false; continue; }
-            if (line.startsWith('<div') || line === '</div>') { out.push(raw); continue; }
-            if (line.startsWith('## ')) { out.push(`<h3 class="section-title">${line.slice(3)}</h3>`); continue; }
-            if (line.startsWith('# ')) { out.push(`<h2 class="section-title">${line.slice(2)}</h2>`); continue; }
-            if (line === '') { continue; }
-            out.push(`<p>${raw}</p>`);
-          }
-          return out.join('\n');
-        };
         problemEl.innerHTML = expandGraph(content.problem_html || '<p>この場面の課題データは準備中です。</p>');
         hintEl.innerHTML = expandGraph(content.hint_html || '<p>ヒントは準備中です。</p>');
         if (currentSceneId === 'scene-problem') {
@@ -498,20 +473,10 @@
               const hintMd = parts.length > 1 ? parts.slice(1).join('\n').trim() : '';
               const html = renderSimpleMarkdown(problemMd);
               problemEl.innerHTML = html.includes('ws-left') ? `<div class="ws-grid">${html}</div>` : html;
-              if (typeof renderMathInElement === 'function') {
-                renderMathInElement(problemEl, {
-                  delimiters: [{ left: '$$', right: '$$', display: true }, { left: '$', right: '$', display: false }],
-                  throwOnError: false
-                });
-              }
+              renderMath(problemEl);
               if (hintMd) {
                 hintEl.innerHTML = renderSimpleMarkdown(hintMd);
-                if (typeof renderMathInElement === 'function') {
-                  renderMathInElement(hintEl, {
-                    delimiters: [{ left: '$$', right: '$$', display: true }, { left: '$', right: '$', display: false }],
-                    throwOnError: false
-                  });
-                }
+                renderMath(hintEl);
               }
             })
             .catch(() => {});
